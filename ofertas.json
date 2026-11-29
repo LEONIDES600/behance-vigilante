@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T04:25:21.679Z",
+  "actualizado": "2026-11-29T06:25:38.665Z",
   "ofertas": [
+    {
+      "id": "576677",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Strategy and Logo Design for a Nutraceutical Company",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576677/Brand-Strategy-and-Logo-Design-for-a-Nutraceutical-Company",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Telora Nutraceutical",
+      "contacto": "rithika banda",
+      "solicitantes": 21,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m seeking a brand strategist and logo designer to develop a clear brand foundation and logo for my nutraceutical company.\n– Brand strategy framework for the nutraceutical company\n– Custom logo design with final logo files\n- * Verbal: name, tone of voice, messaging, tagline\n * Visual: logo, colour, typography, graphic language\n * Master pack design: the hero packaging, print-ready\n * Launch visual kit: core imagery and graphics for launch\n * Brand guidelines: the rulebook for using all of the above\n* Expertise: verbal identity, naming, visual identity design, typography, colour systems, packaging design\nA designer with experience in both brand strategy and logo design is needed.",
+      "vista": "2026-11-29T06:25:38.664Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Branding completo con packaging y naming: encaja con el concepto SESTEO, pero no hay cliente real de identidad, así que se ofrece una muestra antes de pagar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Rithika,\nTelora needs one foundation for everything, from tone of voice and tagline to a print-ready hero pack and guidelines, so every piece speaks the same language.\nI'm Leo, creative director at LeoVisual.nl. Closest example, a concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: strategy framework and verbal identity first, then 2–3 logo directions with colour and type, then the hero pack, launch kit and guidelines.\nBefore you pay anything, I'll send you one logo direction mocked up on a Telora supplement pack.\n2,500 USD, 50% upfront, 3–4 weeks, 2 rounds of revisions.\nIs the Telora name final, or should naming be part of the work?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "3–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 646,
+          "salida": 1365,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.054219,
+        "generada": "2026-11-29T06:25:37.709Z"
+      }
+    },
     {
       "id": "576665",
       "tipo": "FREELANCE",
@@ -3317,26 +3356,6 @@
       "titulo": "Sr Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372881/Sr-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372871",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372871/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
