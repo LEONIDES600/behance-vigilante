@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T06:25:38.665Z",
+  "actualizado": "2026-11-29T06:37:28.489Z",
   "ofertas": [
+    {
+      "id": "576681",
+      "tipo": "FREELANCE",
+      "titulo": "Web3 Character Illustrator (Crypto Native)",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576681/Web3-Character-Illustrator-(Crypto-Native)",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Taifoon",
+      "contacto": "Michael Brown",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "About Taifoon:\nTaifoon is a Web3 infrastructure project for AI agents. We need a consistent visual identity for our ecosystem.\nThe Role:\nWe are looking for a talented Illustrator to design original character mascots (cyber-entities). They will be used as NFT avatars and Telegram stickers. Dark, minimalistic style with neon green accents.\nRequirements:\n· Strong experience in Adobe Illustrator and character design.\n· Crypto Native: You must be an active crypto user and understand Web3 culture.",
+      "vista": "2026-11-29T06:37:28.489Z",
+      "carta": {
+        "decision": "espera",
+        "motivo": "Encaja como ilustración de personajes con IA, pero exigen ser usuario activo de cripto y eso no consta en los datos de Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Michael,\n\nTaifoon's cyber-entity mascots need to work as one family: dark, minimal, neon green, and still clear at Telegram sticker size.\nBefore you pay anything, I'll send you one mascot direction in that style, shown as a sticker and as an NFT avatar.\nHow I'd work: AI for fast exploration of shapes and silhouettes, then I redraw the chosen ones as clean vectors, set a shared color and line system, and export the avatar and sticker sets.\nI'm creative director at LeoVisual.nl and I also build AI agent systems, so an ecosystem for AI agents is familiar ground.\n2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many characters do you need in the first set?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "¿Eres usuario activo de cripto/Web3 (wallet, NFTs, etc.) para poder decir que eres «crypto native»?",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 559,
+          "salida": 1415,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.054871,
+        "generada": "2026-11-29T06:37:27.624Z"
+      }
+    },
     {
       "id": "576677",
       "tipo": "FREELANCE",
@@ -3336,26 +3375,6 @@
       "titulo": "Digital Visual Design Associate",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372889/Digital-Visual-Design-Associate",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372881",
-      "tipo": "FULLTIME",
-      "titulo": "Sr Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372881/Sr-Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
