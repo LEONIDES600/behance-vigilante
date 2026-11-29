@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T15:06:49.810Z",
+  "actualizado": "2026-11-29T15:25:56.869Z",
   "ofertas": [
+    {
+      "id": "576791",
+      "tipo": "FREELANCE",
+      "titulo": "Render 3D de Frasco de Péptidos",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576791/Render-3D-de-Frasco-de-Pptidos",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ramon Burutxaga Ruisanchez",
+      "solicitantes": 4,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hola,\nBusco un profesional para modelar en 3D un vial de vidrio transparente de 3 ml de NAIPEPTIDES y crear una imagen fotorrealista que podamos usar en nuestra web y reutilizar para crear contenido en redes.\nQueremos empezar con una sola imagen de prueba. Te facilitaríamos fotos y medidas del vial, además del archivo original de la etiqueta. Buscamos una vista frontal, con iluminación de estudio, reflejos controlados y la etiqueta nítida. Es importante respetar la forma del vial, el tapón, los colores, la tipografía y el logotipo.\nLa entrega sería un PNG de alta resolución con fondo transparente, con permiso de uso comercial en web, redes y publicidad.\n¿Podrías enviarnos un precio cerrado para la prueba, el plazo de entrega y el número de revisiones incluidas? Indícanos también, por separado, cuánto costaría entregar el archivo 3D editable con sus texturas y cuánto cobrarías por cada imagen adicional si solo cambia la etiqueta.\nSi tienes algún ejemplo de renders de frascos de vidrio o envases con etiqueta, nos gustaría verlo.\nGracias,\nRamón\nNAIPEPTIDES\n– Render 3D realista de un frasco de péptidos\n– Archivo final de imagen del render listo para presentación\nRealista y profesional",
+      "vista": "2026-11-29T15:25:56.869Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja como imagen de producto en 3D, pero no hay ningún render de vidrio en el portfolio; la imagen de prueba que piden sirve de muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "es",
+        "carga": "baja",
+        "texto": "Hola, Ramón:\nEn un vial de vidrio de 3 ml como el de NAIPEPTIDES, lo difícil es controlar los reflejos para que la etiqueta y el logotipo se lean nítidos.\nSoy Leo, director creativo de LeoVisual.nl. Imágenes de producto mías:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nModelo el vial y el tapón con tus medidas, aplico tu etiqueta original, ilumino en estudio en vista frontal y entrego un PNG en alta resolución con fondo transparente y uso comercial en web, redes y publicidad.\nPrueba: 250 USD cerrados, 50 % por adelantado, 2–5 días y 2 rondas de cambios. El archivo 3D editable y cada imagen extra con otra etiqueta te los presupuesto aparte en cuanto vea las fotos.\n¿El tapón es tipo flip-off de aluminio o de rosca?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 877,
+          "salida": 2515,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.078143,
+        "generada": "2026-11-29T15:25:55.779Z"
+      }
+    },
     {
       "id": "576781",
       "tipo": "FREELANCE",
@@ -3405,45 +3444,6 @@
         },
         "costeUSD": 0.0113574,
         "generada": "2026-11-26T00:25:44.755Z"
-      }
-    },
-    {
-      "id": "575507",
-      "tipo": "FREELANCE",
-      "titulo": "Atmospheric Collage Animation for a 3.5-Minute Music Video",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575507/Atmospheric-Collage-Animation-for-a-35-Minute-Music-Video",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Silent Theory",
-      "contacto": "Mitch Swanger",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for an atmospheric collage animation for a 3.5-minute music video. The animation should sustain an immersive visual mood throughout the full track.\n– Atmospheric collage animation for the full 3.5-minute music video\n– Final rendered video file ready for music-video use\nAtmospheric collage animation.\nThe video duration is 3.5 minutes.",
-      "vista": "2026-11-25T21:07:08.316Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Animación de collage para videoclip: motion graphics y montaje, encaja con lo que hace Leo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Mitch,\nA collage animation that holds one immersive mood across the full 3.5 minutes needs layers that keep evolving with the track, not loops that repeat.\nThis is the closest piece to that atmosphere:\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nHow I'd do it: map the song's sections, build a collage palette of textures and cut-outs, animate in After Effects with slow parallax and grain, then cut to the beat in Premiere and deliver the final render ready for release.\nI'm Leo, creative director at LeoVisual.nl. Price: 1000 USD, 50% upfront, 2 rounds of changes, delivery in 2–3 weeks.\nDo you already have reference images or a visual theme for the collage, or should I propose one?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–3 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 513,
-          "salida": 1311,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.052607,
-        "generada": "2026-11-25T21:06:15.399Z"
       }
     }
   ]
