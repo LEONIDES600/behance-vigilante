@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-28T23:57:11.246Z",
+  "actualizado": "2026-11-29T03:20:46.127Z",
   "ofertas": [
+    {
+      "id": "1138243",
+      "tipo": "REMOTE",
+      "titulo": "ElevenLabs — Commercial Counsel - Germany",
+      "presupuesto": "",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "ElevenLabs",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "other About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCrea",
+      "vista": "2026-11-29T03:20:46.127Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de abogado: pide título y colegiación en Alemania, alemán nativo, 7+ años de experiencia legal y vivir en Alemania.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 2124,
+          "salida": 352,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039871,
+        "generada": "2026-11-29T03:20:45.000Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "companion-group-ltd/jobs/video-editor",
       "tipo": "FULL_TIME",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.042003,
         "generada": "2026-11-26T18:33:54.929Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "telus-international-ai-inc/jobs/selfies-japan",
-      "tipo": "PART_TIME",
-      "titulo": "SELFIES- Japan",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-japan?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "TELUS International AI Inc",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "QUICK INCOME IN JUST 30 MINUTES! \n CLICK HERE TO APPLY AND GET STARTED! \n Looking for an easy way to earn extra money online? Join TELUS Digital’s Face Deduplication Collection Project! \n The project collects photos showing different lighting, poses, expressions, accessories, environments, and changes in appearance over time to help improve AI and facial recognition models. The collection includes: \n • Current Neutral Selfies – clean frontal selfies serving as high-quality identity references, with natural variation in appearance and surroundings. \n • Current Head-Pose Captures – selfies captured in assigned head directions to introduce pose variation. \n • Historical Images – older photos from participants’ galleries to capture natural aging and long-term appearance changes. \n PAYMENT \n Su",
-      "vista": "2026-11-26T16:30:43.745Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "No es trabajo creativo: piden selfies propios para entrenar reconocimiento facial, pagan 14 USD en total y parece limitado a Japón.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 723,
-          "salida": 464,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.036507,
-        "generada": "2026-11-26T16:30:21.782Z"
       },
       "fuente": "himalayas"
     }
