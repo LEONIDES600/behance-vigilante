@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-29T14:16:55.221Z",
+  "actualizado": "2026-11-29T16:22:26.035Z",
   "ofertas": [
+    {
+      "id": "concentrix/jobs/senior-graphic-designer",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Graphic Designer",
+      "presupuesto": "45.000 EUR/año",
+      "enlace": "https://himalayas.app/companies/concentrix/jobs/senior-graphic-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Concentrix",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Job Title:\nSenior Graphic Designer Job Description\n Experience the power of a game-changing career\n Are you a creative thinker with a passion for visual storytelling, brand development and innovative design? Do you love turning ideas into impactful visuals and bringing creative concepts to life across different channels?\n At Concentrix , we are looking for a Senior Graphic Designer to join our Creative Services team and help shape the visual identity of our brand across global markets.\n In this role, you'll work across a wide range of projects, from social media content and marketing campaigns to event experiences, brand assets and digital initiatives. You'll take ownership of projects from concept to delivery, bring fresh creative ideas to the table and help develop scalable design system",
+      "vista": "2026-11-29T16:22:26.035Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Puesto senior que pide 5–8 años de diseño gráfico e inglés fluido como requisitos; Leo no llega a ninguno de los dos.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1496,
+          "salida": 641,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.043139,
+        "generada": "2026-11-29T16:22:24.771Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "inv/jobs/stem-specialist-fluent-in-spanish-spain-ai-trainer",
       "tipo": "CONTRACTOR",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.043459,
         "generada": "2026-11-26T22:41:55.637Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "x2-nations/jobs/sap-abap-consultant-generative-ai-sdk-development-germany",
-      "tipo": "CONTRACTOR",
-      "titulo": "SAP ABAP Consultant  Generative AI SDK Development - Germany",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/x2-nations/jobs/sap-abap-consultant-generative-ai-sdk-development-germany?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "X2 Nations",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Experience 3+ Yrs\n Base Location - Germany | DE\n Work Location - Walldorf\n Grade (applicable to internal Candidates) - B\n Are we open to considering candidates from other locations? Yes (EU Location)\n Is it a remote working? Yes\n Do you have any specific location preferences or constraints? Germany | DE\n Start Date 23-06-2025\n End Date 31-12-2025\n Hours for Estimated Spend 1000\n Description\n Seeking ABAP Consultant with 5+ years of experience to develop new components of the ABAP Generative AI SDK. Strong problem-solving, collaboration, and innovation skills are essential.\n Positions Required 1\n Experience level\n Application Consulting - E3 - Senior Consultant (SAP Experience 3+ years)\n Scope of Services / Deliverables\n As a Generative AI SDK consultant, you will collaborate with product a",
-      "vista": "2026-11-26T22:42:21.170Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es programación pura en SAP ABAP y exige más de 5 años de ABAP avanzado, una especialidad que Leo no tiene.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1261,
-          "salida": 371,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0134374,
-        "generada": "2026-11-26T22:42:00.033Z"
       },
       "fuente": "himalayas"
     }
