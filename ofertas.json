@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T15:25:56.869Z",
+  "actualizado": "2026-11-29T16:25:44.524Z",
   "ofertas": [
+    {
+      "id": "576807",
+      "tipo": "FREELANCE",
+      "titulo": "Quirky Sophisticated Logo for JADED Vine Wine Bar, Plant Shop, and Gift Shop",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576807/Quirky-Sophisticated-Logo-for-JADED-Vine-Wine-Bar-Plant-Shop-and-Gift-Shop",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Jono Hamilton",
+      "solicitantes": 19,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We need a brand identity logo designer or Illustrator to create a logo for our family’s wine bar, plant shop, and gift shop, JADED vine. Our vision is a quirky yet sophisticated illustration of a young woman resembling our grandmother, walking with a wine glass in one hand and freshly pulled weeds in the other. The logo will be used as a large window sticker for our Main Street storefront, where it needs to stand out to passing pedestrians. The business also has a garden courtyard behind the shop, while the gift-shop element is secondary to the brand identity.\n– Custom illustrated logo featuring the grandmother-inspired walking woman, wine glass, and pulled weeds\n– Scalable vector logo artwork suitable for a large storefront window sticker\nSeeking an Illustrator or brand identity logo designer.\nQuirky yet sophisticated, character-led illustration with a personal grandmother-inspired likeness.\nThe logo represents a Main Street wine bar and plant shop with a garden courtyard; gift retail is a secondary component of the business.",
+      "vista": "2026-11-29T16:25:44.524Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Logo ilustrado con personaje: encaja con diseño gráfico, pero no hay una pieza igual en el portfolio, así que se ofrece un boceto previo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Jono!\nA grandmother-inspired woman strolling with a wine glass and freshly pulled weeds is a lovely idea for JADED vine, and it has to read clearly on a big Main Street window.\nI'm Leo, creative director at LeoVisual.nl. A concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: study your grandmother's photos, sketch 2-3 character poses, refine one into a clean scalable vector, then test it on a storefront window mockup.\nBefore you pay anything, I'll send you one rough sketch of her walking, placed on your shop window.\nPrice: 1000 USD, 50% upfront, 2-5 days, 2 rounds of changes.\nCould you share a photo of your grandmother when she was young?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 755,
+          "salida": 1402,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.032033400000000004,
+        "generada": "2026-11-29T16:25:43.338Z"
+      }
+    },
     {
       "id": "576791",
       "tipo": "FREELANCE",
@@ -3405,45 +3444,6 @@
         },
         "costeUSD": 0.040895,
         "generada": "2026-11-26T00:25:39.541Z"
-      }
-    },
-    {
-      "id": "575535",
-      "tipo": "FREELANCE",
-      "titulo": "contenido quiropractico",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575535/contenido-quiropractico",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Joaquin Arrua",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "¡Hola! Tengo un consultorio quiropráctico en Morón y estoy buscando un creador de contenido para trabajar mensualmente. La idea es realizar una jornada de filmación de dos horas en el consultorio y obtener ocho reels editados con subtítulos. ¿Me podrías pasar presupuesto y ejemplos de tus trabajos? ¿Contás con cámara, micrófono e iluminación propios?",
-      "vista": "2026-11-26T00:25:46.264Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Hay que grabar en persona dos horas cada mes en un consultorio de Morón (Argentina) con cámara, micrófono y luces propias, y Leo está en Ámsterdam.",
-        "categoria": "CREATIVO",
-        "idioma": "es",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 546,
-          "salida": 410,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0113574,
-        "generada": "2026-11-26T00:25:44.755Z"
       }
     }
   ]
