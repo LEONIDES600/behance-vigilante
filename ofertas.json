@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T10:25:22.012Z",
+  "actualizado": "2026-11-29T11:26:06.664Z",
   "ofertas": [
+    {
+      "id": "576737",
+      "tipo": "FREELANCE",
+      "titulo": "Ongoing Freelance Graphic Design Support for WE\\ON Studio",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576737/Ongoing-Freelance-Graphic-Design-Support-for-WEON-Studio",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "WE\\ON Studio, a women’s reformer Pilates studio",
+      "contacto": "Tahani Alhabib",
+      "solicitantes": 11,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We’re looking for ongoing freelance graphic design support for WE\\ON Studio, a women’s reformer Pilates studio in Riyadh. The work will focus mainly on Instagram posts and Stories, with occasional print designs for events and collaborations. Please share your portfolio, availability, and rates.\n– Designed Instagram posts for the studio’s social media content\n– Branded Instagram Story designs and occasional print materials for events and collaborations\nFreelancers should provide a relevant portfolio, current availability, and rates.\nThis is an ongoing freelance engagement with a primary focus on social media content and occasional event or collaboration print assets.",
+      "vista": "2026-11-29T11:26:06.664Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño continuo de posts y Stories de Instagram con algo de impresión: es parte de sus servicios de diseño para redes, y el presupuesto es razonable.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Tahani,\n\nA women's reformer Pilates studio in Riyadh needs a feed and Stories that feel like one brand week after week, plus event and collaboration prints that match.\nBefore you pay anything, I'll send you one Instagram post and one Story designed in WE\\ON's style.\nHow I'd work: build post and Story templates from your brand, design each batch from your content plan, and adapt them to print when an event or collaboration comes up.\nI'm Leo Gómez, creative director at LeoVisual.nl, and I'm available now.\nProposal: 500 USD for the first month of content, 50% upfront, delivered over 2–4 weeks, with 2 rounds of changes.\nHow many posts and Stories do you plan to publish each week?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 618,
+          "salida": 1287,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.052547,
+        "generada": "2026-11-29T11:26:06.018Z"
+      }
+    },
     {
       "id": "576723",
       "tipo": "FREELANCE",
@@ -3413,26 +3452,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372957/3D-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372943",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372943/Graphic-Designer-Video-Editor",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
