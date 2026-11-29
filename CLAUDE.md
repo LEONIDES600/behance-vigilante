@@ -221,6 +221,14 @@ lo conviertas en un aviso por pasada: sería spam cada 3 minutos.
   y la tarea de envío escribe la carta al abrir la ficha real en el navegador de Leo. Telegram
   lo dice en una línea y no pega la propuesta de plantilla. `extractBehanceJobs` quita los «)»
   sobrantes del slug (markdown de jina: `[Título](…/slug)`), que salían en título y enlace.
+- v3.6 (29/11/2026): **carta al llegar la ficha**. Las ofertas de Behance que van a la cola con
+  `carta.sinDescripcion` se guardan en `state.sinFicha` (id → ts, `SIN_FICHA_MAX_MS` = 3 días). Si
+  luego `leerBuzon` trae su ficha con descripción (`porBuzon`), `main` la manda a
+  `completarConFicha`: `filtroPrevio` + `redactarCarta`, Telegram («ficha completa») y
+  `completarCola`, que sustituye su entrada de `ofertas.json` conservando posición, `vista` y los
+  campos que haya añadido la tarea, y marca `cartaCompletada`. Además, en `sourceBehance` la
+  ficha del buzón gana a la versión de la lista sin descripción de la misma pasada. Contador
+  `cartasCompletadas`. No relanza la tarea de Claude.
 - `SOURCES` — plataformas vigiladas (añadir/quitar aquí).
 - `SEARCHES` — términos de búsqueda de Behance (`''` = portada del joblist).
 - `INCLUDE` / `EXCLUDE` — palabras clave para el filtro de relevancia, comunes a

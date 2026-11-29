@@ -5,6 +5,15 @@ cada ~5 min), puntúa si cada oferta nueva encaja con los servicios de Leo y la
 envía a Telegram con una propuesta honesta lista para copiar. Funciona aunque el
 PC esté apagado.
 
+## Novedades de la v3.6 (29/11/2026): la carta llega cuando llega la ficha
+
+Si una oferta de Behance entra primero por la lista (solo título, «sin descripción») y
+después el vigía de tu navegador trae su ficha completa, ahora el bot **escribe la carta
+con la descripción real**, actualiza esa oferta en `ofertas.json` (campo
+`cartaCompletada`, sin moverla) y te la manda por Telegram. Antes esa ficha se ignoraba
+porque la oferta ya estaba «vista», y la oferta se quedaba sin carta (24 de las 100 de la
+cola el 29/11). Se recuerdan 3 días. Contador `cartasCompletadas` en `estado.json`.
+
 ## Novedades de la v3.5 (20/11/2026): sin descripción, sin carta
 
 Cuando una oferta de Behance llega solo con el título (las listas pasan por jina, pero la

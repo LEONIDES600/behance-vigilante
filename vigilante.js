@@ -28,7 +28,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const VERSION = 'v3.5 · 20/11/2026';
+const VERSION = 'v3.6 · 29/11/2026';
 
 // ───────────────────────────── Configuración ─────────────────────────────
 // Behance: dos listas ordenadas por «lo más reciente» (sort=recent). Una oferta
@@ -66,6 +66,8 @@ async function leerConfig(state) {
   } catch (e) { console.log(`  config.json: ${e.message}`); }
 }
 const BUZON_EDAD_MAX_MS = 72 * 3600000;       // fichas publicadas hace más de 3 días: sin aviso
+// v3.6: cuánto se recuerda una oferta sin descripción a la espera de su ficha.
+const SIN_FICHA_MAX_MS = 3 * 86400000;
 const BUZON_LATIDO_OK_MS = 20 * 60000;        // el vigía late cada 3 min; 20 min sin latido = parado
 const BEHANCE_SIN_DATOS_AVISO_MS = 60 * 60000; // aviso por Telegram si Behance lleva 1 h sin datos
 // SONDA DE IDs (vía principal desde 31/10/2026). Las fichas de oferta SÍ se leen
@@ -764,7 +766,12 @@ async function sourceBehance(state) {
   const buzon = await leerBuzon(state);
   if (buzon.ok) {
     vias.push(`buzón (${buzon.jobs.length} nuevas, latido ${state.buzonLatido ? Math.round((Date.now() - state.buzonLatido) / 60000) + ' min' : '—'})`);
-    for (const job of buzon.jobs) if (!all.has(job.id)) all.set(job.id, job);
+    // v3.6: la ficha del buzón trae la descripción completa; si la misma oferta llegó
+    // en esta pasada solo con el título de la lista, gana la del buzón.
+    for (const job of buzon.jobs) {
+      const previa = all.get(job.id);
+      if (!previa || !String(previa.description || '').trim()) all.set(job.id, job);
+    }
   } else if (buzonUrl(state)) fails.push(`buzón: ${buzon.motivo}`);
   // Salud de Behance: hay datos si la sonda o las listas responden, o si el vigía del
   // navegador ha latido hace poco. Si no los hay en 1 h, avisa UNA vez por Telegram.
@@ -1201,6 +1208,49 @@ async function publicarCola(items) {
     return { actualizado: new Date().toISOString(), ofertas: [...nuevas, ...previas].slice(0, COLA_MAX) };
   }, `cola: ${items.length} oferta(s) nueva(s) de Behance`);
   return r === 'ok' ? `publicada-${n}` : r === 'sin-cambios' ? 'ya-estaban' : r;
+}
+
+// v3.6: una oferta de Behance que entró en la cola solo con el título (lista por
+// jina, ficha bloqueada) y cuya ficha completa trae después el vigía del navegador.
+// Se escribe la carta con la descripción real, se actualiza su entrada en
+// ofertas.json (sin moverla ni tocar «vista») y se avisa por Telegram.
+async function completarConFicha(jobs, state) {
+  const items = [];
+  for (const job of jobs) {
+    const enc = encaje(job);
+    const filtro = filtroPrevio(job);
+    const carta = filtro ? cartaDeFiltro(filtro) : await redactarCarta(job, state);
+    if (!carta || carta.sinDescripcion) continue;
+    job.carta = carta;
+    contar(state, 'cartasCompletadas');
+    if (carta.costeUSD) state.stats.costeCartasUSD = Math.round(((state.stats.costeCartasUSD || 0) + carta.costeUSD) * 1e4) / 1e4;
+    items.push({ job, enc });
+    console.log(`  Ficha recibida, carta completada: ${carta.error ? 'ERROR ' + carta.error : carta.decision} — ${job.title}`);
+    if (filtro && filtro.tipo === 'trampa') continue;
+    const silencioso = enc.nivel === 'bajo' || enc.nivel === 'no' || carta.decision === 'descartar';
+    await sendTelegram(mensajeTelegram(job, enc, '📝 Ha llegado la ficha completa por tu navegador: esta es la carta con la descripción real.'), { silencioso, html: true });
+  }
+  if (items.length) console.log(`Cola de revisión (cartas completadas): ${await completarCola(items)}.`);
+}
+
+// Sustituye en ofertas.json las entradas de esas ofertas por la versión con ficha
+// y carta. Conserva «vista», su posición y cualquier campo que haya añadido la tarea.
+async function completarCola(items) {
+  let n = 0;
+  const r = await actualizarArchivoCola(COLA_ARCHIVO, (previo) => {
+    const previas = (previo && previo.ofertas) || [];
+    const nuevas = new Map(items.map(({ job, enc }) => [String(job.id).split(':').pop(), ofertaParaCola(job, enc)]));
+    n = 0;
+    const ofertas = previas.map((p) => {
+      const o = nuevas.get(p.id);
+      if (!o) return p;
+      n++;
+      return { ...p, ...o, vista: p.vista, cartaCompletada: new Date().toISOString() };
+    });
+    if (!n) return null;
+    return { actualizado: new Date().toISOString(), ofertas };
+  }, `cola: ${items.length} carta(s) completada(s) con la ficha del navegador`);
+  return r === 'ok' ? `actualizada-${n}` : r === 'sin-cambios' ? 'no-estaban' : r;
 }
 
 // Ofertas que encajan de las webs que NO son Behance → mundo.json (mismo esquema
@@ -1650,7 +1700,7 @@ async function pruebaFiltros() {
 // Estado: { v:2, seen:[ids], initialized:[fuentes], blindSince, blindNotified, … }.
 // Compatibilidad: si seen.json es un array antiguo, son ids de Behance ya vistos.
 function estadoVacio() {
-  return { seen: new Set(), initialized: new Set(), blindSince: 0, blindNotified: false, sourceFails: {}, sourceSkip: {}, routineFires: [], pasada: 0, proxyBehance: null, ultimaPasadaConDatos: 0, estadoPublicado: 0, stats: null, migradoV3: false, sonda: null, listasFallos: 0, listasPausaHasta: 0, ultimaConsulta: {}, turnos: {}, cartas: [], sondaFallos: 0, sondaPausaHasta: 0, buzonDesde: 0, buzonLatido: 0, behanceOkTs: 0, behanceAvisado: false, config: null, configTs: 0 };
+  return { seen: new Set(), initialized: new Set(), blindSince: 0, blindNotified: false, sourceFails: {}, sourceSkip: {}, routineFires: [], pasada: 0, proxyBehance: null, ultimaPasadaConDatos: 0, estadoPublicado: 0, stats: null, migradoV3: false, sonda: null, listasFallos: 0, listasPausaHasta: 0, ultimaConsulta: {}, turnos: {}, cartas: [], sondaFallos: 0, sondaPausaHasta: 0, buzonDesde: 0, buzonLatido: 0, behanceOkTs: 0, behanceAvisado: false, sinFicha: {}, config: null, configTs: 0 };
 }
 function loadState() {
   try {
@@ -1686,6 +1736,7 @@ function loadState() {
       buzonLatido: raw.buzonLatido || 0,
       behanceOkTs: raw.behanceOkTs || 0,
       behanceAvisado: !!raw.behanceAvisado,
+      sinFicha: raw.sinFicha || {},
     };
   } catch {
     return null; // primera ejecución
@@ -1722,12 +1773,13 @@ function saveState(state) {
     buzonLatido: state.buzonLatido || 0,
     behanceOkTs: state.behanceOkTs || 0,
     behanceAvisado: !!state.behanceAvisado,
+    sinFicha: state.sinFicha || {},
   }));
 }
 
 function contar(state, clave) {
   const hoy = new Date().toISOString().slice(0, 10);
-  if (!state.stats || state.stats.fecha !== hoy) state.stats = { fecha: hoy, nuevas: 0, alto: 0, medio: 0, bajo: 0, no: 0, enCola: 0, enMundo: 0, cartas: 0, cartasError: 0, cartasSinDescripcion: 0, costeCartasUSD: 0, filtroTrampa: 0, filtroUbicacion: 0, filtroSinIA: 0 };
+  if (!state.stats || state.stats.fecha !== hoy) state.stats = { fecha: hoy, nuevas: 0, alto: 0, medio: 0, bajo: 0, no: 0, enCola: 0, enMundo: 0, cartas: 0, cartasError: 0, cartasSinDescripcion: 0, cartasCompletadas: 0, costeCartasUSD: 0, filtroTrampa: 0, filtroUbicacion: 0, filtroSinIA: 0 };
   state.stats[clave] = (state.stats[clave] || 0) + 1;
 }
 
@@ -1896,11 +1948,22 @@ async function main() {
   // antiguas nunca vieron. Se registran como vistas SIN avisar, una sola vez.
   const estrenoV3 = !state.migradoV3 && presentSources.has('behance');
   const newJobs = [];
+  const completar = [];
   let baselined = 0;
+  // v3.6: las ofertas que se fueron a la cola sin descripción se recuerdan unos días
+  // por si el vigía del navegador trae después su ficha completa.
+  state.sinFicha = Object.fromEntries(Object.entries(state.sinFicha || {}).filter(([, ts]) => ahora - ts < SIN_FICHA_MAX_MS));
   for (const job of all.values()) {
     // Las que se vuelven a ver pasan al final de la memoria, para que no se
     // «olviden» (y se avisen otra vez) mientras siguen publicadas.
-    if (state.seen.has(job.id)) { state.seen.delete(job.id); state.seen.add(job.id); continue; }
+    if (state.seen.has(job.id)) {
+      state.seen.delete(job.id); state.seen.add(job.id);
+      if (state.sinFicha[job.id] && job.porBuzon && String(job.description || '').trim()) {
+        delete state.sinFicha[job.id];
+        completar.push(job);
+      }
+      continue;
+    }
     const reciente = job.publicadaTs && Date.now() - job.publicadaTs < ESTRENO_AVISAR_HORAS * 3600000;
     const enEstreno = (estrenoV3 && job.sourceKey === 'behance') || job.estrenoSonda;
     // Huecos por detrás del frente: si la oferta es de hace más de 6 h, se registra
@@ -1976,6 +2039,7 @@ async function main() {
         job.carta = carta;
         contar(state, carta.sinDescripcion ? 'cartasSinDescripcion' : carta.error ? 'cartasError' : 'cartas');
         if (carta.costeUSD) state.stats.costeCartasUSD = Math.round(((state.stats.costeCartasUSD || 0) + carta.costeUSD) * 1e4) / 1e4;
+        if (carta.sinDescripcion) state.sinFicha[job.id] = Date.now();
         console.log(`  Carta API: ${carta.error ? 'ERROR ' + carta.error : `${carta.decision}${carta.precioUSD != null ? ' ' + carta.precioUSD + ' USD' : ''} (${carta.costeUSD != null ? carta.costeUSD.toFixed(4) : '?'} USD)`}`);
       }
     }
@@ -1994,6 +2058,7 @@ async function main() {
     const ok = await sendTelegram(mensajeTelegram(job, enc, lineaRevision), { silencioso, html: true });
     console.log(`  ${ok ? 'Enviada a Telegram' : 'ERROR Telegram'} [${job.source}] [${enc.nivel}] (revisión: ${revision}): ${job.title}`);
   }
+  if (completar.length) await completarConFicha(completar, state);
   if (paraCola.length) console.log(`Cola de revisión: ${await publicarCola(paraCola)}.`);
   if (paraMundo.length) console.log(`Lista mundial (mundo.json): ${await publicarMundo(paraMundo)}.`);
   if (Date.now() - (state.estadoPublicado || 0) > ESTADO_CADA_MS) console.log(`Estado publicado: ${await publicarEstado(state)}.`);
@@ -2005,4 +2070,4 @@ if (require.main === module) {
   main().catch((e) => { console.error(e); process.exit(1); });
 }
 
-module.exports = { main, encaje, filtroPrevio, cartaDeFiltro, redactarCarta, precioFreelance, rangoUSD, opcionesPrecio, textoOfertaParaCarta, avisosCarta, CARTA_SISTEMA, idioma, buildProposal, extractBehanceJobs, behanceEstado, nodoAOferta, enrichBehance, mensajeTelegram, publicarCola, publicarEstado, publicarMundo, routineText, fireRoutine, passesFilters, formatoDinero, ubicacionPermitida, sourceRemotive, sourceJobicy, sourceHimalayas, himalayasOferta, SOURCES };
+module.exports = { main, completarConFicha, completarCola, leerBuzon, sourceBehance, encaje, filtroPrevio, cartaDeFiltro, redactarCarta, precioFreelance, rangoUSD, opcionesPrecio, textoOfertaParaCarta, avisosCarta, CARTA_SISTEMA, idioma, buildProposal, extractBehanceJobs, behanceEstado, nodoAOferta, enrichBehance, mensajeTelegram, publicarCola, publicarEstado, publicarMundo, routineText, fireRoutine, passesFilters, formatoDinero, ubicacionPermitida, sourceRemotive, sourceJobicy, sourceHimalayas, himalayasOferta, SOURCES };
