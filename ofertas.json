@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T17:05:38.614Z",
+  "actualizado": "2026-11-29T17:25:40.952Z",
   "ofertas": [
+    {
+      "id": "576825",
+      "tipo": "FREELANCE",
+      "titulo": "Personalized Professional Sports Athlete Backpack Tag and Trading Card Design",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576825/Personalized-Professional-Sports-Athlete-Backpack-Tag-and-Trading-Card-Design",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Jake Orton",
+      "solicitantes": 3,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm seeking an experienced graphic designer with professional sports branding expertise to create premium personalized athlete backpack tags and trading-card-style designs. The budget is approximately $500–$800. Each design should measure roughly 2.5 inches wide by 3.5 inches high and include team colors, the team logo, the athlete’s name, jersey number, a one- to three-letter position acronym, and a centered athlete photo. A small border in the player’s team colors should frame the design.\n– Premium personalized athlete backpack tag designs in a 2.5 × 3.5 inch trading-card format\n– Trading-card-style artwork featuring team colors, team logo, athlete name, jersey number, position abbreviation, and centered athlete photo\n– Team-color border treatment for each athlete design\nExperienced graphic designer specializing in professional sports branding.\nPremium, professional sports branding with team-specific colors and visual identity.\nPosition abbreviations must use one to three letters. The athlete image should be positioned in the center of each design.",
+      "vista": "2026-11-29T17:25:40.952Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja con el diseño gráfico de Leo, pero no tiene ninguna pieza de tarjetas deportivas, así que la carta ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Jake,\nOn a 2.5 x 3.5 inch tag, the logo, name, number, position and centered photo must read at a glance inside a clean team-color border.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy approach: one master template with fixed zones for photo, logo, name, number and 1-3 letter position, a color system per team, and high-resolution files for each athlete.\nBefore you pay anything, I'll send you one sample tag with an athlete and team of your choice.\nPrice: 800 USD, 50% upfront, delivery in 7-10 days, 2 rounds of changes.\nHow many athletes and teams should the first batch include?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 800,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 732,
+          "salida": 1774,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.062743,
+        "generada": "2026-11-29T17:25:39.261Z"
+      }
+    },
     {
       "id": "576819",
       "tipo": "FREELANCE",
@@ -3386,45 +3425,6 @@
         },
         "costeUSD": 0.056967,
         "generada": "2026-11-26T02:26:00.517Z"
-      }
-    },
-    {
-      "id": "575539",
-      "tipo": "FREELANCE",
-      "titulo": "Logo for travel business ",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575539/Logo-for-travel-business-",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Erick Amick",
-      "solicitantes": 5,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Hi, I'm looking for some basic logo design and brand identity design for a travel advising service. The designs will be used on print materials and a basic website.",
-      "vista": "2026-11-26T00:37:46.096Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo e identidad para una agencia de viajes: Leo solo tiene un proyecto de branding conceptual, así que se envía con una muestra previa y buen presupuesto.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Erick,\n\nYour travel advising service needs a logo that feels trustworthy and works both on print materials and a simple website.\nI'm Leo, creative director at LeoVisual.nl. Closest example, a concept identity I designed (logo, palette, packaging):\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one logo direction mocked up on a business card and your website header.\nPlan: short brief, 3 logo directions, then colours, type and a one-page brand guide.\n500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already have a business name and a feeling you want to share, like luxury, adventure or family travel?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 432,
-          "salida": 1165,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.049363,
-        "generada": "2026-11-26T00:37:44.800Z"
       }
     }
   ]
