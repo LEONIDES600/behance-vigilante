@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T19:37:46.209Z",
+  "actualizado": "2026-11-29T21:24:57.376Z",
   "ofertas": [
+    {
+      "id": "576859",
+      "tipo": "FREELANCE",
+      "titulo": "Layered Mascot Puppet for Animation",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576859/Layered-Mascot-Puppet-for-Animation",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Burrito Kitchens",
+      "contacto": "Gregory Benson",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Animate our mascot: Pepe, the Burrito Kitchens chile — paid test, then ongoing work\nBurrito Kitchens is a growing national frozen-burrito brand. Our mascot, Pepe, is a cool, laid-back green chile in a yellow hat and orange shades, lounging in flames with his tongue out. His line is \"Come Get Some!\" We want to turn him into a layered, animatable character for social media videos.\nHOW IT WORKS\n1. Paid test: we'll pay 2–3 artists a fixed fee for a small test.\n2. Full character kit: the artist we choose builds Pepe's complete set of parts, poses and views.\n3. Animation and ongoing work: short clips, then regular new poses, props and seasonal versions as we grow.\nTHE TEST (front view, from our vector file)\n- Split each arm at the shoulder and elbow so it bends cleanly\n- Draw the body and face in behind his arms\n- Make the sunglasses a separate piece, with relaxed eyes drawn underneath\n- 3 hands: thumbs up, pointing, holding a burrito\n- 1 new pose: thumbs up with one arm, the other still behind his head\nDeliver a layered .ai or .svg file (one named part per layer, transparent background) plus a PNG of the new pose.\nSTYLE\nPepe must look exactly like our logo: thick black outlines, flat colors, the same proportions and attitude. Don't make him cuter, rounder or more realistic.\nTO APPLY, SEND\n- Portfolio links showing bold, black-outlined cartoon or mascot work, and any character you've split into layers or rigged\n- Your price and turnaround for the test\n- A rough estimate for the ful",
+      "vista": "2026-11-29T21:24:57.376Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Leo puede hacer la mascota por capas en Illustrator y animarla en After Effects, pero no tiene ninguna pieza de personaje rigueado, así que le ofrecemos una muestra antes del test.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Gregory,\nThe key to this puppet is splitting Pepe at the shoulder and elbow so he bends cleanly, while keeping his thick black outlines and laid-back attitude.\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nBefore the paid test, I'll send you Pepe's sunglasses as a separate layer with relaxed eyes underneath, based on your logo.\nPlan: one named part per layer in Illustrator on a transparent background, then animation in After Effects.\nTest: 2–5 days at your fixed fee. Full character kit: 500 USD, 50% upfront, 7–10 days, 2 rounds of changes. Ongoing clips quoted per brief. Full ownership passes to Burrito Kitchens on payment.\nWhich action should the first clip show: eating the burrito, or a thumbs up with \"Come Get Some!\"?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–5 días (test) · 7–10 días (kit)",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1163,
+          "salida": 1992,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.068827,
+        "generada": "2026-11-29T21:24:56.455Z"
+      }
+    },
     {
       "id": "576845",
       "tipo": "FREELANCE",
@@ -3386,45 +3425,6 @@
         },
         "costeUSD": 0.0330654,
         "generada": "2026-11-26T05:26:02.690Z"
-      }
-    },
-    {
-      "id": "575579",
-      "tipo": "FREELANCE",
-      "titulo": "UI/UX Designer",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575579/UIUX-Designer",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "EliteBPO",
-      "contacto": "oshini bposphere",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Job Description: UI/UX Designer (iGaming Industry)\nFull-Time\n Remote\nCompany: Elite BPO\nDepartment: Design / Product\nIndustry: iGaming\nPosition: UI/UX Designer\nJob Summary\nWe are looking for a creative and experienced UI/UX Designer with experience in the iGaming industry to design engaging, user-friendly, and visually appealing interfaces for online gaming and betting platforms. The ideal candidate should understand user behavior, modern design trends, and the requirements of iGaming products.\nKey Responsibilities\n- Design user-friendly UI/UX for websites, mobile applications, and iGaming platforms.\n- Create wireframes, prototypes, user flows, and high-fidelity designs.\n- Design interfaces for casino games, sports betting, and gaming dashboards.\n- Improve website usability, navigation, and overall user experience.\n- Collaborate with developers, product managers, and marketing teams.\n- Maintain consistent branding, layouts, and design systems.\n- Conduct user research and analyze feed",
-      "vista": "2026-11-26T04:25:37.361Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja por diseño web e interfaces, pero piden experiencia en iGaming y UI de apps que no están en el portfolio; se ofrece una pantalla de muestra.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Oshini!\n\nCasino lobbies, betting slips and gaming dashboards depend on how fast a player finds the next action, so that is where I'd focus your UI/UX.\nI'm Leo, creative director at LeoVisual.nl. My closest work is a series of scroll-driven 3D websites I designed and built:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nMy process: user flows and wireframes, then high-fidelity screens and a clickable prototype in Figma, plus a small design system your developers can reuse.\nBefore you pay anything, I'll send you one high-fidelity mobile sports betting screen based on your brief.\nPrice: 1000 USD, 50% upfront, 2–3 weeks, 2 rounds of revisions.\nWhich comes first: the casino side, sports betting or the dashboard?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–3 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 735,
-          "salida": 1514,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.057555,
-        "generada": "2026-11-26T04:25:36.002Z"
       }
     }
   ]
