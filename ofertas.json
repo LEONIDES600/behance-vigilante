@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T09:25:00.242Z",
+  "actualizado": "2026-11-29T10:25:22.012Z",
   "ofertas": [
+    {
+      "id": "576723",
+      "tipo": "FREELANCE",
+      "titulo": "Cinematic Poster and Title Design for a Short Film",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576723/Cinematic-Poster-and-Title-Design-for-a-Short-Film",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Anbu R",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a graphic designer to create a professional, cinematic poster and title design for my short film. My budget is ₹1,000–₹2,000, and the design should creatively capture the film’s mood and story.\n– Cinematic promotional poster for the short film\n– Custom title design that reflects the film’s mood and story\nCinematic, professional, and creative, with a visual direction that captures the short film’s mood and narrative.",
+      "vista": "2026-11-29T10:25:22.012Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "El presupuesto real de la descripción es de ₹1.000–₹2.000 (unos 12–24 USD): pago en INR y muy bajo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 526,
+          "salida": 410,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.034639,
+        "generada": "2026-11-29T10:25:20.955Z"
+      }
+    },
     {
       "id": "576711",
       "tipo": "FREELANCE",
@@ -3393,26 +3432,6 @@
       "titulo": "Graphic Designer Video Editor",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372943/Graphic-Designer-Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372941",
-      "tipo": "FULLTIME",
-      "titulo": "Kreativ grafikus s motion designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372941/Kreativ-grafikus-s-motion-designer",
       "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
