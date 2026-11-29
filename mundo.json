@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-29T14:11:39.444Z",
+  "actualizado": "2026-11-29T14:16:55.221Z",
   "ofertas": [
+    {
+      "id": "inv/jobs/stem-specialist-fluent-in-spanish-spain-ai-trainer",
+      "tipo": "CONTRACTOR",
+      "titulo": "STEM Specialist (Fluent in Spanish – Spain) – AI Trainer",
+      "presupuesto": "8–65 USD/h",
+      "enlace": "https://himalayas.app/companies/inv/jobs/stem-specialist-fluent-in-spanish-spain-ai-trainer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Invisible Technologies",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Are you a STEM expert fluent in Spanish (Spain), eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery and technical problem-solving. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline work for engineers, scientists, and analysts everywhere. That training data begins with you—we need your expertise to help power the next generation of AI.\n We’re looking for STEM specialists who live and breathe mathematics, physics, chemistry, engineering, data science, computer science, and scientific computing. You’ll challenge advanced language models on topics like thermodynamics, mechanics, calculus, statistics, materials science",
+      "vista": "2026-11-29T14:16:55.221Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Buscan especialistas en STEM (matemáticas, física, ingeniería) para entrenar modelos de IA, y eso no forma parte de los servicios ni de la experiencia de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1019,
+          "salida": 472,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.037851,
+        "generada": "2026-11-29T14:16:54.442Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "164871",
       "tipo": "CONTRACT",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.0134374,
         "generada": "2026-11-26T22:42:00.033Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "prodware-netherlands/jobs/consultor-a-de-adopcion",
-      "tipo": "FULL_TIME",
-      "titulo": "Consultor/a de Adopción",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/prodware-netherlands/jobs/consultor-a-de-adopcion?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Prodware Netherlands",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Resumen\n En Prodware nos encontramos en un periodo de fuerte crecimiento 🚀 y estamos buscando personas como tú para que te unas a nuestro equipo.\n Prodware España es el partner tecnológico de referencia para la implantación de soluciones basadas en Microsoft Dynamics 365, F&SCM, Power Platform, Customer Engagement, Business Central, M365, Data, Azure y en el desarrollo de soluciones basadas en IA. Con más de 30 años de experiencia ofreciendo a nuestros clientes servicios de consultoría tecnológica y transformación digital, contamos con el equipo más consolidado de España.\n Como parte de nuestro crecimiento a nivel global y en España, estamos buscando un/a Consultor/a de Adopción de AI Workforce ubicado/a en España para unirse al equipo.\n Responsabilidades\n Diseñar y liderar programas de a",
-      "vista": "2026-11-26T22:42:21.170Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja con su consultoría de IA y agentes, pero piden experiencia senior en gestión del cambio y Microsoft 365, que Leo no tiene demostrada; se envía con una muestra en lugar de prometer esa experiencia.",
-        "categoria": "AGENTES",
-        "idioma": "es",
-        "carga": "alta",
-        "texto": "¡Hola!\n\nQue managers y equipos usen de verdad la IA en su día a día, y no solo la tengan instalada, es la parte del puesto de Consultor/a de Adopción de AI Workforce que más me atrae.\nSoy Leo Gómez, director creativo de LeoVisual.nl. Diseño sistemas de agentes de IA para empresas: un agente por departamento, informes diarios, agentes de WhatsApp/Telegram y flujos con n8n y Make.\nhttps://www.behance.net/gallery/257253261/AI-Agent-Offices-A-Day-Inside-Three-Businesses\nMi forma de trabajar: entender el negocio de cada área, detectar casos de uso con impacto en productividad y explicarlos con piezas visuales claras (vídeos cortos, guías, demos) que ayudan en la formación y la comunicación.\nAntes de cualquier decisión, os preparo un mapa de casos de uso de IA para un departamento tipo, con su mini-plan de formación y comunicación, y acepto encantado una prueba.\nTrabajo en remoto desde Ámsterdam y tengo nacionalidad española; español nativo e inglés de trabajo.\n¿Con qué tipo de clientes y sectores arrancaría el primer programa de adopción?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1780,
-          "salida": 2199,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0520734,
-        "generada": "2026-11-26T22:42:20.244Z"
       },
       "fuente": "himalayas"
     }
