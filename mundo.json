@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-29T08:09:55.359Z",
+  "actualizado": "2026-11-29T13:06:34.107Z",
   "ofertas": [
+    {
+      "id": "164847",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Technical Product Manager - AI Compute Platform",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Nebius",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n The role: \n Our customers build the front",
+      "vista": "2026-11-29T13:06:34.107Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto senior de product manager técnico de infraestructura cloud y GPU, sin relación con los servicios creativos, web o de agentes de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1565,
+          "salida": 362,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.037835,
+        "generada": "2026-11-29T13:06:33.322Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "xperteez-technology/jobs/ai-trainer-life-sciences-remote",
       "tipo": "CONTRACTOR",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.037715,
         "generada": "2026-11-26T20:38:14.316Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "telus-international-ai-inc/jobs/selfies-uruguay",
-      "tipo": "PART_TIME",
-      "titulo": "SELFIES- Uruguay",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-uruguay?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "TELUS International AI Inc",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "QUICK INCOME IN JUST 30 MINUTES! \n CLICK HERE TO APPLY AND GET STARTED! \n Looking for an easy way to earn extra money online? Join TELUS Digital’s Face Deduplication Collection Project! \n The project collects photos showing different lighting, poses, expressions, accessories, environments, and changes in appearance over time to help improve AI and facial recognition models. The collection includes: \n • Current Neutral Selfies – clean frontal selfies serving as high-quality identity references, with natural variation in appearance and surroundings. \n • Current Head-Pose Captures – selfies captured in assigned head directions to introduce pose variation. \n • Historical Images – older photos from participants’ galleries to capture natural aging and long-term appearance changes. \n PAYMENT \n Su",
-      "vista": "2026-11-26T20:38:23.676Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "No es un trabajo creativo: es una recogida de selfies para entrenar reconocimiento facial, pagada con 14 USD, aparentemente limitada a Uruguay y con un enlace externo para apuntarse.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 725,
-          "salida": 432,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0125134,
-        "generada": "2026-11-26T20:38:18.417Z"
       },
       "fuente": "himalayas"
     }
