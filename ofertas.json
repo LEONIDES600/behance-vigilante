@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T08:26:20.140Z",
+  "actualizado": "2026-11-29T09:25:00.242Z",
   "ofertas": [
+    {
+      "id": "576711",
+      "tipo": "FREELANCE",
+      "titulo": "Bilingual (Arabic/English) Event Identity for HR Gathering in Saudi Arabia - 7 P",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576711/Bilingual-(ArabicEnglish)-Event-Identity-for-HR-Gathering-in-Saudi-Arabia-7-P",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Arena Rise",
+      "contacto": "Arena Rise",
+      "solicitantes": 5,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Arena Rise (event management & exhibitions, Dammam, Saudi Arabia) is looking for a freelance graphic designer to create a bilingual (Arabic/English) visual identity for an HR employees' social gathering of about 50 guests. The event includes a tent, a Saudi coffee corner, a live Qanun player, a handicraft corner and a games corner, so we want a warm, modern Saudi feel.\nWe need 3 initial concepts, each with a proposed event name and slogan in Arabic and English. The selected concept is then applied to all event items (see Deliverables). The client logo will be provided.\nBudget: USD 200 (fixed). Please apply with 2-3 samples of Arabic or bilingual event/exhibition identity work. Strong Arabic typography is essential.\n1. Event name + slogan (Arabic & English) - 3 concepts to choose from\n2. Welcome arch at the entrance - 4 x 3 m - qty 1\n3. Backdrop - 4 x 3 m - qty 1\n4. Banner - 2 x 3 m - qty 1\n5. Standee (CNC-carved wood style) carrying the event identity - 2.5 x 1.80 m - qty 1\n6. Photo booth - 3 x 3 m - qty 1\n7. Gift bag - 30 x 20 cm, depth 15 cm\nAll items must share one consistent identity and carry the event name and slogan. All text in Arabic and English.\nFile formats: editable source files (Adobe Illustrator / Photoshop or InDesign) with fonts outlined or supplied, plus print-ready PDFs. Files must remain editable in case sizes change later.",
+      "vista": "2026-11-29T09:25:00.242Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden como requisito tipografía árabe sólida, nombre y eslogan redactados en árabe y muestras de trabajos en árabe: es un idioma que no es español ni inglés y Leo no puede entregarlo con honestidad.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 200,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 976,
+          "salida": 607,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.040379,
+        "generada": "2026-11-29T09:24:59.449Z"
+      }
+    },
     {
       "id": "576691",
       "tipo": "FREELANCE",
@@ -3374,26 +3413,6 @@
       "titulo": "Kreativ grafikus s motion designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372941/Kreativ-grafikus-s-motion-designer",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372933",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer and Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372933/Graphic-Designer-and-Video-Editor",
       "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
