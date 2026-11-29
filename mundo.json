@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-29T06:45:49.162Z",
+  "actualizado": "2026-11-29T08:09:55.359Z",
   "ofertas": [
+    {
+      "id": "xperteez-technology/jobs/ai-trainer-life-sciences-remote",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI Trainer (Life Sciences), Remote",
+      "presupuesto": "60–120 USD/h",
+      "enlace": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-life-sciences-remote?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Xperteez Technology",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Role Title: AI Trainer (Life Sciences)\n Location: Global, fully remote\n Job Type: Contract\n Time Commitment: 15+ hours per week\n Schedule: Flexible \n You will use your scientific expertise and programming skills to create challenging technical tasks, evaluate model-generated code and analyses, identify failures, and establish objective standards for correct solutions. This role is intended for candidates who have completed substantive AI-training work involving life-science or biomedical content.\n What You’ll Work On\n Create realistic computational life-science tasks that challenge advanced AI models.\n Develop task instructions, reproducible environments, reference solutions, and evaluation criteria.\n Evaluate model-generated code, analyses, models, experiments, and technical deliverables.",
+      "vista": "2026-11-29T08:09:55.358Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden especialista en ciencias de la vida con Python avanzado, publicaciones y experiencia previa entrenando IA en biomedicina; Leo no tiene ese perfil.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1140,
+          "salida": 304,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.034975,
+        "generada": "2026-11-29T08:09:54.400Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "151881",
       "tipo": "CONTRACT",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.0125134,
         "generada": "2026-11-26T20:38:18.417Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "telus-international-ai-inc/jobs/selfies-suriname",
-      "tipo": "PART_TIME",
-      "titulo": "SELFIES- Suriname",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-suriname?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "TELUS International AI Inc",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "QUICK INCOME IN JUST 30 MINUTES! \n CLICK HERE TO APPLY AND GET STARTED! \n Looking for an easy way to earn extra money online? Join TELUS Digital’s Face Deduplication Collection Project! \n The project collects photos showing different lighting, poses, expressions, accessories, environments, and changes in appearance over time to help improve AI and facial recognition models. The collection includes: \n • Current Neutral Selfies – clean frontal selfies serving as high-quality identity references, with natural variation in appearance and surroundings. \n • Current Head-Pose Captures – selfies captured in assigned head directions to introduce pose variation. \n • Historical Images – older photos from participants’ galleries to capture natural aging and long-term appearance changes. \n PAYMENT \n Su",
-      "vista": "2026-11-26T20:38:23.676Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "No es un trabajo creativo: piden selfies para entrenar reconocimiento facial, por 14 USD, para residentes de Surinam y con un «click here» para apuntarse.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 724,
-          "salida": 471,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0132894,
-        "generada": "2026-11-26T20:38:22.952Z"
       },
       "fuente": "himalayas"
     }
