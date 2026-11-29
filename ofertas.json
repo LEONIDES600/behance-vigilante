@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T06:37:28.489Z",
+  "actualizado": "2026-11-29T08:26:20.140Z",
   "ofertas": [
+    {
+      "id": "576691",
+      "tipo": "FREELANCE",
+      "titulo": "Design System and Two Figma Screens for an Artist-Focused Twitter-Like App",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576691/Design-System-and-Two-Figma-Screens-for-an-Artist-Focused-Twitter-Like-App",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ocaria App",
+      "solicitantes": 8,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm building a Twitter-style social app for artists, launching first as a responsive web app (desktop and mobile). I'm looking for a UI designer to create its design system and two key screens in Figma. The logo and color palette already exist.\n– A reusable design system in Figma: colors, typography, spacing, and core components with their states (buttons, inputs, cards, navigation)\n– Login page, in desktop and mobile layouts\n– Home page with the news feed, in desktop and mobile layouts\n– The editable Figma source file, organized with styles and components\n– Light and dark themes\nOriginal and creative, suited to a platform made for artists. I'm looking first and foremost for human creative work: AI tools may be used as support only.",
+      "vista": "2026-11-29T08:26:20.140Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Diseño web y de interfaz en Figma encaja, pero no hay un design system de app en el portfolio, así que se ofrece una muestra.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nA Twitter-style feed for artists should feel like a living gallery, not a generic social app, in both light and dark themes.\nClosest work, my code-built 3D scroll websites:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nPlan: tokens from your logo and palette (colors, type, spacing), then buttons, inputs, cards and nav with states, then Login and Home feed in desktop and mobile, in one organized Figma file. The design is mine; AI only as support.\nBefore you pay anything, I'll send you one feed card in light and dark.\n2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nShould artists' posts lead with full-width images, or balance text and image like Twitter?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 647,
+          "salida": 1684,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.060603,
+        "generada": "2026-11-29T08:26:19.155Z"
+      }
+    },
     {
       "id": "576681",
       "tipo": "FREELANCE",
@@ -3356,26 +3395,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372933/Graphic-Designer-and-Video-Editor",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372889",
-      "tipo": "FULLTIME",
-      "titulo": "Digital Visual Design Associate",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372889/Digital-Visual-Design-Associate",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
