@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-11-29T16:25:44.524Z",
+  "actualizado": "2026-11-29T17:05:38.614Z",
   "ofertas": [
+    {
+      "id": "576819",
+      "tipo": "FREELANCE",
+      "titulo": "Logo Visual Identity for a Premium Canadian Heli Ski Brand",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/576819/Logo-Visual-Identity-for-a-Premium-Canadian-Heli-Ski-Brand",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-29T17:05:38.614Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "576807",
       "tipo": "FREELANCE",
@@ -3405,45 +3425,6 @@
         },
         "costeUSD": 0.049363,
         "generada": "2026-11-26T00:37:44.800Z"
-      }
-    },
-    {
-      "id": "575537",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Designer for Staffluent",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575537/Graphic-Designer-for-Staffluent",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Staffluent",
-      "contacto": "Jonas W",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Staffluent is looking for a junior Graphic Designer with expertise in UI/UX design, branding and digital design to join our remote team.\nWe welcome creatives with experience in visual storytelling, website design, user interface design, brand development and digital marketing materials.\nWe are interested in working with designers who have strong portfolios, excellent visual design skills, attention to detail and the ability to transform creative concepts into polished, professional designs.\nThis opportunity offers a fully remote, full-time position with the chance to contribute to a variety of creative projects, including brand development, marketing campaigns, website interfaces and digital product experiences.\nInterested in learning more?\nWe would be happy to connect and discuss your experience, portfolio and potential opportunities with our team.\n- Key Responsibilities\nDepending on the project, responsibilities may include:\n• Creating graphics for websites, social media, and marketing campaigns.\n• Designing website and application interfaces.\n• Developing wireframes, prototypes, and visual concepts.\n• Creating logos, branding materials, and visual assets.\n• Maintaining consistent design standards across projects.\n• Collaborating with developers and refining designs based on feedback.\n- Required Qualifications\nCandidates should have:\n◇ Professional experience in graphic design, UI/UX, or branding.\n◇ A strong design portfolio.\n◇ Proficiency in Figma, Adobe Photoshop, and Ill",
-      "vista": "2026-11-26T00:25:46.264Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Parece una trampa: pide no responder en Behance y reservar por un enlace externo, y mezcla un encargo freelance con un puesto a tiempo completo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1155,
-          "salida": 597,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.040895,
-        "generada": "2026-11-26T00:25:39.541Z"
       }
     }
   ]
