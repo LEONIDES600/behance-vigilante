@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-11-29T00:37:39.191Z",
+  "actualizado": "2026-11-29T04:25:21.679Z",
   "ofertas": [
+    {
+      "id": "576665",
+      "tipo": "FREELANCE",
+      "titulo": "Video Creators for an Equity Role",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576665/Video-Creators-for-an-Equity-Role",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Prognos Labs",
+      "contacto": "Flint Hart",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "PROGNOS IS HIRING VIDEO CREATORS. WE PAY IN SHARES.\nTHE JOB\nWe need short videos for the launch. One video is 5 to 20 seconds. Film it on your phone, in your own time, with any background. There is no script. Open the app, speak and trade in your own language, and show it working. For example, open a market, say the trade out loud, let the app read it back, and say yes. Show your own face or just the phone screen, either is fine. You do not need a studio, a camera, or editing. A clear phone video is enough.\nWHO CAN APPLY\nAnyone who speaks one of these languages: English, Spanish, French, Portuguese, German, Turkish, Arabic, Igbo, Yoruba, Hausa, Hebrew, or Chinese. We are looking for creators in China, in Nigeria, and everywhere else. If you speak one of these languages, you fit. We want real people speaking in their own language, not actors reading a script.\nWHAT TO SAY IN THE VIDEO\nSay it in your own language, in your own words. Cover these three points:\n• This is Prognos.\n• You can trade by speaking, in your own language.\n• It launches December.\nThen speak an order out loud and show the app working. Keep it natural. Talk like you are telling a friend.\nVIDEO RULES\n• Length: 5 to 20 seconds.\n• Film on your phone, vertical video.\n• Any background is fine.\n• No script, but cover the three points above.\n• Speak in your own language.\nPAY\nWe pay in shares, not cash. For each video we use, you get $400 in equity. \nHOW TO SUBMIT\n• Film your video.\n• Send it to me here by direct mess",
+      "vista": "2026-11-29T04:25:21.679Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («looking for creators in China»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-11-29T04:25:20.246Z"
+      }
+    },
     {
       "id": "576641",
       "tipo": "FREELANCE",
@@ -3311,26 +3346,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372853",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372853/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.798Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
