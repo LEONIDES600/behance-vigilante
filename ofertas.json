@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T11:26:06.664Z",
+  "actualizado": "2026-11-29T12:25:18.505Z",
   "ofertas": [
+    {
+      "id": "576749",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Identity, Product Packaging, and Logo Design Support",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576749/Brand-Identity-Product-Packaging-and-Logo-Design-Support",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Clip Cult",
+      "solicitantes": 23,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for a graphic designer with proven experience in brand identity, product packaging, and logo design. The ideal designer will have a strong portfolio demonstrating high-quality branding and packaging work.\n– Brand identity design concepts\n– Product packaging designs\n– Logo design files in editable and export-ready formats\nProven experience in brand identity, product packaging, and logo design, supported by a strong portfolio.",
+      "vista": "2026-11-29T12:25:18.505Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Piden identidad, packaging y logo. Leo solo tiene un proyecto conceptual de branding, así que se envía con una muestra gratis antes del pago.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nYou need a brand identity, product packaging and a logo that work as one system, delivered in editable and export-ready files.\nClosest example, a concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: short brief, 2–3 identity concepts, logo refinement, then the packaging applied to your product, with editable Illustrator, SVG, PDF and PNG files.\nBefore you pay anything, I'll send you one logo direction mocked up on your packaging.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of revisions.\nWhat is the product, and how many packaging items or sizes do you need?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 536,
+          "salida": 1193,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.050339,
+        "generada": "2026-11-29T12:25:17.777Z"
+      }
+    },
     {
       "id": "576737",
       "tipo": "FREELANCE",
@@ -3431,26 +3470,6 @@
       "titulo": "Graphic Designer Social Media Posters",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372961/Graphic-Designer-Social-Media-Posters",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372957",
-      "tipo": "FULLTIME",
-      "titulo": "3D Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372957/3D-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
