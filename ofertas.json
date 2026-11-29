@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-29T21:24:57.376Z",
+  "actualizado": "2026-11-29T22:24:34.736Z",
   "ofertas": [
+    {
+      "id": "576863",
+      "tipo": "FREELANCE",
+      "titulo": "Bilingual English and Ukrainian Book Design and Illustration",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576863/Bilingual-English-and-Ukrainian-Book-Design-and-Illustration",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ehsan M",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need book design and illustration for a publication produced in both English and Ukrainian. The project includes a book cover design and five small chapter-related illustrations, with clear, engaging layouts suited to both language editions. I need a freelancer who speaks both English and Ukrainian.\n– Book cover design for the English and Ukrainian editions\n– Five small illustrations, each related to a book chapter\n– Clear, engaging book layouts adapted for English and Ukrainian text\nThe freelancer must speak both English and Ukrainian.\nThe publication will be produced in two language editions: English and Ukrainian.",
+      "vista": "2026-11-29T22:24:34.736Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exige hablar ucraniano, y Leo no habla ese idioma.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 579,
+          "salida": 378,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.034211,
+        "generada": "2026-11-29T22:24:33.834Z"
+      }
+    },
     {
       "id": "576859",
       "tipo": "FREELANCE",
@@ -3386,45 +3425,6 @@
         },
         "costeUSD": 0.031569400000000004,
         "generada": "2026-11-26T05:25:46.614Z"
-      }
-    },
-    {
-      "id": "575583",
-      "tipo": "FREELANCE",
-      "titulo": "Digital Marketing for Social Media Ads and Sales Growth",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575583/Digital-Marketing-for-Social-Media-Ads-and-Sales-Growth",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Memon Chakma",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a digital marketer to create and manage social media advertising focused on increasing sales. My budget for this project is $500.\n– Social media advertising campaign creative focused on sales growth\n– Performance-oriented ad assets for social media platforms",
-      "vista": "2026-11-26T05:26:03.957Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Las creatividades de anuncios para redes encajan, pero también pide gestionar las campañas y la gestión de Meta Ads no está confirmada; la carta se centra en las creatividades.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Memon,\n\nYou want social media ads built to drive sales, not just look good, so every asset needs a clear hook, a strong product focus and a direct call to action.\nI'm Leo Gómez, creative director at LeoVisual.nl. Closest example, a product ad campaign:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd do it: review your product and offer, write 3 hook angles, then deliver a batch of static and short video ads in feed, story and reel formats, ready to test.\nPrice: 500 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhich platforms are you running ads on, and is someone already managing the ad account?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 463,
-          "salida": 1512,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0330654,
-        "generada": "2026-11-26T05:26:02.690Z"
       }
     }
   ]
