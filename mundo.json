@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-29T03:20:46.127Z",
+  "actualizado": "2026-11-29T06:45:49.162Z",
   "ofertas": [
+    {
+      "id": "151881",
+      "tipo": "CONTRACT",
+      "titulo": "Lifecycle Marketing Automation Specialist",
+      "presupuesto": "25.000–30.000 USD/año",
+      "enlace": "https://jobicy.com/jobs/151881-lifecycle-marketing-automation-specialist",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "LATAM",
+      "empresa": "PadSplit",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "The Role We Need: \n We are seeking a Lifecycle Marketing Automation Specialist dedicated to supporting supply-side growth by building, optimizing, and scaling communication journeys for our Host community. In this role, you won't just monitor existing flow, you will actively design, build, and deploy data-driven campaigns across the entire host lifecycle: driving initial lead acquisition, nurturing prospective hosts into qualified opportunities, guiding them through activation, and securing long-term retention. Utilizing our core stack and Segment, you will bridge marketing operations and technical execution to build multi-channel experiences across email, SMS, push notifications, and in-app messaging. \n The Person We Are Looking For: \n We are looking for a hands-on, detail-obsessed builde",
+      "vista": "2026-11-29T06:45:49.161Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exige residencia en LATAM y experiencia directa con Iterable, Pardot, SFMC y SQL, que Leo no tiene; es un puesto de operaciones de marketing, no un servicio suyo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1613,
+          "salida": 714,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.045067,
+        "generada": "2026-11-29T06:45:48.139Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "1138243",
       "tipo": "REMOTE",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.0132894,
         "generada": "2026-11-26T20:38:22.952Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "eduneo/jobs/animateur-2d-mouvement-personnage-et-after-effects-h-f-freelance",
-      "tipo": "CONTRACTOR",
-      "titulo": "Animateur 2D — Mouvement personnage et After Effects H/F (Freelance)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/eduneo/jobs/animateur-2d-mouvement-personnage-et-after-effects-h-f-freelance?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France",
-      "empresa": "Eduneo",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "L’école d’art appliqué EDAA, établissement privé d’enseignement à distance, crée une nouvelle formation complète en motion design.\n Notre ambition : permettre aux élèves de comprendre les principes du mouvement et de les appliquer à des productions graphiques et à des personnages animés, grâce à des exemples concrets et à des démonstrations progressives.\n Nous recherchons un animateur ou une animatrice 2D pour créer les animations de référence de la formation et transmettre sa pratique d’After Effects et de l’animation de personnage.\n 🚀 Vos missions\n En collaboration avec le coordinateur pédagogique, vous concevez les exemples et les exercices qui permettront aux élèves de comprendre, de reproduire et d’analyser un mouvement.\n Vous serez chargé de :\n Créer des exemples animés illustrant l",
-      "vista": "2026-11-26T18:33:55.709Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden grabar demostraciones con voz y redactar análisis para una escuela francesa (francés obligatorio de hecho), además de animación de personajes con Duik y docencia, que Leo no tiene confirmadas.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1747,
-          "salida": 534,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.042003,
-        "generada": "2026-11-26T18:33:54.929Z"
       },
       "fuente": "himalayas"
     }
