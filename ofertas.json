@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-28T22:36:43.199Z",
+  "actualizado": "2026-11-29T00:37:39.191Z",
   "ofertas": [
+    {
+      "id": "576641",
+      "tipo": "FREELANCE",
+      "titulo": "Five-Page WordPress Real Estate Website Design",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576641/Five-Page-WordPress-Real-Estate-Website-Design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ademola Precious",
+      "solicitantes": 4,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a WordPress website designer to create a five-page website for a real estate business. The site should present our property services and listings in a clear, professional format.\n– Design and build a five-page WordPress real estate website\n– Editable WordPress website ready for publishing\nWordPress website design experience is required.\nProfessional real estate-focused design.\nThe website is for a real estate business and must include five pages.",
+      "vista": "2026-11-29T00:37:39.191Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Web inmobiliaria de 5 páginas en WordPress, encaja con sus servicios web y tiene un proyecto inmobiliario parecido.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Ademola!\nFor a real estate business, a five-page site has to show your property services and listings clearly and professionally, with a structure that is easy to browse.\nI'm Leo, creative director at LeoVisual.nl. My closest work is this interactive property website:\nhttps://www.behance.net/gallery/258576079/See-It-Before-Its-Built-Interactive-Off-Plan-Website\nHow I'd do it: agree the 5 pages (e.g. Home, Listings, Services, About, Contact), design the layout, then build it in WordPress so you can edit listings and text yourself, ready to publish.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich five pages do you have in mind, and do you already have a domain and hosting?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 500,
+          "salida": 1265,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.051635,
+        "generada": "2026-11-29T00:37:38.169Z"
+      }
+    },
     {
       "id": "576625",
       "tipo": "FREELANCE",
@@ -3284,26 +3323,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/372853/Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.798Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372847",
-      "tipo": "FULLTIME",
-      "titulo": "Creative Designer Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372847/Creative-Designer-Video-Editor",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
