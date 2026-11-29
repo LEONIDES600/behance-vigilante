@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-29T12:25:18.505Z",
+  "actualizado": "2026-11-29T12:55:46.459Z",
   "ofertas": [
+    {
+      "id": "373581",
+      "tipo": "FULLTIME",
+      "titulo": "3D Game Animator",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373581/3D-Game-Animator",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-29T12:55:46.458Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "360149",
+      "tipo": "FULLTIME",
+      "titulo": "Game UI Motion Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/360149/Game-UI-Motion-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-29T12:55:46.458Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "576749",
       "tipo": "FREELANCE",
@@ -3442,46 +3482,6 @@
         },
         "costeUSD": 0.034761400000000005,
         "generada": "2026-11-25T21:07:07.307Z"
-      }
-    },
-    {
-      "id": "347825",
-      "tipo": "FULLTIME",
-      "titulo": "3D hudozhnik (middle) arhitekturnoj i interernoj vizualizacii",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/347825/3D-hudozhnik-(middle)-arhitekturnoj-i-interernoj-vizualizacii",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "372961",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer Social Media Posters",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/372961/Graphic-Designer-Social-Media-Posters",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-25T18:58:43.797Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
