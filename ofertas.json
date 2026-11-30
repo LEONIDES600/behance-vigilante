@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T21:37:16.094Z",
+  "actualizado": "2026-11-30T22:37:20.444Z",
   "ofertas": [
+    {
+      "id": "577397",
+      "tipo": "FREELANCE",
+      "titulo": "Branding and Poster Design for a Café",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577397/Branding-and-Poster-Design-for-a-Caf",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Parth Patel",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need branding services and poster designs for my café. The work should create a cohesive visual identity and promotional materials suited to the café environment.\n– Café brand identity concepts, including visual direction and core brand elements\n– Print-ready promotional poster designs for the café.\n- packaging design\nWhat we’re looking for\nHospitality branding experience. You’ve worked on branding for a café, restaurant or other food and beverage business. You understand how a brand should feel across the menu board, the cup, the shopfront and the Instagram grid.\nA strong poster and print design portfolio. You design posters, menus and promotional material by hand, using your own concepts, typography and layout. Please don’t submit AI-generated work. We want to see your thinking and your craft.\nUI/UX skills. You can design clean, user-friendly digital experiences such as website layouts, online ordering flows and social media templates. They should look good and be easy to use.",
+      "vista": "2026-11-30T22:37:20.444Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "El cliente pide trabajo hecho a mano y dice expresamente que no quiere nada generado con IA; además exige experiencia demostrada en branding de hostelería.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 681,
+          "salida": 446,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.035979,
+        "generada": "2026-11-30T22:37:19.645Z"
+      }
+    },
     {
       "id": "577371",
       "tipo": "FREELANCE",
@@ -3299,45 +3338,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576293",
-      "tipo": "FREELANCE",
-      "titulo": "Illustrator for 10 audiobook covers: a calm night-sky series of classic novels",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576293/Illustrator-for-10-audiobook-covers-a-calm-night-sky-series-of-classic-novels",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Slumber Studios",
-      "contacto": "John Brooks",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "The Sleepy Bookshelf is our line of classic novels read softly for sleep. We're looking for an illustrator to create new square covers for 10 titles in our series style, starting with one paid test cover.\nThe look: our covers share a deep navy night sky with small stars, \"THE SLEEPY BOOKSHELF\" at the top, the title large in the middle, and the author and \"Gently read by Elizabeth Grace\" at the bottom. You'll design the title lettering for each book and the artwork around it. Keep it calm, cozy and restful, with simple shapes that still read as a small phone thumbnail. Reference covers are attached.\nThe 10 titles:\n1. Alice's Adventures in Wonderland (test cover)\n2. Winnie-the-Pooh\n3. The Wind in the Willows\n4. Anne of Green Gables\n5. Little Women\n6. A Journey to the Center of the Earth\n7. The Wonderful Wizard of Oz\n8. The Hound of the Baskervilles\n9. Jane Eyre\n10. The Great Gatsby\nFor each of the 10 titles:\n- A 3000 x 3000 px PNG of the cover\n- The layered source file\nWe'll supply the background, header and footer for each title as a layered template.\nTiming: test cover by December 11, the other nine by January 31.\nRights: once paid, we own the finished covers and source files for any use. You can show them in your portfolio once they're published.\nTo apply, send your portfolio and the date you could start.",
-      "vista": "2026-11-27T21:38:12.257Z",
-      "carta": {
-        "decision": "espera",
-        "motivo": "Ilustración de portadas sin proyecto igual en el portfolio (dudosa), y piden la fecha de inicio, que no consta.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi John,\nTen calm night-sky covers where every title still reads as a tiny phone thumbnail is a lovely brief, and Alice is a great place to start.\nBefore the paid test, I'll send you one quick lettering sketch for Alice on your navy template, free.\nMy plan: custom title lettering for each book, one simple motif around it (a teacup, a rabbit hole), soft shapes that sit inside your header and footer layers, delivered as a 3000 x 3000 PNG plus the layered file.\nPrice: 2,500 USD for all 10 covers, 50% upfront, 2 rounds of changes per cover. Test cover by December 11, the other nine by January 31. I can start as soon as you confirm.\nShould the motifs keep one shared style across the series, or change with each book?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "portada de prueba antes del 11 de diciembre; las otras nueve antes del 31 de enero",
-        "pregunta": "¿Desde qué fecha puedes empezar? (En la carta he puesto «as soon as you confirm».)",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 889,
-          "salida": 2263,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.073151,
-        "generada": "2026-11-27T21:38:11.235Z"
       }
     }
   ]
