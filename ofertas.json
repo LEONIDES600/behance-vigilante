@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T11:27:53.298Z",
+  "actualizado": "2026-11-30T12:24:43.561Z",
   "ofertas": [
+    {
+      "id": "577095",
+      "tipo": "FREELANCE",
+      "titulo": "Multilingual Personal Website Design",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577095/Multilingual-Personal-Website-Design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Arwa ALNUFAI3EE",
+      "solicitantes": 19,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a designer to create a personal website as a one-time project within a reasonable budget. The website content must be available in English, Arabic, and French.\n– Multilingual personal website design supporting English content (at the beginning)\n– Responsive website page layouts ready for development",
+      "vista": "2026-11-30T12:24:43.561Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño web de una web personal en remoto: encaja con sus servicios de webs y landings, y el presupuesto es aceptable.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Arwa,\nA personal website that starts in English but is ready for Arabic and French needs layouts that also work right-to-left from day one, so the Arabic version doesn't break later.\nClosest work of mine, scroll-based websites:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nHow I'd do it: agree on the pages, design desktop, tablet and mobile layouts in Figma with a language switcher, add mirrored right-to-left versions for Arabic, and hand over files ready for development.\n250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many pages do you need, and do you already have your texts and photos?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 461,
+          "salida": 1195,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.050079,
+        "generada": "2026-11-30T12:24:42.229Z"
+      }
+    },
     {
       "id": "369157",
       "tipo": "FULLTIME",
@@ -3340,26 +3379,6 @@
       "titulo": "Video Editor Intern",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373271/Video-Editor-Intern",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-26T11:58:29.689Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373265",
-      "tipo": "FULLTIME",
-      "titulo": "Anime Motion Graphics Artist Intern",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373265/Anime-Motion-Graphics-Artist-Intern",
       "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
