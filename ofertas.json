@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-11-30T07:11:38.807Z",
+  "actualizado": "2026-11-30T08:10:52.495Z",
   "ofertas": [
+    {
+      "id": "373633",
+      "tipo": "FULLTIME",
+      "titulo": "Senior E commerce Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373633/Senior-E-commerce-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T08:10:52.495Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "366659",
       "tipo": "FULLTIME",
@@ -3348,41 +3368,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "575655",
-      "tipo": "FREELANCE",
-      "titulo": "Custom Non-AI Logo Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575655/Custom-Non-AI-Logo-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Sleekshine",
-      "contacto": "Liban Omar",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a custom logo created without using AI-generated artwork. The logo should be designed manually and provided as an original professional brand asset.\n– Custom original logo design created without AI-generated artwork\n– Final logo files suitable for brand use\nThe designer must create the logo without using AI-generated artwork.\nAI-generated artwork is not permitted.",
-      "vista": "2026-11-26T08:26:03.974Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «without using AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-11-26T08:25:39.007Z"
       }
     }
   ]
