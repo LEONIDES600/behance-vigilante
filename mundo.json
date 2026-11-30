@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-30T10:49:02.390Z",
+  "actualizado": "2026-11-30T12:51:07.377Z",
   "ofertas": [
+    {
+      "id": "anyone-ai/jobs/research-scientist-remote-us-latam",
+      "tipo": "CONTRACTOR",
+      "titulo": "Research Scientist (Remote/US/LATAM)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/anyone-ai/jobs/research-scientist-remote-us-latam?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Anyone AI",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Research Scientist, LLM Evaluations & Benchmarking\n Anyone AI Labs\n Reports to: CEO · Remote / LatAm / US\n The role Evaluation is one of the hardest open problems in AI: we still don't have reliable ways to measure what frontier models can and can't do, and the field mostly runs on benchmarks that are saturated, contaminated, or measuring the wrong thing. You'll own that problem at Anyone AI , measuring frontier model capability.\n This is a research role at heart: you decide what a good evaluation is , design the benchmarks that prove it, and defend the methodology under lab scrutiny. You'll build frontier-grade evaluation packages across reasoning, coding, agents, tool use, and multi-modal — grounded in expert-verified truth, validated against multiple models, and QC'd to survive buyer-si",
+      "vista": "2026-11-30T12:51:07.376Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de investigador en evaluación de LLM que pide publicaciones y benchmarks, solo para residentes en EE. UU. o Latinoamérica e inglés fluido.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1589,
+          "salida": 367,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038031,
+        "generada": "2026-11-30T12:51:06.013Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "litarm-consults/jobs/digital-marketing-consultant",
       "tipo": "FULL_TIME",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.040447,
         "generada": "2026-11-27T17:09:45.172Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "first-momentum-ventures/jobs/platform-associate-m-f-d-talent-growth-content-ai-workflows",
-      "tipo": "FULL_TIME",
-      "titulo": "Platform Associate (m/f/d): Talent, Growth, Content & AI Workflows",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/first-momentum-ventures/jobs/platform-associate-m-f-d-talent-growth-content-ai-workflows?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "First Momentum Ventures",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Remote, with offices in Munich and Karlsruhe · Start January or February 2027\n About us\n First Momentum invests in deep tech and industrial tech founders across Europe at pre-seed when there's more lab than traction. We've made 40+ investments into industries like energy, space, industrial, and semicon, and our companies went on to raise from Khosla Ventures, Sequoia, or Insight Partners.\n We're a team of engineers, scientists, and operators on a mission to build a different kind of VC fund. Our goal isn't the biggest fund or the loudest headlines, but to be the VC deeply technical teams need and deserve at inception. Someone who truly understands their tech, is humble and candid, and connects them with the relevant people they need at a given stage, be it a designer or a pilot customer. Y",
-      "vista": "2026-11-27T17:10:12.477Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "El núcleo del puesto es reclutamiento y prospección (outbound), con experiencia en startup, VC o reclutamiento y un inglés escrito de nivel profesional completo; nada de eso está entre los servicios ni el perfil de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1868,
-          "salida": 594,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0203254,
-        "generada": "2026-11-27T17:09:51.224Z"
       },
       "fuente": "himalayas"
     }
