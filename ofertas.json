@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-11-30T00:24:46.783Z",
+  "actualizado": "2026-11-30T00:31:55.673Z",
   "ofertas": [
+    {
+      "id": "572777",
+      "tipo": "FREELANCE",
+      "titulo": "UI Motion Design for a Premium Mobile Game Show",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/572777/UI-Motion-Design-for-a-Premium-Mobile-Game-Show",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T00:31:55.673Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "576871",
       "tipo": "FREELANCE",
@@ -3382,45 +3402,6 @@
         },
         "costeUSD": 0.051663,
         "generada": "2026-11-26T06:25:47.134Z"
-      }
-    },
-    {
-      "id": "575603",
-      "tipo": "FREELANCE",
-      "titulo": "Multichannel Digital Design for Email, Social Media, Website, and Meta Ads",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575603/Multichannel-Digital-Design-for-Email-Social-Media-Website-and-Meta-Ads",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Skeyo Outdoors",
-      "contacto": "Courtney Despos",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to create digital assets for Klaviyo email campaigns, social media posts, website design, and Meta ad creative. The work should support a cohesive visual presence across these marketing channels.\n– Designed Klaviyo email campaign templates and email graphics\n– Social media post designs and Meta advertising creative\n– Website design assets and page layouts\nThe scope covers email marketing, social media, website design, and Meta advertising.",
-      "vista": "2026-11-26T05:26:03.957Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño gráfico para emails, redes, web y anuncios de Meta: encaja con sus servicios de diseño de anuncios, redes y web.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Courtney,\n\nSkeyo Outdoors needs one cohesive look across Klaviyo emails, social posts, the website and Meta ads.\nI'm Leo, creative director at LeoVisual.nl. Closest work:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nI'd set a small visual system first (type, colors, photo style), then design the email templates, post and ad sets in Meta sizes, and the page layouts.\n500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich channel comes first, and do you have brand guidelines and product photos?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 545,
-          "salida": 1731,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.061135,
-        "generada": "2026-11-26T05:25:34.035Z"
       }
     }
   ]
