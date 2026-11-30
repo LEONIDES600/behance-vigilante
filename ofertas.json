@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T18:26:24.040Z",
+  "actualizado": "2026-11-30T19:25:59.198Z",
   "ofertas": [
+    {
+      "id": "577307",
+      "tipo": "FREELANCE",
+      "titulo": "Children's Story Illustration",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577307/Childrens-Story-Illustration",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Christie Orban",
+      "solicitantes": 8,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for an illustrator for children's stories and need engaging artwork that supports the narrative and appeals to young readers. I do not want AI-looking illustrations. I want beautiful, highly vivid drawings with bright colors that capture children's attention.\n– Illustrated artwork for the children's story\n– High-resolution digital illustration files suitable for publication",
+      "vista": "2026-11-30T19:25:59.198Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Buscan una ilustradora o ilustrador infantil especializado para un libro que se va a publicar y no quieren ilustraciones con aspecto de IA, que es justo como trabaja Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 489,
+          "salida": 504,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.036371,
+        "generada": "2026-11-30T19:25:58.287Z"
+      }
+    },
     {
       "id": "577283",
       "tipo": "FREELANCE",
@@ -3299,45 +3338,6 @@
         },
         "costeUSD": 0.0455654,
         "generada": "2026-11-27T21:26:06.351Z"
-      }
-    },
-    {
-      "id": "576187",
-      "tipo": "FREELANCE",
-      "titulo": "Independent Creative Network for Emerging Fashion and Lifestyle Brands",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576187/Independent-Creative-Network-for-Emerging-Fashion-and-Lifestyle-Brands",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "ANKEL",
-      "contacto": "Akın Aydoğar",
-      "solicitantes": 17,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We're building a network of independent creative professionals.\nAnkel is a swimwear production and brand development partner helping emerging brands turn their ideas into real businesses.\nBeyond manufacturing, we support brands throughout their journey — from the initial concept and brand identity to e-commerce, content creation, marketing and launch.\nWe're looking to connect with talented independent creatives and specialists who want to collaborate with us on projects and become part of our growing creative network.\nWe're looking for professionals in:\nE-commerce & Website Design / Development\nBrand Identity & Branding\nArt Direction & Graphic Design\nFashion & Product Photography\nVideo Production & Motion Design\nSocial Media Management & Content Creation\nDigital Marketing & Performance Marketing\nInfluencer Marketing\nSEO & Copywriting\nPackaging Design\n3D & AI Content Production\nWho we're looking for\nIndependent creatives, freelancers and small studios with a strong portfolio, a distinctive point of view and an interest in working with emerging fashion and lifestyle brands.\nWe value creativity, good communication, reliability and a collaborative mindset.\nHow we work\nWe operate on a project-based collaboration model. Depending on the client's needs, we bring together the right creative professionals to build a tailored team for each brand.\nWe're not looking for full-time employees. We're looking for creative partners we can build long-term working relationships with.\nInterested ",
-      "vista": "2026-11-27T16:25:09.492Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Red de creativos para marcas de bañadores; encaja con su proyecto de swimwear con IA, vídeo y webs 3D.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Akın,\nEmerging swimwear brands need launch content that looks premium before they can afford a big shoot, and that is where I can help your network.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam. I work with AI for fashion visuals, product video and 3D scroll websites:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nFor each brand: model and product imagery from their product photos, short campaign videos, then the e-commerce site.\nA typical launch package: 2500 USD, 50% upfront, 2–4 weeks, 2 rounds of changes.\nWhat does a usual first brief from your brands include?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1132,
-          "salida": 1657,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.062003,
-        "generada": "2026-11-27T16:25:08.393Z"
       }
     }
   ]
