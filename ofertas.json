@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T20:25:36.621Z",
+  "actualizado": "2026-11-30T21:37:16.094Z",
   "ofertas": [
+    {
+      "id": "577371",
+      "tipo": "FREELANCE",
+      "titulo": "Designer Gráfico / Web Designer — Identidade Visual e Site para Projeto Cultural",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577371/Designer-Grafico-Web-Designer-Identidade-Visual-e-Site-para-Projeto-Cultural",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "The In Between",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Procuro um(a) designer gráfico(a) para desenvolver a identidade visual e o site do The In-Between, um projeto independente de grupos de estudo em inglês sobre arte, cinema, literatura e cultura.\nDireção visual\nBusco uma estética editorial e experimental, inspirada em revistas independentes, livros de artista, publicações culturais, fotografia analógica, arquivos e colagens. Quero uma identidade com personalidade, que pareça uma publicação cultural independente, e não uma marca educacional convencional.\nVou fornecer referências visuais e os materiais já existentes do projeto.\nEntregas\n- Criação da logo e identidade visual (tipografia, cores e elementos gráficos);\n- Redesign e implementação completa do site, adaptado para computador e celular;\n- Criação de 3 posts para o Instagram, seguindo a nova identidade;\n- Entrega dos arquivos finais e editáveis.\nGostaria de receber o portfólio, uma estimativa de prazo e orçamento, além da confirmação de que a implementação do site está incluída",
+      "vista": "2026-11-30T21:37:16.094Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja por la web y los posts, pero la identidad visual editorial no tiene pieza igual en el portfolio; se ofrece una muestra de logo antes del pago.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\nAn identity for The In-Between that reads like an independent cultural publication, not a school brand, is a brief I'd enjoy.\nWebsites I build in code, responsive for desktop and mobile:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nAnd a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one logo direction set as a magazine-style cover.\nPlan: logo, type, colours and graphic elements; full site redesign, implementation included; 3 Instagram posts; editable files.\n250 USD, 50% upfront, 2–3 weeks, 2 rounds of changes.\nWhich platform is the current site on?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "2–3 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 787,
+          "salida": 1741,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.062303,
+        "generada": "2026-11-30T21:37:15.201Z"
+      }
+    },
     {
       "id": "577335",
       "tipo": "FREELANCE",
@@ -3299,45 +3338,6 @@
         },
         "costeUSD": 0.073151,
         "generada": "2026-11-27T21:38:11.235Z"
-      }
-    },
-    {
-      "id": "576281",
-      "tipo": "FREELANCE",
-      "titulo": "Professional Coastal-Inspired Logo And Graphics For River & Sea Plumbing",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576281/Professional-Coastal-Inspired-Logo-And-Graphics-For-River-Sea-Plumbing",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "River & Sea Plumbing, a plumbing company",
-      "contacto": "Sequoiah Henderson",
-      "solicitantes": 33,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a professional logo and supporting graphics for River & Sea Plumbing, a plumbing company based in Sonoma County, California, near the ocean. The design will be used on shirts, company vans, business cards, and our website. My clientele is primarily upper-middle-class and above, so I want the identity to communicate quality, professionalism, and genuine craftsmanship. The visual direction should reflect Northern California’s coastal setting while avoiding generic or AI-generated-looking truck graphics. I want to work with a designer who brings originality and care to the brand.\n– Primary professional logo for River & Sea Plumbing\n– Supporting brand graphics suitable for company vans, shirts, business cards, and website use\n– Scalable logo files for print and digital applications\nSeeking a designer with an original, thoughtful approach and the ability to create a polished identity that conveys quality and professionalism.\nProfessional, premium, authentic, and coastal-inspired, reflecting Northern California and the Sonoma County ocean setting; avoid generic AI-style visuals.\nThe logo and graphics must work across vehicle signage, apparel, business cards, and a website.",
-      "vista": "2026-11-27T21:26:07.238Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo e identidad: no hay una pieza de cliente igual en el portfolio, así que se ofrece una muestra antes de pagar. La IA no se menciona porque el cliente rechaza el estilo IA.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Sequoiah,\n\nA plumbing identity that looks premium on a van in Sonoma County and on a business card needs a mark drawn for that coast, not a stock wave.\nI'm Leo, creative director at LeoVisual.nl. A concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nSteps: study the Sonoma coast, sketch 3 directions, refine one that reads at van size and embroidered on a shirt, then build van, shirt, card and web graphics plus vector files.\nBefore you pay anything, I'll send you one logo direction mocked up on your van and a shirt.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nShould the mark lean toward the river, the sea, or blend both?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 806,
-          "salida": 1491,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.057379,
-        "generada": "2026-11-27T21:25:27.413Z"
       }
     }
   ]
