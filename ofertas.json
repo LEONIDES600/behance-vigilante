@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T16:31:44.762Z",
+  "actualizado": "2026-11-30T17:25:39.882Z",
   "ofertas": [
+    {
+      "id": "577241",
+      "tipo": "FREELANCE",
+      "titulo": "Five Unique Logos for a New York Company",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577241/Five-Unique-Logos-for-a-New-York-Company",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Mumu Mumu",
+      "solicitantes": 24,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We’re looking to hire a logo designer to create five unique logos for our company in New York. The designer must have strong English and Spanish language skills to support clear communication throughout the project.\n– Five unique logo concepts designed for the company\n– Final logo files suitable for digital and print use\nStrong proficiency in both English and Spanish is required.\nThe designer must have strong English and Spanish language skills.",
+      "vista": "2026-11-30T17:25:39.882Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Son logos y no tiene uno igual en el portfolio; enseñamos la identidad de concepto, ofrecemos una muestra y su español nativo ayuda.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Mumu,\nFive distinct logo concepts for your New York company, with final files ready for screen and print, and a designer you can brief in English or Spanish.\nI'm Leo, creative director at LeoVisual.nl. Spanish is my native language and I work with clients in English.\nClosest example, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: short brief, five clearly different directions, refine your pick, then deliver SVG, PDF and PNG in color and mono.\nBefore you pay anything, I'll send you one logo direction mocked up for your company.\nPrice: 2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nAre the five logos for one brand or for five different businesses?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 505,
+          "salida": 1400,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.054355,
+        "generada": "2026-11-30T17:25:38.754Z"
+      }
+    },
     {
       "id": "362121",
       "tipo": "FULLTIME",
@@ -3299,45 +3338,6 @@
         },
         "costeUSD": 0.061635,
         "generada": "2026-11-27T14:24:52.088Z"
-      }
-    },
-    {
-      "id": "576141",
-      "tipo": "FREELANCE",
-      "titulo": "Création de la Première Boutique en Ligne pour Maison IBADA",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576141/Cration-de-la-Premiere-Boutique-en-Ligne-pour-Maison-IBADA",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Deniz Acal",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Maison IBADA recherche un·e freelance webdesigner pour concevoir sa première boutique en ligne. Le projet doit créer une expérience e-commerce claire et adaptée à l’identité de la marque.\nNous lançons Maison IBADA, une marque suisse de mode pudique contemporaine. Nous imaginons une boutique où l’on découvre les vêtements comme dans une galerie, avec une esthétique épurée et un parcours d’achat simple. Nous cherchons un·e freelance francophone pour donner vie à cet univers. Nous partagerons la direction artistique et les maquettes en privé.\nLe site réunira un accueil, la première collection et ses quatre fiches produits, La Maison et ses projets, le Journal, Les Cœurs d’IBADA (témoignages de la communauté) et Contact & Aide.\nLe forfait comprend le parcours d’achat jusqu’au suivi de commande, un espace client simple, une page après l’achat avec une invocation et des conseils d’entretien, ainsi que l’intégration des textes légaux que nous fournirons ou validerons.\nShopify ou autre solution e-commerce. Un thème existant nous convient s’il s’accorde à l’univers de la marque. Le site doit être soigné sur ordinateur, tablette et téléphone, et facile à mettre à jour.\nBudget maximum de 300 CHF, avec deux séries de révisions incluses. Merci d’indiquer la solution proposée, votre délai, ce que comprend votre forfait et les éventuels frais récurrents. \nSi une partie du périmètre dépasse le budget, indiquez ce que vous proposez de livrer en priorité.\nFreelance webdesigner.\nIl s’agit de la",
-      "vista": "2026-11-27T13:26:12.274Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden expresamente un freelance francófono y Leo no habla francés; además, el presupuesto de 300 CHF es muy ajustado para una tienda completa.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 995,
-          "salida": 649,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.041295,
-        "generada": "2026-11-27T13:26:10.691Z"
       }
     }
   ]
