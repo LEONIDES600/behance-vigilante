@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-30T16:25:33.074Z",
+  "actualizado": "2026-11-30T16:31:44.762Z",
   "ofertas": [
+    {
+      "id": "362121",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/362121/Social-Media-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T16:31:44.762Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373671",
+      "tipo": "FULLTIME",
+      "titulo": "Disenador grafico experto en Social Media",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373671/Disenador-grafico-experto-en-Social-Media",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T16:31:44.762Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "577207",
       "tipo": "FREELANCE",
@@ -3298,84 +3338,6 @@
         },
         "costeUSD": 0.041295,
         "generada": "2026-11-27T13:26:10.691Z"
-      }
-    },
-    {
-      "id": "576105",
-      "tipo": "FREELANCE",
-      "titulo": "Logo for a Company",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576105/Logo-for-a-Company",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Beyond the Silo",
-      "contacto": "Alana Tavares",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "About Beyond the Silo\nBeyond the Silo helps specialist consultancies bring their knowledge, resources, frameworks and ways of working together through tailored AI-assisted systems. Its goal is to simplify workflows, reduce repetitive tasks and allow people to focus more on their expertise and creativity.\nThe name reflects the idea of breaking down silos, where knowledge, information and tools are separated, and bringing them together into a more connected and cohesive whole. The business believes technology should support and enhance human expertise and judgement, not replace it.\nLogo ideas and concepts\n* Bringing fragmented or disconnected elements together into a cohesive whole.\n* Connection, movement and flow.\n* Breaking down barriers and overcoming limitations.\n* Creating clarity and simplicity out of complexity.\n* A balance between technology and humanity, without looking overly technological or AI-focused.\nIdeally, the logo should feel modern, thoughtful, sophisticated.",
-      "vista": "2026-11-27T11:25:34.941Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo suelto: Leo puede hacerlo, pero su portfolio no tiene logos de clientes, así que la carta ofrece una muestra antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Alana,\nThe Beyond the Silo logo should show separate pieces coming together into one calm, connected whole. It should feel human first, not overly techy.\nI'm Leo, creative director at LeoVisual.nl. Closest work, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nI'd explore 3 directions (converging forms, flow, a barrier opening up), use AI to explore ideas fast, and finish clean vectors in Adobe.\nBefore you pay anything, I'll send you one logo direction mocked up on a business card and website header.\nPrice: 250 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nDo you prefer a symbol plus wordmark, or a wordmark only?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 693,
-          "salida": 1295,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053007,
-        "generada": "2026-11-27T11:25:08.072Z"
-      }
-    },
-    {
-      "id": "576099",
-      "tipo": "FREELANCE",
-      "titulo": "Illustrated Logo Design",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576099/Illustrated-Logo-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Aya Mohamed",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need an illustrator to create a logo, with a budget of $700. The final design should provide a distinctive illustrated logo suitable for my brand.\n– Custom illustrated logo design\n– Final logo files in suitable digital formats\nAn illustrator with logo-design experience.\nIllustrated",
-      "vista": "2026-11-27T11:25:34.941Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja como logo, pero piden un logo ilustrado y no hay ninguna pieza igual en el portfolio; se ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Aya,\nA distinctive illustrated logo that truly fits your brand, plus final files ready for any use, is a clear brief.\nClosest work, a concept identity I designed for a sun tea brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: a short brief on your brand, 2–3 sketch directions, then I refine one into the final illustrated mark.\nBefore you pay anything, I'll send you one rough illustrated logo direction for your brand.\nPrice: 700 USD, 50% upfront, 2–5 days, 2 rounds of changes. Files: SVG, PDF, EPS, PNG and JPG, in colour and one-colour versions.\nWhat is your brand name, and what should the illustration show?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 700,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 468,
-          "salida": 1312,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0290854,
-        "generada": "2026-11-27T11:25:21.094Z"
       }
     }
   ]
