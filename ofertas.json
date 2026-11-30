@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-11-30T11:25:39.147Z",
+  "actualizado": "2026-11-30T11:27:53.298Z",
   "ofertas": [
+    {
+      "id": "369157",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/369157/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T11:27:53.297Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373659",
+      "tipo": "FULLTIME",
+      "titulo": " (Visual Design Assistant)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373659/-(Visual-Design-Assistant)",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T11:27:53.297Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "577073",
       "tipo": "FREELANCE",
@@ -3332,84 +3372,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "511627",
-      "tipo": "FREELANCE",
-      "titulo": "Social Media Graphic & Motion Designer — Fashion Brand",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/511627/Social-Media-Graphic-Motion-Designer-Fashion-Brand",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "JAHA",
-      "contacto": "Johara Alhabib",
-      "solicitantes": 34,
-      "cierraEnDias": 15,
-      "dondeSolicitar": "",
-      "descripcion": "JAHA is a Saudi-born, Made-in-Italy resortwear and swimwear brand creating refined pieces for women who value quality, timeless design, femininity, and effortless elegance.\nWe are looking for a freelance Graphic & Motion Designer to support the visual execution of our social media and digital advertising.\nOur social media strategy, content direction, and brand guidelines are already established by our social media team. Content concepts, imagery, footage, and/or copy will generally be provided.\nThe designer's role is to translate this direction into polished, elevated visual assets that remain consistent with JAHA's identity.\nMonthly Scope\nInstagram Stories:\n- Up to 16 designed Story frames per month\n- Designed using content, copy, imagery, and creative direction supplied by JAHA/social media team\n- Includes product, editorial, storytelling, promotional, and campaign Stories\n- Combination of static and selected motion/animated frames\nPaid Advertising Creatives:\n- 4–6 original ad creative concepts per month\n- Develop different visual executions based on campaign briefs supplied by JAHA\n- Creatives may include product-focused, editorial, lifestyle, promotional, and conversion-focused executions\n- Up to 8–12 adaptations/variations per month from approved concepts\n- Adaptations may include different formats, products, copy variations, or placements\nMotion & Video:\n- Up to 4 short-form paid-social/campaign video edits per month\n- Approximately 10–30 seconds each\n- Using footage an",
-      "vista": "2026-11-26T11:25:58.368Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Encaja con sus servicios: diseño para redes, creatividades de anuncios y edición de vídeos cortos para una marca de moda de baño.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Johara!\nTurning JAHA's set direction into polished Stories, ad concepts and short edits each month means keeping that refined resortwear elegance in every frame.\nI'm Leo, creative director at LeoVisual.nl. Closest work:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nMy process: Story and ad templates from your guidelines, 10–30 s edits in Premiere and After Effects synced to music, then Meta-ready exports plus source files.\n500 USD for the monthly scope, 50% upfront, first batch in 7–10 days, 2 rounds of changes per creative.\nDo you already have a monthly content calendar, or do briefs arrive week by week?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "Primer lote en 7–10 días; el resto, a lo largo de cada mes",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1185,
-          "salida": 1767,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.064415,
-        "generada": "2026-11-26T11:25:49.691Z"
-      }
-    },
-    {
-      "id": "575731",
-      "tipo": "FREELANCE",
-      "titulo": "Packaging Design for a 120 g Retort Jelly Pouch for an Indian E-Commerce Brand",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575731/Packaging-Design-for-a-120-g-Retort-Jelly-Pouch-for-an-Indian-E-Commerce-Brand",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "New Indian food brand launching on Blinkit, Zepto, Instamart, and Amazon",
-      "contacto": "K G Ninan",
-      "solicitantes": 8,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm hiring a packaging designer with proven food pouch experience to create the front and back design for a 120 g retort jelly pouch for my new Indian brand. The pouch will launch on Blinkit, Zepto, Instamart, and Amazon, and I need print-ready artwork built on my printer's dieline, an FSSAI-compliant label layout, and Amazon listing images. Please share three examples of printed food pouches you have designed, along with your timeline and fixed price.\n– Front and back packaging design for a 120 g retort jelly pouch\n– Print-ready pouch artwork built on the supplied printer dieline\n– FSSAI-compliant food label layout\n– Amazon product listing images\nThe designer must have real, printed food pouch design experience and provide three relevant pouch portfolio examples, a proposed timeline, and a fixed-price quote.\nThe product packaging is for a retort jelly pouch and must be suitable for online-grocery and Amazon marketplace launches.",
-      "vista": "2026-11-26T11:25:58.368Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige experiencia real con bolsas de comida impresas, tres ejemplos impresos y arte final técnico para imprenta con etiqueta FSSAI, y Leo no puede aportar nada de eso.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 744,
-          "salida": 620,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0163494,
-        "generada": "2026-11-26T11:25:56.681Z"
       }
     }
   ]
