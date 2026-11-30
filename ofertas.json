@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T17:25:39.882Z",
+  "actualizado": "2026-11-30T18:26:24.040Z",
   "ofertas": [
+    {
+      "id": "577283",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Designer for Pitch Deck Design",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577283/Graphic-Designer-for-Pitch-Deck-Design",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Devin Joyce",
+      "solicitantes": 10,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hi! We're looking for a graphic designer to support an upcoming brand partnership pitch for an event in early 2027.\nWe need a designer to create a compelling deck cover page that aligns with our existing brand guidelines and brings the event concept to life. We're initially looking for one cover page, but would be open to expanding into additional deck pages if the creative direction is a good fit.\nTimeline: ASAP.\nPlease reach out with your portfolio, availability, and rates. Thank you!\n– Professionally designed pitch deck slides\n– Editable presentation file ready for pitching",
+      "vista": "2026-11-30T18:26:24.040Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Portada de pitch deck con su guía de marca: Leo puede hacerla, pero no tiene una pieza igual, así que se ofrece una muestra antes de que paguen.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Devin,\nA cover that follows your brand guidelines and brings the 2027 event concept to life is what opens the partnership conversation.\nI'm Leo, creative director at LeoVisual.nl. Closest work of mine:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd do it: review your guidelines and event concept, build one key visual and layout, then deliver an editable cover file ready for pitching.\nBefore you pay anything, I'll send a quick cover direction in your brand colours and fonts.\nRate: 250 USD, 50% upfront, 2–5 days, 2 rounds of revisions. I can start now.\nWill you pitch in PowerPoint, Keynote or Google Slides?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 564,
+          "salida": 1891,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.064411,
+        "generada": "2026-11-30T18:26:22.443Z"
+      }
+    },
     {
       "id": "577241",
       "tipo": "FREELANCE",
@@ -3299,45 +3338,6 @@
         },
         "costeUSD": 0.062003,
         "generada": "2026-11-27T16:25:08.393Z"
-      }
-    },
-    {
-      "id": "576155",
-      "tipo": "FREELANCE",
-      "titulo": "Website Design for a Sportswear Visualizer Platform",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576155/Website-Design-for-a-Sportswear-Visualizer-Platform",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "g-storm",
-      "contacto": "Junior Gogna",
-      "solicitantes": 26,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We are creating a website for designing sportswear using a visualizer tool and need design support for the project. The scope includes designing the landing page and potentially creating clothing models and design assets. We already have a developer, so this is a design-only requirement. We would like to arrange a call to discuss the project in more detail.\n– Designed landing page for the sportswear design platform\n– UI design assets for the sportswear visualizer tool\n– Clothing models and sportswear design visuals, if included in the final scope\nDevelopment is already covered by an existing developer; only design services are required. The hirer would like to schedule a call to discuss the scope.",
-      "vista": "2026-11-27T14:24:53.168Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño de landing e interfaz sin programar, con developer propio: encaja con sus webs y landings.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Junior,\nA sportswear visualizer lives or dies on its landing page: people need to picture their own kit before they start designing it.\nI'm Leo, creative director at LeoVisual.nl. Closest work, landing pages I designed:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nAnd clothing visuals on a model:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nPlan: landing page in Figma, UI assets for the visualizer (panels, color pickers, icons) ready for your developer, plus jersey and shorts visuals if they stay in scope.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHappy to jump on a call. Which garments will the visualizer launch with first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 595,
-          "salida": 1746,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.061635,
-        "generada": "2026-11-27T14:24:52.088Z"
       }
     }
   ]
