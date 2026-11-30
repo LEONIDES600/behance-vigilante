@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T10:25:50.431Z",
+  "actualizado": "2026-11-30T11:25:39.147Z",
   "ofertas": [
+    {
+      "id": "577073",
+      "tipo": "FREELANCE",
+      "titulo": "Designer for social media ",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577073/Designer-for-social-media-",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Savoir Prive Properties",
+      "contacto": "ena brohi",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hi, we're currently looking for a Social Media Designer for Savoir Privé Properties, a boutique luxury real estate agency in Dubai. We're looking for someone who can create elegant, sophisticated and engaging social media designs aligned with our brand identity.\nI'd love to know more about your availability, rates and portfolio.",
+      "vista": "2026-11-30T11:25:39.147Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño para redes de una inmobiliaria de lujo, remoto: encaja con sus servicios y hay un proyecto inmobiliario que enseñar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Ena,\nSavoir Privé needs posts that feel as elegant and quiet as a boutique Dubai property, not loud agency templates.\nI'm Leo, creative director at LeoVisual.nl. Closest proof, a real estate project I designed:\nhttps://www.behance.net/gallery/258576079/See-It-Before-Its-Built-Interactive-Off-Plan-Website\nHow I'd work: study your brand identity, build post and story templates (new listing, sold, market insight), then design the first batch.\nBefore you pay anything, I'll send you one listing post designed in your brand style.\nRate: 250 USD for the first batch, 50% upfront, 7–10 days, 2 rounds of changes. I'm available to start now.\nHow many posts per month do you need, and for which platforms?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 480,
+          "salida": 1467,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.055595,
+        "generada": "2026-11-30T11:25:37.836Z"
+      }
+    },
     {
       "id": "577055",
       "tipo": "FREELANCE",
@@ -3371,41 +3410,6 @@
         },
         "costeUSD": 0.0163494,
         "generada": "2026-11-26T11:25:56.681Z"
-      }
-    },
-    {
-      "id": "575729",
-      "tipo": "FREELANCE",
-      "titulo": "Traditional Fantasy Illustration for Ongoing Paid Freelance Projects",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575729/Traditional-Fantasy-Illustration-for-Ongoing-Paid-Freelance-Projects",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Lamai Anne",
-      "contacto": "Lamai Anne",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Lamai Anne is an established creative business specialising in artwork and illustration resources for independent authors.\nI am looking to collaborate with talented traditional illustrators to create themed collections of detailed black-and-white artwork for book interiors.\nUpcoming collections include dragons, medieval fantasy, gothic romance, celestial imagery, mythology and botanicals.\nThis is a paid freelance opportunity with the potential for regular, ongoing projects.\nEight original, standalone illustrations per collection.\nArtwork traditionally hand-drawn on paper.\nHigh-resolution PNG files with transparent backgrounds.\nHigh-resolution JPEG files with white backgrounds.\nOriginal high-resolution scans.\nPhotographs and short videos documenting the traditional drawing process.\nA detailed project brief and visual references will be provided for each collection.\nI am looking for talented, reliable traditional illustrators with strong attention to detail, good communication skills and a distinctive artistic style.\nExperience in fantasy, botanical, wildlife, historical or decorative illustration would be highly desirable.\nAll commissioned artwork must be original and traditionally created on paper, without the use of generative AI at any stage.\nPlease provide a relevant portfolio, examples of your traditional drawing process, indicative pricing and availability.\nElegant, highly detailed black-and-white illustrations with a traditional, vintage-inspired aesthetic.\nFine linewor",
-      "vista": "2026-11-26T11:25:58.368Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «without the use of generative AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-11-26T11:25:57.086Z"
       }
     }
   ]
