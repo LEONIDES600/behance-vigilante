@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T13:38:10.696Z",
+  "actualizado": "2026-11-30T15:25:07.161Z",
   "ofertas": [
+    {
+      "id": "577179",
+      "tipo": "FREELANCE",
+      "titulo": "Logo and Packaging Design for a Beverage Company",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577179/Logo-and-Packaging-Design-for-a-Beverage-Company",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Mohammad Wasim Akram",
+      "solicitantes": 49,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m building a beverage company and need a logo and packaging design that creates a cohesive, recognizable brand identity for the product.\n– Custom logo design for the beverage brand\n– Product packaging design aligned with the approved logo and brand identity",
+      "vista": "2026-11-30T15:25:07.161Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Logo y packaging de bebida: no hay cliente real igual, pero el concepto de té SESTEO encaja muy bien.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Mohammad,\n\nA beverage brand wins or loses on the shelf, so your logo and packaging should be built as one recognizable system from day one.\nI'm Leo, creative director at LeoVisual.nl. Closest work: a concept identity I designed for a sun tea brand, logo plus packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\n\nHow I'd do it: a short brief on your drink and audience, 2–3 logo directions, refine the one you choose, then apply it to your packaging and deliver the final files.\n\nPrice: 1000 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\n\nWhat is the drink, and will it come in a can, a bottle or a carton?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 474,
+          "salida": 1270,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.051631,
+        "generada": "2026-11-30T15:25:06.035Z"
+      }
+    },
     {
       "id": "373555",
       "tipo": "FULLTIME",
@@ -3485,45 +3524,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "575949",
-      "tipo": "FREELANCE",
-      "titulo": "Luxury Logo Design for a Swiss Watch Brand",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575949/Luxury-Logo-Design-for-a-Swiss-Watch-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Emmanuel Palmer",
-      "solicitantes": 18,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a luxury logo created for my Swiss watch brand. The design should convey a premium, refined identity suitable for the high-end watch market.\n– Primary luxury logo for the Swiss watch brand\n– High-resolution logo files suitable for digital and print use\nA logo designer with experience creating premium brand identities, preferably for luxury products or watch brands.\nLuxury, premium, refined.",
-      "vista": "2026-11-27T00:24:31.810Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es un logo de lujo y en el portfolio solo hay una identidad de concepto, así que se envía ofreciendo una muestra antes de que pague.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Emmanuel,\nA Swiss watch logo has to feel quiet and exact, and hold up on a dial as well as on the box.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: 2–3 directions (wordmark and monogram), refine the chosen one, then deliver vector, PNG and PDF files for digital and print.\nBefore you pay anything, I'll send you one logo direction mocked up on a watch dial.\n250 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nIs the brand name final, and do you lean toward a wordmark or a monogram?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 513,
-          "salida": 1534,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.057067,
-        "generada": "2026-11-27T00:24:30.961Z"
       }
     }
   ]
