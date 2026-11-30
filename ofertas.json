@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-11-29T22:24:34.736Z",
+  "actualizado": "2026-11-30T00:24:46.783Z",
   "ofertas": [
+    {
+      "id": "576871",
+      "tipo": "FREELANCE",
+      "titulo": "Book Cover Design in Ukraine",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/576871/Book-Cover-Design-in-Ukraine",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Олена Касяненко",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I am looking for a book cover designer based in Ukraine or Europe (preferably understanding Ukrainian or experienced with Cyrillic typography) to create a minimalist, modern editorial cover design for a practical psychology non-fiction book series (pocket format, ~80–90 pages). I need a clean typographic layout with a diagonal split, balanced typography, print-ready files for small-batch digital printing, and a reusable template for future titles in the series.\nPrint-ready cover file (CMYK, with bleed and spine for a ~75–90 page pocket-sized book, suitable for small-batch digital printing)\nDigital cover version (RGB, high-res for online sales and social media)\nReusable master template for a multi-book series (consistent layout, typography, and adaptable accent colors/plaque)\nEditable source files (AI / INDD / etc.)\nBrief style reference (color codes and Cyrillic font names used in the template)\ndesigner based in Ukraine or Europe (preferably understanding Ukrainian or experienced with Cyrillic typography)",
+      "vista": "2026-11-30T00:24:46.783Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («designer based in Ukraine»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-11-30T00:24:45.711Z"
+      }
+    },
     {
       "id": "576863",
       "tipo": "FREELANCE",
@@ -3386,45 +3421,6 @@
         },
         "costeUSD": 0.061135,
         "generada": "2026-11-26T05:25:34.035Z"
-      }
-    },
-    {
-      "id": "575599",
-      "tipo": "FREELANCE",
-      "titulo": "生活护理品牌视觉识别与首批包装设计",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575599/-",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ichiban Mart",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We’re looking for an independent designer or small studio with experience in beauty or personal care to develop the visual identity and packaging for our new brand. Our first two products are a hand cream and a hand wash. We already have a brand name, a fragrance direction, and visual references. We’d like a distinctive design that works across both products, guidance on packaging materials and finishes, and print-ready files for our manufacturer. Our project budget starts at USD 1,000.\n– 适用于生活护理品牌的统一视觉识别（BI）系统\n– 首批生活护理产品的包装设计\n– 可用于包装制作与后续应用的品牌视觉设计文件\n需要有美妆或生活方式产品设计经验的独立设计师或小型工作室。\n统一、有辨识度，适合美妆或生活方式产品及生活护理品牌。\n已提供品牌名称、香型方向及部分视觉参考。",
-      "vista": "2026-11-26T05:26:03.957Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Identidad y packaging para cuidado personal: no hay una pieza igual en el portfolio, así que la carta ofrece una muestra antes de cobrar y enlaza el concepto SESTEO.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nA hand cream and a hand wash that share one distinctive identity, built from your brand name, fragrance direction and references, is a project I'd enjoy shaping.\nThe closest piece is a concept identity and packaging system I designed for a consumer brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one identity direction mocked up on your hand cream tube and hand wash bottle.\nThen: logo and brand system, both packs, guidance on materials and finishes, and print-ready files for your manufacturer.\n1,000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHave you already chosen the containers and sizes with your manufacturer?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 699,
-          "salida": 1390,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.031569400000000004,
-        "generada": "2026-11-26T05:25:46.614Z"
       }
     }
   ]
