@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-11-30T05:25:28.274Z",
+  "actualizado": "2026-11-30T07:11:38.807Z",
   "ofertas": [
+    {
+      "id": "366659",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic AI Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/366659/Graphic-AI-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-11-30T07:11:38.807Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "576937",
       "tipo": "FREELANCE",
@@ -3363,45 +3383,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-11-26T08:25:39.007Z"
-      }
-    },
-    {
-      "id": "575651",
-      "tipo": "FREELANCE",
-      "titulo": "Social Media Management for a Decor Brand",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/575651/Social-Media-Management-for-a-Decor-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Patricia Ndikumana",
-      "solicitantes": 4,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Good morning! I hope you're well.\nMy name is Pati, and I'm reaching out from Love by Cassia, a home décor and lifestyle brand based in Nairobi, Kenya.\nI'm currently looking for a social media manager who can take ownership of the brand's social media strategy, creative direction, content planning, day-to-day management and growth.\nI'm also in the process of finding a photographer and videographer locally in Nairobi. I'm very open to working with a social media manager remotely, as long as they're comfortable leading the creative direction and coordinating remotely with a photographer on the ground.\nWhile I'm happy to share briefs, references and my overall vision for the brand, I'm particularly looking for someone who can proactively develop fresh ideas, create mood boards, conceptualise shoots, develop creative content formats and communicate these directly to the photographer, ensuring we achieve the desired results.\nIdeally, I'd love to hand over the creative reins to someone with a strong creative eye who can bring their own ideas to the table while taking ownership of the brand's social media presence, engagement and growth.\nI'd love to learn more about your services, how you typically work with brands remotely and whether this is something you'd be comfortable taking on. I'd also love to see your portfolio and examples of brands you've worked with.\nLooking forward to hearing from you!\n– Social media content plan for the decor brand\n– Branded social media post designs re",
-      "vista": "2026-11-26T08:26:03.974Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja el contenido y diseño para redes de una marca de decoración, pero no hay proyecto de redes en el portfolio y la gestión diaria va más allá; se ofrece una muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Patricia!\n\nLeading the creative direction for Love by Cassia remotely while a photographer shoots on the ground in Nairobi is a setup I'm comfortable with.\nAs creative director at LeoVisual.nl, I've created product images and videos for a home brand that sells across Europe (under NDA).\nHow I'd work: a monthly content plan, a mood board and shot list for each shoot sent straight to your photographer, then branded posts ready to publish.\nBefore you pay anything, I'll send you one mood board and two post designs for Love by Cassia.\nFirst phase: 250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich platforms matter most to you right now: Instagram, TikTok or both?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 852,
-          "salida": 1689,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0381614,
-        "generada": "2026-11-26T08:25:56.481Z"
       }
     }
   ]
