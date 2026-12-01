@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T05:13:11.693Z",
+  "actualizado": "2026-12-01T06:25:51.809Z",
   "ofertas": [
+    {
+      "id": "577521",
+      "tipo": "FREELANCE",
+      "titulo": "faculty video editing and graphic design",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577521/faculty-video-editing-and-graphic-design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Frameboxx Institute of emerging media",
+      "contacto": "TRUPTI BHATI",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Job Title: Graphic Design & Video Editing Faculty\nCompany:Frameboxx Institute of Emerging Media \nLocation: Indore, Madhya Pradesh\nJob Description:\nWe are looking for a creative and skilled faculty member to train and mentor students in Graphic Design and Video Editing.\nKey Responsibilities:\n- Teach Graphic Design and Video Editing software.\n- Conduct practical training sessions and guide students through projects.\n- Help students develop creative and technical skills.\n- Mentor students in portfolio development.\n- Stay updated with the latest design and editing trends.\nRequired Skills:\n- Strong proficiency in Adobe Photoshop and Illustrator.\n- Mandatory proficiency in Adobe Premiere Pro and After Effects.\n- Good understanding of design principles and video editing techniques.\n- Excellent communication and teaching skills.\n- Passion for mentoring students.",
+      "vista": "2026-12-01T06:25:51.809Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de profesor en un instituto de Indore (India), con clases prácticas a alumnos: probablemente presencial y la docencia no es un servicio de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 697,
+          "salida": 433,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.012421399999999999,
+        "generada": "2026-12-01T06:25:50.082Z"
+      }
+    },
     {
       "id": "373719",
       "tipo": "FULLTIME",
@@ -3287,26 +3326,6 @@
       "titulo": "Video Editor",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373507/Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-28T12:07:24.041Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "357405",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor India",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/357405/Video-Editor-India",
       "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
