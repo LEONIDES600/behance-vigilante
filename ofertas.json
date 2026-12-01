@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T22:37:48.728Z",
+  "actualizado": "2026-12-01T23:24:57.395Z",
   "ofertas": [
+    {
+      "id": "577987",
+      "tipo": "FREELANCE",
+      "titulo": "Kiosk Design Project in Cairo",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577987/Kiosk-Design-Project-in-Cairo",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Beshoy Tharwat",
+      "solicitantes": 7,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need kiosk designs for a project in Cairo, with a budget of €800. The design should provide a practical and visually appealing kiosk concept.\n– Kiosk design concept with functional layout\n– Design files suitable for production or presentation",
+      "vista": "2026-12-01T23:24:57.395Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es diseño industrial y arquitectónico de un quiosco físico con archivos para producción (CAD técnico), una especialidad que Leo no puede entregar.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 800,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 454,
+          "salida": 657,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039291,
+        "generada": "2026-12-01T23:24:56.361Z"
+      }
+    },
     {
       "id": "577981",
       "tipo": "FREELANCE",
@@ -3364,26 +3403,6 @@
         },
         "costeUSD": 0.078143,
         "generada": "2026-11-29T15:25:55.779Z"
-      }
-    },
-    {
-      "id": "576781",
-      "tipo": "FREELANCE",
-      "titulo": "Long Term Freelance Design Partner for MagentX AI Visual and Creative Hub",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/576781/Long-Term-Freelance-Design-Partner-for-MagentX-AI-Visual-and-Creative-Hub",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-29T15:06:49.810Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
