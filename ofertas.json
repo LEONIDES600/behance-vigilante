@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-01T22:27:35.410Z",
+  "actualizado": "2026-12-01T22:31:15.756Z",
   "ofertas": [
+    {
+      "id": "358061",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Design Intern",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/358061/Graphic-Design-Intern",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-01T22:31:15.756Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "577973",
       "tipo": "FREELANCE",
@@ -3345,45 +3365,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576775",
-      "tipo": "FREELANCE",
-      "titulo": "Викладач/-ка курсу SolidWorks Engineer",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576775/vikladach-ka-kursu-SolidWorks-Engineer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Beetroot Academy",
-      "contacto": "Olya Pavliuk",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Шукаємо викладача/-ку для нашого курсу SolidWorks Engineer — людину з практичним досвідом конструювання, яка допоможе студентам пройти шлях від першої 3D-моделі до повного виробничого пакета документації (робота з металом, допусками, реальними технологіями виготовлення та передачею деталей на виробництво).\nОсновні задачі:\nпроводити онлайн-заняття: пояснювати ключові принципи моделювання й конструювання та фасилітувати практику — розбір кейсів, живе моделювання в SolidWorks, аналіз чужих моделей і помилок;\nдопомагати студентам розібратися з повним циклом роботи конструктора — від ескізу та збірки до креслень за ДСТУ, допусків, DFM;\nперевіряти домашні роботи та надавати фідбек;\nсупроводжувати студентів під час формування фінального проєкту (виробничий пакет на наскрізний виріб) та оцінювати їхні дії під час нормоконтролю й захисту.\nВимоги:\nпрактикуючий/-а інженер/-ка-конструктор/-ка з досвідом 3–5 років (проєктування в SolidWorks: деталі, збірки, креслення);\nдосвід підготовки конструкторської документації за ДСТУ/ISO, за якою виготовляли;\nвпевнене володіння виробничою стороною: допуски, посадки, матеріали, DFM;\nдосвід роботи з листовим металом (Sheet Metal) і зварними конструкціями (Weldments);\nанглійська на рівні впевненого читання технічної документації (інтерфейс і довідники SolidWorks — англомовні);\nготовність працювати на платформі 3DEXPERIENCE;\nхороші комунікаційні навички.\nБуде плюсом:\nдосвід у Defence Tech / оборонному виробництві (корпуси під електроніку, вузли та кріп",
-      "vista": "2026-11-29T13:25:47.200Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden un profesor de SolidWorks: ingeniero mecánico con 3–5 años de experiencia, planos según DSTU/ISO, chapa y soldadura. Es CAD técnico, Leo no hace eso, y además las clases serían en ucraniano.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1282,
-          "salida": 470,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.038863,
-        "generada": "2026-11-29T13:25:34.023Z"
       }
     }
   ]
