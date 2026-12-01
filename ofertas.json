@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T09:25:16.333Z",
+  "actualizado": "2026-12-01T10:25:46.296Z",
   "ofertas": [
+    {
+      "id": "577581",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Designer – Sports & Social Media (Remote Freelance)",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577581/Graphic-Designer-Sports-Social-Media-(Remote-Freelance)",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Hello Padel",
+      "solicitantes": 7,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hello Padel is an international padel education brand based in Spain. We are looking for a talented graphic designer for a long-term, fully remote freelance collaboration.\nOur goal is to elevate our Instagram feed with daily content combining:\n- Creative sports and editorial graphics.\n- Educational carousels and tactical analysis.\n- Reel covers and YouTube thumbnails.\n- Course and certification promotions.\nWe provide brand guidelines, templates, professional photography, graphic resources and support from our senior designer.\nWe value creativity, visual consistency, autonomy and AI skills.\nInitial budget: $250/month, with an agreed workload and potential for growth.\nInstagram: @hello_padel",
+      "vista": "2026-12-01T10:25:46.296Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño continuo para Instagram y miniaturas de YouTube, encaja con sus servicios y valoran la IA; el presupuesto mensual es bajo para un volumen diario.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\nTurning daily padel content into a consistent Instagram feed, from tactical carousels to reel covers and YouTube thumbnails, is the kind of long-term work I enjoy. I'm Leo Gómez, creative director at LeoVisual.nl.\nI work with AI as a tool: GPT Image and Nano Banana Pro for visual concepts, Adobe and motion graphics for the final pieces, always inside your brand guidelines and templates.\nBefore you pay anything, I'll send you one tactical carousel and one reel cover built from your photography.\nTerms: 250 USD/month, 50% upfront, first batch of posts in 7–10 days, then a steady weekly flow, with 2 rounds of changes per piece.\nHow many posts per week do you expect at the start, and who will send me the tactical content for the carousels?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días para el primer lote, luego entrega continua",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 616,
+          "salida": 1647,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.059739,
+        "generada": "2026-12-01T10:25:45.402Z"
+      }
+    },
     {
       "id": "577567",
       "tipo": "FREELANCE",
@@ -3337,45 +3376,6 @@
         },
         "costeUSD": 0.053815,
         "generada": "2026-11-28T15:25:30.625Z"
-      }
-    },
-    {
-      "id": "576517",
-      "tipo": "FREELANCE",
-      "titulo": "AI Characters With Lip Sync",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576517/AI-Characters-With-Lip-Sync",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Trade Bazi",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for someone to turn my ideas into short AI-animated videos for my dental clinic. I already have the character designs and scripts. I’d like the characters to speak Lebanese Arabic with accurate lip-sync and natural facial expressions.\n– AI character visuals ready for animation\n– Lip-synced character video matched to the provided audio",
-      "vista": "2026-11-28T15:25:46.443Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Vídeo de personajes con IA y lip-sync sobre un audio que pone el cliente; Leo no necesita hablar árabe y el presupuesto es aceptable.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nYou already have the character designs and scripts for your dental clinic, so the key is making them speak your Lebanese Arabic audio with accurate lip-sync and natural expressions.\nClosest example of my AI character and story work:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nHow I'd do it: prepare your characters as consistent AI visuals ready for animation, animate them in Kling or Seedance, match mouths and expressions to your audio, then edit and finish in Premiere.\nBefore you pay anything, I'll send you a 5-second test of one character speaking a line of your audio.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of revisions.\nHow many videos do you need, and roughly how long is each one?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 501,
-          "salida": 1523,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0334374,
-        "generada": "2026-11-28T15:25:45.180Z"
       }
     }
   ]
