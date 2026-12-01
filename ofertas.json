@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-30T22:37:20.444Z",
+  "actualizado": "2026-12-01T00:25:41.577Z",
   "ofertas": [
+    {
+      "id": "577425",
+      "tipo": "FREELANCE",
+      "titulo": "Videographer & editing",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577425/Videographer-editing",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Vivi Hratanti",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I would like to create a cinematic travel video featuring beautiful destinations, group activities, candid moments, and memorable experiences, both for our clients and our company's promotional content.\nCould you please share the following information?\nYour daily rate and multiple-day package rates.\nWhether you are available to travel with our group.\nWhat is included in your videography package.\nEdited cinematic video and short videos for social media.\nDrone footage, if available.\nAdditional travel and accommodation expenses, if applicable.",
+      "vista": "2026-12-01T00:25:41.577Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Buscan un videógrafo que viaje con el grupo y grabe en el lugar (con dron), un trabajo presencial que Leo no ofrece, y el presupuesto es muy bajo para varios días.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 544,
+          "salida": 642,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039351,
+        "generada": "2026-12-01T00:25:40.785Z"
+      }
+    },
     {
       "id": "577397",
       "tipo": "FREELANCE",
@@ -3318,26 +3357,6 @@
         },
         "costeUSD": 0.055023,
         "generada": "2026-11-27T23:25:20.698Z"
-      }
-    },
-    {
-      "id": "373469",
-      "tipo": "FULLTIME",
-      "titulo": "Motion Graphics 3D Generalist",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373469/Motion-Graphics-3D-Generalist",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-27T22:50:34.016Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
