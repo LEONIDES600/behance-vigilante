@@ -1,6 +1,125 @@
 {
-  "actualizado": "2026-12-01T06:25:51.809Z",
+  "actualizado": "2026-12-01T07:26:12.524Z",
   "ofertas": [
+    {
+      "id": "577547",
+      "tipo": "FREELANCE",
+      "titulo": "ID设计师",
+      "presupuesto": "25.000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577547/ID",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "nan xiao",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "寻找工业设计联合创始人｜女性 AI 硬件\n我们公司已成立，BASE 深圳。团队成员拥有大疆、字节跳动工作背景，核心成员教育背景涵盖英国 UCL、清华大学、华中科技大学。\n我们正在探索女性身体安抚与睡眠体验的 AI 硬件，将柔软贴肤材料、低打扰触觉和个性化交互结合，寻找更舒适、更自主的身体体验。\n希望找到一位工业设计联合创始人，与我们共同完成产品定义、触感原型、用户测试和量产落地。\n我们尤其期待你：\n- 有消费硬件从概念到量产的实际经验。\n- 熟悉人体工学、柔性材料和贴肤产品设计，愿意亲手做样机。\n- 对女性健康与身体体验有真实兴趣，尊重用户感受和自主选择。\n- 愿意共同承担早期探索、产品决策和长期创业责任。\n**城市不限，可以先远程合作。**欢迎带着你最有代表性的项目来交流，也可以先通过一个短期付费项目相互了解，再讨论联合创始人的职责、投入和股权安排。",
+      "vista": "2026-12-01T07:26:12.524Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Buscan cofundador de diseño industrial para un aparato físico: experiencia hasta la fabricación en serie, ergonomía, materiales que van sobre la piel y prototipos hechos a mano; no es el trabajo de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 25000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 780,
+          "salida": 808,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.043615,
+        "generada": "2026-12-01T07:25:46.070Z"
+      }
+    },
+    {
+      "id": "577535",
+      "tipo": "FREELANCE",
+      "titulo": "Simple Layered Illustrations for a passion project.",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577535/Simple-Layered-Illustrations-for-a-passion-project",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "K Mathews",
+      "solicitantes": 7,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for an illustrator to create simple layered design work of a jungle atmosphere such as trees, foliage, vines, botanicals and flowers that can be adapted for potential packaging. This will just be the first job. I will have more work for this project once I find the right illustrator/designer.\n– Simple layered illustration designs suitable for potential packaging use\n– Layered, editable artwork files\n- vector files needed\nAn illustrator experienced in creating layered artwork in vector files.\nSimple, layered. Attachments for reference below. these references are final designs but you can see how they are built from simple layered illustrations. This is solely a passion project.\nThe task involves creating five distinct, simple layers of jungle elements—such as trees, foliage, vines, plants, and flowers from a jungle atmosphere—to be used as separate design layers.",
+      "vista": "2026-12-01T07:26:12.524Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja con el diseño gráfico, pero Leo no tiene ningún proyecto de ilustración vectorial en el portfolio, así que la carta ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi K,\nFive separate jungle layers (trees, foliage, vines, plants and flowers) that stack cleanly and can later be adapted to packaging is a lovely brief for a passion project.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one of the five layers, for example the vines, as an editable vector file so you can check the style and how it's built.\nHow I'd do it: match the simple, flat style of your references, build each layer as clean named vector groups, then test all five stacked together so they work as one scene.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhich format do you prefer for the final files: AI, EPS or SVG?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [
+          "habla de IA y la oferta no"
+        ],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 641,
+          "salida": 1356,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0306574,
+        "generada": "2026-12-01T07:25:58.645Z"
+      }
+    },
+    {
+      "id": "577529",
+      "tipo": "FREELANCE",
+      "titulo": "Disc Golf Disc and Packaging Design for Three Skill-Level Sets",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577529/Disc-Golf-Disc-and-Packaging-Design-for-Three-Skill-Level-Sets",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Soare Discs",
+      "contacto": "Harra Allen",
+      "solicitantes": 9,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need an illustrator to create disc golf designs for three product packages: a beginner set, an intermediate set, and a professional set. Each set includes three discs, and I need artwork for both the discs and their packaging.\n– Custom artwork for three disc golf disc sets: beginner, intermediate, and professional\n– Packaging designs for each of the three disc golf sets\n– Production-ready design files for disc printing and packaging\nAn illustrator with experience creating product artwork and packaging designs for physical goods.\nEach product set contains three discs and is differentiated by player skill level.",
+      "vista": "2026-12-01T07:26:12.524Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Packaging e ilustración para producto físico: no hay una pieza igual en el portfolio, así que se envía ofreciendo una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Harra!\nThree sets of three discs that read instantly as beginner, intermediate and professional is a fun system to build: one visual language, three levels of intensity.\nClosest work, a concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: define a shared Soare style, give each level its own palette and motif, design the nine disc faces, then the three boxes, and deliver print-ready files to your printer's specs.\nBefore you pay anything, I'll send you one beginner disc mocked up next to its box.\nPrice: 250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already have die-lines and print specs from your disc manufacturer?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 581,
+          "salida": 1373,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0307574,
+        "generada": "2026-12-01T07:26:11.499Z"
+      }
+    },
     {
       "id": "577521",
       "tipo": "FREELANCE",
@@ -3257,87 +3376,6 @@
         },
         "costeUSD": 0.062599,
         "generada": "2026-11-28T12:26:14.018Z"
-      }
-    },
-    {
-      "id": "576455",
-      "tipo": "FREELANCE",
-      "titulo": "Adobe Premiere Pro Video Editing",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576455/Adobe-Premiere-Pro-Video-Editing",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Loopsoop",
-      "contacto": "Ritik Verma",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Loopsoop is a video editing studio in Gurugram, India. We're looking for a freelance video editor who works in Adobe Premiere Pro. You'll edit reels and shorts, talking-head YouTube videos and podcasts, and performance ads for D2C brands.\nEdited videos to our brief: reels and shorts (15 to 60 seconds), talking-head and podcast episodes, and ad cuts\nFirst cuts within 24 hours for reels and talking-head videos\nCaptions, sound clean-up, music and colour correction in every edit\nExports in 9:16, 4:5, 1:1 and 16:9, plus .srt caption files\nUp to two revision rounds from timestamped feedback\nOrganised Premiere Pro project files with linked media\n2+ years editing in Adobe Premiere Pro, with a portfolio of reels, YouTube or ad edits\nA strong sense of hooks, pacing and retention in short-form video\nAnimated captions and basic motion graphics (After Effects is a plus)\nAudio clean-up and colour correction skills\nFluent English; Hindi is a plus\nReliable on deadlines and available Mon to Sat during IST working hours",
-      "vista": "2026-11-28T12:26:36.442Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Encaja: edición en Premiere de reels, anuncios y vídeos con presentador. Ojo: piden más de 2 años de edición e inglés fluido, y Leo tiene menos de 2 años y nivel B1.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Ritik!\nFast first cuts for D2C ad edits, reels and talking-head videos, with captions, clean audio and colour in every edit, is the short-form work I enjoy most.\nI'm Leo, creative director at LeoVisual.nl. I've made short performance ads for 2 years, editing in Premiere Pro and After Effects.\nA recent campaign:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd work: a strong hook up front, tight pacing for retention, animated captions plus .srt, audio clean-up, colour, exports in 9:16, 4:5, 1:1 and 16:9, and tidy project files with linked media.\nPrice: 250 USD, 50% upfront, first cuts within 24 hours, 2 revision rounds.\nHappy to do a short test edit first.\nHow many edits per week do you expect, and which format comes first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "primeros cortes en 24 horas",
-        "pregunta": "",
-        "avisos": [
-          "menciona años"
-        ],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 768,
-          "salida": 2231,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.048665400000000004,
-        "generada": "2026-11-28T12:26:35.198Z"
-      }
-    },
-    {
-      "id": "373511",
-      "tipo": "FULLTIME",
-      "titulo": "Videographer And Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373511/Videographer-And-Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-28T12:07:24.041Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373507",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373507/Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-28T12:07:24.041Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
