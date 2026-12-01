@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T13:43:16.899Z",
+  "actualizado": "2026-12-01T14:27:04.683Z",
   "ofertas": [
+    {
+      "id": "577697",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Designer with AI Image Generation & Photoshop Expertise",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577697/Graphic-Designer-with-AI-Image-Generation-Photoshop-Expertise",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "UNVISITED",
+      "contacto": "Audacity Pharos",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a talented and detail-oriented Graphic Designer to join our growing creative team on an ongoing basis.\nThe ideal candidate has a strong visual sensibility, a refined aesthetic, an eye for a detail and experience combining traditional graphic design skills with AI tools. We are looking for someone who can work within an established brand identity and artistic direction while contributing their own creative expertise.\nKey responsibilities:\n- Generate and refine high-quality imagery and illustrations using AI-powered creative tools\n- Manually edit, retouch and enhance generated imagery to achieve the desired visual quality\n- Work with provided references, creative briefs and established stylistic guidelines\n- Maintain a consistent visual language across different subjects, compositions and design assets\nRequirements:  - Strong background in graphic design\n- Advanced proficiency in Adobe Photoshop and Adobe Illustrator\n- Experience with AI image generation tools such as ChatGPT, Midjourney, Adobe Firefly or similar\n- Strong image manipulation, retouching and compositing skills\n- Excellent understanding of composition, colour, texture, lighting and visual hierarchy\n- Ability to reproduce and maintain a specific artistic style across multiple assets\n- Exceptional attention to detail and a strong eye for visual consistency\n- Ability to work independently and deliver high-quality results without extensive supervision\nWe are looking for a reliable creative team memb",
+      "vista": "2026-12-01T14:27:04.683Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Imágenes con IA, retoque y diseño gráfico en un estilo de marca fijo: encaja con lo que hace Leo; Europa del Este y Sudamérica son preferencia, no requisito.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\nKeeping one style consistent across AI-generated assets, finished by hand in Photoshop, is the heart of your brief.\nI'm Leo Gómez, creative director at LeoVisual.nl; in paid work I generate images with GPT Image and Nano Banana Pro and retouch them in Adobe.\nClosest example, a listing set in one visual language:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nMy process: study your guidelines and references, generate, retouch and composite in Photoshop, then check all assets side by side for colour and light.\nBefore you pay anything, I'll send one asset from your brief in your style.\nFirst set: 1000 USD, 50% upfront, 2–4 weeks, 2 rounds of changes.\nWhat does a typical month of assets look like for you?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1015,
+          "salida": 2294,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.074275,
+        "generada": "2026-12-01T14:27:03.492Z"
+      }
+    },
     {
       "id": "373597",
       "tipo": "FULLTIME",
@@ -3303,45 +3342,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-11-29T04:25:20.246Z"
-      }
-    },
-    {
-      "id": "576641",
-      "tipo": "FREELANCE",
-      "titulo": "Five-Page WordPress Real Estate Website Design",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576641/Five-Page-WordPress-Real-Estate-Website-Design",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ademola Precious",
-      "solicitantes": 4,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a WordPress website designer to create a five-page website for a real estate business. The site should present our property services and listings in a clear, professional format.\n– Design and build a five-page WordPress real estate website\n– Editable WordPress website ready for publishing\nWordPress website design experience is required.\nProfessional real estate-focused design.\nThe website is for a real estate business and must include five pages.",
-      "vista": "2026-11-29T00:37:39.191Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Web inmobiliaria de 5 páginas en WordPress, encaja con sus servicios web y tiene un proyecto inmobiliario parecido.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Ademola!\nFor a real estate business, a five-page site has to show your property services and listings clearly and professionally, with a structure that is easy to browse.\nI'm Leo, creative director at LeoVisual.nl. My closest work is this interactive property website:\nhttps://www.behance.net/gallery/258576079/See-It-Before-Its-Built-Interactive-Off-Plan-Website\nHow I'd do it: agree the 5 pages (e.g. Home, Listings, Services, About, Contact), design the layout, then build it in WordPress so you can edit listings and text yourself, ready to publish.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich five pages do you have in mind, and do you already have a domain and hosting?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 500,
-          "salida": 1265,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.051635,
-        "generada": "2026-11-29T00:37:38.169Z"
       }
     }
   ]
