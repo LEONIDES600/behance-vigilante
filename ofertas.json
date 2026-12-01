@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T10:25:46.296Z",
+  "actualizado": "2026-12-01T10:37:13.498Z",
   "ofertas": [
+    {
+      "id": "577591",
+      "tipo": "FREELANCE",
+      "titulo": "Corporate Videographer",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577591/Corporate-Videographer",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Kaaya Prime Realty LLC",
+      "contacto": "Visalakshy Ramasamy",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Shoot professional property walkthroughs, real estate tours and promotional videos.\nPlan and create engaging Instagram Reels, YouTube Shorts and other social media content.\nCapture and produce videos featuring the CEO, including interviews, business insights, market updates, leadership messages and professional appearances.\nDevelop and maintain the CEO's personal brand through consistent and engaging video content.\nCover CEO meetings, corporate events, business activities and company functions.\nFilm agent interviews, client testimonials, recruitment campaigns and team activities.\nHandle cameras, gimbals, lighting, microphones and other video equipment.\nEdit videos with professional transitions, effects, subtitles, music and branding elements.\nCoordinate with the CEO, management, marketing and sales teams to develop creative content ideas.\nEnsure consistent visual quality and brand identity across all platforms.\nMaintain organised footage, video files and completed projects.",
+      "vista": "2026-12-01T10:37:13.498Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Hay que estar allí para grabar con cámara los recorridos por las propiedades, los eventos y las reuniones del CEO, y Leo no puede hacerlo desde Ámsterdam aunque la oferta diga que es remota.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 721,
+          "salida": 494,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.037099,
+        "generada": "2026-12-01T10:37:12.533Z"
+      }
+    },
     {
       "id": "577581",
       "tipo": "FREELANCE",
@@ -3337,45 +3376,6 @@
         },
         "costeUSD": 0.040959,
         "generada": "2026-11-28T16:24:44.470Z"
-      }
-    },
-    {
-      "id": "576521",
-      "tipo": "FREELANCE",
-      "titulo": "Logo Cleanup by a Graphic Designer",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576521/Logo-Cleanup-by-a-Graphic-Designer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "BNYC LLC",
-      "contacto": "Benjmain Brickner",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I am an art director working on a brand identity refresh for a small business. I have created a wordmark + monogram that the clients are happy with, I just need an expert to go in and refine the vector and apply their technical expertise (correct geometry, spacing, scale, etc.)\n– Cleaned-up and refined logo design\n– Final logo files suitable for digital use",
-      "vista": "2026-11-28T15:25:46.443Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es una limpieza de logo vectorial, un encargo de branding que Leo puede hacer, pero no tiene una pieza igual en el portfolio, así que la carta ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Benjamin,\nYour wordmark and monogram are already approved, so the job is precision: clean geometry, even spacing and balanced scale without changing the idea.\nA concept identity I designed, where the logo had to hold up at every size:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you the monogram refined with a before/after overlay.\nSteps: rebuild curves with clean anchor points, align to a grid, optical kerning on the wordmark, test small and large, then export SVG, PDF and PNG (color, black, white).\n500 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nHave you already flagged specific spacing or scale issues, or should I propose corrections?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 495,
-          "salida": 1375,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053815,
-        "generada": "2026-11-28T15:25:30.625Z"
       }
     }
   ]
