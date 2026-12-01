@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T17:26:01.283Z",
+  "actualizado": "2026-12-01T18:25:04.233Z",
   "ofertas": [
+    {
+      "id": "577819",
+      "tipo": "FREELANCE",
+      "titulo": "Freelance Graphic Design and Product Retouching / PDP Images / Beauty / skincare",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577819/Freelance-Graphic-Design-and-Product-Retouching-PDP-Images-Beauty-skincare",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Real Spill",
+      "contacto": "Charlie Bonett",
+      "solicitantes": 17,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Real Spill is a modern, science-led skincare brand looking for a talented graphic designer to support our ongoing creative needs across e-commerce, social media and digital marketing.\nWe are looking for someone with a strong eye for detail, premium design aesthetics and experience working with skincare, beauty or consumer product brands.\nThe ideal candidate can take existing creative assets and transform them into polished, professional, high-quality visuals that are both aesthetically strong and commercially effective.\nAI Image Correction & Retouching: Refine AI-generated product photography, correcting distorted bottles, inaccurate typography, proportions, lighting, shadows and unrealistic product placement.\nProduct Detail Page (PDP) Design: Create compelling, conversion-focused product graphics that communicate key ingredients, product benefits, differentiators and skincare science.\nProduct Visuals: Produce clear, crisp, high-resolution bottle graphics and premium product compositions.\nWebsite Creative: Design website banners, hero images, product graphics and promotional assets.\nSocial Media Creative: Develop visually engaging branded graphics for organic social media and paid advertising.\nBrand Consistency: Ensure all creative assets remain consistent with our brand colours, typography, visual identity and premium positioning.\nFreelance designer with experience in skincare or beauty visual design and product retouching.\nPolished, beauty-focused, and premium.",
+      "vista": "2026-12-01T18:25:04.233Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Retoque de fotos de producto hechas con IA, imágenes PDP y piezas web y redes: encaja con su trabajo de listings y A+.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Charlie,\nFixing distorted bottles and wrong typography in AI product shots, then turning them into clean PDP graphics for Real Spill, is a clear brief.\nI'm Leo, creative director at LeoVisual.nl. Closest work: listing images and A+ content for a home brand, using GPT Image and Nano Banana Pro plus Adobe tools.\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nHow I'd do it: correct bottle shape, label text, light and shadows against your real packshots; build PDP graphics for ingredients, benefits and science in your colours and fonts; export web and social sizes.\n250 USD for the first batch, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many products and PDP images do you need in the first batch?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 871,
+          "salida": 2296,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.073739,
+        "generada": "2026-12-01T18:25:03.097Z"
+      }
+    },
     {
       "id": "577797",
       "tipo": "FREELANCE",
@@ -3307,45 +3346,6 @@
         },
         "costeUSD": 0.052547,
         "generada": "2026-11-29T11:26:06.018Z"
-      }
-    },
-    {
-      "id": "576723",
-      "tipo": "FREELANCE",
-      "titulo": "Cinematic Poster and Title Design for a Short Film",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576723/Cinematic-Poster-and-Title-Design-for-a-Short-Film",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Anbu R",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a graphic designer to create a professional, cinematic poster and title design for my short film. My budget is ₹1,000–₹2,000, and the design should creatively capture the film’s mood and story.\n– Cinematic promotional poster for the short film\n– Custom title design that reflects the film’s mood and story\nCinematic, professional, and creative, with a visual direction that captures the short film’s mood and narrative.",
-      "vista": "2026-11-29T10:25:22.012Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "El presupuesto real de la descripción es de ₹1.000–₹2.000 (unos 12–24 USD): pago en INR y muy bajo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 526,
-          "salida": 410,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.034639,
-        "generada": "2026-11-29T10:25:20.955Z"
       }
     }
   ]
