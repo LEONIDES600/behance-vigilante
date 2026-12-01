@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T22:31:15.756Z",
+  "actualizado": "2026-12-01T22:37:48.728Z",
   "ofertas": [
+    {
+      "id": "577981",
+      "tipo": "FREELANCE",
+      "titulo": "AI-Augmented 3D Artist and Creative Technologist",
+      "presupuesto": "5000–10.000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577981/AI-Augmented-3D-Artist-and-Creative-Technologist",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "SKYNEST",
+      "contacto": "Chux Okafor",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "# AI-Augmented 3D Artist / Creative Technologist\n**B R I I I D G® | H o m e H U B®**\n**Capacity. Capability. Cut.**\nWe are seeking an exceptionally talented 3D artist operating at the intersection of photorealistic product visualisation, cinematic motion design, artificial intelligence and interactive digital experiences.\nBRIIIDG® is developing a new generation of secure mobility and distributed energy infrastructure. We are preparing the launch of HomeHUB®, our residential product series.\n## Our artistic benchmarks\n**Photorealistic artistry:** Santi Sánchez (TRESDE)\nhttps://www.behance.net/tresde\n**Interactive product experience:** Meta's Ray-Ban Display product website.\nOur initial commission involves creating an immersive cinematic product experience featuring two photorealistic devices entering from opposite sides of the screen, progressively approaching the viewer and rotating through scroll-controlled animation.\nWe are seeking exceptional capabilities in:\n- Photorealistic product rendering.\n- Sophisticated lighting, materials and reflections.\n- Cinematic product choreography.\n- Industrial design visualisation.\n- Interactive three-dimensional storytelling.\n- Browser-based real-time 3D.\n- AI-augmented creative production.\n## Artificial intelligence as a creative multiplier\nWe are particularly interested in accomplished artists who have integrated AI into their professional production workflows to significantly increase output volume, accelerate delivery and expand their c",
+      "vista": "2026-12-01T22:37:48.728Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Web 3D de producto con animación por scroll en código, que es justo lo que Leo construye; el render fotorrealista se cubre con una prueba corta.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Chux,\nTwo HomeHUB devices entering from opposite sides, approaching the viewer and rotating on scroll is the kind of experience I build in code with three.js + GSAP:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nMy plan: keep your existing models' geometry exact, set up lighting, materials and reflections, choreograph the scroll path, and use AI (Kling, Seedance, GPT Image) for environments, mood frames and cinematic cutdowns.\nBefore you pay anything, I'll send you a short scroll test with your two devices.\nPhase 01: 10,000 USD, 50% upfront, 3–4 weeks, 2 rounds of changes.\nWhich format are the HomeHUB models in, and is there a target launch date?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 10000,
+        "anticipoPct": 50,
+        "plazo": "3–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1459,
+          "salida": 2035,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.070871,
+        "generada": "2026-12-01T22:37:47.572Z"
+      }
+    },
     {
       "id": "358061",
       "tipo": "FULLTIME",
@@ -3334,26 +3373,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/freelance/576781/Long-Term-Freelance-Design-Partner-for-MagentX-AI-Visual-and-Creative-Hub",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-29T15:06:49.810Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "355715",
-      "tipo": "FULLTIME",
-      "titulo": "Senior Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/355715/Senior-Graphic-Designer",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
