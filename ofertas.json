@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-01T13:38:37.746Z",
+  "actualizado": "2026-12-01T13:43:16.899Z",
   "ofertas": [
+    {
+      "id": "373597",
+      "tipo": "FULLTIME",
+      "titulo": "Animator Motion Graphics Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373597/Animator-Motion-Graphics-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-01T13:43:16.899Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373595",
+      "tipo": "FULLTIME",
+      "titulo": "3D Product Rendering Animation Artist Part Time Remote",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373595/3D-Product-Rendering-Animation-Artist-Part-Time-Remote",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-01T13:43:16.899Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373591",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373591/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-01T13:43:16.899Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "373783",
       "tipo": "CONTRACT",
@@ -3282,119 +3342,6 @@
         },
         "costeUSD": 0.051635,
         "generada": "2026-11-29T00:37:38.169Z"
-      }
-    },
-    {
-      "id": "576625",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity Design for Workshop Management Website and Mobile App",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576625/Brand-Identity-Design-for-Workshop-Management-Website-and-Mobile-App",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ian Swensson",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm looking for a brand identity designer to help bring my new company, Know the Drill, to life. The product helps people access manuals and instructions for their tools and equipment through a mobile app and NFC tags.\nI'd like a simple, memorable brand that feels more like a premium tool brand than a software company. I'm open to ideas and would love to see your creative take on the name.\n- 3–5 original logo concepts with explanations of the design decisions.\n- Initial sketches and design iterations.\n- A primary logo incorporating the company name.\n- A standalone symbol that is recognizable without text.\n- Horizontal and stacked logo variations.\n- A mobile app icon.\n- A circular logo variation suitable for printing on 30 mm black NFC tags.\n- Full-color, monochrome, and inverted logo variations.\n- Brand color palette and typography recommendations.\n- Editable vector source files (AI, SVG, or EPS), along with PNG exports.\n- A concise brand guidelines document.\n- Full ownership and commercial usage rights to the final original designs upon payment.\nI'd love to work with someone who enjoys the creative process and develops their own ideas without generative AI. I'd like to see some early sketches and collaborate as the design develops.\nI'm also hoping to find someone I can continue working with as the company grows.",
-      "vista": "2026-11-28T22:36:43.199Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «without generative AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-11-28T22:36:42.384Z"
-      }
-    },
-    {
-      "id": "576601",
-      "tipo": "FREELANCE",
-      "titulo": "Criação De Identidade Visual E Social Media",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576601/Criacao-De-Identidade-Visual-E-Social-Media",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Rafhael Favaleca",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Estou procurando um designer para criar a identidade visual da minha marca e peças para redes sociais. Preciso de uma solução visual consistente para fortalecer a presença da marca nos canais digitais.\n– Identidade visual da marca com elementos gráficos consistentes\n– Peças visuais para publicação em redes sociais",
-      "vista": "2026-11-28T20:25:40.342Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Identidad visual y redes sociales encajan con la IA, pero en branding solo hay un proyecto concepto, así que se ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Rafhael,\n\nYou need a visual identity with consistent graphic elements that carries straight into your social media posts, so the brand looks the same on every channel.\nClosest example, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: logo, colours and type first, then a set of graphic elements, then post templates built from that system.\nBefore you pay anything, I'll send you one identity direction applied to a sample post.\nPrice: 250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhat is your brand called, and which social channels should the posts be designed for?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 505,
-          "salida": 1057,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.047495,
-        "generada": "2026-11-28T20:25:21.029Z"
-      }
-    },
-    {
-      "id": "576593",
-      "tipo": "FREELANCE",
-      "titulo": "Diseño de Identidad de Marca para una App de Naturaleza",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576593/Diseno-de-Identidad-de-Marca-para-una-App-de-Naturaleza",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Kraken Nature",
-      "solicitantes": 4,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Busco un diseñador de identidad de marca para crear una identidad visual para una app de naturaleza y su logotipo. Necesito una propuesta de marca coherente y adecuada para el entorno digital de la aplicación. Busco al creador de una cosmología de contenido, alguien que tenga esa magia y esa chispa especial. \nEl portfolio es indispensable.\nPresupuesto entre 300 y 800 según portfolio.\nHispanoparlantes preferiblemente.\nEl ingles es la otra alternativa.\nValoro si tienes experiencia con la naturaleza.\nNO LEO MENSAJES ESCRITOS POR IA\n– Identidad visual para la app de naturaleza\n- Logotipo\n– Sistema básico de marca con paleta de colores y tipografías\n- Mock up del resultado",
-      "vista": "2026-11-28T20:25:40.342Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Branding y logo para una app: Leo puede hacerlo, pero solo tiene una identidad de concepto, así que la carta ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "es",
-        "carga": "media",
-        "texto": "¡Hola!\nUna app de naturaleza necesita una marca viva en pantalla: logo, paleta y tipografías que funcionen igual en el icono que en cada vista.\nTe dejo una identidad conceptual que diseñé, con sistema de color y mockups:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nLo haría así: 2–3 rutas de concepto, eliges una y la desarrollo en logo, paleta, tipografías y mockups del icono y las pantallas. Uso IA para explorar ideas más rápido.\nAntes de que pagues nada, te envío una dirección de logo aplicada al icono de tu app.\nPrecio: 800 USD, 50 % por adelantado, entrega en 7–10 días y 2 rondas de cambios.\n¿Qué debe transmitir la app: calma, aventura o descubrimiento?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 800,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 682,
-          "salida": 1964,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0429814,
-        "generada": "2026-11-28T20:25:39.416Z"
       }
     }
   ]
