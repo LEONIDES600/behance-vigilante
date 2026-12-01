@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-01T05:06:45.994Z",
+  "actualizado": "2026-12-01T05:13:11.693Z",
   "ofertas": [
+    {
+      "id": "373719",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer (AI First)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373719/Graphic-Designer-(AI-First)",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-01T05:13:11.693Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "577489",
       "tipo": "FREELANCE",
@@ -3299,45 +3319,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576417",
-      "tipo": "FREELANCE",
-      "titulo": "Human-Created Anime and Manga Style Illustration",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576417/Human-Created-Anime-and-Manga-Style-Illustration",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Daniel Barbieto",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a human illustrator to create anime or manga-style artwork. AI-generated art is not acceptable; all illustration work must be created by a human artist.\n– Human-created anime or manga-style illustration\n– Final artwork free from AI-generated content\nMust be a human illustrator and able to produce original, non-AI-generated artwork.\nAnime/manga style.\nAI-generated artwork is explicitly prohibited.",
-      "vista": "2026-11-28T09:25:36.138Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "El cliente prohíbe expresamente la IA y pide ilustración anime/manga hecha a mano, que Leo no hace.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 532,
-          "salida": 288,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.032223,
-        "generada": "2026-11-28T09:25:35.012Z"
       }
     }
   ]
