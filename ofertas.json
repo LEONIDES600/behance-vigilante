@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T10:37:13.498Z",
+  "actualizado": "2026-12-01T11:36:43.201Z",
   "ofertas": [
+    {
+      "id": "577629",
+      "tipo": "FREELANCE",
+      "titulo": "Создание Двух Коротких AI-Мультфильмов Для Парфюмерного Бренда",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577629/sozdanie-dvuh-korotkih-AI-multfilmov-dlja-parfjumernogo-brenda",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Victoria Govorova",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Мне нужны AI-креаторы для коммерческого проекта: необходимо создать два коротких AI-мультфильма для парфюмерного бренда. Ролики должны быть подготовлены для коммерческого использования и передавать эстетику бренда.\n– Два коротких AI-мультфильма для парфюмерного бренда (вертикальный формат для социальных сетей)\n– Готовые видеоролики, пригодные для коммерческого использования\nТребуются AI-креаторы с опытом создания коротких анимационных роликов.\nПроект имеет коммерческое назначение.\nНеобходимо создать 2 коротких AI-мультфильма для парфюмерного бренда.\nБудем рады получить:\n- Портфолио и примеры похожих работ.\n- Стоимость создания одного и двух роликов.\n- Сроки производства.\n- Информацию о том, что входит в стоимость.\nВажно: опыт создания AI-анимации, мультфильмов или рекламных роликов.\nЕсли вам интересен проект - присылайте примеры работ и контакты в личные сообщения.",
+      "vista": "2026-12-01T11:36:43.201Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Son dos vídeos verticales animados con IA para una marca de perfume, que encajan con su trabajo de anuncios con IA; el presupuesto llega a 250 USD.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Victoria!\nTwo vertical AI cartoons for a perfume brand should carry the fragrance's mood in every frame, with the bottle as the hero.\nI'm Leo, creative director at LeoVisual.nl. My closest work:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nMy process: script and style frames from your brand assets, animation in Kling and Seedance, then editing and sound in Premiere, delivered as 9:16 files ready for commercial use.\nBefore you pay anything, I'll send you one style frame of your bottle in the cartoon look.\n250 USD for both videos, including 2 rounds of changes; 50% upfront, delivery in 7–10 days.\nDo you already have a story for each video, or should I propose two concepts?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 774,
+          "salida": 1817,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.063771,
+        "generada": "2026-12-01T11:36:41.958Z"
+      }
+    },
     {
       "id": "577591",
       "tipo": "FREELANCE",
@@ -3337,45 +3376,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576533",
-      "tipo": "FREELANCE",
-      "titulo": "illustration for book",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576533/illustration-for-book",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Maisa Bom jesus",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Project overview\nI am developing an original children's picture book series for children aged 4–7, inspired by bedtime stories that my son and I have been creating together for almost a year.\nThe stories follow Iro, a six-year-old boy, and his dinosaur friends through humorous everyday situations, imaginative adventures and discoveries.\nThe objective is to establish a distinctive visual universe that can be consistently developed across multiple books.\n Illustration style\nI'm looking for a contemporary editorial illustration style with a handcrafted aesthetic, organic textures, vibrant colours and expressive characters. Something playful, artistic and timeless, rather than a conventional commercial cartoon style.\nI already have preliminary character concepts, personality descriptions and visual references.\n Key deliverables\n- Artistic direction and visual exploration.\n- Design and development of the main characters.\n- Character sheets with different poses, expressions",
-      "vista": "2026-11-28T16:24:46.454Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es ilustración infantil para un álbum ilustrado, con estética artesanal y hojas de personajes: es una especialidad de ilustrador que Leo no puede entregar con garantías.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 661,
-          "salida": 699,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.040959,
-        "generada": "2026-11-28T16:24:44.470Z"
       }
     }
   ]
