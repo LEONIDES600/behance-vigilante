@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T02:25:55.546Z",
+  "actualizado": "2026-12-01T03:26:20.589Z",
   "ofertas": [
+    {
+      "id": "577463",
+      "tipo": "FREELANCE",
+      "titulo": "Logo Design for a New Digital Art Podcast Launch",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577463/Logo-Design-for-a-New-Digital-Art-Podcast-Launch",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "jesus saavedra",
+      "solicitantes": 10,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m launching a new podcast specializing in digital art and need a logo designer to create its visual identity. My budget is around $200, and the logo should support the podcast’s launch and be able to stand on its own.\n– Custom logo concept for the digital art podcast\n– Final logo files suitable for podcast branding and digital use\nWe are looking for something that is like anime and Marathon (the Bungie game) were clashing. I can provide examples.\nThe podcast specializes in nerd culture anime, mecha, video games & everything that one weird kid would be into.",
+      "vista": "2026-12-01T03:26:20.589Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es un logo de podcast con buen presupuesto, pero Leo no tiene un logo igual en el portfolio, así que la carta ofrece una muestra antes de pagar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Jesus!\nA logo where anime clashes with Marathon's hard graphic sci-fi look is a great brief for a podcast about mecha, games and nerd culture.\nI'm Leo, creative director at LeoVisual.nl. A concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: study your examples, sketch 3 directions mixing bold Marathon-style type and grids with anime/mecha energy, refine one, then deliver SVG, PNG and a square podcast cover version.\nBefore you pay anything, I'll send you one logo direction mocked up as your podcast cover.\nPrice: 200 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nDo you already have the podcast name and a color palette in mind?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 200,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 555,
+          "salida": 1315,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.052855,
+        "generada": "2026-12-01T03:26:19.549Z"
+      }
+    },
     {
       "id": "577447",
       "tipo": "FREELANCE",
@@ -3318,45 +3357,6 @@
         },
         "costeUSD": 0.058695,
         "generada": "2026-11-28T07:25:20.456Z"
-      }
-    },
-    {
-      "id": "373489",
-      "tipo": "CONTRACT",
-      "titulo": "Looking for Filmmakers",
-      "presupuesto": "0 USD/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/373489/Looking-for-Filmmakers",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "20minframe",
-      "contacto": "Gargi Garg",
-      "solicitantes": 3,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "We're looking for passionate filmmakers to collaborate with us at Scenory & 20MinFrame , where we explore cinematic storytelling, branded films, AI-powered filmmaking, and micro-drama series.\n Who we're looking for: \n Filmmakers with a strong storytelling and creative direction background.\n Experience in scriptwriting, direction, cinematography, or film production.\n Curiosity about AI-powered filmmaking and emerging creative technologies.\n Someone with an entrepreneurial and collaborative mindset.\n Collaboration & Compensation: \n Flexible, contract-based engagement.\n Project-based compensation ranging from 25–50% of client project revenue , depending on your role, responsibilities, and contribution.\n No fixed monthly salary.\n Opportunity to build a long-term creative partnership.\n We're looking for someone who wants to experiment, create meaningful stories, and grow together.\n If this sounds interesting, drop me a DM with your portfolio. Let's have a conversation!\n #Filmmakers #CreativeCollaboration #AIFilmmaking #Storytelling #Hiring #FilmProduction",
-      "vista": "2026-11-28T07:25:52.719Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja de lleno (cine y anuncios con IA), pero solo pagan un porcentaje de lo que facture cada proyecto y no hay sueldo fijo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Gargi!\n\nMicro-drama series and branded films made with AI-powered filmmaking is a mix I'd love to explore with Scenory & 20MinFrame.\nI'm Leo Gómez, creative director at LeoVisual.nl. In ORBE and SILENCIO I took cinematic ads from idea to generation, edit and sound:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nFor an episode I'd write the beats, keep characters consistent across shots in Kling and Seedance, then edit and add sound in Premiere and After Effects.\nBefore any client project, I can send you a short micro-drama scene as a sample.\nWhere would you like to start: the micro-drama series or a branded film for a client?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 635,
-          "salida": 2043,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0443734,
-        "generada": "2026-11-28T07:25:51.946Z"
       }
     }
   ]
