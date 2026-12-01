@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T00:25:41.577Z",
+  "actualizado": "2026-12-01T01:25:32.989Z",
   "ofertas": [
+    {
+      "id": "577437",
+      "tipo": "FREELANCE",
+      "titulo": "Freelance Remote Figma Designer for Paid Social Ads",
+      "presupuesto": "5000–10.000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577437/Freelance-Remote-Figma-Designer-for-Paid-Social-Ads",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Frontline Growth",
+      "contacto": "Samuel Doualle",
+      "solicitantes": 17,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Frontline Growth is a performance marketing agency that scales startups and high-growth brands across the UK, US and Europe, with over $90M in ad spend managed across 50+ brands. We're hiring a freelance Figma designer to produce static paid social ads, mostly for Meta, from briefs written by our creative strategist.\nYour ads go live in real campaigns, and you see the performance data on which ones win. You work across beauty, health, food and drink, fintech and media brands, and you learn the latest AI creative tools on live client work.\nWe don't micromanage: you choose your hours and how you work. In return, we expect two things without exception: work delivered on time, and clear, proactive communication with our team and our clients.\nPart-time to start (about 20 hours a week), with the option to move to full-time. Remote, from anywhere.\n- Static paid social ads for Meta and Google, built in Figma from creative briefs\n- Multiple layout variations for each concept\n- Resizes for every required format and placement\n- Realistic, on-brand imagery created with AI tools\n- Organised Figma files and final assets ready for handover\n- Occasional short video edits and client presentation decks\nNon-negotiable:\n- Extreme reliability: you deliver what you commit to, by the date you committed to\n- Professionalism with our team and directly with clients\n- Excellent communication: you ask questions early, flag issues before they become problems and keep people updated without being chased\n-",
+      "vista": "2026-12-01T01:25:32.989Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja con anuncios estáticos e imágenes con IA, pero exigen Figma avanzado, así que la carta ofrece un anuncio de prueba en lugar de prometerlo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Samuel,\nStatic Meta and Google ads from your strategist's briefs, with variations and resizes for every placement, built in clean Figma files.\nI'm Leo Gómez, creative director at LeoVisual.nl:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nMy process: read the brief, create on-brand imagery with GPT Image or Nano Banana Pro, build variations with components and auto layout, resize and hand over.\nBefore you pay anything, I'll send one test ad from a real brief, with 3 variations.\n10,000 USD, 50% upfront, 2–4 weeks for the first phase, 2 rounds of changes.\nWhich brand should the test ad be for?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 10000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1024,
+          "salida": 2276,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.073951,
+        "generada": "2026-12-01T01:25:31.757Z"
+      }
+    },
     {
       "id": "577425",
       "tipo": "FREELANCE",
@@ -3318,45 +3357,6 @@
         },
         "costeUSD": 0.050579,
         "generada": "2026-11-28T05:25:47.079Z"
-      }
-    },
-    {
-      "id": "576307",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Logo Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576307/Brand-Logo-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Conventional Nerd",
-      "contacto": "Shaw Covington",
-      "solicitantes": 22,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a graphic designer to create a logo for my brand. The logo should provide a clear and professional visual identity for the business.\n– Primary brand logo design\n– Final logo files suitable for digital and print use",
-      "vista": "2026-11-27T23:25:21.687Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo suelto sin IA y con presupuesto aceptable; no hay un logo igual en el portfolio, así que se ofrece una muestra antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Shaw,\n\nA primary logo for Conventional Nerd has to look clear and professional on screen and in print, at any size.\nI'm Leo, creative director at LeoVisual.nl. The closest example is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nProcess: a short brief on your audience and tone, three logo directions, refine your favourite, then final files (SVG, PDF, PNG; colour and mono).\nBefore you pay anything, I'll send you one direction mocked up on a business card and a website header.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhat should people feel when they see the Conventional Nerd name: playful, techy or more serious?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 437,
-          "salida": 1447,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.055023,
-        "generada": "2026-11-27T23:25:20.698Z"
       }
     }
   ]
