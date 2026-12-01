@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T11:36:43.201Z",
+  "actualizado": "2026-12-01T12:25:56.820Z",
   "ofertas": [
+    {
+      "id": "577647",
+      "tipo": "FREELANCE",
+      "titulo": "Creative Editorial Designer for a Luxury-Inspired Interactive Love Magazine ",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577647/Creative-Editorial-Designer-for-a-Luxury-Inspired-Interactive-Love-Magazine-",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Malika Bictogo",
+      "solicitantes": 9,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Je souhaite engager un designer éditorial expérimenté et un directeur artistique pour créer un magazine d’amour privé, unique, visuellement riche et interactif. Le magazine, entièrement en français, comptera au maximum 25 pages et inclura un poster détachable. Il combinera un design éditorial de mode haut de gamme, des collages photo créatifs, une esthétique scrapbook, une typographie audacieuse, du storytelling personnel, des quiz amoureux, des mots croisés, un bingo et d’autres contenus autour des relations. Je recherche une forte vision artistique, des mises en page originales et des visuels vibrants et sophistiqués, avec une collaboration étroite tout au long du processus créatif. Le projet nécessite une collaboration créative étroite et régulière, idéalement avec des échanges quotidiens pendant les phases de production. Le français est indispensable : le magazine et les échanges autour du projet seront entièrement en français.\nJe recherche un professionnel capable de proposer une véritable direction artistique, de comprendre mes inspirations et de faire preuve de créativité et d’initiative, plutôt que de simplement appliquer un modèle de mise en page.\nLe magazine devra être livré sous forme de fichier PDF haute résolution, prêt à imprimer, ainsi que dans un format source éditable si possible.\nLe poster devra être conçu comme une véritable pièce graphique indépendante, cohérente avec l’identité visuelle du magazine.\nJe souhaite également participer au processus créatif, é",
+      "vista": "2026-12-01T12:25:56.819Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden francés obligatorio para el magazine y para todas las conversaciones, y Leo no lo habla.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1226,
+          "salida": 521,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039659,
+        "generada": "2026-12-01T12:25:55.753Z"
+      }
+    },
     {
       "id": "577629",
       "tipo": "FREELANCE",
@@ -3356,26 +3395,6 @@
         },
         "costeUSD": 0.086851,
         "generada": "2026-11-28T17:25:29.154Z"
-      }
-    },
-    {
-      "id": "576547",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity Signature Packaging for a Luxury Flower Gifting Brand",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/576547/Brand-Identity-Signature-Packaging-for-a-Luxury-Flower-Gifting-Brand",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-28T17:24:00.962Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
