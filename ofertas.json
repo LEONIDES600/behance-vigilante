@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T01:25:32.989Z",
+  "actualizado": "2026-12-01T02:25:55.546Z",
   "ofertas": [
+    {
+      "id": "577447",
+      "tipo": "FREELANCE",
+      "titulo": "Documentary Editing and Animation With Research Provided",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577447/Documentary-Editing-and-Animation-With-Research-Provided",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Nicholas Sofai",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm launching an independent documentary channel exploring the history, philosophy, psychology and art behind enterprise, wealth, risk and power.\nI'm seeking a talented video editor and motion designer to produce our first 12–15 minute documentary, covering J.P. Morgan and the Panic of 1907.\nOur creative references include Fern, Jake Tran and MagnatesMedia. The goal is to achieve sophisticated cinematic storytelling through archival imagery, custom animation, motion graphics and immersive sound design.\nI will provide the finished script, recorded human narration, thumbnail and creative direction.\nThe budget for this initial documentary is $550, with the intention of establishing a long-term production partnership.\n- One fully edited 12–15 minute cinematic documentary.\n- Historical archival imagery and footage sourcing.\n- Custom 2D and 2.5D animation.\n- Selective 3D animation and historical scene reconstructions where appropriate.\n- Animated maps, historical documents, timelines and financial visualizations.\n- Cinematic sound design, background music and audio mixing.\n- Consistent visual identity, typography and color grading.\n- Properly licensed or public-domain visual and audio assets, with source documentation.\n- Final 4K video export and organized editable project files.\n- Up to two rounds of revisions.\nThe ideal candidate possesses strong artistic judgment, exceptional attention to detail and an understanding of cinematic visual storytelling.\nExperience with documentary e",
+      "vista": "2026-12-01T02:25:55.546Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "El cliente deja claro que no quiere contenido generado con IA, y pide tres ejemplos de documental o animación original que no están en el portfolio de Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 550,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1254,
+          "salida": 736,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.044071,
+        "generada": "2026-12-01T02:25:54.502Z"
+      }
+    },
     {
       "id": "577437",
       "tipo": "FREELANCE",
@@ -3318,45 +3357,6 @@
         },
         "costeUSD": 0.0443734,
         "generada": "2026-11-28T07:25:51.946Z"
-      }
-    },
-    {
-      "id": "576361",
-      "tipo": "FREELANCE",
-      "titulo": "Instagram Graphics for a Somatic Therapy and Harm Reduction Business",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576361/Instagram-Graphics-for-a-Somatic-Therapy-and-Harm-Reduction-Business",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Caitlin Grant",
-      "solicitantes": 5,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to create Instagram graphics for my somatic therapy and harm reduction business. The visuals should support clear, engaging social-media communication for my services and audience.\n– Instagram-ready branded graphic designs for somatic therapy and harm reduction content\n– Editable source files for the completed social media graphics",
-      "vista": "2026-11-28T05:25:48.264Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Gráficos de Instagram con marca y archivos editables: encaja con el diseño para redes, y el presupuesto llega a 250 USD.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Caitlin,\n\nSomatic therapy and harm reduction content needs visuals that feel calm and safe, while keeping each message clear for your audience.\nI'm Leo, creative director at LeoVisual.nl.\nMy plan: set up a simple branded system (colours, type, layouts for tips, quotes and service posts), design the graphics in Instagram formats, and hand over editable source files so you can reuse them.\nBefore you pay anything, I'll send you one sample post on a harm reduction topic you choose.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many graphics do you need, and do you already have brand colours and a logo?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 491,
-          "salida": 1214,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.050579,
-        "generada": "2026-11-28T05:25:47.079Z"
       }
     }
   ]
