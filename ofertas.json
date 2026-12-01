@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-01T03:26:20.589Z",
+  "actualizado": "2026-12-01T05:06:45.994Z",
   "ofertas": [
+    {
+      "id": "577489",
+      "tipo": "FREELANCE",
+      "titulo": "Non AI Childrens Book Illustration",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/577489/Non-AI-Childrens-Book-Illustration",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-01T05:06:45.994Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "577463",
       "tipo": "FREELANCE",
@@ -3318,45 +3338,6 @@
         },
         "costeUSD": 0.032223,
         "generada": "2026-11-28T09:25:35.012Z"
-      }
-    },
-    {
-      "id": "576379",
-      "tipo": "FREELANCE",
-      "titulo": "Third Eye Society",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576379/Third-Eye-Society",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Marquetia Pleasure",
-      "solicitantes": 18,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Logo Design | Third Eye Society\nWe're looking for creative graphic designers to develop an initial logo concept for Third Eye Society, an alternative lifestyle brand exploring psychedelic culture, consciousness, and unconventional experiences.\nThe brand is intended to bring multiple product lines under one distinctive parent identity, including mushroom-based products and other alternative compounds.\nCreative Direction:\nWe want an identity that feels:\n- Psychedelic, mystical, and unconventional.\n- Inspired by counterculture, vintage aesthetics, and underground art.\n- Bold, distinctive, and memorable.\n- Artistic without looking generic or overly commercial.\nVisual Exploration:\n- Third-eye symbolism and expanded perception.\n- Abstract, surreal, or esoteric imagery.\n- Experimental typography and custom lettering.\n- Vintage psychedelic graphic influences.\n- A distinctive symbol that can work independently as a brand mark.\nWhat to Submit:\n- One initial logo concept.\n- A short explanation of your creative approach.\n- A simple presentation showing the proposed identity.\nImportant:\n We are only looking for an initial design concept, not a complete brand identity or finalized logo. Please apply only if you're comfortable exploring concepts.\nWhat to Submit:\n- One initial logo concept.\n- A short explanation of your creative approach.\n- A simple presentation showing the proposed identity.",
-      "vista": "2026-11-28T07:25:52.718Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo e identidad entran como dudosa: hay un proyecto de branding de concepto para enseñar y se ofrece un boceto antes de que pague.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Marquetia,\n\nA third-eye mark that works alone and can hold the mushroom-based lines under one parent identity, rooted in vintage psychedelic and underground art, is a great brief.\n\nA concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\n\nMy approach: a moodboard of vintage psychedelic posters and esoteric symbols, one symbol with custom lettering, then a simple presentation showing the mark alone and on a label, plus a short note on the idea.\n\n2500 USD, 50% upfront, 2–5 days, 2 rounds of changes. Before you pay anything, I'll send a quick sketch of the symbol direction.\n\nShould the symbol lean abstract and surreal, or toward a more literal eye?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 875,
-          "salida": 1543,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.058695,
-        "generada": "2026-11-28T07:25:20.456Z"
       }
     }
   ]
