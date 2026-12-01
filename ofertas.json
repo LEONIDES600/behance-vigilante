@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T12:25:56.820Z",
+  "actualizado": "2026-12-01T13:38:37.746Z",
   "ofertas": [
+    {
+      "id": "373783",
+      "tipo": "CONTRACT",
+      "titulo": "Brand and Content Designer - Remote, Part Time",
+      "presupuesto": "0 USD/año",
+      "enlace": "https://www.behance.net/joblist/fulltime/373783/Brand-and-Content-Designer-Remote-Part-Time",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "VendueTech",
+      "contacto": "Vendue Tech",
+      "solicitantes": 1,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "Behance",
+      "descripcion": "About Us: \n VendueTech is building Bidsale™, the most trusted platform for distressed and public auction real estate across Europe. We combine AI-driven document processing, legal-tech, and geo-analytics to make public real estate investment transparent, secure, and data-informed.\n Where we are today \n Live product: Our beta at beta.bidsale.eu is finished and running two platforms, one for investors and one for partners.\n Commercial traction: We have 20+ signed letters of intent (LOIs) from investors, NPL servicers, real estate agencies, legal and technology partners across Europe and the US.\n Pre-revenue, by design: We're a pre-revenue startup converting these LOIs into pilots and customers, so you'll build revenue and commercial analytics from the ground up.\n Proprietary AI: We built a neuro-symbolic AI engine for EU and judicial auctions. It pairs machine learning with structured legal reasoning to turn complex court and auction documents into reliable, decision-ready data.\n Protected IP: We have an EPO patent pending and 2 intellectual property rights registered with the EUIPO (the EU Intellectual Property Office).\n Recognised innovation: We were awarded the EIC Pre-Accelerator Seal of Excellence and have won multiple technology innovation awards.\n €1M in R&D grants secured in 2026: We won DIGIT and Eurostars funding.\n Next-stage R&D underway: We're in the application process for EIC Accelerator, EIC Pathfinder and DIGIT VALID. We're applying in consortia with internation",
+      "vista": "2026-12-01T13:38:37.746Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Rol de contenido y marca que encaja en parte, pero el branding no está en el portfolio con clientes reales y no dicen cuánto pagan; se ofrece una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nBidsale needs a brand that makes public auction real estate feel trusted, and content that explains your AI engine to investors and partners.\nBrand identity work, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy approach: review beta.bidsale.eu, set a simple brand kit (type, colour, layouts), then produce social posts, decks and short motion pieces, using AI for fast drafts and Adobe for final files.\nBefore you pay anything, I'll send you one LinkedIn post and one investor slide in a refined Bidsale style.\nI'm creative director at LeoVisual.nl in Amsterdam (EU); my rate is 25 USD/h.\nWhich matters most right now: LinkedIn, investor decks or the platform itself?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1244,
+          "salida": 1833,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.065971,
+        "generada": "2026-12-01T13:38:36.667Z"
+      }
+    },
     {
       "id": "577647",
       "tipo": "FREELANCE",
@@ -3356,45 +3395,6 @@
         },
         "costeUSD": 0.0429814,
         "generada": "2026-11-28T20:25:39.416Z"
-      }
-    },
-    {
-      "id": "576537",
-      "tipo": "FREELANCE",
-      "titulo": "Diseño de App para una Aplicación de Naturaleza",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576537/Diseno-de-App-para-una-Aplicacion-de-Naturaleza",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Kraken Nature",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Busco un diseñador de apps para desarrollar el diseño de mi aplicación de naturaleza. El presupuesto es de 1.000 €, negociable según la calidad y experiencia demostrada en el portfolio.\nDESCRIPCIÓN DEL PROYECTO\nBusco a un diseñador o diseñadora con experiencia en apps móviles para crear el concepto visual y las pantallas de una app de fauna, lista para presentar como MVP. Quiero un universo visual propio, con personalidad, que no parezca una plantilla.\nPlataforma: Android y iOS\nTono: Muy personal, confio en el criterio del diseñador, no obstante, explicaré brevemente mi visión a quien pase.\nFunciones principales del MVP:\n- Juego de fichas\n- Interfaz de comunidad\n- Cuaderno de campo\n- Ventana de viajes\nQUÉ SE DEBE ENTREGAR\n1. Concepto visual: moodboard, tono y dirección de estilo para fotos o ilustraciones de animales.\n2. Guía de estilo: paleta de colores (con estados de error, éxito y aviso), tipografías libres de licencia con jerarquía de tamaños, iconografía, botones, esquinas, sombras y espaciados.\n3. Biblioteca de componentes en Figma (botones, tarjetas, navegación, buscador, filtros, formularios) con estados de carga, vacío y error.\n4. Mapa de la app: esquema de pantallas y cómo se conectan.\n5. 12-15 pantallas clave en alta fidelidad (bienvenida, registro/acceso, inicio o descubrir, buscador con filtros, ficha de animal, mapa, juego, colección, perfil, viajes y ajustes).\n6. Prototipo clicable en Figma. (Opcional y se pagará aparte)\n7. Icono de la app y pantalla de carga ",
-      "vista": "2026-11-28T17:25:30.329Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño de interfaz cercano a sus webs, pero sin apps móviles en el portfolio; se ofrece una pantalla de muestra.",
-        "categoria": "WEB",
-        "idioma": "es",
-        "carga": "alta",
-        "texto": "¡Hola!\nUna app de fauna con tintes científicos, cuaderno de campo y juego de fichas pide un universo propio, no una plantilla.\nSoy Leo, director creativo de LeoVisual.nl. Mi trabajo de interfaz más cercano:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nAntes de que pagues nada, te envío la ficha de animal a 390x844 en Figma con una primera dirección de estilo.\nProceso: moodboard y guía de estilo, componentes con auto layout, mapa de la app y 12-15 pantallas. La IA solo la uso para explorar referencias; el diseño se hace a mano en Figma.\nPrecio cerrado: 1.000 €, 50 % por adelantado, 3–4 semanas y 2 rondas de cambios. Logo: sí me apunto, con precio aparte.\n¿Qué animal o hábitat te gustaría ver en esa primera ficha?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "3–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2044,
-          "salida": 2717,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.086851,
-        "generada": "2026-11-28T17:25:29.154Z"
       }
     }
   ]
