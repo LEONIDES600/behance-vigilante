@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-01T14:38:13.358Z",
+  "actualizado": "2026-12-01T15:25:09.860Z",
   "ofertas": [
+    {
+      "id": "577721",
+      "tipo": "FREELANCE",
+      "titulo": "Cute Animal Illustrations for Pet Food Packaging and Social Media",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/577721/Cute-Animal-Illustrations-for-Pet-Food-Packaging-and-Social-Media",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Tahrim Ahmed",
+      "solicitantes": 22,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need an illustrator for my pet food company to create cute, friendly animal illustrations for product packaging and social media. My budget for this project is $800. I want engaging artwork that supports a warm, approachable pet-food brand presence across these channels.\n– Cute, friendly animal illustrations for pet food product packaging\n– Social-media-ready animal illustration assets\nAn illustrator with experience creating animal-focused artwork for commercial brand use.\nCute, friendly, and approachable animal illustration style.\nThe illustrations will be used across both product packaging and social media.",
+      "vista": "2026-12-01T15:25:09.860Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es ilustración y no hay proyecto igual en el portfolio, pero Leo puede hacerla; se envía ofreciendo una muestra gratis antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Tahrim,\nCute, friendly animals that feel just as warm on a pet food pack as in a social post are what will make your brand feel approachable.\nBefore you pay anything, I'll send you one sample animal character, mocked up on a pack and an Instagram post.\nMy approach: agree on the animals and mood, show 2 style directions, refine the chosen one, then deliver print-ready packaging files plus feed and story formats for social.\nI'm Leo Gómez, creative director at LeoVisual.nl.\nPrice: 800 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes included.\nWhich animals should come first: dogs, cats, or both?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 800,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 573,
+          "salida": 1197,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.050567,
+        "generada": "2026-12-01T15:25:08.756Z"
+      }
+    },
     {
       "id": "577711",
       "tipo": "FREELANCE",
@@ -3307,45 +3346,6 @@
         },
         "costeUSD": 0.060603,
         "generada": "2026-11-29T08:26:19.155Z"
-      }
-    },
-    {
-      "id": "576681",
-      "tipo": "FREELANCE",
-      "titulo": "Web3 Character Illustrator (Crypto Native)",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576681/Web3-Character-Illustrator-(Crypto-Native)",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Taifoon",
-      "contacto": "Michael Brown",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "About Taifoon:\nTaifoon is a Web3 infrastructure project for AI agents. We need a consistent visual identity for our ecosystem.\nThe Role:\nWe are looking for a talented Illustrator to design original character mascots (cyber-entities). They will be used as NFT avatars and Telegram stickers. Dark, minimalistic style with neon green accents.\nRequirements:\n· Strong experience in Adobe Illustrator and character design.\n· Crypto Native: You must be an active crypto user and understand Web3 culture.",
-      "vista": "2026-11-29T06:37:28.489Z",
-      "carta": {
-        "decision": "espera",
-        "motivo": "Encaja como ilustración de personajes con IA, pero exigen ser usuario activo de cripto y eso no consta en los datos de Leo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Michael,\n\nTaifoon's cyber-entity mascots need to work as one family: dark, minimal, neon green, and still clear at Telegram sticker size.\nBefore you pay anything, I'll send you one mascot direction in that style, shown as a sticker and as an NFT avatar.\nHow I'd work: AI for fast exploration of shapes and silhouettes, then I redraw the chosen ones as clean vectors, set a shared color and line system, and export the avatar and sticker sets.\nI'm creative director at LeoVisual.nl and I also build AI agent systems, so an ecosystem for AI agents is familiar ground.\n2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many characters do you need in the first set?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "¿Eres usuario activo de cripto/Web3 (wallet, NFTs, etc.) para poder decir que eres «crypto native»?",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 559,
-          "salida": 1415,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.054871,
-        "generada": "2026-11-29T06:37:27.624Z"
       }
     }
   ]
