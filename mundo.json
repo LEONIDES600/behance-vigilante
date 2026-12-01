@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-01T06:23:40.864Z",
+  "actualizado": "2026-12-01T07:17:20.563Z",
   "ofertas": [
+    {
+      "id": "kyra/jobs/freelance-campaign-manager-tech-ai-uk-europe-8206208101",
+      "tipo": "FULL_TIME",
+      "titulo": "Freelance Campaign Manager, Tech, AI (UK / Europe)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/kyra/jobs/freelance-campaign-manager-tech-ai-uk-europe-8206208101?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "France, Italy, Spain, United Kingdom",
+      "empresa": "Kyra",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Kyra \n Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n 📍 Location: UK 🇬🇧 \n ⏳ Duration: Freelance, potentially up to 3 months with likelihood to extend\n 💳 Verticals: Tech / AI\n 🕘 Working pattern: Must be available work 9am to 6pm GMT or CET\n 🗓️ Proposed start date: Likely Start date: Jan 2027.\n ✨ Freelance opportunities \nWe’re hiring freelance Senior Campaign Managers with experience across Tech / AI. You’ll predominantly work with one client.\nOur clients want to be great at creator marketing, and they move quickly. Brie",
+      "vista": "2026-12-01T07:17:20.563Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de gestor sénior de campañas con influencers: pide unos 5 años de experiencia, llevar clientes grandes y negociar con creadores, y eso no es lo que hace Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1783,
+          "salida": 506,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.041587,
+        "generada": "2026-12-01T07:17:19.455Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "158206",
       "tipo": "FULL_TIME",
@@ -3958,46 +3998,6 @@
         },
         "costeUSD": 0.0147254,
         "generada": "2026-11-28T11:39:10.812Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "social-heaven-studios-ug-haftungsbeschrankt/jobs/ugc-creative-strategist-concept-creator-social-heaven-trafficdesign-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "UGC Creative Strategist & Concept Creator - Social Heaven / trafficdesign (m/w/d",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/social-heaven-studios-ug-haftungsbeschrankt/jobs/ugc-creative-strategist-concept-creator-social-heaven-trafficdesign-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Social Heaven Studios UG (haftungsbeschränkt)",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Du denkst in Scroll-Stoppern, atmest Consumer Psychology und schreibst UGC-Konzepte schneller, als Meta neue Features launcht? Bei Social Heaven pushen wir monatlich über 800 Ads für Top-DTC-Brands – und genau hier kommst du ins Spiel. In unserem agilen Remote-First-Team bringst du deine Creative Strategy aufs nächste Level, während dir die Power von 70+ Kolleg:innen bei trafficdesign den Rücken stärkt🚀✨\n Deine Aufgaben\n Research & Angles: Du analysierst Reviews, Competitor Ads und Community-Talks, um kaufentscheidende Consumer Insights in messerscharfe Performance-Angles zu verwandeln.\n High-Volume Scripting: Du verfasst packende UGC-Skripte wie am Fließband und testest verschiedenste Hooks, die die Hold Rate deiner Assets durch die Decke jagen.\n Full-Funnel Creative Strategy: Vom Storyb",
-      "vista": "2026-11-28T09:35:10.465Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden alemán perfecto como requisito y Leo solo tiene español nativo, inglés B1 y neerlandés básico.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2083,
-          "salida": 399,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.040647,
-        "generada": "2026-11-28T09:34:53.670Z"
       },
       "fuente": "himalayas"
     }
