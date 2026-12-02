@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-02T05:24:52.091Z",
+  "actualizado": "2026-12-02T05:52:44.422Z",
   "ofertas": [
+    {
+      "id": "578109",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Logo Design for a Tennis Headwear Brand",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/578109/Brand-Logo-Design-for-a-Tennis-Headwear-Brand",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T05:52:44.422Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "578101",
       "tipo": "FREELANCE",
@@ -3360,45 +3380,6 @@
         },
         "costeUSD": 0.034211,
         "generada": "2026-11-29T22:24:33.834Z"
-      }
-    },
-    {
-      "id": "576859",
-      "tipo": "FREELANCE",
-      "titulo": "Layered Mascot Puppet for Animation",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576859/Layered-Mascot-Puppet-for-Animation",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Burrito Kitchens",
-      "contacto": "Gregory Benson",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Animate our mascot: Pepe, the Burrito Kitchens chile — paid test, then ongoing work\nBurrito Kitchens is a growing national frozen-burrito brand. Our mascot, Pepe, is a cool, laid-back green chile in a yellow hat and orange shades, lounging in flames with his tongue out. His line is \"Come Get Some!\" We want to turn him into a layered, animatable character for social media videos.\nHOW IT WORKS\n1. Paid test: we'll pay 2–3 artists a fixed fee for a small test.\n2. Full character kit: the artist we choose builds Pepe's complete set of parts, poses and views.\n3. Animation and ongoing work: short clips, then regular new poses, props and seasonal versions as we grow.\nTHE TEST (front view, from our vector file)\n- Split each arm at the shoulder and elbow so it bends cleanly\n- Draw the body and face in behind his arms\n- Make the sunglasses a separate piece, with relaxed eyes drawn underneath\n- 3 hands: thumbs up, pointing, holding a burrito\n- 1 new pose: thumbs up with one arm, the other still behind his head\nDeliver a layered .ai or .svg file (one named part per layer, transparent background) plus a PNG of the new pose.\nSTYLE\nPepe must look exactly like our logo: thick black outlines, flat colors, the same proportions and attitude. Don't make him cuter, rounder or more realistic.\nTO APPLY, SEND\n- Portfolio links showing bold, black-outlined cartoon or mascot work, and any character you've split into layers or rigged\n- Your price and turnaround for the test\n- A rough estimate for the ful",
-      "vista": "2026-11-29T21:24:57.376Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Leo puede hacer la mascota por capas en Illustrator y animarla en After Effects, pero no tiene ninguna pieza de personaje rigueado, así que le ofrecemos una muestra antes del test.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Gregory,\nThe key to this puppet is splitting Pepe at the shoulder and elbow so he bends cleanly, while keeping his thick black outlines and laid-back attitude.\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nBefore the paid test, I'll send you Pepe's sunglasses as a separate layer with relaxed eyes underneath, based on your logo.\nPlan: one named part per layer in Illustrator on a transparent background, then animation in After Effects.\nTest: 2–5 days at your fixed fee. Full character kit: 500 USD, 50% upfront, 7–10 days, 2 rounds of changes. Ongoing clips quoted per brief. Full ownership passes to Burrito Kitchens on payment.\nWhich action should the first clip show: eating the burrito, or a thumbs up with \"Come Get Some!\"?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–5 días (test) · 7–10 días (kit)",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1163,
-          "salida": 1992,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.068827,
-        "generada": "2026-11-29T21:24:56.455Z"
       }
     }
   ]
