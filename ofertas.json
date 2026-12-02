@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-02T02:25:38.698Z",
+  "actualizado": "2026-12-02T03:04:19.536Z",
   "ofertas": [
+    {
+      "id": "373839",
+      "tipo": "FULLTIME",
+      "titulo": "CGI AI Artist",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373839/CGI-AI-Artist",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T03:04:19.536Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "578027",
       "tipo": "FREELANCE",
@@ -3379,26 +3399,6 @@
         },
         "costeUSD": 0.062743,
         "generada": "2026-11-29T17:25:39.261Z"
-      }
-    },
-    {
-      "id": "576819",
-      "tipo": "FREELANCE",
-      "titulo": "Logo Visual Identity for a Premium Canadian Heli Ski Brand",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/576819/Logo-Visual-Identity-for-a-Premium-Canadian-Heli-Ski-Brand",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-29T17:05:38.614Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
