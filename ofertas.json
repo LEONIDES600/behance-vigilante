@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T13:55:05.430Z",
+  "actualizado": "2026-12-02T14:26:02.242Z",
   "ofertas": [
+    {
+      "id": "578283",
+      "tipo": "FREELANCE",
+      "titulo": "Website Designer",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578283/Website-Designer",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "SETS",
+      "contacto": "Rita Abou Abdallah",
+      "solicitantes": 26,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Job Overview\nWe are seeking a creative and experienced Website Designer (UI/UX) to redesign our corporate website, delivering a modern, professional, user-friendly digital experience that reflects our brand identity and international presence.\nKey Responsibilities\n- Redesign the corporate website with a modern, clean, and professional visual identity.\n- Develop website layouts, wireframes, and high-fidelity UI designs.\n- Create intuitive navigation and an optimized user experience (UX).\n- Design responsive layouts for desktop, tablet, and mobile devices.\n- Ensure visual consistency across all website pages and components.\n- Design engaging sections for services, projects, industries, company information, careers, and news.\n- Incorporate UX/UI best practices, accessibility standards, and SEO-friendly design principles.\n- Prepare interactive prototypes for internal review and approval.\n - Deliver organized, developer-ready design files, including components, styles, and design specific.",
+      "vista": "2026-12-02T14:26:02.242Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Rediseño de web corporativa (UI/UX): encaja de lleno con el diseño web de Leo y tiene un presupuesto razonable.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Rita,\n\nYour redesign covers a lot of ground: services, projects, industries, careers and news, all responsive and handed over developer-ready.\nI'm Leo, creative director at LeoVisual.nl. Closest work, websites I designed and built:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nMy approach: sitemap and wireframes first, then high-fidelity desktop, tablet and mobile UI in Figma, a clickable prototype for your review, and organized files with components and styles.\n1000 USD, 50% upfront, 2–3 weeks, 2 rounds of changes.\nDo you already have brand guidelines (logo, colors, fonts) I should build on, or is the visual direction open too?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–3 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 688,
+          "salida": 1313,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.053347,
+        "generada": "2026-12-02T14:26:00.860Z"
+      }
+    },
     {
       "id": "373765",
       "tipo": "FULLTIME",
@@ -2953,26 +2992,6 @@
       "titulo": "Graphic DesignerJunior Art Director",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373463/Graphic-DesignerJunior-Art-Director",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T15:45:41.241Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373459",
-      "tipo": "FULLTIME",
-      "titulo": "Fashion Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373459/Fashion-Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
