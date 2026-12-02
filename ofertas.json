@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-02T10:24:50.654Z",
+  "actualizado": "2026-12-02T11:16:26.358Z",
   "ofertas": [
+    {
+      "id": "373915",
+      "tipo": "FULLTIME",
+      "titulo": "3D Generalist",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373915/3D-Generalist",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T11:16:26.358Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373911",
+      "tipo": "FULLTIME",
+      "titulo": "Commercial Residential Lighting Layout Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373911/Commercial-Residential-Lighting-Layout-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T11:16:26.358Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "578185",
       "tipo": "FREELANCE",
@@ -3249,84 +3289,6 @@
         },
         "costeUSD": 0.0332814,
         "generada": "2026-11-30T10:25:48.642Z"
-      }
-    },
-    {
-      "id": "577033",
-      "tipo": "FREELANCE",
-      "titulo": "Senior Freelance Graphic Designer / Visual Artist Needed",
-      "presupuesto": "2500–5000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577033/Senior-Freelance-Graphic-Designer-Visual-Artist-Needed",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "LAND TO LAND",
-      "contacto": "Valentina Catalano",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "EXPANDING OUR CREATIVE COLLECTIVE\nAt LAND TO LAND®, we are expanding our network of independent creative talents, bringing together new perspectives, shared sensibilities and the potential for meaningful long-term collaborations.\nWe are an independent Cultural Brand Strategy & Creative Agency working across identities, narratives, content and experiences.\nWe are looking to connect with Senior Freelance Graphic Designers and Visual Artists who challenge conventional visual languages and bring a distinctive creative perspective to their work.\nWHAT WE ARE LOOKING FOR:\n- 7+ years of professional experience in graphic design, visual arts or related creative disciplines\n- A distinctive visual signature and strong conceptual thinking\n- Ability to develop original visual languages and graphic expressions\n- Strong sensitivity to typography, composition, image-making and materiality\n- Curiosity and willingness to explore different mediums, techniques and disciplines\n- Ability to balance artistic expression with the strategic context of a brief\n- Contemporary cultural awareness and an experimental mindset\n- Ability to work independently and collaboratively\n- A strong portfolio reflecting your thinking, sensitivity and creative perspective\nTHE COLLABORATION:\n- Worldwide\n- Remote\n- Good communication skills in English\n- Freelance, project-based collaborations\nLET’S CONNECT.\nSend your portfolio and a few lines about yourself and your creative approach.\nDiscover more about us at www.landtol",
-      "vista": "2026-11-30T09:25:53.384Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exigen 7+ años de experiencia sénior en diseño gráfico o artes visuales, muy por encima de los unos 2 años que tiene Leo, y la oferta se centra en identidad e ilustración.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 5000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 986,
-          "salida": 680,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.041879,
-        "generada": "2026-11-30T09:25:35.906Z"
-      }
-    },
-    {
-      "id": "577029",
-      "tipo": "FREELANCE",
-      "titulo": "Modern Brand Identity and Social Media Design",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577029/Modern-Brand-Identity-and-Social-Media-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Mindhama",
-      "contacto": "MYO SAN KYAW",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a graphic designer to create a modern brand identity and social media posts, with a total budget of $300. The work should establish a cohesive, contemporary visual presence across the brand and its social channels.\n– Modern brand identity design\n– Cohesive social media post designs\nModern",
-      "vista": "2026-11-30T09:25:53.384Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Branding más redes sociales: el branding solo tiene un proyecto conceptual y redes no tiene pieza, así que se ofrece una muestra antes de pagar; el presupuesto de 300 USD es aceptable.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Myo San Kyaw,\nYou want Mindhama to look modern and cohesive, from the brand identity to every social media post.\nI'm Leo Gómez, creative director at LeoVisual.nl. Here is a concept identity I designed, from logo to packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy plan: 2 logo directions, then colours, type and a short brand guide, then post templates on one shared grid.\nBefore you pay anything, I'll send you one Mindhama logo direction mocked up on a social media post.\nPrice: 300 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many posts do you need, and for which platforms?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 300,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 485,
-          "salida": 1266,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.028233400000000002,
-        "generada": "2026-11-30T09:25:48.382Z"
       }
     }
   ]
