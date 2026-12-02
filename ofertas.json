@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T16:26:14.427Z",
+  "actualizado": "2026-12-02T16:38:34.824Z",
   "ofertas": [
+    {
+      "id": "578341",
+      "tipo": "FREELANCE",
+      "titulo": "Logo for new start up ",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578341/Logo-for-new-start-up-",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Amy Fahey",
+      "solicitantes": 22,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Floga is a creative exploration studio, bringing together brand strategy, storytelling, creative direction and creative workshops. The philosophy behind Floga is that creativity is a process of exploration — allowing ideas to evolve, experimenting and finding clarity through curiosity.\nCreative Direction: I want Floga to feel fluid, artistic and slightly abstract. The visual identity should take inspiration from the ocean, capturing its depth, movement and unpredictability. I'm drawn to a slightly conceptual, understated aesthetic that feels creative and distinctive, rather than corporate or overly polished.\nVisual Inspiration: Deep, inky blues and ocean tones, warm off-whites and natural neutrals\nFluid, organic shapes and movement, abstract, artistic and conceptual elements\nInteresting typography and considered use of space\nLogo: a distinctive, considered logo that feels creative and timeless. I'm open to exploring typography, abstract symbols or a more conceptual interpretatio",
+      "vista": "2026-12-02T16:38:34.824Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Logo de marca encaja con lo que Leo puede entregar, pero en el portfolio solo hay un proyecto conceptual de identidad, así que se ofrece una muestra antes del pago.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Amy,\n\nA logo for Floga that moves like the ocean, with inky blues, warm off-whites and fluid shapes, and never feels corporate, is a beautiful brief.\nThe closest piece is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: a moodboard from your references, three directions (typographic, abstract symbol, conceptual), then refining the one you choose with palette and spacing.\nBefore you pay anything, I'll send you one Floga logo direction on deep blue and off-white.\nPrice: 1000 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich pulls you more right now: pure typography, an abstract symbol, or something in between?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 732,
+          "salida": 1204,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.051343,
+        "generada": "2026-12-02T16:38:33.805Z"
+      }
+    },
     {
       "id": "578325",
       "tipo": "FREELANCE",
@@ -3041,45 +3080,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "577207",
-      "tipo": "FREELANCE",
-      "titulo": "Brand and Logo Design for a Masstige Luxury Air Care Brand",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577207/Brand-and-Logo-Design-for-a-Masstige-Luxury-Air-Care-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Rebecca de Sa",
-      "solicitantes": 36,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m building a “masstige” luxury air care brand and need a cohesive brand identity and logo design that communicates accessible premium quality.\n– Primary logo and supporting logo variations for the air care brand\n- First label design and fonts\n– Core brand identity direction, including a suitable color palette and typography\nAccessible luxury / masstige\nThe brand is positioned as “masstige,” combining luxury appeal with accessible premium pricing.",
-      "vista": "2026-11-30T16:25:33.073Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Pide logo, identidad y etiqueta: encaja con el concepto SESTEO, pero no hay identidad hecha para un cliente real, así que se ofrece una muestra antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Rebecca,\nA masstige air care brand has to look premium on the shelf and still feel within reach, and the logo and first label set that tone.\nHere is a concept identity I designed, with logo, palette and packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy steps: a short mood board, 2–3 logo directions, then the chosen one with variations, color palette, fonts and your first label.\nBefore you pay anything, I'll send you one logo direction mocked up on your first label.\n500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich product will carry the first label, and do you already have the brand name?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 546,
-          "salida": 1426,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.055039,
-        "generada": "2026-11-30T16:25:31.547Z"
       }
     }
   ]
