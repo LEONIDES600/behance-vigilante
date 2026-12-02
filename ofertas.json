@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T14:26:02.242Z",
+  "actualizado": "2026-12-02T14:38:13.105Z",
   "ofertas": [
+    {
+      "id": "578289",
+      "tipo": "FREELANCE",
+      "titulo": "Premium Executive CV Redesign in Minimalist Swiss Style",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578289/Premium-Executive-CV-Redesign-in-Minimalist-Swiss-Style",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "David Haug",
+      "solicitantes": 4,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Ich suche einen erfahrenen Editorial- und Grafikdesigner für die Neugestaltung eines hochwertigen Executive-CVs. Das Budget beträgt 250 USD, der Start soll sofort erfolgen und die Lieferung innerhalb einer Woche stattfinden. Benötigt werden deutsche und englische Versionen mit minimalistischer Schweizer Gestaltung, außergewöhnlicher Typografie, anspruchsvollem Personal Branding und klaren Layouts. Die Dateien müssen in Canva editierbar sein.\n– Premium Executive-CV-Design in deutscher Sprache\n– Premium Executive-CV-Design in englischer Sprache\n– Editierbare Canva-Dateien für beide Sprachversionen\n- Hochwertige PDF-Dateien mit maschinell auslesbarem Text (ATS-friendly)\n- Mindestens drei Korrekturrunden\nGesucht wird ein erfahrener Editorial- und Grafikdesigner mit Expertise in hochwertigem CV-Design, Typografie und Personal Branding.\n- Bitte drei relevante Arbeitsbeispiele oder Portfolio-Referenzen einreichen.\nMinimalistisches Swiss Design mit anspruchsvoller Typografie, hochwertigem Personal Branding und klaren, professionellen Layouts.\nSofortiger Projektbeginn gewünscht; beide Sprachversionen sollen editierbar in Canva bereitgestellt werden.\nBestehende Inhalte werden zur Verfügung gestellt. Gesucht wird ein individuelles Design, keine Standardvorlage.\nErster Designentwurf innerhalb von 2–3 Tagen gewünscht.",
+      "vista": "2026-12-02T14:38:13.105Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es diseño editorial de CV con tipografía suiza; encaja con el diseño gráfico, pero no hay pieza igual en el portfolio, así que se ofrece una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi David,\nA bilingual executive CV in a strict Swiss grid depends on its typography, and it still has to stay ATS-readable in both German and English.\nBefore you pay anything, I'll send you the header and first section of your CV set in a Swiss grid, so you can judge the type and hierarchy.\nHow I'd do it: build one custom grid and type system from your content, design the English version, mirror it in German, then rebuild both as editable Canva files plus PDFs with selectable text.\nPrice: 250 USD, 50% upfront. First draft in 2–3 days, final files within one week, 2 rounds of changes.\nWhich typeface direction do you prefer: a classic Swiss grotesk or something more contemporary?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "1 semana (primer borrador en 2–3 días)",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1003,
+          "salida": 1866,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.065667,
+        "generada": "2026-12-02T14:38:11.755Z"
+      }
+    },
     {
       "id": "578283",
       "tipo": "FREELANCE",
@@ -2972,26 +3011,6 @@
       "titulo": "Creative Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373479/Creative-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T15:45:41.241Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373463",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic DesignerJunior Art Director",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373463/Graphic-DesignerJunior-Art-Director",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
