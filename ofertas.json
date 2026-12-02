@@ -1,6 +1,86 @@
 {
-  "actualizado": "2026-12-02T06:48:58.226Z",
+  "actualizado": "2026-12-02T07:50:45.116Z",
   "ofertas": [
+    {
+      "id": "373893",
+      "tipo": "FULLTIME",
+      "titulo": "Motion Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373893/Motion-Graphic-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T07:50:45.115Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373891",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373891/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T07:50:45.115Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "367577",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/367577/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T07:50:45.115Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "373883",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373883/Senior-Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T07:50:45.115Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "373871",
       "tipo": "FULLTIME",
@@ -3228,139 +3308,6 @@
         },
         "costeUSD": 0.053635,
         "generada": "2026-11-30T03:25:20.909Z"
-      }
-    },
-    {
-      "id": "576903",
-      "tipo": "FREELANCE",
-      "titulo": "3D Armor Artist for 15 Medieval Soldiers in Oath of Iron for Unreal Engine 5",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576903/3D-Armor-Artist-for-15-Medieval-Soldiers-in-Oath-of-Iron-for-Unreal-Engine-5",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "TARSZEC OAth",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We are developing **Oath of Iron**, a medieval action RPG featuring **10+ nations and over 200 unique soldiers**.\nWe are looking for a talented **3D Armor Artist** for a potential long-term collaboration.\nOur initial budget is **$250–500 for the first 15 soldiers**, covering 5 Persian/Islamic-inspired, 5 Chinese, and 5 Mongolian warriors.\nWe want high-quality, detailed medieval armor with distinct designs for each nation, suitable for Unreal Engine 5.\n**This is just the beginning.** If we are satisfied with the quality, communication, and results, we would like to continue working with the same artist on the remaining soldiers and factions, with future budgets agreed separately.\nWe are looking for someone reliable who can maintain a consistent artistic style throughout the project while giving each nation its own identity.\nWe would love to hear from interested artists and see examples of their previous armor work.\n– 3D medieval armor assets for 15 soldier characters\n– Unreal Engine 5-ready armor models\n- Blender\nExperience creating 3D armor assets for Unreal Engine 5 is required.\nMedieval\nThe work is for the Oath of Iron project and focuses on medieval soldier armor.",
-      "vista": "2026-11-30T03:25:29.837Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden modelado 3D de armaduras listas para juego en Unreal Engine 5 con experiencia previa obligatoria en UE5, una especialidad que Leo no tiene, y pagan muy poco por 15 personajes.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 815,
-          "salida": 662,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0174734,
-        "generada": "2026-11-30T03:25:28.339Z"
-      }
-    },
-    {
-      "id": "576877",
-      "tipo": "FREELANCE",
-      "titulo": "Illustration And Animation Services",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576877/Illustration-And-Animation-Services",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "AmplanoSs hgn",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Bonjour,\nNous recherchons un animateur 2D pour donner vie à des personnages et à des éléments graphiques destinés à nos jeux mobiles. Les illustrations sont déjà réalisées ; nous souhaitons créer des animations fluides et expressives : mouvements d’attente, réactions et effets d’apparition.\nUne maîtrise de Spine 2D serait appréciée. Si ce projet vous intéresse, nous serions ravis de découvrir votre travail et d’échanger sur vos disponibilités et vos tarifs.\nMerci et à bientôt !\n– Illustrations originales adaptées au projet\n– Séquences animées prêtes à être utilisées",
-      "vista": "2026-11-30T01:25:25.233Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es animación 2D de personajes para juegos móviles (Spine solo es deseable): cuadra con el motion de Leo, pero no tiene una pieza igual, así que ofrece una muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nGiving your mobile game characters smooth idle loops, expressive reactions and pop-in effects from illustrations you already have is a clear brief.\nI'm Leo Gómez, creative director at LeoVisual.nl, working in motion graphics with After Effects. My closest motion work:\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nMy plan: split your artwork into layers, animate idle, reaction and appear states, and export game-ready sequences.\nBefore you pay anything, I'll animate one of your characters with a short idle loop so you can judge the motion.\nPrice: 250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many characters and states do you need, and which export format does your game use?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 618,
-          "salida": 1579,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.058387,
-        "generada": "2026-11-30T01:25:24.208Z"
-      }
-    },
-    {
-      "id": "572777",
-      "tipo": "FREELANCE",
-      "titulo": "UI Motion Design for a Premium Mobile Game Show",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/572777/UI-Motion-Design-for-a-Premium-Mobile-Game-Show",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T00:31:55.673Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576871",
-      "tipo": "FREELANCE",
-      "titulo": "Book Cover Design in Ukraine",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576871/Book-Cover-Design-in-Ukraine",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Олена Касяненко",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I am looking for a book cover designer based in Ukraine or Europe (preferably understanding Ukrainian or experienced with Cyrillic typography) to create a minimalist, modern editorial cover design for a practical psychology non-fiction book series (pocket format, ~80–90 pages). I need a clean typographic layout with a diagonal split, balanced typography, print-ready files for small-batch digital printing, and a reusable template for future titles in the series.\nPrint-ready cover file (CMYK, with bleed and spine for a ~75–90 page pocket-sized book, suitable for small-batch digital printing)\nDigital cover version (RGB, high-res for online sales and social media)\nReusable master template for a multi-book series (consistent layout, typography, and adaptable accent colors/plaque)\nEditable source files (AI / INDD / etc.)\nBrief style reference (color codes and Cyrillic font names used in the template)\ndesigner based in Ukraine or Europe (preferably understanding Ukrainian or experienced with Cyrillic typography)",
-      "vista": "2026-11-30T00:24:46.783Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "ubicación: exige vivir fuera de la UE («designer based in Ukraine»)",
-        "filtro": "ubicacion",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-11-30T00:24:45.711Z"
       }
     }
   ]
