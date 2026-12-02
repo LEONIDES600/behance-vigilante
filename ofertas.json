@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-02T05:52:44.422Z",
+  "actualizado": "2026-12-02T06:48:58.226Z",
   "ofertas": [
+    {
+      "id": "373871",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Brand Packaging Designer Design Lead",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/373871/Senior-Brand-Packaging-Designer-Design-Lead",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T06:48:58.226Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "578109",
       "tipo": "FREELANCE",
@@ -3341,45 +3361,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-11-30T00:24:45.711Z"
-      }
-    },
-    {
-      "id": "576863",
-      "tipo": "FREELANCE",
-      "titulo": "Bilingual English and Ukrainian Book Design and Illustration",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576863/Bilingual-English-and-Ukrainian-Book-Design-and-Illustration",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ehsan M",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need book design and illustration for a publication produced in both English and Ukrainian. The project includes a book cover design and five small chapter-related illustrations, with clear, engaging layouts suited to both language editions. I need a freelancer who speaks both English and Ukrainian.\n– Book cover design for the English and Ukrainian editions\n– Five small illustrations, each related to a book chapter\n– Clear, engaging book layouts adapted for English and Ukrainian text\nThe freelancer must speak both English and Ukrainian.\nThe publication will be produced in two language editions: English and Ukrainian.",
-      "vista": "2026-11-29T22:24:34.736Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige hablar ucraniano, y Leo no habla ese idioma.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 579,
-          "salida": 378,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.034211,
-        "generada": "2026-11-29T22:24:33.834Z"
       }
     }
   ]
