@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-02T00:25:28.005Z",
+  "actualizado": "2026-12-02T02:25:38.698Z",
   "ofertas": [
+    {
+      "id": "578027",
+      "tipo": "FREELANCE",
+      "titulo": "Game UI Artist – Paid UI Style Exploration for Medieval Strategy Game",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578027/Game-UI-Artist-Paid-UI-Style-Exploration-for-Medieval-Strategy-Game",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Raphael Pramer",
+      "solicitantes": 10,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Game UI Artist – Paid UI Style Exploration for Medieval Strategy Game\nI'm a solo developer working on a medieval multiplayer 4X strategy game for PC and browser.\nI'm looking for a talented Game UI Artist to help establish a distinctive, professional and consistent visual identity for the game.\nRather than commissioning a complete UI kit immediately, I would like to start with a small paid concept project to explore a suitable art direction, using a commander selection interface as an initial example.\nThe game is currently in an early development stage. Existing interfaces and world map visuals are functional prototypes and do not represent the intended final visual quality.\nI am looking to establish a professional UI art direction from scratch, rather than visually polish the existing prototype.\nInitial budget: €50–150, depending on scope and experience.\nIf the initial concept is a good fit, I would like to continue with full interface screens and a reusable UI component library through separately agreed commissions.\nPlease include relevant portfolio examples and describe what you could offer within the initial budget.\n- One distinctive visual UI concept, with an alternative direction if the agreed budget allows\n- A small sample interface demonstrating the proposed art direction\n- Sample UI components, such as buttons, tabs, frames and commander cards\n- Proposed color palette, typography and visual styling\n- At least one revision round based on feedback, subject to the agreed",
+      "vista": "2026-12-02T02:25:38.698Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "no quieren IA: «without the use of generative AI»",
+        "filtro": "sin-ia",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-02T02:25:37.733Z"
+      }
+    },
     {
       "id": "578007",
       "tipo": "FREELANCE",
@@ -3364,45 +3399,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576807",
-      "tipo": "FREELANCE",
-      "titulo": "Quirky Sophisticated Logo for JADED Vine Wine Bar, Plant Shop, and Gift Shop",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576807/Quirky-Sophisticated-Logo-for-JADED-Vine-Wine-Bar-Plant-Shop-and-Gift-Shop",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Jono Hamilton",
-      "solicitantes": 19,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We need a brand identity logo designer or Illustrator to create a logo for our family’s wine bar, plant shop, and gift shop, JADED vine. Our vision is a quirky yet sophisticated illustration of a young woman resembling our grandmother, walking with a wine glass in one hand and freshly pulled weeds in the other. The logo will be used as a large window sticker for our Main Street storefront, where it needs to stand out to passing pedestrians. The business also has a garden courtyard behind the shop, while the gift-shop element is secondary to the brand identity.\n– Custom illustrated logo featuring the grandmother-inspired walking woman, wine glass, and pulled weeds\n– Scalable vector logo artwork suitable for a large storefront window sticker\nSeeking an Illustrator or brand identity logo designer.\nQuirky yet sophisticated, character-led illustration with a personal grandmother-inspired likeness.\nThe logo represents a Main Street wine bar and plant shop with a garden courtyard; gift retail is a secondary component of the business.",
-      "vista": "2026-11-29T16:25:44.524Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo ilustrado con personaje: encaja con diseño gráfico, pero no hay una pieza igual en el portfolio, así que se ofrece un boceto previo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Jono!\nA grandmother-inspired woman strolling with a wine glass and freshly pulled weeds is a lovely idea for JADED vine, and it has to read clearly on a big Main Street window.\nI'm Leo, creative director at LeoVisual.nl. A concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: study your grandmother's photos, sketch 2-3 character poses, refine one into a clean scalable vector, then test it on a storefront window mockup.\nBefore you pay anything, I'll send you one rough sketch of her walking, placed on your shop window.\nPrice: 1000 USD, 50% upfront, 2-5 days, 2 rounds of changes.\nCould you share a photo of your grandmother when she was young?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 755,
-          "salida": 1402,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.032033400000000004,
-        "generada": "2026-11-29T16:25:43.338Z"
       }
     }
   ]
