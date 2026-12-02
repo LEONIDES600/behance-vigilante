@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T10:04:29.538Z",
+  "actualizado": "2026-12-02T10:24:50.654Z",
   "ofertas": [
+    {
+      "id": "578185",
+      "tipo": "FREELANCE",
+      "titulo": "Professional Social Media Design & Content Creation",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578185/Professional-Social-Media-Design-Content-Creation",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "श्री Studio",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I am looking for a creative graphic designer to develop professional and visually attractive social media designs for my business.\nProject Overview:\nI need a complete social media design package with a consistent, modern and premium visual style.\nKey Deliverables:\n- 10 Instagram/Facebook post designs\n- 2 Instagram carousel designs\n- 5 Instagram story designs\n- Creative layouts and typography\n- Consistent colours and branding\n- High-quality PNG/JPG files\n- Editable source files (PSD/AI)\nDesign Style:\nPremium, modern, clean, creative and professional.\nIdeal Designer:\nSomeone with strong graphic design skills, creativity and experience in social media branding.\nTimeline:\nWithin 7–10 days.\nPlease share your portfolio and previous social media design projects.",
+      "vista": "2026-12-02T10:24:50.654Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño de redes sociales encaja con sus servicios; remoto, plazo y presupuesto razonables.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\n10 posts, 2 carousels and 5 stories only feel premium when every piece shares the same grid, typography and colours, so that is where I would start.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one post and one story in your style so you can judge the direction.\nThen: a short style sheet (fonts, colours, layouts), the 17 designs, and PNG/JPG plus editable PSD/AI files. I use AI to explore visual ideas and lay out and finish everything in Adobe.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhat does your business offer, and do you already have a logo and brand colours?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 654,
+          "salida": 1219,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.051331,
+        "generada": "2026-12-02T10:24:49.500Z"
+      }
+    },
     {
       "id": "361617",
       "tipo": "FULLTIME",
@@ -3288,45 +3327,6 @@
         },
         "costeUSD": 0.028233400000000002,
         "generada": "2026-11-30T09:25:48.382Z"
-      }
-    },
-    {
-      "id": "577027",
-      "tipo": "FREELANCE",
-      "titulo": "Senior Freelance Graphic Designer Based in Milan",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577027/Senior-Freelance-Graphic-Designer-Based-in-Milan",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "LAND TO LAND",
-      "contacto": "Valentina Catalano",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "EXPANDING OUR CREATIVE COLLECTIVE\nAt LAND TO LAND ®️, we are expanding our network of independent creative talents, bringing together new perspectives, shared sensibilities and the potential for meaningful long-term collaborations.\nWe are an independent Cultural Brand Strategy & Creative Agency working across identities, narratives, content and experiences.\nWe are looking to connect with Mid/Senior Freelance Graphic Designers with a strong visual culture, conceptual thinking and an eye for detail.\nWHAT WE ARE LOOKING FOR:\n- 5+ years of professional experience in graphic design and visual communication\n- Strong experience in visual identities, branding and graphic systems\n- Excellent understanding of typography, composition and editorial design\n- Ability to translate creative concepts into distinctive visual executions\n- Versatility across print, digital and physical touchpoints\n- Strong aesthetic sensitivity and contemporary cultural awareness\n- Ability to work independently and collaboratively\n- Familiarity with AI-powered creative tools and their integration into the design process is a plus.\n- A strong portfolio reflecting your thinking, sensitivity and creative perspective\nTHE COLLABORATION:\n- Based in Milan (applications from other locations will not be considered)\n- Remote, with occasional in-person working sessions\n- Good communication skills in English and Italian\n- Freelance, project-based collaborations\nLET’S CONNECT\nSend your portfolio and a few lines about yoursel",
-      "vista": "2026-11-30T09:25:53.384Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige vivir en Milán (no aceptan otras ubicaciones), sesiones presenciales, italiano y más de 5 años en branding.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1011,
-          "salida": 294,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0108974,
-        "generada": "2026-11-30T09:25:52.386Z"
       }
     }
   ]
