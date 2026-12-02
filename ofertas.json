@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T17:06:38.150Z",
+  "actualizado": "2026-12-02T17:25:36.679Z",
   "ofertas": [
+    {
+      "id": "373971",
+      "tipo": "FULLTIME",
+      "titulo": "Appointment Setter",
+      "presupuesto": "0 USD/año",
+      "enlace": "https://www.behance.net/joblist/fulltime/373971/Appointment-Setter",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "Marketer Granted",
+      "contacto": "Staffing Granted",
+      "solicitantes": 1,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "Behance",
+      "descripcion": "Are you a confident communicator who knows how to start meaningful conversations, build relationships, and turn potential prospects into qualified sales opportunities? \n Ramel Newerls is looking for a motivated Appointment Setter to engage with leads, qualify prospects, and book appointments for our high-ticket closing team.\n What You’ll Do: \n Initiate conversations with inbound and outbound leads through calls, text, and social media.\n Build rapport with prospects and identify their needs, goals, and business challenges.\n Qualify prospects based on established criteria, including interest, readiness, and ability to invest.\n Schedule qualified appointments for the closing team.\n Follow up consistently with prospects to increase booking and show-up rates.\n Maintain accurate lead information, conversations, and appointment statuses in the CRM.\n Coordinate with closers to ensure a smooth handoff and positive prospect experience.\n Meet daily and weekly appointment-setting targets and performance KPIs.\n What You Bring: \n Experience in appointment setting, lead generation, or high-ticket sales.\n Strong verbal and written communication skills.\n Confidence initiating conversations, building rapport, and handling basic objections.\n Ability to identify qualified prospects and recognize buying signals.\n Familiarity with CRM systems, sales trackers, and communication platforms.\n Strong follow-up, time management, and organizational skills.\n A competitive mindset with the ability to work ",
+      "vista": "2026-12-02T17:25:36.679Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de ventas (appointment setter con llamadas y objetivos de cierre), sin sueldo indicado y con contacto por Gmail: no encaja con los servicios de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 913,
+          "salida": 309,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.034167,
+        "generada": "2026-12-02T17:25:35.585Z"
+      }
+    },
     {
       "id": "578357",
       "tipo": "FREELANCE",
@@ -3041,45 +3080,6 @@
         },
         "costeUSD": 0.064411,
         "generada": "2026-11-30T18:26:22.443Z"
-      }
-    },
-    {
-      "id": "577241",
-      "tipo": "FREELANCE",
-      "titulo": "Five Unique Logos for a New York Company",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577241/Five-Unique-Logos-for-a-New-York-Company",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Mumu Mumu",
-      "solicitantes": 24,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We’re looking to hire a logo designer to create five unique logos for our company in New York. The designer must have strong English and Spanish language skills to support clear communication throughout the project.\n– Five unique logo concepts designed for the company\n– Final logo files suitable for digital and print use\nStrong proficiency in both English and Spanish is required.\nThe designer must have strong English and Spanish language skills.",
-      "vista": "2026-11-30T17:25:39.882Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Son logos y no tiene uno igual en el portfolio; enseñamos la identidad de concepto, ofrecemos una muestra y su español nativo ayuda.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Mumu,\nFive distinct logo concepts for your New York company, with final files ready for screen and print, and a designer you can brief in English or Spanish.\nI'm Leo, creative director at LeoVisual.nl. Spanish is my native language and I work with clients in English.\nClosest example, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: short brief, five clearly different directions, refine your pick, then deliver SVG, PDF and PNG in color and mono.\nBefore you pay anything, I'll send you one logo direction mocked up for your company.\nPrice: 2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nAre the five logos for one brand or for five different businesses?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 505,
-          "salida": 1400,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.054355,
-        "generada": "2026-11-30T17:25:38.754Z"
       }
     }
   ]
