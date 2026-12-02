@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-02T09:25:06.025Z",
+  "actualizado": "2026-12-02T10:04:29.538Z",
   "ofertas": [
+    {
+      "id": "361617",
+      "tipo": "FULLTIME",
+      "titulo": "Commercial Residential Lighting Layout Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/361617/Commercial-Residential-Lighting-Layout-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-02T10:04:29.538Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "578165",
       "tipo": "FREELANCE",
@@ -3307,26 +3327,6 @@
         },
         "costeUSD": 0.0108974,
         "generada": "2026-11-30T09:25:52.386Z"
-      }
-    },
-    {
-      "id": "373633",
-      "tipo": "FULLTIME",
-      "titulo": "Senior E commerce Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373633/Senior-E-commerce-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T08:10:52.495Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
