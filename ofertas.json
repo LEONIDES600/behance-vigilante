@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T04:25:10.747Z",
+  "actualizado": "2026-12-02T05:24:52.091Z",
   "ofertas": [
+    {
+      "id": "578101",
+      "tipo": "FREELANCE",
+      "titulo": "Promotional Materials And Social Media Content Design For Stakflow",
+      "presupuesto": "2500–5000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578101/Promotional-Materials-And-Social-Media-Content-Design-For-Stakflow",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Stakflow",
+      "contacto": "Insano FF",
+      "solicitantes": 4,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need graphic design support to create professional, engaging, and visually appealing promotional materials and social media content for Stakflow. The budget for this project is $4,500.\nPlease refer to https://stakflow.xyz for visual inspiration, including the color palette, typography, design style, and overall brand direction. All designs should maintain a consistent visual identity and appeal to both individual and institutional audiences.\nThe designs should follow a minimalist, bold, and colorful aesthetic that reflects Stakflow's brand identity as a secure, reliable, and high-performance infrastructure and staking platform.",
+      "vista": "2026-12-02T05:24:52.091Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño gráfico para redes y materiales promocionales, remoto y con buen presupuesto: encaja con sus servicios.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nStakflow needs promo and social content that feels minimal, bold and colorful, and still reads as secure and high-performance to both individual and institutional audiences.\nI'm Leo Gómez, creative director at LeoVisual.nl.\nMy plan: start from the palette and typography on stakflow.xyz, build a small template system (feed posts, stories, banners), then roll out the full set on it so everything stays consistent.\nBefore you pay anything, I'll send you one Stakflow social post in your brand style.\nPrice: 4,500 USD, 50% upfront, delivery in 2–3 weeks, 2 rounds of changes.\nWhich formats and how many pieces do you need first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 4500,
+        "anticipoPct": 50,
+        "plazo": "2–3 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 577,
+          "salida": 1301,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.052663,
+        "generada": "2026-12-02T05:24:50.986Z"
+      }
+    },
     {
       "id": "578063",
       "tipo": "FREELANCE",
@@ -3360,45 +3399,6 @@
         },
         "costeUSD": 0.068827,
         "generada": "2026-11-29T21:24:56.455Z"
-      }
-    },
-    {
-      "id": "576845",
-      "tipo": "FREELANCE",
-      "titulo": "Illustration for Grammy Outfit",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576845/Illustration-for-Grammy-Outfit",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Munguleni Sandra",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need an illustrator to create artwork for my Grammy outfit. The illustration should support the outfit’s design and presentation for the Grammy event.\n– Custom illustration concept for the Grammy outfit\n– Final high-resolution artwork suitable for outfit design or production\nAn illustrator with fashion or apparel illustration experience is preferred.\nThe artwork is intended for a Grammy outfit.",
-      "vista": "2026-11-29T19:37:46.209Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es una ilustración para una prenda. No hay pieza igual en el portfolio, así que la carta ofrece una muestra antes del pago.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Sandra!\nArtwork for a Grammy outfit has to work on the red carpet and in close-up photos, so I'd build the illustration around your outfit's silhouette and colours from the start.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one illustration direction placed on a sketch of your outfit.\nHow I'd work: you share the outfit design, colours and the mood you want; I send the concept; then I deliver the final high-resolution artwork, ready for design or production.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich part of the outfit will carry the artwork, and will it be printed, embroidered or used for the presentation?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 504,
-          "salida": 1400,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.054351,
-        "generada": "2026-11-29T19:37:44.432Z"
       }
     }
   ]
