@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T14:38:13.105Z",
+  "actualizado": "2026-12-02T15:24:46.058Z",
   "ofertas": [
+    {
+      "id": "578295",
+      "tipo": "FREELANCE",
+      "titulo": "Editorial Design for Brand Guidelines",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578295/Editorial-Design-for-Brand-Guidelines",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "AhadTech",
+      "contacto": "AHAD TECH",
+      "solicitantes": 22,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are Ahad Tech, a creative marketing and advertising agency based in Kuwait.\nWe are looking for an experienced Brand & Editorial Designer to develop three premium corporate documents based on our existing visual identity: Brand Guidelines, Company Profile, and a reusable Business Proposal Template.\nWe value sophisticated typography, distinctive layouts, creative visual storytelling, and excellent Arabic RTL design skills.\n- Comprehensive Brand Guidelines based on our existing visual identity.\n- Premium Company Profile showcasing our services, portfolio, and client success stories.\n- Reusable and editable Business Proposal Template.\n- Consistent visual direction across all three deliverables.\n- High-quality PDF exports and fully editable source files.\n- Premium, sophisticated, and distinctive visual style.\n- Excellent Arabic typography and right-to-left layouts.\n- Strong editorial design and visual storytelling.\n- Creative, custom-designed layouts rather than generic templates.\n- Experience working with creative agencies and corporate brands.\nPlease provide relevant portfolio examples. We are interested in establishing a long-term creative partnership.",
+      "vista": "2026-12-02T15:24:46.058Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden como requisito principal diseño editorial con tipografía árabe y maquetación de derecha a izquierda (RTL), una especialidad que Leo no puede demostrar ni revisar, y además tres documentos premium por 250–500 USD.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 770,
+          "salida": 843,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.044275,
+        "generada": "2026-12-02T15:24:44.894Z"
+      }
+    },
     {
       "id": "578289",
       "tipo": "FREELANCE",
@@ -2992,26 +3031,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373481/Graphic-Designer-and-Video-Editor",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T15:45:41.241Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373479",
-      "tipo": "FULLTIME",
-      "titulo": "Creative Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373479/Creative-Designer",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
