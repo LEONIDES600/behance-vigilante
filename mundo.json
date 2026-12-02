@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-02T18:34:09.780Z",
+  "actualizado": "2026-12-02T20:07:45.758Z",
   "ofertas": [
+    {
+      "id": "tusclasesparticulares/jobs/disenador-a-grafico-clases-particulares-teletrabajo",
+      "tipo": "FULL_TIME",
+      "titulo": "Diseñador/a Gráfico - Clases Particulares - Teletrabajo",
+      "presupuesto": "15–30 EUR/h",
+      "enlace": "https://himalayas.app/companies/tusclasesparticulares/jobs/disenador-a-grafico-clases-particulares-teletrabajo?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Tusclasesparticulares",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Esta es una excelente oportunidad para ganar ingresos extras .\n En Tusclasesparticulares buscamos diseñadores/as gráficos para dar clases particulares.\n Tendrás la oportunidad de combinar tus habilidades creativas con la enseñanza personalizada y ganar hasta 300 € semanales .\n Tareas:\n Impartir clases particulares de diseño gráfico\n Proporcionar retroalimentación a los estudiantes\n Requisitos:\n No se requiere experiencia previa como profesor\n Habilidades y conocimientos de diseño gráfico\n Compromiso con los estudiantes\n Beneficios:\n Flexibilidad horaria\n Posibilidad de teletrabajo / trabajo desde casa\n Salario: 15€ a 30€/hora\n Originally posted on Himalayas",
+      "vista": "2026-12-02T20:07:45.758Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es para dar clases particulares de diseño en una plataforma de profesores, no un encargo ni un puesto de diseño.",
+        "categoria": "OTRO",
+        "idioma": "es",
+        "carga": "baja",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 566,
+          "salida": 540,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.037399,
+        "generada": "2026-12-02T20:07:44.574Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "pinterest-sr-product-designer-measurement-data-ai",
       "tipo": "DESIGN",
@@ -3952,46 +3992,6 @@
         "generada": "2026-11-30T07:17:03.014Z"
       },
       "fuente": "jobicy"
-    },
-    {
-      "id": "rise-data-labs/jobs/ai-training-implementation-specialist",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Training Implementation Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Rise Data Labs",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About this opportunity.\n About Rise Data Labs \n Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\n Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-quality training data.\n At Rise Data Labs , we believe in the power of human expertise to enhance AI ca",
-      "vista": "2026-11-30T06:43:00.102Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es etiquetado y anotación de datos para entrenar IA. Piden título en informática o ciencia de datos y experiencia previa en anotación. No es un servicio creativo, web ni de agentes de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1276,
-          "salida": 483,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.039099,
-        "generada": "2026-11-30T06:42:49.977Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
