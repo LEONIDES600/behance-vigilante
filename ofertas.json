@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-02T07:50:45.116Z",
+  "actualizado": "2026-12-02T08:26:08.865Z",
   "ofertas": [
+    {
+      "id": "578151",
+      "tipo": "FREELANCE",
+      "titulo": "Streetwear Brand Social Media, Packaging, and Web Design Assets",
+      "presupuesto": "2500–5000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578151/Streetwear-Brand-Social-Media-Packaging-and-Web-Design-Assets",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "3EINGS",
+      "contacto": "Sireen Dovari",
+      "solicitantes": 13,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a designer to create social media designs, label tags, ziplock covers, stickers, advertising creatives, and web design assets for my streetwear brand. The assets must work cohesively across ads, Instagram, and our website.\n– Social media graphics tailored for Instagram and advertising campaigns\n– Streetwear packaging assets, including label tags, ziplock covers, and stickers\n– Web-ready visual assets consistent with the brand’s campaign and social designs\nStreetwear\nAll assets should be versatile enough for use across advertising, Instagram, and the website.",
+      "vista": "2026-12-02T08:26:08.865Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja en redes, anuncios y web; el packaging solo tiene un proyecto de concepto, así que se ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Sireen,\n3EINGS needs label tags, ziplock covers, stickers, Instagram and ad creatives and web assets that all feel like one streetwear system.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nPlan: first one visual kit (type, colour, graphic marks), then the packaging, then the social, ad and web assets from that same kit.\nBefore you pay anything, I'll send you one 3EINGS label tag and a matching Instagram post as a sample.\n5000 USD, 50% upfront, 2–4 weeks, 2 rounds of changes.\nDo you already have a logo and colours, or should the system start from scratch?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 5000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 608,
+          "salida": 1518,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.057127,
+        "generada": "2026-12-02T08:25:50.340Z"
+      }
+    },
+    {
+      "id": "578147",
+      "tipo": "FREELANCE",
+      "titulo": "Shopify Product Detail Page And Product Packaging Design",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578147/Shopify-Product-Detail-Page-And-Product-Packaging-Design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "KimChiChic Beauty",
+      "contacto": "MJ Ko",
+      "solicitantes": 11,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "A branded cosmetics company with a bold, playful, trend-driven aesthetic is looking for exceptional graphic designers. We want designers with real fundamentals (hierarchy, typography, grid, color) and a strong personal style. You’ll design Shopify product detail pages and product packaging that stop the scroll online and stand out on shelf. We’re starting with a paid trial project, and strong performers will get ongoing work.\nShopify product detail page (PDP) layouts for desktop and mobile, including hero imagery, benefit callouts, shade/variant display and how-to-use modules\nProduct packaging designs (primary and secondary) on supplied dielines, print-ready with correct bleed, CMYK/Pantone specs and space for regulatory copy\nEditable source files (Figma for PDP, AI/PDF for packaging)\nStrong portfolio that shows both e-commerce/web and packaging work. Beauty, fashion or lifestyle brands preferred.\nClear mastery of typography, layout and color theory. We hire on taste and craft, not software skills.\nExperience preparing print-ready packaging files\nYou can adapt to an existing brand system while pushing it forward\nComfortable with fast feedback cycles\nPaid trial: One PDP plus one packaging concept for a single SKU. \nOngoing work for selected designers across new launches\nRemote; must overlap a few hours with Pacific Time",
+      "vista": "2026-12-02T08:26:08.865Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja la página de producto de Shopify, pero el packaging listo para imprenta y el portfolio de belleza son su punto débil; se envía con el proyecto conceptual de packaging.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi MJ,\nA bold, playful PDP that stops the scroll on mobile, plus packaging that stands out on shelf, for one SKU.\nClosest work, e-commerce and a concept packaging identity I designed:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nI'd follow your brand system, build the PDP in Figma (desktop/mobile: hero, benefits, shades, how-to-use), then the packaging on your dieline with bleed, CMYK specs and room for regulatory copy, using AI for quick hero visuals.\nI can overlap with Pacific Time in my evenings.\nTrial: 250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich SKU would you like to start with?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 860,
+          "salida": 1802,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0404534,
+        "generada": "2026-12-02T08:26:07.586Z"
+      }
+    },
     {
       "id": "373893",
       "tipo": "FULLTIME",
@@ -3230,84 +3308,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "576937",
-      "tipo": "FREELANCE",
-      "titulo": "Bilingual English and Ukrainian Book Design, Cover, and Chapter Illustrations",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576937/Bilingual-English-and-Ukrainian-Book-Design-Cover-and-Chapter-Illustrations",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ehsan Mansouri",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a complete book design package for English and Ukrainian editions, including a cover and five small illustrations—one for each chapter. The final files must include separate print and digital distribution versions for both languages, formatted to IngramSpark requirements. The designer must speak both English and Ukrainian.\n– Designed book cover for the English edition\n– Designed book cover for the Ukrainian edition\n– Five small chapter illustrations adapted for both language editions\n– English print-ready book interior file formatted for IngramSpark\n– English digital distribution book file formatted for IngramSpark\n– Ukrainian print-ready book interior file formatted for IngramSpark\n– Ukrainian digital distribution book file formatted for IngramSpark\nThe designer must be fluent in both English and Ukrainian.\nFour final distribution files are required: English print and digital files, plus Ukrainian print and digital files. All files must meet IngramSpark formatting requirements.",
-      "vista": "2026-11-30T05:25:28.274Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige hablar ucraniano con fluidez (y también inglés fluido), y además maquetación técnica de imprenta para IngramSpark como trabajo principal.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 705,
-          "salida": 360,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.034355,
-        "generada": "2026-11-30T05:25:27.180Z"
-      }
-    },
-    {
-      "id": "576909",
-      "tipo": "FREELANCE",
-      "titulo": "Creative Editorial Layouts, Magazine Spreads, and Canva Social Media Templates",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/576909/Creative-Editorial-Layouts-Magazine-Spreads-and-Canva-Social-Media-Templates",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Kiley Butler",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to turn my inspiration, rough mockups, and creative concepts into polished editorial designs. The work includes magazine spreads, distinctive typography, graphic compositions, custom graphics and collages, visual storytelling, reusable editable Canva templates, and social media graphics.\n– Polished editorial layouts and magazine spreads with custom typography and graphic compositions\n– Custom graphics, collages, and visual storytelling assets\n– Reusable, editable Canva templates for social media graphics\nA designer experienced in editorial layout, typography, collage, visual storytelling, Canva template creation, and social media design.\nCreative editorial, typography-led, and visually expressive.\nThe designer will translate supplied inspiration, rough mockups, and creative concepts into finished designs.",
-      "vista": "2026-11-30T03:25:29.837Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño editorial y plantillas de redes encaja con el diseño gráfico de Leo, pero no tiene pieza editorial ni de Canva en Behance: se ofrece una muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Kiley,\nTurning your rough mockups and inspiration into typography-led magazine spreads, collages and editable Canva templates is a brief I'd enjoy.\nI'm Leo Gómez, creative director at LeoVisual.nl, working in graphic design, layout and motion.\nBefore you pay anything, I'll send you one spread built from one of your mockups, plus one matching social post as an editable Canva template.\nHow I'd work: review your inspiration, set a type system and grid, design the spreads and collages, then build the Canva templates with fixed styles and editable text.\n500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many spreads and how many Canva templates do you need in the first batch?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 665,
-          "salida": 1332,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053635,
-        "generada": "2026-11-30T03:25:20.909Z"
       }
     }
   ]
