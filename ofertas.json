@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-02T08:26:08.865Z",
+  "actualizado": "2026-12-02T09:25:06.025Z",
   "ofertas": [
+    {
+      "id": "578165",
+      "tipo": "FREELANCE",
+      "titulo": "Video Editing Services Per Video",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578165/Video-Editing-Services-Per-Video",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Rayees Vv",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a video editor for project-based work, with a budget of Rs 500–2,999 per video. The editor should deliver professionally edited videos based on the supplied footage and requirements.\n– Professionally edited video for each assigned project\n– Final video file ready for use",
+      "vista": "2026-12-02T09:25:06.025Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Pagan en rupias (500–2.999 Rs por vídeo, unos 6–36 USD), muy por debajo del mínimo de Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 459,
+          "salida": 629,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038751,
+        "generada": "2026-12-02T09:25:04.533Z"
+      }
+    },
     {
       "id": "578151",
       "tipo": "FREELANCE",
@@ -3285,26 +3324,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-11-30T08:10:52.495Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "366659",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic AI Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/366659/Graphic-AI-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T07:11:38.807Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
