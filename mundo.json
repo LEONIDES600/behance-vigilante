@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-02T18:06:26.129Z",
+  "actualizado": "2026-12-02T18:34:09.780Z",
   "ofertas": [
+    {
+      "id": "pinterest-sr-product-designer-measurement-data-ai",
+      "tipo": "DESIGN",
+      "titulo": "Pinterest — Sr. Product Designer - Measurement, Data, & AI",
+      "presupuesto": "",
+      "enlace": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anywhere in the World",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that.",
+      "vista": "2026-12-02T18:34:09.780Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («united states based applicants»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-02T18:34:08.629Z"
+      },
+      "fuente": "wwr"
+    },
     {
       "id": "heydata/jobs/senior-product-manager-all-genders",
       "tipo": "FULL_TIME",
@@ -3954,46 +3990,6 @@
         },
         "costeUSD": 0.039099,
         "generada": "2026-11-30T06:42:49.977Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "rise-data-labs/jobs/spanish-language-ai-training-specialist-latin-america",
-      "tipo": "CONTRACTOR",
-      "titulo": "Spanish Language AI Training Specialist (Latin America)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/rise-data-labs/jobs/spanish-language-ai-training-specialist-latin-america?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Equatorial Guinea, Falkland Islands (Malvinas), French Guiana, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Spain, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "empresa": "Rise Data Labs",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About this opportunity.\n About Rise Data Labs \n Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\n Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-quality training data.\n At Rise Data Labs , we believe in the power of human expertise to enhance AI ca",
-      "vista": "2026-11-30T06:43:00.102Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es anotación de datos y entrenamiento de IA en español latinoamericano, no un servicio creativo, web ni de agentes, y piden experiencia en anotación que Leo no tiene.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1535,
-          "salida": 450,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0161134,
-        "generada": "2026-11-30T06:42:55.086Z"
       },
       "fuente": "himalayas"
     }
