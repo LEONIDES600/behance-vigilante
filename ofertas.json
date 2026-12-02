@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-02T15:24:46.058Z",
+  "actualizado": "2026-12-02T16:26:14.427Z",
   "ofertas": [
+    {
+      "id": "578325",
+      "tipo": "FREELANCE",
+      "titulo": "Product Packaging Design for FMCG Dairy Products",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578325/Product-Packaging-Design-for-FMCG-Dairy-Products",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Tapyash Milk Products Pvt. Ltd.",
+      "contacto": "Yuvraj Tyagi",
+      "solicitantes": 21,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m seeking an experienced product packaging designer for FMCG food products, including ghee, skimmed milk powder (SMP), butter, dahi, and milk. The designer should have proven experience with physical product packaging, including packaging layouts, dielines, print-ready artwork, and production requirements.\n– Packaging design concepts and layouts for ghee, SMP, butter, dahi, and milk products\n– Production-ready packaging artwork with accurate dielines and print specifications\nExperienced FMCG and food packaging designer with a proven portfolio of physical product packaging projects and expertise in dielines, print production, and packaging layouts.\nPackaging must account for physical production requirements and be supplied as print-ready artwork.",
+      "vista": "2026-12-02T16:26:14.427Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "El requisito principal es arte final de imprenta técnico (troqueles, especificaciones de impresión) con portfolio probado de packaging físico, y Leo solo tiene un concepto.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 636,
+          "salida": 649,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039859,
+        "generada": "2026-12-02T16:26:02.967Z"
+      }
+    },
+    {
+      "id": "578317",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Identity Design for Kreyòl Kanvas, an Artist-Led Creative Platform",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578317/Brand-Identity-Design-for-Kreyol-Kanvas-an-Artist-Led-Creative-Platform",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Anysha Hyppolite",
+      "solicitantes": 32,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m seeking a brand identity designer for Kreyòl Kanvas, a culturally rooted creative platform that explores Black identity through visual art and cultural storytelling. The creative direction, handmade monogram, signature textures, and original mixed-media artwork are already developed; I need these elements refined into a cohesive, professional, and versatile visual identity while preserving their originality and handmade character. The scope includes digitizing and refining the existing monogram, developing a custom wordmark and typography, creating scalable vector logo variations, integrating original textures and artwork, establishing a color palette and typography system, and producing mini brand identity guidelines. I prefer a designer with experience in experimental typography, arts and culture branding, and mixed-media aesthetics.\n– Refined and digitized handmade monogram in scalable vector format\n– Custom wordmark, typography system, and logo variations\n– Brand color palette and integration approach for original textures and mixed-media artwork\n– Mini brand identity guidelines document\nExperience with experimental typography, arts and culture branding, and mixed-media aesthetics is preferred.\nRaw, artisan-inspired, textured, culturally rooted, contemporary, and mixed-media.\nThe existing creative direction, handmade monogram, signature textures, and original mixed-media artwork must be incorporated into the identity.",
+      "vista": "2026-12-02T16:26:14.427Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es branding e identidad, y el único proyecto parecido es un concepto. Se envía ofreciendo una muestra gratis antes de pagar; el presupuesto (100–250 USD) es aceptable.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Anysha!\n\nTurning your handmade monogram into a clean vector while keeping its raw, textured character is the heart of Kreyòl Kanvas, and that balance is what I'd protect.\nA concept identity I designed, with a full brand and packaging system:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy steps: digitize the monogram, build the wordmark and type system around it, set the palette from your artwork and textures, then the mini guidelines.\nBefore you pay anything, I'll send you your monogram digitized with one wordmark direction.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich mixed-media piece best represents Kreyòl Kanvas for you?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 853,
+          "salida": 1166,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0277054,
+        "generada": "2026-12-02T16:26:13.333Z"
+      }
+    },
     {
       "id": "578295",
       "tipo": "FREELANCE",
@@ -3002,46 +3080,6 @@
         },
         "costeUSD": 0.055039,
         "generada": "2026-11-30T16:25:31.547Z"
-      }
-    },
-    {
-      "id": "373483",
-      "tipo": "FULLTIME",
-      "titulo": "E commerce Image Editor and AI Image Generation Specialist",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373483/E-commerce-Image-Editor-and-AI-Image-Generation-Specialist",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T15:45:41.241Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373481",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer and Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373481/Graphic-Designer-and-Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-11-30T15:45:41.241Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
