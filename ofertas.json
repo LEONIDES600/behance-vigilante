@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-03T15:21:21.420Z",
+  "actualizado": "2026-12-03T16:11:43.013Z",
   "ofertas": [
+    {
+      "id": "578825",
+      "tipo": "FREELANCE",
+      "titulo": "Cinematic Brand Reveal Video Production",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/578825/Cinematic-Brand-Reveal-Video-Production",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-03T16:11:43.013Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374073",
       "tipo": "FULLTIME",
@@ -2921,45 +2941,6 @@
         },
         "costeUSD": 0.050567,
         "generada": "2026-12-01T15:25:08.756Z"
-      }
-    },
-    {
-      "id": "577711",
-      "tipo": "FREELANCE",
-      "titulo": "Motion Comic Animation for a Tamil Bharatanatyam Live-Action Short Film",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577711/Motion-Comic-Animation-for-a-Tamil-Bharatanatyam-Live-Action-Short-Film",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Shanthanu Suresh",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m making a live-action short film about Bharatanatyam and need a 2D artist to animate three flashback sequences in a motion-comic style, along with additional animated assets. The film shifts between live action and animation, and the visual style must authentically reflect its Indian Tamil setting and cultural context.\n– Three animated motion-comic flashback sequences for integration into the live-action short film\n– Additional 2D animated visual assets matching the film’s Tamil Indian art direction\n– Final rendered animation files suitable for film editing\nA 2D artist with motion-comic animation experience and sensitivity to Tamil Indian cultural imagery is needed.\n2D motion-comic animation with an authentic Indian Tamil cultural visual language, centered on Bharatanatyam.\nThe animated sequences will be intercut with live-action footage and should maintain visual continuity within the film. Also no Artificial Intelligence (AI) must be used.",
-      "vista": "2026-12-01T14:38:13.358Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "La oferta prohíbe expresamente usar IA y pide un artista 2D de motion comic con ilustración y animación hechas a mano.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 711,
-          "salida": 352,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.034219,
-        "generada": "2026-12-01T14:37:58.958Z"
       }
     }
   ]
