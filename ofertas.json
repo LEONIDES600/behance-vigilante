@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-03T19:25:42.968Z",
+  "actualizado": "2026-12-03T21:25:58.712Z",
   "ofertas": [
+    {
+      "id": "579327",
+      "tipo": "FREELANCE",
+      "titulo": "Logo Design for a Travel Agency",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/579327/Logo-Design-for-a-Travel-Agency",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Allison Sheffieck Travel",
+      "contacto": "Allison Sheffieck",
+      "solicitantes": 17,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a logo designer to create a professional logo for my travel agency. The design should establish a clear and appealing visual identity for the business. Please visit my website for a feel for my personality. \nAllisonsheffieck.com \nI have also attached a concept that I made. I like the idea of the passport/postage stamp but it feels cluttered\nPlease NO AI designs\n– Professional logo design for the travel agency\n– Final logo files suitable for digital and print use\n- Primary, secondary and submark",
+      "vista": "2026-12-03T21:25:58.712Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "no quieren IA: «NO AI»",
+        "filtro": "sin-ia",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-03T21:25:57.613Z"
+      }
+    },
     {
       "id": "579099",
       "tipo": "FREELANCE",
@@ -2902,45 +2937,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "577973",
-      "tipo": "FREELANCE",
-      "titulo": "Designer para reestruturar identidade redes sociais",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577973/Designer-para-reestruturar-identidade-redes-sociais",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Matheus Neves Cambraia",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Busco designer para reestruturar a identidade visual do meu Instagram (@mtscambraia), focado em Engenharia Civil, obras e IA aplicada à construção (SOA). O perfil já tem forte tração (21,1 mil seguidores e +1M de visitas/mês) e meu foco atual é a venda de infoprodutos. Preciso elevar a autoridade e o profissionalismo com uma estética limpa, leve, minimalista e moderna. \nDiferencial: Experiência com infoprodutores e lançamentos (com chance de parceria futura para páginas de vendas). \nEntregas: \n* Paleta de cores, tipografia e direção visual;\n* Capas minimalistas para Destaques e ajuste de foto de perfil;\n* Templates editáveis no Canva (capas de Reels, Carrosséis e Stories).\nPrazo: Início imediato (entrega em até 15 dias úteis). Por favor, envie orçamento para o pacote fechado e portfólio na área.",
-      "vista": "2026-12-01T22:27:35.410Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Identidad visual y plantillas para Instagram: encaja con Leo, pero no hay proyecto de redes en el portfolio, así que se ofrece una muestra antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Matheus!\nTo lift @mtscambraia's authority for your info products, I'd build a clean, minimal look around civil engineering and AI in construction.\nA concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nSteps: palette, type and direction; Highlight covers and profile photo fix; editable Canva templates for Reels covers, carousels and Stories. I use AI to test directions fast.\nBefore you pay anything, I'll send you one Reels cover and one carousel slide in the new direction.\nFull package: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhich of your info products should the first carousel template be built around?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 736,
-          "salida": 1717,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.061619,
-        "generada": "2026-12-01T22:26:50.195Z"
       }
     }
   ]
