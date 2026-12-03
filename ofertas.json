@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-03T16:11:43.013Z",
+  "actualizado": "2026-12-03T16:25:39.405Z",
   "ofertas": [
+    {
+      "id": "578835",
+      "tipo": "FREELANCE",
+      "titulo": "Diseñador Experto para Agencia de Marketing Automotriz",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578835/Disenador-Experto-para-Agencia-de-Marketing-Automotriz",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Marketera",
+      "contacto": "Alejandra Espinoza",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Busco un diseñador experto en la industria automotriz para colaborar con mi agencia de marketing. Necesito creatividad y conocimiento del sector para desarrollar materiales visuales orientados a marcas y campañas automotrices.\n– Piezas gráficas para campañas de marketing automotriz\n– Archivos finales listos para su uso en canales digitales\nSe requiere experiencia demostrable en diseño para la industria automotriz.\nEl trabajo está enfocado específicamente en la industria automotriz.",
+      "vista": "2026-12-03T16:25:39.405Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja con el diseño de campañas y redes, pero exige experiencia demostrable en automoción y Leo no tiene piezas del sector, así que se ofrece una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "es",
+        "carga": "media",
+        "texto": "¡Hola, Alejandra!\nEn una campaña automotriz, cada pieza tiene que vender el vehículo de un vistazo y funcionar igual de bien en el feed que en stories.\nSoy Leo, director creativo de LeoVisual.nl. Mi campaña de producto más cercana:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nAntes de que pagues nada, te envío una pieza de muestra para una de tus marcas automotrices, en formato feed y story.\nCómo lo haría: reviso el brief y la identidad de la marca, propongo una línea visual, diseño las piezas y entrego archivos finales listos para cada canal digital.\nPropuesta: 250 USD, 50 % por adelantado, entrega en 7–10 días y 2 rondas de cambios.\n¿Cuántas piezas y para qué canales necesitas en la primera campaña?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 560,
+          "salida": 1587,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.058315,
+        "generada": "2026-12-03T16:25:37.656Z"
+      }
+    },
     {
       "id": "578825",
       "tipo": "FREELANCE",
@@ -2902,45 +2941,6 @@
         },
         "costeUSD": 0.0112254,
         "generada": "2026-12-01T17:25:59.965Z"
-      }
-    },
-    {
-      "id": "577721",
-      "tipo": "FREELANCE",
-      "titulo": "Cute Animal Illustrations for Pet Food Packaging and Social Media",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577721/Cute-Animal-Illustrations-for-Pet-Food-Packaging-and-Social-Media",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Tahrim Ahmed",
-      "solicitantes": 22,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need an illustrator for my pet food company to create cute, friendly animal illustrations for product packaging and social media. My budget for this project is $800. I want engaging artwork that supports a warm, approachable pet-food brand presence across these channels.\n– Cute, friendly animal illustrations for pet food product packaging\n– Social-media-ready animal illustration assets\nAn illustrator with experience creating animal-focused artwork for commercial brand use.\nCute, friendly, and approachable animal illustration style.\nThe illustrations will be used across both product packaging and social media.",
-      "vista": "2026-12-01T15:25:09.860Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es ilustración y no hay proyecto igual en el portfolio, pero Leo puede hacerla; se envía ofreciendo una muestra gratis antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Tahrim,\nCute, friendly animals that feel just as warm on a pet food pack as in a social post are what will make your brand feel approachable.\nBefore you pay anything, I'll send you one sample animal character, mocked up on a pack and an Instagram post.\nMy approach: agree on the animals and mood, show 2 style directions, refine the chosen one, then deliver print-ready packaging files plus feed and story formats for social.\nI'm Leo Gómez, creative director at LeoVisual.nl.\nPrice: 800 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes included.\nWhich animals should come first: dogs, cats, or both?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 800,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 573,
-          "salida": 1197,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.050567,
-        "generada": "2026-12-01T15:25:08.756Z"
       }
     }
   ]
