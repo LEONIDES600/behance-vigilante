@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-03T21:25:58.712Z",
+  "actualizado": "2026-12-03T23:08:59.531Z",
   "ofertas": [
+    {
+      "id": "374107",
+      "tipo": "FULLTIME",
+      "titulo": "Disenadora Grafica Digital Content Creator",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374107/Disenadora-Grafica-Digital-Content-Creator",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-03T23:08:59.531Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "579327",
       "tipo": "FREELANCE",
@@ -2917,26 +2937,6 @@
         },
         "costeUSD": 0.070871,
         "generada": "2026-12-01T22:37:47.572Z"
-      }
-    },
-    {
-      "id": "358061",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Design Intern",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/358061/Graphic-Design-Intern",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-01T22:31:15.756Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
