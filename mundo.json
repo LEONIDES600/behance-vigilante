@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-03T14:46:59.940Z",
+  "actualizado": "2026-12-03T20:05:12.511Z",
   "ofertas": [
+    {
+      "id": "166697",
+      "tipo": "CONTRACT",
+      "titulo": "AI Science Writer, Nebius Academy (Contract)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Nebius",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n About Nebius Academy and Nebius Science \n",
+      "vista": "2026-12-03T20:05:12.511Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de periodismo científico que pide experiencia en investigación de IA/ML, analizar papers y presentar webinars en cámara: no es un servicio de Leo y su inglés es B1.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1479,
+          "salida": 514,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.040531,
+        "generada": "2026-12-03T20:05:11.665Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "165985",
       "tipo": "CONTRACT",
@@ -3946,46 +3986,6 @@
         },
         "costeUSD": 0.015137399999999999,
         "generada": "2026-11-30T14:54:56.886Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "anyone-ai/jobs/research-scientist-remote-us-latam",
-      "tipo": "CONTRACTOR",
-      "titulo": "Research Scientist (Remote/US/LATAM)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/anyone-ai/jobs/research-scientist-remote-us-latam?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "empresa": "Anyone AI",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Research Scientist, LLM Evaluations & Benchmarking\n Anyone AI Labs\n Reports to: CEO · Remote / LatAm / US\n The role Evaluation is one of the hardest open problems in AI: we still don't have reliable ways to measure what frontier models can and can't do, and the field mostly runs on benchmarks that are saturated, contaminated, or measuring the wrong thing. You'll own that problem at Anyone AI , measuring frontier model capability.\n This is a research role at heart: you decide what a good evaluation is , design the benchmarks that prove it, and defend the methodology under lab scrutiny. You'll build frontier-grade evaluation packages across reasoning, coding, agents, tool use, and multi-modal — grounded in expert-verified truth, validated against multiple models, and QC'd to survive buyer-si",
-      "vista": "2026-11-30T12:51:07.376Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de investigador en evaluación de LLM que pide publicaciones y benchmarks, solo para residentes en EE. UU. o Latinoamérica e inglés fluido.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1589,
-          "salida": 367,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.038031,
-        "generada": "2026-11-30T12:51:06.013Z"
       },
       "fuente": "himalayas"
     }
