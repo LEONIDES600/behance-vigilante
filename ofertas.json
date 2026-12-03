@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-03T12:27:32.619Z",
+  "actualizado": "2026-12-03T14:12:31.949Z",
   "ofertas": [
+    {
+      "id": "374037",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Design Intern",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374037/Graphic-Design-Intern",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-03T14:12:31.949Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374031",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374031/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-03T14:12:31.949Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374019",
+      "tipo": "FULLTIME",
+      "titulo": "graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374019/graphic-designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-03T14:12:31.949Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "578687",
       "tipo": "FREELANCE",
@@ -2976,123 +3036,6 @@
         },
         "costeUSD": 0.063771,
         "generada": "2026-12-01T11:36:41.958Z"
-      }
-    },
-    {
-      "id": "577591",
-      "tipo": "FREELANCE",
-      "titulo": "Corporate Videographer",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577591/Corporate-Videographer",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Kaaya Prime Realty LLC",
-      "contacto": "Visalakshy Ramasamy",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Shoot professional property walkthroughs, real estate tours and promotional videos.\nPlan and create engaging Instagram Reels, YouTube Shorts and other social media content.\nCapture and produce videos featuring the CEO, including interviews, business insights, market updates, leadership messages and professional appearances.\nDevelop and maintain the CEO's personal brand through consistent and engaging video content.\nCover CEO meetings, corporate events, business activities and company functions.\nFilm agent interviews, client testimonials, recruitment campaigns and team activities.\nHandle cameras, gimbals, lighting, microphones and other video equipment.\nEdit videos with professional transitions, effects, subtitles, music and branding elements.\nCoordinate with the CEO, management, marketing and sales teams to develop creative content ideas.\nEnsure consistent visual quality and brand identity across all platforms.\nMaintain organised footage, video files and completed projects.",
-      "vista": "2026-12-01T10:37:13.498Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Hay que estar allí para grabar con cámara los recorridos por las propiedades, los eventos y las reuniones del CEO, y Leo no puede hacerlo desde Ámsterdam aunque la oferta diga que es remota.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 721,
-          "salida": 494,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.037099,
-        "generada": "2026-12-01T10:37:12.533Z"
-      }
-    },
-    {
-      "id": "577581",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Designer – Sports & Social Media (Remote Freelance)",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577581/Graphic-Designer-Sports-Social-Media-(Remote-Freelance)",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Hello Padel",
-      "solicitantes": 7,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Hello Padel is an international padel education brand based in Spain. We are looking for a talented graphic designer for a long-term, fully remote freelance collaboration.\nOur goal is to elevate our Instagram feed with daily content combining:\n- Creative sports and editorial graphics.\n- Educational carousels and tactical analysis.\n- Reel covers and YouTube thumbnails.\n- Course and certification promotions.\nWe provide brand guidelines, templates, professional photography, graphic resources and support from our senior designer.\nWe value creativity, visual consistency, autonomy and AI skills.\nInitial budget: $250/month, with an agreed workload and potential for growth.\nInstagram: @hello_padel",
-      "vista": "2026-12-01T10:25:46.296Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño continuo para Instagram y miniaturas de YouTube, encaja con sus servicios y valoran la IA; el presupuesto mensual es bajo para un volumen diario.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi!\nTurning daily padel content into a consistent Instagram feed, from tactical carousels to reel covers and YouTube thumbnails, is the kind of long-term work I enjoy. I'm Leo Gómez, creative director at LeoVisual.nl.\nI work with AI as a tool: GPT Image and Nano Banana Pro for visual concepts, Adobe and motion graphics for the final pieces, always inside your brand guidelines and templates.\nBefore you pay anything, I'll send you one tactical carousel and one reel cover built from your photography.\nTerms: 250 USD/month, 50% upfront, first batch of posts in 7–10 days, then a steady weekly flow, with 2 rounds of changes per piece.\nHow many posts per week do you expect at the start, and who will send me the tactical content for the carousels?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días para el primer lote, luego entrega continua",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 616,
-          "salida": 1647,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.059739,
-        "generada": "2026-12-01T10:25:45.402Z"
-      }
-    },
-    {
-      "id": "577567",
-      "tipo": "FREELANCE",
-      "titulo": "Short-form video editor for a fashion & accessories brand: Reels, ads, ongoing",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577567/Short-form-video-editor-for-a-fashion-accessories-brand-Reels-ads-ongoing",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "BYND",
-      "contacto": "yael rapoport",
-      "solicitantes": 5,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We're a new premium accessories brand launching in New York and LA, for women whose day doesn't slow down. We have a large library of campaign and studio footage and need an editor to turn it into a steady flow of Reels and ad variations.\nYou're a fit if:\n– your short-form work has a fashion, beauty or lifestyle eye\n– you can find a story in raw footage, not just cut to a script\n– you're quick and consistent; this is ongoing work\nWe'll start with a short paid test, then work ongoing with the best fit.\nTo apply, send 3 short-form pieces you're proudest of (one line each on what you did) and your typical rate per Reel.\nPaid test: 2 Reels (9:16, 15–30s) cut from the same footage set. Ongoing: a regular flow of Reels and ad variations, including hook variations of winning edits.",
-      "vista": "2026-12-01T09:25:16.333Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Edición de Reels y variaciones de anuncios para una marca de moda: encaja con sus servicios, con prueba pagada y trabajo continuo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Yael,\nTurning your campaign and studio footage into Reels for women whose day doesn't slow down means finding the story, not just cutting.\nI'm Leo, creative director at LeoVisual.nl. Two fashion pieces I'm proud of:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nSwimwear film: concept, edit, pacing and sound.\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nEyewear campaign: idea, edit, motion and sound.\nFor the test I'd go through the footage set, pick two different stories, cut both 9:16 at 15–30s and add a hook option for each.\nPaid test: 250 USD for the 2 Reels, 50% upfront, delivered in 2–5 days, 2 rounds of changes.\nWhich accessories should lead the first two Reels?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 676,
-          "salida": 2221,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.071459,
-        "generada": "2026-12-01T09:25:03.665Z"
       }
     }
   ]
