@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-03T16:37:58.058Z",
+  "actualizado": "2026-12-03T17:25:56.952Z",
   "ofertas": [
+    {
+      "id": "578865",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Design for a Field Guide Graphics Series",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578865/Graphic-Design-for-a-Field-Guide-Graphics-Series",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Nature's Boon",
+      "contacto": "ADAM SANDERS",
+      "solicitantes": 8,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Icon Designer for a Printed Bird Field Guide Series (21 piece custom icon set)\nWe publish a popular series of printed bird field guides for US states. Each guide covers about 200 birds, and every bird entry carries a small row of information graphics beside the bird photo.\nWe need one matched set of those graphics, designed to the standard of a National Geographic or Smithsonian field guide. The same set will be used in every guide in the series, so this is work that will be seen in many printed books.\nWHAT YOU WILL DESIGN\n1. Seasons. One compact mark that shows which seasons a bird is present, built from spring, summer, fall and winter. It counts as a single graphic and is delivered in every combination, from one season through all four.\n2. Size. Eight graphics, each showing a bird silhouette against our spiral bound field guide, drawn true to scale. The eight size bands run from birds under 5 inches to birds over 40 inches.\n3. Habitat. Eleven icons. Backyard, Towns and Cities, Pine Forest, Oak Woodland, Fields and Prairie, Desert and Brush, Mountains and Canyons, Lakes and Ponds, Rivers and Streams, Marshes and Wetlands, Beaches and Coast.\n4. Rarity. One feather design shown as one, two or three feathers.\nThat is 21 graphics in total. One seasons mark, eight size graphics, eleven habitat icons and one rarity mark.\nVector artwork for every graphic in SVG and PDF, ready to place in Adobe InDesign.\nCMYK color, with the values listed for each color in the set.\nNo live fonts in ",
+      "vista": "2026-12-03T17:25:56.952Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es diseño gráfico vectorial que Leo puede hacer, pero piden sets de iconos en el portfolio y no hay ninguno, así que la carta ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Adam,\nIcons that read at 8 mm under gloss, next to a bird photo, need one strict system: same stroke, same corners, few shapes.\nA concept identity I designed, with a small considered palette:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nFor legibility: solid fills, one heavy uniform stroke, no thin details, and every icon test-printed at 8 mm before delivery.\nBefore you pay anything, I'll send you two habitat icons, Pine Forest and Lakes and Ponds, in a muted CMYK palette.\nI work in Adobe. 1000 USD for all 21 graphics as outlined SVG/PDF plus key page, 50% upfront, 7–10 days, 2 rounds of changes.\nShould the size silhouettes share the palette or stay one neutral tone?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1499,
+          "salida": 1919,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.068711,
+        "generada": "2026-12-03T17:25:55.434Z"
+      }
+    },
     {
       "id": "578851",
       "tipo": "FREELANCE",
@@ -2902,45 +2941,6 @@
         },
         "costeUSD": 0.073739,
         "generada": "2026-12-01T18:25:03.097Z"
-      }
-    },
-    {
-      "id": "577797",
-      "tipo": "FREELANCE",
-      "titulo": "Minimal Rigid Magnetic Box Packaging Design for an Aesthetic Treatment Brand",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577797/Minimal-Rigid-Magnetic-Box-Packaging-Design-for-an-Aesthetic-Treatment-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Kanyapat Yuenyong",
-      "solicitantes": 4,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We are Made Your Day Co., Ltd. in Thailand, seeking a designer to create a 17 × 27 × 8.5 cm rigid magnetic-closure product box for an aesthetic treatment brand. The scope is design only, with a primary focus on the interior; we will manage printing and production ourselves. Please create the dieline, apply our existing exterior artwork to it, redesign the interior and content layout using text we provide, and produce an interior mockup showing the placement of four products, each no larger than 5 cm. The visual direction should be clean and minimal, with a knowledge-focused tone.\n– Custom dieline for a 17 × 27 × 8.5 cm rigid box with magnetic closure\n– Print-ready packaging artwork with the existing exterior design placed on the new dieline\n– Redesigned interior layout incorporating client-provided text\n– Interior mockup showing placement of four products, each no larger than 5 cm\nClean, minimal, and knowledge-focused.\nPrinting and production will be handled by the client. Product dimensions and all interior text will be supplied by the client.",
-      "vista": "2026-12-01T17:26:01.283Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es diseño de packaging (minimalista, el interior es lo principal) y remoto; no hay una caja rígida en el portfolio, así que la carta ofrece una muestra del interior.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Kanyapat,\nA clean, knowledge-focused interior for your 17 × 27 × 8.5 cm magnetic box needs a calm layout where your text guides the user around the four products.\nI'm Leo, creative director at LeoVisual.nl. A concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one interior layout direction with your text and the four product slots.\nSteps: dieline, your exterior artwork placed on it, interior redesign, product mockup, print-ready files.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already know the board thickness your printer will use, so the dieline matches it?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 763,
-          "salida": 1423,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.055847,
-        "generada": "2026-12-01T17:25:55.164Z"
       }
     }
   ]
