@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-03T14:24:27.563Z",
+  "actualizado": "2026-12-03T15:21:21.420Z",
   "ofertas": [
+    {
+      "id": "374073",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374073/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-03T15:21:21.420Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "373951",
       "tipo": "FULLTIME",
@@ -2940,45 +2960,6 @@
         },
         "costeUSD": 0.034219,
         "generada": "2026-12-01T14:37:58.958Z"
-      }
-    },
-    {
-      "id": "577709",
-      "tipo": "FREELANCE",
-      "titulo": "Freelance Video Editing and Motion Design for Frizti Vertical Documentaries",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577709/Freelance-Video-Editing-and-Motion-Design-for-Frizti-Vertical-Documentaries",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Frizti, an international educational media brand",
-      "contacto": "Nathan Angkotta",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm seeking an exceptionally talented freelance video editor and motion designer for Frizti, an international educational media brand with over 231,000 TikTok followers. The budget is negotiable based on quality and experience, and I would like to begin with a paid editing test with potential for recurring projects. I need premium 2–3 minute vertical documentaries exploring the history of everyday objects, fashion, inventions, and culture. I will provide scripts and original camera footage; you will manage complete post-production, including visual-asset and music sourcing. The work must demonstrate cinematic storytelling, sophisticated editorial design, strong typography, archival imagery, custom motion graphics, and sound design. I am not seeking generic talking-head edits or template-based social media content, so exceptional visual taste and close attention to detail are essential.\n– Premium 2–3 minute vertical documentary edits for TikTok/social media\n– Complete post-production, including sourced visual assets, music, custom motion graphics, typography, and sound design\n– A paid editing test demonstrating cinematic documentary storytelling\nExceptionally talented freelance video editor and motion designer with strong cinematic storytelling skills, sophisticated editorial design ability, and exceptional visual taste. Must avoid generic talking-head and template-based social-media editing.\nCinematic, premium documentary style with sophisticated editorial design, archival im",
-      "vista": "2026-12-01T14:38:13.358Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Edición de vídeo y motion para documentales verticales: encaja con su trabajo, es remoto y empieza con una prueba pagada.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Nathan,\nA 2–3 minute vertical documentary on the history of an everyday object depends on pacing, typography and sound, not on templates.\nI'm Leo, creative director at LeoVisual.nl. Closest to that cinematic storytelling:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nFor the paid test: I build the story beats from your script, cut your footage to them, source archival imagery and music, design custom type and motion graphics in After Effects, then finish with sound design in Premiere.\nPrice: 500 USD per documentary, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich topic would you like for the test, and do you have a type or color style guide for Frizti?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 943,
-          "salida": 1404,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.032825400000000005,
-        "generada": "2026-12-01T14:38:11.460Z"
       }
     }
   ]
