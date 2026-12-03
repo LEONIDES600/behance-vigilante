@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-03T16:25:39.405Z",
+  "actualizado": "2026-12-03T16:37:58.058Z",
   "ofertas": [
+    {
+      "id": "578851",
+      "tipo": "FREELANCE",
+      "titulo": "Food Product Label Design for a Food Company",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578851/Food-Product-Label-Design-for-a-Food-Company",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Smak Dab Foods Ltd.",
+      "contacto": "Carly Minish",
+      "solicitantes": 14,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m seeking a label designer for our food company, with a budget of $500–$1,000 per label. The work involves creating professional product label designs suitable for food packaging.\n– Professionally designed food product label artwork\n– Print-ready label files suitable for food packaging",
+      "vista": "2026-12-03T16:37:58.058Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Diseño de etiquetas de comida encaja como packaging: solo hay un concepto de marca en el portfolio, así que se ofrece una muestra gratis.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Carly,\n\nSmak Dab Foods needs food labels that look professional on the shelf and arrive as print-ready files.\nThe closest piece in my work is a concept identity and packaging I designed for a sun tea brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: review your products and brand, show two label directions on your pack, refine the chosen one, and deliver print-ready files to your printer's specs.\nBefore you pay anything, I'll send you one label direction mocked up on one of your products.\nPrice: 1,000 USD per label, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich product comes first, and do you already have your printer's dieline?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 470,
+          "salida": 1605,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.058315,
+        "generada": "2026-12-03T16:37:56.996Z"
+      }
+    },
     {
       "id": "578835",
       "tipo": "FREELANCE",
@@ -2902,45 +2941,6 @@
         },
         "costeUSD": 0.055847,
         "generada": "2026-12-01T17:25:55.164Z"
-      }
-    },
-    {
-      "id": "577769",
-      "tipo": "FREELANCE",
-      "titulo": "Aperfeiçoamento de Modelagem 3D para Robô Humanoide de Meio Corpo",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577769/Aperfeicoamento-de-Modelagem-3D-para-Robo-Humanoide-de-Meio-Corpo",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "jasmin dansa",
-      "solicitantes": 7,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Estou procurando um profissional especializado em modelagem 3D e design industrial para aperfeiçoar a modelagem de um robô humanoide de meio corpo. O trabalho será baseado em referências visuais já desenvolvidas e terá foco na fabricação de peças físicas por impressão 3D.\n– Modelo 3D refinado de um robô humanoide de meio corpo, preparado para fabricação física\n– Arquivos de modelagem adequados para impressão 3D das peças do robô\nProfissional especializado em modelagem 3D e design industrial, com experiência em preparação de peças para impressão 3D.\nAs referências visuais do robô já foram desenvolvidas e servirão como base para o refinamento da modelagem.",
-      "vista": "2026-12-01T17:26:01.283Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden modelado técnico de diseño industrial y piezas listas para imprimir en 3D, una especialidad CAD que Leo no puede entregar.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 643,
-          "salida": 384,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0112254,
-        "generada": "2026-12-01T17:25:59.965Z"
       }
     }
   ]
