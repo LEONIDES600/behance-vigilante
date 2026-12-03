@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-03T01:26:36.076Z",
+  "actualizado": "2026-12-03T07:26:09.755Z",
   "ofertas": [
+    {
+      "id": "578595",
+      "tipo": "FREELANCE",
+      "titulo": "Meta Ads Poster Design for Insurance",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578595/Meta-Ads-Poster-Design-for-Insurance",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "GAJERA INSURANCE",
+      "contacto": "Gajera insurance",
+      "solicitantes": 19,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a poster designed for Meta ads promoting insurance services. The design should be optimized for use in paid social media advertising.\n– Insurance-focused Meta ads poster design\n– Social-media-ready final artwork for ad placement\nThe poster is intended for insurance promotion through Meta ads.",
+      "vista": "2026-12-03T07:26:09.755Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Póster de anuncio para Meta: diseño gráfico de anuncios para redes, encaja con sus servicios y el presupuesto es bueno.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi!\nAn insurance poster for Meta ads has to make one clear promise that people can read in a second while they scroll.\nI'm Leo, creative director at LeoVisual.nl. My closest work is this product campaign:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd do it: one strong headline with the key benefit, a visual that builds trust, your logo and a clear call to action. Then I'd export the final artwork in 1:1, 4:5 and 9:16 for feed, stories and reels placements.\nPrice: 1000 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich insurance service should the poster promote first (health, life, car or another), and do you already have brand colours?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 483,
+          "salida": 1351,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.053287,
+        "generada": "2026-12-03T07:26:08.994Z"
+      }
+    },
     {
       "id": "578541",
       "tipo": "FREELANCE",
@@ -3018,45 +3057,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "577463",
-      "tipo": "FREELANCE",
-      "titulo": "Logo Design for a New Digital Art Podcast Launch",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577463/Logo-Design-for-a-New-Digital-Art-Podcast-Launch",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "jesus saavedra",
-      "solicitantes": 10,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m launching a new podcast specializing in digital art and need a logo designer to create its visual identity. My budget is around $200, and the logo should support the podcast’s launch and be able to stand on its own.\n– Custom logo concept for the digital art podcast\n– Final logo files suitable for podcast branding and digital use\nWe are looking for something that is like anime and Marathon (the Bungie game) were clashing. I can provide examples.\nThe podcast specializes in nerd culture anime, mecha, video games & everything that one weird kid would be into.",
-      "vista": "2026-12-01T03:26:20.589Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es un logo de podcast con buen presupuesto, pero Leo no tiene un logo igual en el portfolio, así que la carta ofrece una muestra antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Jesus!\nA logo where anime clashes with Marathon's hard graphic sci-fi look is a great brief for a podcast about mecha, games and nerd culture.\nI'm Leo, creative director at LeoVisual.nl. A concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: study your examples, sketch 3 directions mixing bold Marathon-style type and grids with anime/mecha energy, refine one, then deliver SVG, PNG and a square podcast cover version.\nBefore you pay anything, I'll send you one logo direction mocked up as your podcast cover.\nPrice: 200 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nDo you already have the podcast name and a color palette in mind?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 200,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 555,
-          "salida": 1315,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.052855,
-        "generada": "2026-12-01T03:26:19.549Z"
       }
     }
   ]
