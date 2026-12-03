@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-03T14:12:31.949Z",
+  "actualizado": "2026-12-03T14:13:57.855Z",
   "ofertas": [
+    {
+      "id": "578741",
+      "tipo": "FREELANCE",
+      "titulo": "Анимация Для Мобильного Приложения",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578741/animacija-dlja-mobilnogo-prilozhenija",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Yumisa App",
+      "solicitantes": 20,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a talented 2D Character Animator / Motion Designer to bring our mascot to life for Yumisa, an AI-powered calorie tracking mobile app.\nOur mascot is a cute panda that plays a central role in the user experience. It reacts to user actions, eats food, expresses emotions, and celebrates achievements.\nThe character has already been designed in Figma. We are looking specifically for an animator, not an illustrator.\nOur goal is to create juicy, expressive, playful, and visually satisfying animations with a strong sense of personality. We value natural movement, squash and stretch, expressive facial animation, and attention to detail.\nOur main quality benchmark is BitePal:\nhttps://play.google.com/store/apps/details?id=com.pookies.food.ai\nOur app:\nhttps://play.google.com/store/apps/details?id=com.yumisa.app\nExperience in character animation, casual mobile games, interactive mascots, Lottie, or Rive is highly appreciated.\nPlease include 2–3 examples of your most relevant character animations when applying.\nWe are interested in long-term collaboration with the right candidate.\n• Review the existing 2D panda character and design assets in Figma.\n• Prepare the character assets for animation while preserving its visual identity.\n• Create a consistent set of expressive character animations for different emotional and functional states, including:\n - Idle / breathing\n - Eating / feeding\n - Happiness\n - Celebration\n - Curiosity\n - Waiting\n - Sadness\n - Sleeping\n• Create sea",
+      "vista": "2026-12-03T14:13:57.855Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es animación 2D de personaje (Lottie/Rive), cerca del motion de Leo pero sin animaciones de personaje en el portfolio: se envía ofreciendo una muestra corta antes de que paguen.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\nYour panda has to feel alive in every state, from a soft idle breath to a juicy squash-and-stretch celebration when a user hits a goal.\nI'm Leo, creative director at LeoVisual.nl. My closest motion work:\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nBefore you pay anything, I'll send you a short idle loop of your panda built from your Figma file.\nPlan: rig your Figma layers in After Effects, animate the 8 states as seamless loops with smooth transitions, then deliver Lottie files, video previews and editable sources.\n1000 USD, 50% upfront, 2–3 weeks, 2 rounds of changes.\nWhich state should the paid test focus on, and is Lottie or Rive your preferred format?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–3 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1016,
+          "salida": 2336,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.075119,
+        "generada": "2026-12-03T14:13:56.736Z"
+      }
+    },
     {
       "id": "374037",
       "tipo": "FULLTIME",
@@ -2997,45 +3036,6 @@
         },
         "costeUSD": 0.039659,
         "generada": "2026-12-01T12:25:55.753Z"
-      }
-    },
-    {
-      "id": "577629",
-      "tipo": "FREELANCE",
-      "titulo": "Создание Двух Коротких AI-Мультфильмов Для Парфюмерного Бренда",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577629/sozdanie-dvuh-korotkih-AI-multfilmov-dlja-parfjumernogo-brenda",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Victoria Govorova",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Мне нужны AI-креаторы для коммерческого проекта: необходимо создать два коротких AI-мультфильма для парфюмерного бренда. Ролики должны быть подготовлены для коммерческого использования и передавать эстетику бренда.\n– Два коротких AI-мультфильма для парфюмерного бренда (вертикальный формат для социальных сетей)\n– Готовые видеоролики, пригодные для коммерческого использования\nТребуются AI-креаторы с опытом создания коротких анимационных роликов.\nПроект имеет коммерческое назначение.\nНеобходимо создать 2 коротких AI-мультфильма для парфюмерного бренда.\nБудем рады получить:\n- Портфолио и примеры похожих работ.\n- Стоимость создания одного и двух роликов.\n- Сроки производства.\n- Информацию о том, что входит в стоимость.\nВажно: опыт создания AI-анимации, мультфильмов или рекламных роликов.\nЕсли вам интересен проект - присылайте примеры работ и контакты в личные сообщения.",
-      "vista": "2026-12-01T11:36:43.201Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Son dos vídeos verticales animados con IA para una marca de perfume, que encajan con su trabajo de anuncios con IA; el presupuesto llega a 250 USD.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Victoria!\nTwo vertical AI cartoons for a perfume brand should carry the fragrance's mood in every frame, with the bottle as the hero.\nI'm Leo, creative director at LeoVisual.nl. My closest work:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nMy process: script and style frames from your brand assets, animation in Kling and Seedance, then editing and sound in Premiere, delivered as 9:16 files ready for commercial use.\nBefore you pay anything, I'll send you one style frame of your bottle in the cartoon look.\n250 USD for both videos, including 2 rounds of changes; 50% upfront, delivery in 7–10 days.\nDo you already have a story for each video, or should I propose two concepts?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 774,
-          "salida": 1817,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.063771,
-        "generada": "2026-12-01T11:36:41.958Z"
       }
     }
   ]
