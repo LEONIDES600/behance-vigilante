@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-03T08:33:17.122Z",
+  "actualizado": "2026-12-03T10:34:11.334Z",
   "ofertas": [
+    {
+      "id": "grail-talent/jobs/creator-manager-paris-3732165503",
+      "tipo": "FULL_TIME",
+      "titulo": "Creator Manager - Paris",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/grail-talent/jobs/creator-manager-paris-3732165503?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "France",
+      "empresa": "Grail Talent",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Fully Remote - Work from anywhere 🌍\n Flexible hours - Choose your own schedule ⏰\n No Base Salary - Uncapped commission means unlimited earning potential! 💸\n We're looking for the best managers France has to offer! If you like the idea of taking control of your earnings, keep reading...\n About us:\n Grail Talent is an Influencer Management Agency that connects our diverse and carefully curated roster of content creators with digital marketing opportunities, working with brands and record labels to advertise products and music on social media through influencer promotion and performance marketing.\n We work with some of the biggest players in Music and New Media, including Sony Music Entertainment and Amazon Prime Video, to help promote the next viral sensation or hit show. In doing so, we a",
+      "vista": "2026-12-03T10:34:11.333Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de gestión de talento y ventas, pagado solo a comisión y orientado al mercado francés; no tiene nada que ver con los servicios creativos de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1353,
+          "salida": 375,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.037247,
+        "generada": "2026-12-03T10:34:10.352Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "fistrek/jobs/programador-junior-automatizacion-de-procesos-con-camunda",
       "tipo": "FULL_TIME",
@@ -3952,46 +3992,6 @@
         "generada": "2026-11-30T10:49:01.041Z"
       },
       "fuente": "himalayas"
-    },
-    {
-      "id": "157933",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Bosnian",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/157933-ai-trainers-network-bosnian",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Europe",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-11-30T07:17:03.555Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pide bosnio nativo y vivir en Bosnia y Herzegovina; además es anotación de datos, no un servicio creativo de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1116,
-          "salida": 338,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.035559,
-        "generada": "2026-11-30T07:16:53.097Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
