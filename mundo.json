@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-03T10:34:11.334Z",
+  "actualizado": "2026-12-03T13:42:34.478Z",
   "ofertas": [
+    {
+      "id": "165952",
+      "tipo": "CONTRACT",
+      "titulo": "AI Enablement and Learning Specialist",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/165952-ai-enablement-and-learning-specialist-2",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "EMEA",
+      "empresa": "Superside",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Superside is reinventing how its people learn, and we're looking for someone to help bring that vision to life in practical, AI-powered ways.\n As an AI Enablement and Learning Specialist, you'll join the Learning Enablement and Transformation team. You'll work closely with the person leading our learning strategy, turning goals and ideas into working solutions: Claude-supported resources, automated workflows, and well-organized knowledge that people can actually find and use. You'll also keep the systems and knowledge behind our learning programs in good order, so everything runs smoothly with little manual effort.\n This isn't a traditional L&D role. If you love working with information, enjoy building with AI and automation tools, and care about how people learn, you'll feel at home here.",
+      "vista": "2026-12-03T13:42:34.478Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Rol remoto EMEA de implementación de IA y automatización (flujos, onboarding automatizado, conocimiento en Notion), que encaja con los sistemas de agentes y n8n/Make de Leo.",
+        "categoria": "AGENTES",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\n\nTurning learning goals into AI-supported resources and a mostly automated async onboarding for new joiners is the kind of system I enjoy building end to end.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam. I design and build AI agent systems and automations for businesses: one agent per department, daily reports, WhatsApp and Telegram agents, built with n8n and Make.\nhttps://www.behance.net/gallery/257253261/AI-Agent-Offices-A-Day-Inside-Three-Businesses\nFor Superside, I would start by mapping your learning knowledge in Notion and Sana LMS. Then I would prototype one AI-supported resource and one automation, for example enrolment reminders and tracking, test them with real learners and keep the ones that work.\nI also make short video and motion content, which helps when a module needs to be clear and simple.\nI work remotely and async from Amsterdam, and I'm happy to do a test task.\nWhich part would you like to automate first: onboarding, or enrolments and reporting?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1510,
+          "salida": 1504,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.060455,
+        "generada": "2026-12-03T13:42:33.266Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "grail-talent/jobs/creator-manager-paris-3732165503",
       "tipo": "FULL_TIME",
@@ -3950,46 +3990,6 @@
         },
         "costeUSD": 0.038667,
         "generada": "2026-11-30T10:48:55.880Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "inv/jobs/social-media-annotator-freelance-ai-trainer-project-1480921907",
-      "tipo": "CONTRACTOR",
-      "titulo": "Social Media Annotator - Freelance AI Trainer Project",
-      "presupuesto": "16–28 USD/h",
-      "enlace": "https://himalayas.app/companies/inv/jobs/social-media-annotator-freelance-ai-trainer-project-1480921907?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Ireland",
-      "empresa": "Invisible Technologies",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Are you a Social Media Annotation eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for users everywhere. That training data begins with you—we need your expertise to help power the next generation of AI.\n We’re looking for Social Media Annotation who will be reviewing videos, posts, and other media from social media networks. You will be assessing whether certain criteria are met. You will also be assessing model outputs across various categories and determining if the outputs meet the criteria specified.\n On a typical day, you will converse with t",
-      "vista": "2026-11-30T10:49:02.390Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es anotación de datos y entrenamiento de IA, no un servicio creativo, y piden nivel nativo (inglés, puesto en Irlanda), mientras que Leo tiene B1.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 914,
-          "salida": 407,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0127694,
-        "generada": "2026-11-30T10:49:01.041Z"
       },
       "fuente": "himalayas"
     }
