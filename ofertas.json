@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-03T07:26:09.755Z",
+  "actualizado": "2026-12-03T08:25:56.904Z",
   "ofertas": [
+    {
+      "id": "578621",
+      "tipo": "FREELANCE",
+      "titulo": "Sviluppo Del Brand Kit Per XTERRA",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578621/Sviluppo-Del-Brand-Kit-Per-XTERRA",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "XTERRA",
+      "contacto": "Guglielmo Carfagnini",
+      "solicitantes": 4,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a talented and experienced Brand Designer to support the development of the XTERRA Brand Kit. XTERRA is a global outdoor sports and adventure brand that brings together athletes, outdoor enthusiasts and communities around the world. The objective of this project is to build upon our existing brand identity and develop a cohesive, recognizable and scalable visual system that reflects our brand values and can be applied across different markets, events, digital platforms and physical touchpoints. We are looking for a designer with strong experience in branding, visual identity systems, typography and art direction, who can combine strategic thinking with contemporary design and strong attention to detail. Experience with sports, outdoor or lifestyle brands is a plus. The selected designer will collaborate directly with our internal team. All the necessary materials, existing brand assets, creative direction, visual references and expected deliverables are included in the attached project brief.\nThe expected deliverables include a comprehensive XTERRA Brand Kit and a collection of ready-to-use visual brand assets. All specific requirements, asset specifications and detailed deliverables are outlined in the attached project brief.\nAll specific requirements, asset specifications and detailed deliverables are outlined in the attached project brief.",
+      "vista": "2026-12-03T08:25:56.904Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Branding y brand kit para una marca outdoor: entra en lo que hace Leo, pero no tiene un brand kit igual en el portfolio, así que la carta ofrece una muestra antes de que pague.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Guglielmo!\nXTERRA needs one visual system that works from a race-day banner to a social post in every market, built on the identity you already have.\nI'm Leo, creative director at LeoVisual.nl. Closest work, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: audit your current assets and brief, set the type, color, grid and imagery rules, then build the brand kit and ready-to-use assets for events, digital and print.\nBefore you pay anything, I'll send you one kit page applied to an XTERRA event poster.\n2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich touchpoint should come first: events, digital or merchandise?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 817,
+          "salida": 1847,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.064543,
+        "generada": "2026-12-03T08:25:42.777Z"
+      }
+    },
+    {
+      "id": "578615",
+      "tipo": "FREELANCE",
+      "titulo": "Creative Brand Implementation From Existing Sketches",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578615/Creative-Brand-Implementation-From-Existing-Sketches",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "samar adel",
+      "solicitantes": 11,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hi I'm looking for a talented graphic designer with a strong creative eye to bring my personal brand to life.\nThe brand concept, creative direction, mood board and initial designs are already developed. I'm looking for someone who can build on the existing vision, refine the designs and translate them into a polished, cohesive and distinctive brand identity.\nThis is not a branding project from scratch, but rather a creative refinement and execution project, with room for fresh ideas and artistic input.\nI'd love to collaborate with someone who thinks outside the box, embraces unconventional ideas and has a knack for creating playful, characterful brands with a strong visual personality.\nPlease share your portfolio, particularly relevant branding and visual identity projects.\n– Refined brand identity based on the provided sketches\n– Final brand design assets in editable and export-ready formats\n- Band merch",
+      "vista": "2026-12-03T08:25:56.904Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Pide refinar una identidad de marca y hacer merch de banda; Leo solo tiene un proyecto conceptual de branding, así que se ofrece una muestra antes del pago.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Samar!\nTurning your existing sketches and mood board into a playful, characterful identity that still feels like yours, and carrying it onto band merch, is a great brief.\nI'm Leo, creative director at LeoVisual.nl. Closest reference, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: study your sketches and mood board, refine logo, type and colour, push a few bolder ideas, apply it to merch and deliver editable, export-ready files.\nBefore you pay anything, I'll send you one refined direction from your sketches mocked up on a band tee.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich merch pieces do you need first: tees, posters or stickers?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 656,
+          "salida": 1369,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.030977400000000002,
+        "generada": "2026-12-03T08:25:55.224Z"
+      }
+    },
     {
       "id": "578595",
       "tipo": "FREELANCE",
@@ -3017,46 +3095,6 @@
         },
         "costeUSD": 0.012421399999999999,
         "generada": "2026-12-01T06:25:50.082Z"
-      }
-    },
-    {
-      "id": "373719",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer (AI First)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373719/Graphic-Designer-(AI-First)",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-01T05:13:11.693Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "577489",
-      "tipo": "FREELANCE",
-      "titulo": "Non AI Childrens Book Illustration",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/577489/Non-AI-Childrens-Book-Illustration",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-01T05:06:45.994Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
