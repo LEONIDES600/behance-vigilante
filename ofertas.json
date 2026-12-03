@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-03T08:25:56.904Z",
+  "actualizado": "2026-12-03T10:25:51.588Z",
   "ofertas": [
+    {
+      "id": "578649",
+      "tipo": "FREELANCE",
+      "titulo": "Video Editing for Archaeology Documentary YouTube Videos",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/578649/Video-Editing-for-Archaeology-Documentary-YouTube-Videos",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Louise Archaeology",
+      "contacto": "Louise Bedford",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a video editor to edit archaeology documentary videos for YouTube. The work should produce engaging, polished documentary content suitable for a YouTube audience.\nThis first video would be a video on Neolithic Houses. I can supply a rough cut and some assets.\n– Edited archaeology documentary videos optimized for YouTube\n– Final exported video files ready for upload to YouTube\nDocumentary\nThe videos focus on archaeology documentary content for YouTube. English language,",
+      "vista": "2026-12-03T10:25:51.588Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Edición de vídeo documental para YouTube a partir de un montaje previo: encaja con edición, motion y sonido de Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Louise,\nA documentary on Neolithic Houses needs pacing that keeps YouTube viewers watching while the archaeology stays clear and credible.\nMy closest work, a cinematic short with story-driven editing and sound:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nHow I'd do it: tighten your rough cut around a strong opening hook, weave in your assets with clean titles and simple motion graphics, balance music and sound, then export a final file ready for upload.\nPrice: 500 USD for this first video, 50% upfront, delivery in 7–10 days, 2 rounds of revisions.\nHow long is your rough cut, and is the voiceover already recorded?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 541,
+          "salida": 1266,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.051819,
+        "generada": "2026-12-03T10:25:50.795Z"
+      }
+    },
     {
       "id": "578621",
       "tipo": "FREELANCE",
@@ -3056,45 +3095,6 @@
         },
         "costeUSD": 0.0307574,
         "generada": "2026-12-01T07:26:11.499Z"
-      }
-    },
-    {
-      "id": "577521",
-      "tipo": "FREELANCE",
-      "titulo": "faculty video editing and graphic design",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/577521/faculty-video-editing-and-graphic-design",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Frameboxx Institute of emerging media",
-      "contacto": "TRUPTI BHATI",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Job Title: Graphic Design & Video Editing Faculty\nCompany:Frameboxx Institute of Emerging Media \nLocation: Indore, Madhya Pradesh\nJob Description:\nWe are looking for a creative and skilled faculty member to train and mentor students in Graphic Design and Video Editing.\nKey Responsibilities:\n- Teach Graphic Design and Video Editing software.\n- Conduct practical training sessions and guide students through projects.\n- Help students develop creative and technical skills.\n- Mentor students in portfolio development.\n- Stay updated with the latest design and editing trends.\nRequired Skills:\n- Strong proficiency in Adobe Photoshop and Illustrator.\n- Mandatory proficiency in Adobe Premiere Pro and After Effects.\n- Good understanding of design principles and video editing techniques.\n- Excellent communication and teaching skills.\n- Passion for mentoring students.",
-      "vista": "2026-12-01T06:25:51.809Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de profesor en un instituto de Indore (India), con clases prácticas a alumnos: probablemente presencial y la docencia no es un servicio de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 697,
-          "salida": 433,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.012421399999999999,
-        "generada": "2026-12-01T06:25:50.082Z"
       }
     }
   ]
