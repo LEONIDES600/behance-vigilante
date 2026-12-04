@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-04T13:57:06.223Z",
+  "actualizado": "2026-12-04T15:04:53.178Z",
   "ofertas": [
+    {
+      "id": "entrepreneur-cooperative/jobs/ai-enabled-executive-assistant",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI-Enabled Executive Assistant",
+      "presupuesto": "1500–2500 USD/mes",
+      "enlace": "https://himalayas.app/companies/entrepreneur-cooperative/jobs/ai-enabled-executive-assistant?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Entrepreneur Cooperative",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "USD 1,500–2,500 per month · Full-time · Remote, Latin America · Contractor · About 10 spots\n Emerald is opening about 10 spots for AI-enabled executive assistants to place with our clients — mid-sized and large US companies, especially founders who need an assistant who can also put AI to work. This is not a job at Emerald. US companies hire you through Emerald as a full-time remote contractor, and the salary of USD 1,500–2,500 per month is paid for that client placement.\n Top performers who complete our screening and assessment process get an interview with Emerald and, if it goes well, join our curated group of top candidates presented directly to our most valuable US clients.\n About Emerald\n Emerald (hireemerald.com) is a Latin America recruiting and staffing company that places remote ",
+      "vista": "2026-12-04T15:04:53.178Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exige residir en Latinoamérica y un inglés B2/C1 o superior, y además es un puesto de asistente ejecutivo a tiempo completo para un cliente de EE. UU.",
+        "categoria": "AGENTES",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1562,
+          "salida": 393,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038443,
+        "generada": "2026-12-04T15:04:52.392Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "167407",
       "tipo": "FULL_TIME",
@@ -3936,46 +3976,6 @@
         },
         "costeUSD": 0.0208734,
         "generada": "2026-12-01T19:35:29.658Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mercor/jobs/music-critic-ai-trainer",
-      "tipo": "CONTRACTOR",
-      "titulo": "Music Critic - AI Trainer",
-      "presupuesto": "20–36 USD/h",
-      "enlace": "https://himalayas.app/companies/mercor/jobs/music-critic-ai-trainer?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "empresa": "Mercor",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Music & Lyrics Expert - Slovak\n Type: Contract \n Compensation: $20–$36/hour \n Location: Remote \n Duration: Up to 6 months \n Commitment: 20+ hours/week \n Role Responsibilities\n Compare AI-generated lyrics with published songs to identify similarities.\n Rate lyrics based on quality, creativity, prompt adherence, and originality.\n Evaluate whether lyrics sound natural, including word choice, slang, and regional expressions.\n Work independently and asynchronously to meet deadlines while improving AI model performance .\n Collaborate with AI ",
-      "vista": "2026-12-01T19:35:34.381Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige eslovaco nativo y experiencia como letrista o crítico musical de la escena eslovaca; no encaja con Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1582,
-          "salida": 326,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0138214,
-        "generada": "2026-12-01T19:35:33.537Z"
       },
       "fuente": "himalayas"
     }
