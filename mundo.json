@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-04T04:58:37.444Z",
+  "actualizado": "2026-12-04T06:23:09.593Z",
   "ofertas": [
+    {
+      "id": "1138497",
+      "tipo": "REMOTE",
+      "titulo": "Sermo — AI Marketer",
+      "presupuesto": "130.000–160.000 USD/año",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Sermo",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "marketing ai ads automation engineering Growth We areÂ looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impact. You'll report to a senior growth leader and work across growth, performance, SEO, lifecycle, product, data and engineering. What you'll do Build AI agents and automations that handle campaign work: content drafting and personalization, segmentation, QA and reporting Wire the martech stack together with APIs, webhooks and automation platforms so data and campaigns flow without manual effort Automate lifecycle journeys across email, SMS and push, and build frequency gove",
+      "vista": "2026-12-04T06:23:09.592Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Remoto para crear agentes de IA y automatizaciones de marketing con n8n/Make; encaja con su trabajo de agentes, aunque piden experiencia en CRM que no se menciona.",
+        "categoria": "AGENTES",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\nFinding where Sermo's marketing loses hours to manual campaign work, and replacing it with agents and automations that non-technical marketers can run on their own, is the kind of hands-on role I'm looking for.\nI'm Leo Gómez, creative director at LeoVisual.nl, based in Amsterdam (EU citizen). I build AI agent systems for businesses: one agent per department, daily reports, WhatsApp and Telegram agents, connected with n8n and Make.\nhttps://www.behance.net/gallery/257253261/AI-Agent-Offices-A-Day-Inside-Three-Businesses\nFor a home brand selling on Amazon in several European countries, I built AI agents alongside their listing images, videos, A+ content and website, so I know the content side of campaign work as well.\nAt Sermo I'd start by mapping one repetitive flow (for example campaign QA or weekly reporting), ship an agent for it, review its output against real cases to catch bad results, and measure the time saved before moving to the next one.\nI'm happy to do a practical test on one of your real workflows. RELIEF · RMjAuMTA2LjE5OC4xNjY=\nWhich marketing workflow costs your team the most time today?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 870,
+          "salida": 2162,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.071055,
+        "generada": "2026-12-04T06:23:08.623Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "finanzklar-gmbh/jobs/performance-marketing-manager-meta-ads-m-w-d",
       "tipo": "FULL_TIME",
@@ -3942,46 +3982,6 @@
         "generada": "2026-12-01T06:23:39.825Z"
       },
       "fuente": "jobicy"
-    },
-    {
-      "id": "mercor/jobs/film-vfx-expert-evaluator-ai-trainer",
-      "tipo": "CONTRACTOR",
-      "titulo": "Film & VFX Expert - Evaluator - AI Trainer",
-      "presupuesto": "70–100 USD/h",
-      "enlace": "https://himalayas.app/companies/mercor/jobs/film-vfx-expert-evaluator-ai-trainer?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "empresa": "Mercor",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Film & Video Craft Expert (Camera, VFX, Editing & Performance)\n Type: Contract \n Compensation: $70–$100/hour \n Location: Remote \n Role Responsibilities\n Evaluate pairs of AI-generated videos and choose the stronger result based on craft axes like lighting, framing, and performance.\n Write concise reasons for each judgment, using professional language similar to dailies.\n Check videos against prompts to ensure requested elements like camera moves and performances are delivered.\n Participate in calibration rounds with other raters to main",
-      "vista": "2026-12-01T05:13:13.854Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden inglés fluido y 2–4 años o más de experiencia profesional en cine o teatro como requisito obligatorio, y la entrevista con IA es en inglés; Leo tiene un B1 y menos experiencia.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1590,
-          "salida": 696,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.044615,
-        "generada": "2026-12-01T05:12:37.609Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
