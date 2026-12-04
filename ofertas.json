@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-04T12:26:23.344Z",
+  "actualizado": "2026-12-04T14:25:14.205Z",
   "ofertas": [
+    {
+      "id": "580073",
+      "tipo": "FREELANCE",
+      "titulo": "Creative Video Editing for Premium Short-Form Brand Content",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580073/Creative-Video-Editing-for-Premium-Short-Form-Brand-Content",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Emanuell Tomes",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Wir suchen einen außergewöhnlich kreativen Video Editor, der vorhandenes Rohmaterial in visuell starke, hochwertige Kurzvideo-Inhalte verwandelt. Sämtliches Raw Footage wird bereitgestellt; wir erwarten eigene kreative Vision statt einer rein instruktionstreuen Umsetzung. Entscheidend sind ein ausgeprägtes Gespür für Ästhetik, Storytelling, Musikauswahl, Rhythmus, Sounddesign und cineastisches Color Grading. Die Videos sollen sich an Premium-Brand-Kampagnen, Fashion-Filmen und modernen Lifestyle-Werbespots orientieren – nicht an generischen Social-Media-Edits oder templatebasierten Videos. Bitte teilen Sie Ihre drei kreativsten und stärksten Videoprojekte.\n– Hochwertig geschnittene Kurzvideos aus bereitgestelltem Rohmaterial\n– Kreative Postproduktion mit Musikselektion, Sounddesign und cineastischem Color Grading\nBitte drei der kreativsten und stärksten bisherigen Videoprojekte als Arbeitsproben einreichen.\nHochwertig, cineastisch und ästhetisch, inspiriert von Premium-Marken-Kampagnen, Fashion-Filmen und modernen Lifestyle-Werbespots.\nEs wird ein eigenständiger kreativer Ansatz erwartet, der über das bloße Befolgen von Schnittanweisungen hinausgeht.",
+      "vista": "2026-12-04T14:25:14.205Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Edición de vídeos cortos de marca con estética de cine y moda, en remoto, a partir del material que entregan: encaja con sus anuncios y su edición de vídeo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Emanuell,\nTurning your raw footage into short films that feel like a premium fashion or lifestyle campaign, not a template edit, means rhythm, music and grade carrying the story.\nI'm Leo, creative director at LeoVisual.nl. Two of my strongest pieces:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd work: review all footage, pitch one creative direction with music references, cut to the beat in Premiere, build the sound design, then a cinematic grade.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many videos do you need, and in which lengths and formats?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 959,
+          "salida": 1494,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.058051,
+        "generada": "2026-12-04T14:25:06.665Z"
+      }
+    },
+    {
+      "id": "374199",
+      "tipo": "FULLTIME",
+      "titulo": "3D-моделлер архитектуры (МКА / Low Poly)",
+      "presupuesto": "0 USD/mes",
+      "enlace": "https://www.behance.net/joblist/fulltime/374199/3D-modeller-arhitektury-(mka-Low-Poly)",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "iGraph",
+      "contacto": "IGRAPH STUDIO",
+      "solicitantes": 1,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "Behance",
+      "descripcion": "3D-моделлер архитектуры (МКА / Low Poly)\n Удалённая работа | Гибкий график | Стабильная загрузка | До 7 500 ₽ за рабочий день \n Создавай цифровую архитектуру вместе с iGRAPH!\n Мы — iGRAPH , студия архитектурной 3D-визуализации и моделлинга. Создаём цифровые модели архитектурных объектов, объединяя архитектуру, современные технологии и инструменты игровой индустрии.\n Одно из наших ключевых направлений — создание 3D-моделей АГР по требованиям ДИТ: оптимизированные Low Poly модели, качественная топология, запекание карт и подготовка моделей с учётом требований Unreal Engine.\n Наши проекты: igraph3d.com\n Сейчас мы расширяем команду и ищем 3D-моделлера, которому нравится технически грамотный моделлинг, работа с архитектурой и совершенствование своих профессиональных навыков.\n Если у тебя есть опыт в архитектурном моделлинге или GameDev и ты хочешь развиваться в интересном технологическом направлении — будем рады познакомиться!\n Почему стоит выбрать iGRAPH\n Стабильный поток проектов. Сосредоточься на любимом деле, а не на постоянном поиске заказчиков.\n Прозрачная система оплаты. Понятные ставки в зависимости от профессионального грейда и согласование стоимости каждой задачи до начала работы.\n Полностью удалённый формат. Работай из комфортного для тебя места.\n Гибкий график. Учитываем твой часовой пояс.\n Фриланс-формат сотрудничества. Возможность работать над проектами студии без привязки к офису.\n Поддержка на старте. Продуманная система адаптации, наставничество и помощь опытных к",
+      "vista": "2026-12-04T14:25:14.205Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden modelado 3D de arquitectura (Low Poly según los requisitos del ДИТ, 3ds Max, Unreal, lectura de planos), con más de 2 años, en ruso y pagado en rublos.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1937,
+          "salida": 318,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0150814,
+        "generada": "2026-12-04T14:25:13.510Z"
+      }
+    },
     {
       "id": "579935",
       "tipo": "FREELANCE",
@@ -2920,65 +2998,6 @@
         },
         "costeUSD": 0.051331,
         "generada": "2026-12-02T10:24:49.500Z"
-      }
-    },
-    {
-      "id": "361617",
-      "tipo": "FULLTIME",
-      "titulo": "Commercial Residential Lighting Layout Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/361617/Commercial-Residential-Lighting-Layout-Designer",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T10:04:29.538Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "578165",
-      "tipo": "FREELANCE",
-      "titulo": "Video Editing Services Per Video",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578165/Video-Editing-Services-Per-Video",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Rayees Vv",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a video editor for project-based work, with a budget of Rs 500–2,999 per video. The editor should deliver professionally edited videos based on the supplied footage and requirements.\n– Professionally edited video for each assigned project\n– Final video file ready for use",
-      "vista": "2026-12-02T09:25:06.025Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pagan en rupias (500–2.999 Rs por vídeo, unos 6–36 USD), muy por debajo del mínimo de Leo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 459,
-          "salida": 629,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.038751,
-        "generada": "2026-12-02T09:25:04.533Z"
       }
     }
   ]
