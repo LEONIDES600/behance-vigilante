@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-04T18:25:26.481Z",
+  "actualizado": "2026-12-04T22:12:22.483Z",
   "ofertas": [
+    {
+      "id": "580269",
+      "tipo": "FREELANCE",
+      "titulo": "Restaurant Branding Visual Identity Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/580269/Restaurant-Branding-Visual-Identity-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-04T22:12:22.483Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "580187",
       "tipo": "FREELANCE",
@@ -3012,45 +3032,6 @@
         },
         "costeUSD": 0.0333574,
         "generada": "2026-12-02T12:25:43.946Z"
-      }
-    },
-    {
-      "id": "373667",
-      "tipo": "FULLTIME",
-      "titulo": "Дизайнер-иллюстратор",
-      "presupuesto": "0 RUB/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/373667/dizajner-illjustrator",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "WAZZUP",
-      "contacto": "Мария Приз",
-      "solicitantes": 0,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "Привет!\n Wazzup — это востребованный B2B SaaS-продукт, которым пользуются 35 000 компаний в 173 странах. B2B SaaS-сервис, который помогает бизнесу вести продажи и клиентские коммуникации через мессенджеры прямо из CRM. Компания работает в высоком темпе, ценит ответственность, самостоятельность, честность процессов и результат.\n Ищем в команду Дизайнера-иллюстратора \n Что нужно будет делать: \n Основная задача — работа с иллюстрациями :\n Придумывать идею по теме статьи или кейса и доводить ее до готовой обложки;\n Рисовать персонажей, эмодзи и стикеры для соцсетей;\n Делать 3D-иллюстрации и объекты.\n Дополнительно нужно будет: \n Адаптировать обложки под соцсети и рекламные баннеры;\n Обрабатывать скриншоты;\n Готовить раздаточные материалы, стенды и презентации к мероприятиям;\n Рисовать иконки и графические элементы для сайта.\n Чего мы ждем от кандидата: \n Опыт работы с иллюстрациями от 2-х лет (будет плюсом, если есть опыт в IT на конкретном продукте);\n Уверенный опыт работы с композицией, типографикой и цветом, умение расставлять акценты;\n Опыт рисования «от руки» растровыми текстурными кистями (Procreate, Photoshop или аналоги);\n Опыт самостоятельного создания визуальной идеи по теме статьи или кейса и доведения её до готовой иллюстрации;\n Умение работать в заданном фирменном стиле и адаптировать макет под разные площадки;\n Опыт работы в 3D-редакторах (Blender, Cinema 4D или аналоги);\n Уверенный опыт в Figma и в подготовке макетов для передачи в работу;\n Опыт оформления презента",
-      "vista": "2026-12-02T12:25:50.982Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Puesto fijo de ilustrador que pide dibujo a mano con pinceles de textura (Procreate/Photoshop), 2 años de ilustración y equipo en ruso, algo que Leo no puede ofrecer.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1059,
-          "salida": 524,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0156894,
-        "generada": "2026-12-02T12:25:49.917Z"
       }
     }
   ]
