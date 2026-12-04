@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-04T01:25:37.578Z",
+  "actualizado": "2026-12-04T04:25:22.705Z",
   "ofertas": [
+    {
+      "id": "579549",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Design for a New Gastro Pub",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/579549/Graphic-Design-for-a-New-Gastro-Pub",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Owner of a new gastro pub",
+      "contacto": "Piccolo Papa",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for a graphic designer to support the visual design needs of my new gastro pub. The project will focus on creating professional, hospitality-focused graphics that establish an appealing presence for the venue.\n– Visual design assets for the new gastro pub\n– Foundational branded graphics suitable for hospitality marketing",
+      "vista": "2026-12-04T04:25:22.705Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Branding y gráficos para un gastropub: se puede entregar, pero no hay pieza de hostelería; se ofrece muestra gratis y el concepto Sun Tea.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nA new gastro pub needs visuals that feel warm and inviting and are ready for hospitality marketing from day one.\nI'm Leo, creative director at LeoVisual.nl. The closest piece is a concept identity I designed, from logo to packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: a short brief on your venue and guests, two directions, then the chosen one built into core assets (logo, colours, menu, social posts, signage).\nBefore you pay anything, I'll send you one direction mocked up on your menu and a social post.\nPrice: 1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich assets do you need first: menu, signage or social media?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 496,
+          "salida": 1681,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.059939,
+        "generada": "2026-12-04T04:25:18.344Z"
+      }
+    },
+    {
+      "id": "579539",
+      "tipo": "FREELANCE",
+      "titulo": "Freelance Marketing for a General Medical Practice in Rawalpindi and Islamabad",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/579539/Freelance-Marketing-for-a-General-Medical-Practice-in-Rawalpindi-and-Islamabad",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "niaz ahmed",
+      "solicitantes": 3,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Assalam-o-Alaikum. I need a female freelance marketer to promote my general medical practice in Satellite Town, Rawalpindi, and Islamabad I-sectors through local outreach and online marketing. I prefer a part-time or commission-based arrangement. The work includes visiting local communities and businesses, building awareness of the practice, managing WhatsApp inquiries, and helping patients access appointment information. Please share examples of previous relevant work and confirm your availability for field visits, online marketing, or both.\n– Local community and business outreach to raise awareness of the medical practice\n– Management of WhatsApp patient inquiries and appointment-information support\n– Online marketing promotion for the practice\nFemale freelance marketer with relevant previous-work examples; able to work in the specified Rawalpindi and Islamabad areas and open to part-time or commission-based terms.\nThe marketer must be able to work in Satellite Town, Rawalpindi, and Islamabad I-sectors, with availability for field visits, online marketing, or both.",
+      "vista": "2026-12-04T04:25:22.705Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Pide una mujer para visitas presenciales en Rawalpindi e Islamabad y trabajo de captación o ventas a comisión: no encaja con Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 731,
+          "salida": 298,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.009857399999999999,
+        "generada": "2026-12-04T04:25:22.244Z"
+      }
+    },
     {
       "id": "579497",
       "tipo": "FREELANCE",
@@ -2882,84 +2960,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "578101",
-      "tipo": "FREELANCE",
-      "titulo": "Promotional Materials And Social Media Content Design For Stakflow",
-      "presupuesto": "2500–5000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578101/Promotional-Materials-And-Social-Media-Content-Design-For-Stakflow",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Stakflow",
-      "contacto": "Insano FF",
-      "solicitantes": 4,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need graphic design support to create professional, engaging, and visually appealing promotional materials and social media content for Stakflow. The budget for this project is $4,500.\nPlease refer to https://stakflow.xyz for visual inspiration, including the color palette, typography, design style, and overall brand direction. All designs should maintain a consistent visual identity and appeal to both individual and institutional audiences.\nThe designs should follow a minimalist, bold, and colorful aesthetic that reflects Stakflow's brand identity as a secure, reliable, and high-performance infrastructure and staking platform.",
-      "vista": "2026-12-02T05:24:52.091Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño gráfico para redes y materiales promocionales, remoto y con buen presupuesto: encaja con sus servicios.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nStakflow needs promo and social content that feels minimal, bold and colorful, and still reads as secure and high-performance to both individual and institutional audiences.\nI'm Leo Gómez, creative director at LeoVisual.nl.\nMy plan: start from the palette and typography on stakflow.xyz, build a small template system (feed posts, stories, banners), then roll out the full set on it so everything stays consistent.\nBefore you pay anything, I'll send you one Stakflow social post in your brand style.\nPrice: 4,500 USD, 50% upfront, delivery in 2–3 weeks, 2 rounds of changes.\nWhich formats and how many pieces do you need first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 4500,
-        "anticipoPct": 50,
-        "plazo": "2–3 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 577,
-          "salida": 1301,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.052663,
-        "generada": "2026-12-02T05:24:50.986Z"
-      }
-    },
-    {
-      "id": "578063",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Design for a Pitch Deck",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578063/Graphic-Design-for-a-Pitch-Deck",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Maya Kashlan",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a graphic designer to create a polished pitch deck that communicates my content clearly and professionally. The deck should use cohesive visual layouts, typography, and supporting graphics suited to a presentation format.\n– Professionally designed pitch deck slides\n– Cohesive presentation layout, typography, and visual styling",
-      "vista": "2026-12-02T04:25:10.747Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es un pitch deck (presentaciones), que no está en el portfolio: se envía con una muestra gratis de una diapositiva.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Maya!\n\nA pitch deck works when every slide reads clearly at a glance, so I'd build yours on one cohesive layout, type and graphics system.\n\nHere's a concept identity I designed, showing how I handle typography and a consistent visual system:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\n\nMy process: review your content, set a grid, type scale and palette, design the key slides, then apply the style across the whole deck. Before you pay anything, I'll send you one of your slides redesigned in that style.\n\nPrice: 500 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\n\nHow many slides does the deck have, and do you already have brand colours or a logo to work with?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 480,
-          "salida": 1531,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.056875,
-        "generada": "2026-12-02T04:25:09.565Z"
       }
     }
   ]
