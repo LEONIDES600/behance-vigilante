@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-04T22:12:22.483Z",
+  "actualizado": "2026-12-04T23:37:12.442Z",
   "ofertas": [
+    {
+      "id": "580285",
+      "tipo": "FREELANCE",
+      "titulo": "Save-the-Date Design for an Art Institution Opening",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580285/Save-the-Date-Design-for-an-Art-Institution-Opening",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Art Omi Pavilions",
+      "contacto": "Natalie Diaz",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for a graphic designer to create a save-the-date announcement for my art institution opening. The design should clearly communicate the upcoming opening event in a polished, visually appropriate format.\n– Designed save-the-date announcement for the art institution opening\n– Final shareable artwork file for distribution",
+      "vista": "2026-12-04T23:37:12.442Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es diseño gráfico de una sola pieza y Leo puede hacerlo, pero no tiene ninguna invitación en el portfolio, así que la carta ofrece una muestra antes de que paguen.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Natalie!\nA save-the-date for an art institution opening should feel as considered as the art itself: clear date and venue, with a polished, gallery-level look.\nI'm Leo, creative director at LeoVisual.nl. A concept identity I designed, showing my type and layout work:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: a quick read of your tone, two layout directions, then the final shareable file (PDF/PNG, also sized for email and social).\nBefore you pay anything, I'll send you one save-the-date direction with your opening details.\nPrice: 500 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nDo you have the date, venue and a logo or artwork to feature?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 484,
+          "salida": 1437,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.055011,
+        "generada": "2026-12-04T23:37:11.620Z"
+      }
+    },
     {
       "id": "580269",
       "tipo": "FREELANCE",
@@ -2993,45 +3032,6 @@
         },
         "costeUSD": 0.067971,
         "generada": "2026-12-02T12:25:28.670Z"
-      }
-    },
-    {
-      "id": "373669",
-      "tipo": "CONTRACT",
-      "titulo": "Graphic Designer for a short film in post production",
-      "presupuesto": "20–30 USD/h",
-      "enlace": "https://www.behance.net/joblist/fulltime/373669/Graphic-Designer-for-a-short-film-in-post-production",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Pump Head Productions",
-      "contacto": "Landon Vago-Hughes",
-      "solicitantes": 1,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "We are looking for graphics that could be used for a made up game show in a short film we are currently editing. \n The short film is about a retro-futuristic, dystopian game show where the at home audience at can then bet on what a person would do next as they walk around their home. That person does not know they are being watched or that there are cameras in their apartment; it’s very black mirror-esque.\n For the deliverables we are looking for graphics that are 1970's game show coded that can be used for the betting screens and then also we would need to have graphics for the intro to the show itself.",
-      "vista": "2026-12-02T12:25:50.982Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Encaja con diseño gráfico y motion para un cortometraje (pantallas de apuestas e intro de un concurso de los 70); remoto y tarifa dentro del rango.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Landon,\n\nA 1970s game show that is secretly a Black Mirror-style betting machine: the graphics should feel warm and cheesy on the surface and cold underneath.\nClosest work on my side, motion and visual storytelling:\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nHow I'd do it: one style frame for the betting screen (odds, contestant tracker, bet options) in 70s type and colours, then the show intro animated in After Effects, delivered at your edit's resolution and frame rate.\nI'm Leo Gómez, creative director at LeoVisual.nl. 25 USD/h, 50% upfront, 7–10 days, 2 rounds of changes.\nDoes the show already have a name and logo, or should that be part of the intro?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 421,
-          "salida": 1535,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0333574,
-        "generada": "2026-12-02T12:25:43.946Z"
       }
     }
   ]
