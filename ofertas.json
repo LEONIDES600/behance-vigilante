@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-04T16:26:09.037Z",
+  "actualizado": "2026-12-04T17:25:23.603Z",
   "ofertas": [
+    {
+      "id": "580163",
+      "tipo": "FREELANCE",
+      "titulo": "Pitch Deck Design for an AI Management Platform Fundraising Round",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580163/Pitch-Deck-Design-for-an-AI-Management-Platform-Fundraising-Round",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Emma Seger",
+      "solicitantes": 5,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a pitch deck designed for my AI management platform ahead of a new fundraising round at the beginning of 2027. It is important to move quickly, and the deck must follow the company’s existing brand guidelines.\n– Professionally designed investor pitch deck aligned with the company’s brand guidelines\n– Editable presentation file ready for fundraising use\nAligned with the company’s existing brand guidelines.\nThe deck will support a fundraising round beginning in early 2027.",
+      "vista": "2026-12-04T17:25:23.603Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Presentaciones no están en el portfolio, pero Leo puede hacerlas: se envía ofreciendo dos diapositivas de muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Emma,\n\nYou need an investor deck for your AI management platform, built on your existing brand guidelines and ready quickly for the early 2027 round.\nAs creative director at LeoVisual.nl I design showcases of AI agent systems, so explaining an AI product visually is familiar ground:\nhttps://www.behance.net/gallery/257253261/AI-Agent-Offices-A-Day-Inside-Three-Businesses\nBefore you pay anything, I'll send you two slides (cover + product) built on your brand guidelines.\nThen: deck structure, slide design, charts and icons, delivered as an editable file in the format you use.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already have the deck content, or should I help shape the story too?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 543,
+          "salida": 1352,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.053547,
+        "generada": "2026-12-04T17:25:15.919Z"
+      }
+    },
+    {
+      "id": "580149",
+      "tipo": "FREELANCE",
+      "titulo": "Professional Business Content Writing and Editing",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580149/Professional-Business-Content-Writing-and-Editing",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Omar Mendez",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Check my Behance profile to see my contact information \nI need a reliable, skilled writer to create clear, professional, and engaging written content for my business. You will write and edit website content, blog posts, articles, business materials, professional emails, messages, and other business communications. You will also rewrite existing copy to improve its clarity and natural tone, research topics as needed, and proofread all content for grammar, spelling, consistency, and formatting. Strong written English, copywriting experience, research ability, attention to detail, and the ability to write for a US English-speaking audience are essential.\n– Professionally written and edited website content, blog posts, articles, and business materials\n– Polished business emails, messages, and other professional communications\n– Proofread and rewritten existing content with improved clarity, grammar, consistency, and engagement\nThe ideal writer has excellent written English, strong grammar and proofreading skills, previous professional writing or copywriting experience, strong research and communication skills, attention to detail, reliability, and the ability to meet deadlines.\nClear, professional, engaging, and natural US English writing.\nContent must follow specific instructions, formatting requirements, deadlines, and a consistent professional tone.",
+      "vista": "2026-12-04T17:25:23.603Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es redacción y corrección en inglés de EE. UU. de nivel profesional, un servicio que Leo no ofrece y que pide más que su inglés B1; además, pide salir de Behance para contactar.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 756,
+          "salida": 461,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.013217399999999999,
+        "generada": "2026-12-04T17:25:21.904Z"
+      }
+    },
     {
       "id": "580117",
       "tipo": "FREELANCE",
@@ -2958,46 +3036,6 @@
         },
         "costeUSD": 0.013597399999999999,
         "generada": "2026-12-02T11:25:31.823Z"
-      }
-    },
-    {
-      "id": "373915",
-      "tipo": "FULLTIME",
-      "titulo": "3D Generalist",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373915/3D-Generalist",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T11:16:26.358Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373911",
-      "tipo": "FULLTIME",
-      "titulo": "Commercial Residential Lighting Layout Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373911/Commercial-Residential-Lighting-Layout-Designer",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T11:16:26.358Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
