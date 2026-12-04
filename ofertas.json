@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-04T00:26:18.388Z",
+  "actualizado": "2026-12-04T01:25:37.578Z",
   "ofertas": [
+    {
+      "id": "579497",
+      "tipo": "FREELANCE",
+      "titulo": "Children's Character Illustration",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/579497/Childrens-Character-Illustration",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Pamela Damsen",
+      "solicitantes": 18,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I am seeking a talented 2D character designer to help establish the visual identity of an original, story-driven children's entertainment property.\nThe project involves developing a cast of distinctive, endearing animal characters with simple, innocent appearances and memorable personalities. The goal is to create characters that are instantly recognizable, emotionally appealing and timeless in their design.\nThe initial assignment will focus on creative exploration and development of the lead character, with the potential to expand into supporting character development.\nThe characters should lend themselves to children's books and animated programming.\nI am particularly interested in designers with strong conceptual skills and an ability to convey charm and personality through visual simplicity.\nPlease share relevant portfolio examples, along with your availability, creative process and estimated fees for initial character development.\n- Multiple original lead character concepts exploring different visual interpretations, proportions and facial features\n- Refinement of the selected character design\n- Character model sheet showing front, side and three-quarter views\n- Selection of facial expressions and poses\n- Final character artwork, including editable digital source files\n- Full copyright assignment and commercial usage rights for commissioned artwork\nAll character concepts and final artwork must be original, human-created designs. Please disclose whether generative AI is u",
+      "vista": "2026-12-04T01:25:37.578Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exige diseños de personajes infantiles hechos por una persona y no acepta conceptos ni arte generados con IA, y Leo no tiene ilustración infantil a mano.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 817,
+          "salida": 409,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.035783,
+        "generada": "2026-12-04T01:25:36.777Z"
+      }
+    },
     {
       "id": "579493",
       "tipo": "FREELANCE",
@@ -2921,26 +2960,6 @@
         },
         "costeUSD": 0.056875,
         "generada": "2026-12-02T04:25:09.565Z"
-      }
-    },
-    {
-      "id": "373839",
-      "tipo": "FULLTIME",
-      "titulo": "CGI AI Artist",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373839/CGI-AI-Artist",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T03:04:19.536Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
