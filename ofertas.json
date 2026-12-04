@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-04T14:25:14.205Z",
+  "actualizado": "2026-12-04T16:26:09.037Z",
   "ofertas": [
+    {
+      "id": "580117",
+      "tipo": "FREELANCE",
+      "titulo": "Two Coordinated Luxury Skincare Labels for Canticle",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580117/Two-Coordinated-Luxury-Skincare-Labels-for-Canticle",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Alexandra Kendall",
+      "solicitantes": 15,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m seeking a packaging designer specializing in heritage branding, illuminated manuscript aesthetics, antique botanical illustration, ornamental detailing, and classical typography to create two coordinated product labels for Canticle. The total budget is $300–500 USD for both labels, negotiable based on portfolio quality and relevant experience. Canticle is an artisanal luxury natural skincare brand inspired by sacred art and historic apothecaries. I will provide the existing logo, detailed concept mockups, and label copy. I need print-ready artwork and editable source files.\n– Two coordinated product-label designs for Canticle\n– Print-ready label artwork\n– Editable source files\nPackaging designer with a portfolio demonstrating heritage branding, luxury skincare or beauty packaging, illuminated manuscript-inspired design, antique botanical illustration, ornamental details, and classical typography.\nHeritage branding with illuminated manuscript aesthetics, antique botanical illustration, ornamental detailing, classical typography, sacred-art inspiration, and historic apothecary luxury.\nThe existing logo, detailed concept mockups, and final label copy will be provided.",
+      "vista": "2026-12-04T16:26:09.037Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Son etiquetas de packaging para cosmética de lujo y no hay en el portfolio una pieza de estilo manuscrito iluminado ni de botánica antigua: se envía ofreciendo una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Alexandra,\nTwo coordinated Canticle labels that feel like an illuminated manuscript page from a historic apothecary is a lovely brief.\nI'm Leo, creative director at LeoVisual.nl. Closest work, a concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one label direction with an ornamental border and botanical detail around your logo.\nPlan: study your mockups and copy, build one shared frame system, then adapt it to each product with classical type.\nYou get print-ready PDFs with bleed plus editable source files.\n500 USD for both labels, 50% upfront, 7–10 days, 2 rounds of changes.\nWhat are the label dimensions and print finish (paper, foil, embossing)?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 772,
+          "salida": 1587,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.059163,
+        "generada": "2026-12-04T16:26:08.396Z"
+      }
+    },
     {
       "id": "580073",
       "tipo": "FREELANCE",
@@ -2959,45 +2998,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "578185",
-      "tipo": "FREELANCE",
-      "titulo": "Professional Social Media Design & Content Creation",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578185/Professional-Social-Media-Design-Content-Creation",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "श्री Studio",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I am looking for a creative graphic designer to develop professional and visually attractive social media designs for my business.\nProject Overview:\nI need a complete social media design package with a consistent, modern and premium visual style.\nKey Deliverables:\n- 10 Instagram/Facebook post designs\n- 2 Instagram carousel designs\n- 5 Instagram story designs\n- Creative layouts and typography\n- Consistent colours and branding\n- High-quality PNG/JPG files\n- Editable source files (PSD/AI)\nDesign Style:\nPremium, modern, clean, creative and professional.\nIdeal Designer:\nSomeone with strong graphic design skills, creativity and experience in social media branding.\nTimeline:\nWithin 7–10 days.\nPlease share your portfolio and previous social media design projects.",
-      "vista": "2026-12-02T10:24:50.654Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño de redes sociales encaja con sus servicios; remoto, plazo y presupuesto razonables.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\n10 posts, 2 carousels and 5 stories only feel premium when every piece shares the same grid, typography and colours, so that is where I would start.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one post and one story in your style so you can judge the direction.\nThen: a short style sheet (fonts, colours, layouts), the 17 designs, and PNG/JPG plus editable PSD/AI files. I use AI to explore visual ideas and lay out and finish everything in Adobe.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhat does your business offer, and do you already have a logo and brand colours?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 654,
-          "salida": 1219,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.051331,
-        "generada": "2026-12-02T10:24:49.500Z"
       }
     }
   ]
