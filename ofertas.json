@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-04T08:15:20.684Z",
+  "actualizado": "2026-12-04T09:37:37.883Z",
   "ofertas": [
+    {
+      "id": "364665",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor  (Remote - India)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/364665/Video-Editor-(Remote-India)",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "Dobby Ads",
+      "contacto": "Geetanjali S",
+      "solicitantes": 62,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "Behance",
+      "descripcion": "Dobby Ads is a design-first creative studio creating high-impact visual content, AI-powered videos, and digital experiences for global consumer brands. Our fully remote team combines human creativity with cutting-edge AI tools to deliver exceptional work at scale.\n We are now looking for a talented Video Editor to join our growing team.\n This is a full-time entry-level role for candidates who are passionate about video editing and motion graphics.\n Key Responsibilities\n Understand creative briefs and project requirements\n Assist in developing video concepts and visual approaches\n Create simple storyboards and organize production assets\n Edit videos primarily using Adobe Premiere Pro\n Add animations, transitions, and motion graphics using Adobe After Effects\n Ensure final videos meet brand guidelines and quality standards\n Use AI-assisted tools for image generation, upscaling, and video enhancement\n Manage multiple projects and deliver outputs within deadlines\n Stay updated with the latest editing techniques, trends, and AI innovations.\n What We’re Looking For\n Strong working knowledge of Adobe Premiere Pro\n Practical experience with Adobe After Effects\n Basic proficiency in Photoshop and Illustrator\n Good sense of timing, composition, and storytelling\n Attention to detail and quality\n Ability to take feedback and iterate quickly\n Effective communication and teamwork skills\n Basic hands-on experience with AI image or AI video tools\n Understanding of AI-based features in modern",
+      "vista": "2026-12-04T09:37:37.883Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "El puesto es «Remote - India» (exige residir en India) y es un rol de entrada para recién graduados.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1137,
+          "salida": 343,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.035743,
+        "generada": "2026-12-04T09:37:37.130Z"
+      }
+    },
     {
       "id": "374155",
       "tipo": "FULLTIME",
@@ -2940,26 +2979,6 @@
         },
         "costeUSD": 0.0404534,
         "generada": "2026-12-02T08:26:07.586Z"
-      }
-    },
-    {
-      "id": "373893",
-      "tipo": "FULLTIME",
-      "titulo": "Motion Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373893/Motion-Graphic-Designer",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T07:50:45.115Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
