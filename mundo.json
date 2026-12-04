@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-04T13:05:12.641Z",
+  "actualizado": "2026-12-04T13:57:06.223Z",
   "ofertas": [
+    {
+      "id": "167407",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Social Media Manager/Global Social Media Lead",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "EMEA",
+      "empresa": "OKX",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who We Are \n At OKX , we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n Across our multiple offices globally, we are united by our core principles: We Before Me , Do the Right Thing , and Get Things Done . These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the w",
+      "vista": "2026-12-04T13:57:06.223Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden más de 8 años en redes sociales, dirigir un equipo y experiencia en cripto: un puesto de estrategia y gestión que no encaja con el perfil de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1518,
+          "salida": 471,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039827,
+        "generada": "2026-12-04T13:57:05.549Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "mindrift/jobs/record-videos-at-home-with-your-iphone-get-70-8557368373",
       "tipo": "TEMPORARY",
@@ -3936,46 +3976,6 @@
         },
         "costeUSD": 0.0138214,
         "generada": "2026-12-01T19:35:33.537Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "20four7va/jobs/p-cpt-0024-podcast-va-for-pooling-purposes",
-      "tipo": "CONTRACTOR",
-      "titulo": "P-CPT-0024 Podcast VA - For Pooling Purposes",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/20four7va/jobs/p-cpt-0024-podcast-va-for-pooling-purposes?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "20four7VA",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing. Use any valid email address to log in.\n If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below.\n 💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen!\n If you're interested in this opportunity, click APPLY TO POSITION to proceed.\n ********************************************************************\n JOB POSTING DETAILS \n REQUIRED SERVICE: Podcast VA \n REQUESTED EXPERIENCE TIER LEVEL: Any \n ",
-      "vista": "2026-12-01T15:33:39.719Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden acento nativo o casi nativo en inglés (Leo tiene B1), y el puesto es sobre todo de asistente administrativo de pódcast, no de trabajo creativo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1768,
-          "salida": 442,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.040247,
-        "generada": "2026-12-01T15:33:03.365Z"
       },
       "fuente": "himalayas"
     }
