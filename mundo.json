@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-04T19:11:57.404Z",
+  "actualizado": "2026-12-04T19:17:15.964Z",
   "ofertas": [
+    {
+      "id": "167472",
+      "tipo": "CONTRACT",
+      "titulo": "Freelance Campaign Manager, Tech, AI (UK / Europe)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/167472-freelance-campaign-manager-tech-ai-uk-europe",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Kyra",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Kyra \n Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n 📍 Location: UK 🇬🇧 \n ⏳ Duration: Freelance, potentially up to 3 months with likelihood to extend\n 💳 Verticals: Tech / AI\n 🕘 Working pattern: Must be available work 9am to 6pm GMT or CET\n 🗓️ Proposed start date: Likely Start date: Jan 2027.\n ✨ Freelance opportunities \nWe’re hiring freelance Senior Campaign Managers with experience across Tech / AI. You’ll predominantly work with one client.\nOur clients want to be great at creator marketing, and they move quickly. Brie",
+      "vista": "2026-12-04T19:17:15.964Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de Senior Campaign Manager de marketing de influencers que pide unos 5 años en el sector, llevar clientes enterprise, negociar con creadores y llevar las llamadas con clientes; no es un servicio que Leo ofrezca.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1667,
+          "salida": 479,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.040583,
+        "generada": "2026-12-04T19:17:14.434Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "aethercore/jobs/want-to-live-in-greece",
       "tipo": "FULL_TIME",
@@ -3936,46 +3976,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-01T21:35:51.628Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "fuelerate/jobs/cro-focused-web-designer",
-      "tipo": "FULL_TIME",
-      "titulo": "CRO-Focused Web Designer",
-      "presupuesto": "1800–2300 USD/mes",
-      "enlace": "https://himalayas.app/companies/fuelerate/jobs/cro-focused-web-designer?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Fuelerate",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Do you care more about what converts than what looks fancy? \n At Fuelerate , this role exists for one reason:\n to design high-converting landing pages and A/B tests for eCommerce brands.\n If you enjoy turning CRO insights into clean, effective designs that drive revenue, not just “pretty pages” you’ll love this role.\n This is not illustration work.\n This is design that sells.\n We’re Fuelerate , a growth partner for Shopify brands.\n We help eCommerce companies grow using CRO, testing, and performance-driven design.\n We value ownership, speed, clarity, and high standards.\n We don’t micromanage, but we expect you to be proactive and responsible for your work.\n If you work slowly, wait for instructions, or avoid accountability, this role is not for you.\n If you like shipping high-quality work ",
-      "vista": "2026-12-01T19:35:34.381Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño de landings y páginas de e-commerce orientadas a conversión, remoto y con sueldo razonable; encaja con sus webs y listings de Amazon.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi!\nDesigning A/B test variants and paid-traffic landing pages for Shopify brands, where every section has to earn its place, is the kind of work I want to focus on full-time.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam. For a home brand selling on Amazon in several European countries (under NDA), I designed listing images, A+ content and the website, all built around what makes a shopper decide to buy.\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nHow I'd work with your CRO strategist: take the hypothesis, wireframe the variant in Figma, keep one clear change per test, design mobile-first, and hand clean files to your developers fast.\nBefore you decide, I'm happy to do a short test, for example a product page variant for one of your Shopify brands.\nWhich type of work takes most of the designer's time right now: A/B variants, paid-traffic landing pages or full Shopify redesigns?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1103,
-          "salida": 1782,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.064387,
-        "generada": "2026-12-01T19:35:23.182Z"
       },
       "fuente": "himalayas"
     }
