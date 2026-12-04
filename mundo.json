@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-04T06:40:47.610Z",
+  "actualizado": "2026-12-04T09:00:46.964Z",
   "ofertas": [
+    {
+      "id": "argenx/jobs/dt-data-ai-lead-techops-quality-2",
+      "tipo": "FULL_TIME",
+      "titulo": "DT Data & AI Lead - TechOps & Quality-2",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/argenx/jobs/dt-data-ai-lead-techops-quality-2?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Switzerland",
+      "empresa": "argenx",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Join us as we transform immunology and deliver medicines that help autoimmune patients get their lives back. argenx is preparing for multi-dimensional expansion to reach more patients through a rich pipeline of differentiated assets, led by VYVGART, our first-in-class neonatal Fc receptor blocker approved for the treatment of gMG, and with the potential to treat patients across dozens of severe autoimmune diseases. \n We are building a new kind of biotech company, one that maintains its roots as a science-based start-up and pushes our commitment to innovate across all corners of our business. We strive to inspire and grow our company, our partnerships, our science, and our people, because when we do, we deliver more for patients. \n Join argenx \n At argenx , we build our culture from the col",
+      "vista": "2026-12-04T09:00:46.963Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Puesto fijo de líder de entrega de datos e ingeniería de datos en biotech (data mesh, lakehouse, gestión de equipos y presupuestos), parece ligado a Suiza; no encaja con los servicios de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1553,
+          "salida": 463,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039807,
+        "generada": "2026-12-04T09:00:46.246Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "158807",
       "tipo": "FULL_TIME",
@@ -3936,46 +3976,6 @@
         },
         "costeUSD": 0.0133174,
         "generada": "2026-12-01T13:29:48.149Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mercor/jobs/film-vfx-expert-evaluator",
-      "tipo": "CONTRACTOR",
-      "titulo": "Film & VFX Expert - Evaluator",
-      "presupuesto": "70–100 USD/h",
-      "enlace": "https://himalayas.app/companies/mercor/jobs/film-vfx-expert-evaluator?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "empresa": "Mercor",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Film & Video Craft Expert (Camera, VFX, Editing & Performance)\n Type: Contract \n Compensation: $70–$100/hour \n Location: Remote \n Role Responsibilities\n Evaluate pairs of AI-generated videos and choose the stronger result based on craft axes like lighting, framing, and performance.\n Write concise reasons for each judgment, using professional language similar to dailies.\n Check videos against prompts to ensure requested elements like camera moves and performances are delivered.\n Participate in calibration rounds with other raters to main",
-      "vista": "2026-12-01T13:30:02.927Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige inglés fluido (Leo tiene B1) y 2+ años con formación o 4+ con estrenos en cine como requisito duro.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1573,
-          "salida": 645,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0201654,
-        "generada": "2026-12-01T13:29:54.906Z"
       },
       "fuente": "himalayas"
     }
