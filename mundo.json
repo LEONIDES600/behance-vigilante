@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-04T15:04:53.178Z",
+  "actualizado": "2026-12-04T19:11:57.404Z",
   "ofertas": [
+    {
+      "id": "aethercore/jobs/want-to-live-in-greece",
+      "tipo": "FULL_TIME",
+      "titulo": "Want to live in Greece?",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/aethercore/jobs/want-to-live-in-greece?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Greece",
+      "empresa": "AetherCore",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for speakers of the following languages:\n Slovak, Czech, Polish , Danish, Norwegian ,Finnish, French, German , Icelandic, Dutch, Spanish, Swedish, Croatian, Slovenian, Portuguese, Italian \n If you've ever dreamed of living in a vibrant, sunny country , working remotely while enjoying a new culture, and taking your career to an international level, this is your chance.\n What We Offer\n Competitive salary \n Performance-based bonus \n Flight ticket covered by the company \n Relocation & housing support \n Remote work after relocation \n International & multicultural work environment \n Long-term career growth opportunities \n You'll have the opportunity to relocate to Greece , while we take care of all logistics, so you can focus on starting your new chapter abroad.\n Why Apply?\n Work ",
+      "vista": "2026-12-04T19:11:57.403Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es atención al cliente multilingüe y exige mudarse a Grecia; no tiene nada que ver con los servicios creativos de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 665,
+          "salida": 352,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.034035,
+        "generada": "2026-12-04T19:11:56.080Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "entrepreneur-cooperative/jobs/ai-enabled-executive-assistant",
       "tipo": "CONTRACTOR",
@@ -3936,46 +3976,6 @@
         },
         "costeUSD": 0.064387,
         "generada": "2026-12-01T19:35:23.182Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mercor/jobs/bilingual-evaluator-internet-culture-expert",
-      "tipo": "CONTRACTOR",
-      "titulo": "Bilingual Evaluator - Internet Culture Expert",
-      "presupuesto": "25 USD/h",
-      "enlace": "https://himalayas.app/companies/mercor/jobs/bilingual-evaluator-internet-culture-expert?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "empresa": "Mercor",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Internet-Native Bilingual Evaluator Expert (Spanish – Latin America)\n Type: Contract \n Compensation: $25/hour \n Location: Remote \n Commitment: 10–20 hours/week \n Role Responsibilities\n Evaluate AI model outputs across English and Spanish to ensure accuracy in modern online communication, cultural references, and multilingual interactions.\n Analyse content from social media, forums, and online communities for naturalness, fluency, and cultural appropriateness.\n Identify issues with slang, memes, abbreviations, and evolving online languag",
-      "vista": "2026-12-01T19:35:34.381Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es evaluación lingüística de modelos de IA, no un servicio creativo; además exige español latinoamericano nativo e inglés profesional, y Leo tiene B1.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1785,
-          "salida": 638,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0208734,
-        "generada": "2026-12-01T19:35:29.658Z"
       },
       "fuente": "himalayas"
     }
