@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-05T00:25:32.610Z",
+  "actualizado": "2026-12-05T03:25:33.281Z",
   "ofertas": [
+    {
+      "id": "580317",
+      "tipo": "FREELANCE",
+      "titulo": "YouTube Channel Design for Ancient Greek Myths",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580317/YouTube-Channel-Design-for-Ancient-Greek-Myths",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Ancient Greek myths",
+      "contacto": "Giorgos Malakis",
+      "solicitantes": 8,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for design support for a YouTube channel focused on ancient Greek myths. The channel should have a cohesive visual identity suited to mythological storytelling and video content.\n– YouTube channel visual identity tailored to ancient Greek mythology\n– Channel artwork, including a banner and profile image\nAncient Greek mythology-inspired.\nThe channel topic is ancient Greek myths.",
+      "vista": "2026-12-05T03:25:33.281Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Identidad visual con banner y foto de perfil para YouTube; encaja en redes, pero no hay una pieza igual, así que se ofrece una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Giorgos,\nA Greek myths channel needs one look that tells a story at a glance, from the banner down to the small profile image.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nPlan: moodboard (marble, bronze, black-figure pottery), wordmark and palette, then banner and profile image tested on desktop, mobile and TV.\nBefore you pay anything, I'll send you one banner direction with its matching profile image.\n500 USD, 50% upfront, 7–10 days, 2 rounds of revisions.\nDo you have a channel name yet, and do you want a dark, epic tone or a lighter, classic one?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 535,
+          "salida": 1847,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.063415,
+        "generada": "2026-12-05T03:25:32.297Z"
+      }
+    },
     {
       "id": "580297",
       "tipo": "FREELANCE",
@@ -3001,26 +3040,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373785/Disenadora-UXUI-Full-Time-(Remoto-LATAM)-Startup-de-impacto-social-premiada",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373777",
-      "tipo": "FULLTIME",
-      "titulo": "Designer e Editor de Video",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373777/Designer-e-Editor-de-Video",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
