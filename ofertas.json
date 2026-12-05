@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-05T07:39:37.191Z",
+  "actualizado": "2026-12-05T09:24:37.059Z",
   "ofertas": [
+    {
+      "id": "580387",
+      "tipo": "FREELANCE",
+      "titulo": "Comprehensive Brand Identity and Guidelines for an Insurance Startup",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580387/Comprehensive-Brand-Identity-and-Guidelines-for-an-Insurance-Startup",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Business head serving an insurance startup client",
+      "contacto": "Virat Tandon",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m supporting a startup client in the insurance business that has already chosen its brand name. We need a complete colour system, brand story and voice, followed by branded extensions for the website and app, stationery, static communications, social media templates, and email templates. The project should conclude with a brand strategy document and a comprehensive brand guidelines book.\n– Brand strategy document defining the insurance startup’s positioning, story, and voice\n– Brand identity colour system\n– Brand guidelines book covering visual and verbal identity usage\n– Website and app visual design direction\n– Branded stationery designs\n– Static communication and social media handle templates\n– Emailer templates\nThe startup has already finalized its brand name.",
+      "vista": "2026-12-05T09:24:37.059Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Branding completo con guía de marca: encaja con lo que Leo puede hacer, pero solo tiene un proyecto de concepto, así que se ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Virat,\n\nWith the name already set, your insurance startup needs a colour system, story and voice that feel trustworthy, carried consistently across web, app, stationery, social and email.\nThe closest piece is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy plan: strategy document (positioning, story, voice), colour system, web and app direction, stationery, static, social and email templates, then the full guidelines book.\nBefore you pay anything, I'll send you one colour direction applied to a business card and a social post.\n2500 USD, 50% upfront, 3–4 weeks, 2 rounds of changes.\nWho is the startup's main audience: individuals, families or businesses?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "3–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 635,
+          "salida": 1241,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0283334,
+        "generada": "2026-12-05T09:24:36.190Z"
+      }
+    },
     {
       "id": "374241",
       "tipo": "FULLTIME",
@@ -3038,26 +3077,6 @@
       "titulo": "Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373913/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373921",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373921/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
