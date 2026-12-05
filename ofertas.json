@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-05T09:24:37.059Z",
+  "actualizado": "2026-12-05T12:24:43.174Z",
   "ofertas": [
+    {
+      "id": "580407",
+      "tipo": "FREELANCE",
+      "titulo": "Minimalist Website Design for a Real Estate Agency",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580407/Minimalist-Website-Design-for-a-Real-Estate-Agency",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Inmobiliaria",
+      "contacto": "HOGARIS REAL ESTATE",
+      "solicitantes": 23,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Busco un diseño web para una inmobiliaria con un enfoque minimalista. El sitio debe presentar la marca y sus propiedades de forma clara, profesional y visualmente ordenada.\n– Diseño visual minimalista para el sitio web de la inmobiliaria\n– Maquetas de páginas web orientadas a la presentación de la marca y las propiedades\nMinimalista.",
+      "vista": "2026-12-05T12:24:43.174Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño web minimalista para una inmobiliaria: encaja con sus webs y con su proyecto inmobiliario de Behance.",
+        "categoria": "WEB",
+        "idioma": "es",
+        "carga": "media",
+        "texto": "¡Hola!\nUna web minimalista en la que la marca y cada propiedad se vean claras y ordenadas es lo que más ayuda a una inmobiliaria como HOGARIS a transmitir confianza.\nEste es mi trabajo más parecido, una web para presentar viviendas antes de construirse:\nhttps://www.behance.net/gallery/258576079/See-It-Before-Its-Built-Interactive-Off-Plan-Website\nCómo lo haría: primero la estructura (inicio, listado de propiedades, ficha de propiedad, nosotros, contacto), después una retícula limpia con mucho blanco y tipografía sobria, y al final las maquetas en Figma de cada página, también en versión móvil.\nPrecio: 2500 USD, 50 % por adelantado, entrega en 7–10 días y 2 rondas de cambios.\n¿Cuántas páginas necesitas y ya tienes logo y fotos de las propiedades?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 527,
+          "salida": 1250,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.051443,
+        "generada": "2026-12-05T12:24:42.412Z"
+      }
+    },
     {
       "id": "580387",
       "tipo": "FREELANCE",
@@ -3057,26 +3096,6 @@
       "titulo": "Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373905/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373913",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373913/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
