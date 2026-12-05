@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-05T01:51:23.178Z",
+  "actualizado": "2026-12-05T03:13:20.912Z",
   "ofertas": [
+    {
+      "id": "vame-ltd/jobs/ecommerce-graphic-designer",
+      "tipo": "FULL_TIME",
+      "titulo": "Ecommerce Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/vame-ltd/jobs/ecommerce-graphic-designer?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "VAme Ltd",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a talented E-commerce Graphic Designer / Product Marketing Specialist who can create high-quality, visually appealing, and conversion-focused product marketing materials. The ideal candidate has a strong background in e-commerce design, particularly Amazon product listings, product infographics, and lifestyle images. You should be creative, detail-oriented, and capable of developing marketing visuals that communicate product value and attract potential customers. \n Key Responsibilities: \n - Create high-quality product images, infographics, and lifestyle visuals for e-commerce platforms. \n - Design and optimize Amazon product listing images and A+ content. \n - Develop creative concepts and marketing visuals that highlight product features and benefits. \n - Write or incorp",
+      "vista": "2026-12-05T03:13:20.912Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Encaja de lleno con lo que hace Leo (listings, infografías, lifestyle y A+ de Amazon con IA y Adobe); el inglés nativo solo es preferible y lo de coincidir con el horario de la costa este se cubre por las tardes desde Ámsterdam.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\n\nYour listings need images that explain the product at a glance: infographics, lifestyle scenes and A+ modules, delivered as clean, fully editable Adobe files.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam. For a home brand selling on Amazon in several European countries (under NDA), I create listing images, listing videos and A+ content.\nOne listing project you can see:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nMy process: study the brief and competitor listings, write the benefit copy, build lifestyle scenes with GPT Image and Nano Banana Pro, then finish and lay out in Photoshop and Illustrator with named layers and smart objects.\nFrom Amsterdam, my afternoons overlap with your ET mornings, and I'm happy to do a test image set before you decide.\nWhich product category would you want me to start with?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1008,
+          "salida": 1980,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.067967,
+        "generada": "2026-12-05T03:13:19.872Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "tipo": "DESIGN",
@@ -3938,46 +3978,6 @@
         "generada": "2026-12-02T07:57:04.385Z"
       },
       "fuente": "himalayas"
-    },
-    {
-      "id": "158352",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Flemish",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158352-ai-trainers-network-flemish",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belgium",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-02T07:21:57.123Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden flamenco nativo o casi nativo y vivir en Bélgica, y es etiquetado de datos, no un servicio de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1102,
-          "salida": 363,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.036003,
-        "generada": "2026-12-02T07:21:42.952Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
