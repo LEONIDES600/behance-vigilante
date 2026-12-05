@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-05T05:33:57.615Z",
+  "actualizado": "2026-12-05T06:25:28.091Z",
   "ofertas": [
+    {
+      "id": "580351",
+      "tipo": "FREELANCE",
+      "titulo": "Low-Poly Transforming Mecha Design for an Indie Game",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580351/Low-Poly-Transforming-Mecha-Design-for-an-Indie-Game",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "震 王",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "我 正在 为 我的 独立 游戏 寻找 一名 设计师 制作 人形态、载具 形态 的 机甲 设计，预算 为 100~250 美元。我 会 提供 参考图，整体 需要 采用 低多边形 风格，并 适合 用于 游戏 项目。\n– 一款低多边形可变形机甲的类人形态设计\n– 同一机甲的载具形态设计\n– 基于提供参考图片的游戏适用设计稿\nLow-poly, game-ready mecha design.\n将提供参考图片作为设计方向。",
+      "vista": "2026-12-05T06:25:28.091Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es diseño de concepto 3D low-poly para un juego. Leo no tiene una pieza igual, así que la carta ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Zhen!\nA transforming mecha only works if both forms read as one machine, so your humanoid and vehicle designs should share the same low-poly shapes and colour blocks from your references.\nI'm Leo, creative director at LeoVisual.nl. How I'd do it: study your reference images, block out the humanoid form first, then fold it into the vehicle form while keeping the key panels visible, and deliver clean game-ready design sheets (front, side, back) for both forms.\nBefore you pay anything, I'll send you a quick silhouette sketch of the humanoid form based on your references.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nShould the sheets also show the transformation steps, or just the two final forms?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 586,
+          "salida": 1713,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.060939,
+        "generada": "2026-12-05T06:25:26.425Z"
+      }
+    },
     {
       "id": "370423",
       "tipo": "FULLTIME",
@@ -3020,26 +3059,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373925/Graphic-Designer-Video-Editor",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373793",
-      "tipo": "FULLTIME",
-      "titulo": "Streetwear E commerce Creative Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373793/Streetwear-E-commerce-Creative-Designer",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
