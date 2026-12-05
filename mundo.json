@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-05T09:23:22.115Z",
+  "actualizado": "2026-12-05T11:27:44.076Z",
   "ofertas": [
+    {
+      "id": "studylive/jobs/remote-ugc-creator-study-videos-7-video-bonus",
+      "tipo": "CONTRACTOR",
+      "titulo": "Remote UGC Creator – Study Videos ($7/video + bonus)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/studylive/jobs/remote-ugc-creator-study-videos-7-video-bonus?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "StudyLive",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location: Remote (English-speaking countries) · Type: Freelance / contract, part-time · Pay: $7 per video + $10 per 10,000 views (up to $150 per video) · Applications: rolling, no deadline\n How to apply: Apply on our website — → click Apply now (about 5 minutes). We can only review applications submitted on our website, because the application includes a short sample video.\n About StudyLive\n StudyLive is a live cam-study app where students and test-takers turn on their cameras and study together, 24/7. We want real people sharing what studying with StudyLive actually looks like.\n What you'll do\n - Post on new Instagram and TikTok accounts just for this program, not your personal ones (we'll show you how to set them up)\n - Post 5–7 videos a week, the same video on both\n - Real study-life vi",
+      "vista": "2026-12-05T11:27:44.076Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exige vivir en un país angloparlante y paga 7 USD por vídeo, con Leo saliendo en cámara, así que es muy poco dinero y no encaja.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1373,
+          "salida": 451,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038847,
+        "generada": "2026-12-05T11:27:43.324Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "dygitized/jobs/ai-product-manager-builder-m-w-d",
       "tipo": "CONTRACTOR",
@@ -3938,46 +3978,6 @@
         },
         "costeUSD": 0.040135,
         "generada": "2026-12-02T18:06:20.346Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "maniko-nails-gmbh/jobs/graphic-designer-all-genders",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graphic Designer (all genders)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/maniko-nails-gmbh/jobs/graphic-designer-all-genders?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "MANIKO Nails GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Position: Vollzeit (40 Std./Woche)\n Ort: Remote in Deutschland oder in unserem Office in Berlin\n Start Datum: Ab sofort oder nach Absprache\n Sprachen: Deutsch & Englisch \n Du hast ein gutes Auge für Typografie, Layout und Farbe und willst deine Designs bald im Drogerieregal, auf Social Media und in unserem Onlineshop sehen? \n Wenn du Lust hast, unsere Kampagnen in starke Visuals zu übersetzen, Key Visuals für die unterschiedlichsten Touchpoints zu adaptieren und dabei jeden Tag dazuzulernen, dann ist diese Rolle perfekt für dich. Als Graphic Designer (all genders) unterstützt du unser Brand & Content Team bei allen Designaufgaben: von Social Media und CRM über E-Commerce bis zu Retail und Print.\n Das sind wir!\n Maniko ist ein innovatives, schnell wachsendes Unternehmen in der Nagellackbran",
-      "vista": "2026-12-02T18:06:26.129Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden alemán fluido como requisito, residir en Alemania (u oficina en Berlín) e inglés fluido, y es un puesto a jornada completa.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2119,
-          "salida": 421,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0178694,
-        "generada": "2026-12-02T18:06:25.458Z"
       },
       "fuente": "himalayas"
     }
