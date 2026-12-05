@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-04T23:37:12.442Z",
+  "actualizado": "2026-12-05T00:25:32.610Z",
   "ofertas": [
+    {
+      "id": "580297",
+      "tipo": "FREELANCE",
+      "titulo": "Création d’une Affiche de Film",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580297/Cration-dune-Affiche-de-Film",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Pier-Olivier Renaud",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Dans la dernière année, j'ai réalisé un court métrage touchant les sujets de l'expression de genre et des amitiés toxiques. Je recherche un designer pour créer une affiche représentant bien l'essence du film.\n– Affiche de film 24 x 36 po finalisée prête à être utilisée pour la promotion\n– Fichier source éditable de l’affiche",
+      "vista": "2026-12-05T00:25:32.610Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Un cartel de cine encaja con su trabajo cinematográfico con IA, pero no tiene ningún cartel en el portfolio, así que la carta ofrece una muestra antes del pago.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Pier-Olivier,\nA short film about gender expression and toxic friendship needs a poster that holds tension and tenderness in one image.\nThe closest piece to your film's tone:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nHow I'd do it: study the film or stills, propose 2-3 concepts, build the key image (AI generation plus Adobe compositing), then add title and credits at 24 x 36 in, with the editable source file.\nBefore you pay anything, I'll send you one concept direction at poster format.\nPrice: 1000 USD, 50% upfront, 2-5 days, 2 rounds of changes.\nDo you have stills or a key scene you'd like the poster built around?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 507,
+          "salida": 1367,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.053703,
+        "generada": "2026-12-05T00:25:31.525Z"
+      }
+    },
     {
       "id": "580285",
       "tipo": "FREELANCE",
@@ -2993,45 +3032,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373675",
-      "tipo": "CONTRACT",
-      "titulo": "Motion Designer",
-      "presupuesto": "10–40 USD/h",
-      "enlace": "https://www.behance.net/joblist/fulltime/373675/Motion-Designer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "WeTrio Agency",
-      "contacto": "WeTrio Agency",
-      "solicitantes": 0,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "web externa",
-      "descripcion": "We are looking for a motion designer to animate brands, websites, products and presentations with our design team. Remote, contract, paid per project.\n About us\n WeTrio is a design studio: branding, websites, products, presentations and video from one team. 600+ projects in 9+ years, for clients such as HSBC, Nestlé, SAP and Oracle. \n What you will do\n - Case films: turn our Figma case layouts into short films and vertical reels for Behance, Instagram and YouTube.\n - Brand motion: logo animations, animated identity systems, simple motion guidelines.\n - Web and product: interface transitions, micro-interactions and Lottie animations that our developers ship on live sites and apps.\n - Presentations: animated slides and short explainer videos for pitch decks.\n - 3D: product shots and simple 3D scenes when a project needs them.\n What we need from you\n - A portfolio with real motion work for brands, web or products. Show videos, not only stills.\n - Strong After Effects and clean timing: motion that explains, not decorates.\n - You work from Figma files and keep the designer's grid, type and colour.\n - Good English for briefs and comments.\n Nice to have\n - 3D (Blender, Cinema 4D or similar).\n - Sound sense: you can pick music and sync sound effects to the cut.\n - Experience with UI motion for SaaS or mobile apps.\n How we work\n - Remote, contract, paid per project or per hour.\n - One project lead per job: you get a clear brief, source files and one set of comments.\n - Projects range ",
-      "vista": "2026-12-02T12:25:50.982Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Motion en remoto con After Effects, sonido y 3D: encaja con lo que hace Leo, y la tarifa de 25 USD/h entra en su horquilla.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nTurning your Figma case layouts into short case films and vertical reels, keeping the designer's grid, type and colour, is motion I enjoy. I'm Leo Gómez, creative director at LeoVisual.nl.\nMotion and edit (my role: idea, edit and sound):\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\n3D scroll websites built in code with three.js + GSAP:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nHow I work: your Figma and source files, timing in After Effects, music and sound effects synced to the cut, exports for Behance, Instagram and YouTube.\nRate: 25 USD/h, time zone CET (Amsterdam). Per project: 50% upfront, 2 rounds of changes, 2–5 days for a logo animation, 7–10 days for a case film.\nWhich comes first: a logo animation or a full case film?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 844,
-          "salida": 2013,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.067971,
-        "generada": "2026-12-02T12:25:28.670Z"
       }
     }
   ]
