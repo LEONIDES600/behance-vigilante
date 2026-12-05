@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-05T20:43:50.590Z",
+  "actualizado": "2026-12-05T21:48:27.246Z",
   "ofertas": [
+    {
+      "id": "aethercore/jobs/turn-your-home-in-larissa-into-your-office-bilingual-speakers-wanted",
+      "tipo": "FULL_TIME",
+      "titulo": "Turn Your Home in Larissa into Your Office | Bilingual Speakers Wanted",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/aethercore/jobs/turn-your-home-in-larissa-into-your-office-bilingual-speakers-wanted?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Greece",
+      "empresa": "AetherCore",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Work comfortably from home while living in Larissa a city where history meets a lively modern culture. Whether you love strolling through the local cafés, exploring ancient ruins, or relaxing in nearby nature, this role lets you enjoy your lifestyle while building your career.\n If you speak two languages one of Danish, Dutch, Finnish, French, German, Italian, Norwegian, Portuguese, Spanish, or Swedish, plus English wed love to hear from you.\n What You'll Do:\n Support customers in your native language via phone, email, and chat.\n Help solve everyday issues with professionalism and care.\n Be part of a diverse, international team while working from home in Larissa.\n What You'll Get:\n Fully remote role work from your own home.\n Competitive pay and performance bonuses.\n Paid training, no prior ",
+      "vista": "2026-12-05T21:48:27.246Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es atención al cliente de call center (no es un servicio de Leo) y exige vivir en Larissa, Grecia.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 675,
+          "salida": 283,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.032695,
+        "generada": "2026-12-05T21:48:25.928Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "167589",
       "tipo": "FULL_TIME",
@@ -3946,46 +3986,6 @@
         },
         "costeUSD": 0.0127134,
         "generada": "2026-12-04T00:53:27.198Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "alignerr/jobs/spanish-workspace-evaluator-gmail-and-google-workspace-ai-review",
-      "tipo": "CONTRACTOR",
-      "titulo": "Spanish Workspace Evaluator: Gmail and Google Workspace AI Review",
-      "presupuesto": "15–35 USD/h",
-      "enlace": "https://himalayas.app/companies/alignerr/jobs/spanish-workspace-evaluator-gmail-and-google-workspace-ai-review?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Mexico, Spain, United States",
-      "empresa": "Alignerr",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Spanish Workspace Evaluator: Gmail and Google Workspace AI Review \n About the Role\n What if the way you already use email and documents every day could help make AI tools work better in Spanish?\n We're looking for native Spanish speakers who genuinely live in Gmail and Google Workspace. You'll test AI-powered features in your own account as you go about your normal work, and report what works, what doesn't, and why, with specifics.\n Your real-world usage will help determine whether AI features feel natural, accurate, and useful to Spanish speakers, not just in English.\n This is a remote, part-time, hourly contract opportunity open to candidates worldwide.\n Position Details\n Organization: Alignerr \n Type: Hourly Contract\n Location: Remote (global)\n Commitment: 2-4 hours per week\n Compensati",
-      "vista": "2026-12-04T00:53:54.195Z",
-      "carta": {
-        "decision": "espera",
-        "motivo": "Leo es nativo en español y paga más de 8 USD/h, pero no es un trabajo creativo y exige un uso real de Gmail en español que comprueban en el buzón y que no consta.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi!\nYou need native Spanish speakers to judge whether Gmail and Workspace AI output reads naturally, with the right tone and register for real emails and documents.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam, a native Spanish speaker who works with AI tools every day on client projects, including AI agent systems that write daily reports:\nhttps://www.behance.net/gallery/257253261/AI-Agent-Offices-A-Day-Inside-Three-Businesses\nHow I would work: use the AI features inside my normal Gmail, Chat, Docs, Sheets and Drive routine in Spanish, flag every case where tone, register or meaning slips, and log it with the original text, the AI output and a corrected version.\nI'm happy to do the AI interview, language test, ID check and mailbox-activity check, and I can commit 2–4 hours per week.\nWhich Workspace features should evaluators focus on first?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "¿Tienes una cuenta personal de Gmail donde recibes 20–30 correos reales a la semana en español y respondes al menos 10 en español, y además usas Google Chat y guardas archivos en Drive? Lo comprueban en tu buzón.",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1278,
-          "salida": 2103,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.048145400000000005,
-        "generada": "2026-12-04T00:53:47.673Z"
       },
       "fuente": "himalayas"
     }
