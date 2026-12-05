@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-05T12:24:43.174Z",
+  "actualizado": "2026-12-05T13:25:15.704Z",
   "ofertas": [
+    {
+      "id": "580447",
+      "tipo": "FREELANCE",
+      "titulo": "Logo and Brand Identity Design for an Education Institute",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/580447/Logo-and-Brand-Identity-Design-for-an-Education-Institute",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Possible Design Studio",
+      "contacto": "Pranav Nalavade",
+      "solicitantes": 9,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for a logo and cohesive brand identity for an education institute, including basic branded collateral such as visiting cards, envelopes, stationery, and a few mockups.\n– Primary logo and supporting logo variations for the education institute\n– Brand identity assets, including color palette and typography direction\n– Branded visiting card, envelope, and stationery designs\n– A few realistic brand-application mockups",
+      "vista": "2026-12-05T13:25:15.704Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Logo e identidad encajan como dudosa: no hay un logo de cliente real en el portfolio, así que la carta ofrece una muestra gratis antes de pagar; el presupuesto es aceptable.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Pranav!\n\nAn education institute needs a logo that reads clearly on a visiting card, an envelope and stationery alike, so I'd build the system around that from day one.\n\nA concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\n\nPlan: 2–3 logo directions, then the chosen one refined with variations, colour palette and typography, plus visiting card, envelope, stationery and realistic mockups.\nBefore you pay anything, I'll send you one logo direction mocked up on your visiting card.\n\n250 USD, 50% upfront, 7–10 days, 2 rounds of revisions.\n\nWhat's the institute's name, and who are its students?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 525,
+          "salida": 1672,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.059875,
+        "generada": "2026-12-05T13:25:14.586Z"
+      }
+    },
     {
       "id": "580407",
       "tipo": "FREELANCE",
@@ -3076,26 +3115,6 @@
       "titulo": "Packaging Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373887/Packaging-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373905",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373905/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
