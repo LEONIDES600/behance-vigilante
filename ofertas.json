@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-05T06:25:28.091Z",
+  "actualizado": "2026-12-05T07:39:37.191Z",
   "ofertas": [
+    {
+      "id": "374241",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media Executive",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374241/Social-Media-Executive",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-05T07:39:37.191Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "580351",
       "tipo": "FREELANCE",
@@ -3039,26 +3059,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373921/Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373925",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373925/Graphic-Designer-Video-Editor",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
