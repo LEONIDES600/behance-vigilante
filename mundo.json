@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-05T19:44:20.768Z",
+  "actualizado": "2026-12-05T20:43:50.590Z",
   "ofertas": [
+    {
+      "id": "167589",
+      "tipo": "FULL_TIME",
+      "titulo": "Staff Applied AI Researcher (Agentic Search)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Nebius",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n We are seeking a Staff Applied AI Researc",
+      "vista": "2026-12-05T20:43:50.589Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de investigación de ML de nivel staff: piden 8+ años, publicaciones en conferencias top y entrenar modelos de ranking y recuperación. Leo no tiene ese perfil.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1523,
+          "salida": 314,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.036707,
+        "generada": "2026-12-05T20:43:49.290Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "thehivecareers/jobs/chief-ai-officer-caio-6322383271",
       "tipo": "FULL_TIME",
@@ -3946,46 +3986,6 @@
         },
         "costeUSD": 0.048145400000000005,
         "generada": "2026-12-04T00:53:47.673Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "sme-careers/jobs/spanish-team-lead",
-      "tipo": "CONTRACTOR",
-      "titulo": "Spanish Team Lead",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/sme-careers/jobs/spanish-team-lead?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Mexico, Spain, United States",
-      "empresa": "SME Careers",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "In this hourly, remote contractor role, you will work as a Spanish Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Spanish AI training projects. You will review AI-generated Spanish content and trainer/QA work, evaluate output quality against project guidelines, provide precise written feedback, and ensure that all contributors follow the expected quality standards.You will assess work for accuracy, fluency, grammar, spelling, tone, cultural appropriateness, meaning preservation, instruction-following, formatting, and adherence to project-specific rubrics. You will spot recurring quality issues, communicate updates to trainers and QAs, support onboarding, maintain documentation, and help activate contributors who are not working consistently. Th",
-      "vista": "2026-12-04T00:53:54.195Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de control de calidad lingüística en español para entrenar IA: pide titulación en lengua o traducción y más de 3 años en edición o localización, y no tiene nada que ver con los servicios creativos de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1559,
-          "salida": 488,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.016969400000000003,
-        "generada": "2026-12-04T00:53:53.792Z"
       },
       "fuente": "himalayas"
     }
