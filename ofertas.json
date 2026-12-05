@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-05T03:25:33.281Z",
+  "actualizado": "2026-12-05T05:33:57.615Z",
   "ofertas": [
+    {
+      "id": "370423",
+      "tipo": "FULLTIME",
+      "titulo": "Looking for a Jr Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/370423/Looking-for-a-Jr-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-05T05:33:57.615Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "580317",
       "tipo": "FREELANCE",
@@ -3019,26 +3039,6 @@
       "titulo": "Streetwear E commerce Creative Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373793/Streetwear-E-commerce-Creative-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373785",
-      "tipo": "FULLTIME",
-      "titulo": "Disenadora UXUI Full Time (Remoto LATAM) Startup de impacto social premiada",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373785/Disenadora-UXUI-Full-Time-(Remoto-LATAM)-Startup-de-impacto-social-premiada",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
