@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-06T14:25:26.738Z",
+  "actualizado": "2026-12-06T14:40:33.483Z",
   "ofertas": [
+    {
+      "id": "374313",
+      "tipo": "FULLTIME",
+      "titulo": "Junior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374313/Junior-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-06T14:40:33.483Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "581115",
       "tipo": "FREELANCE",
@@ -3316,45 +3336,6 @@
         },
         "costeUSD": 0.065667,
         "generada": "2026-12-02T14:38:11.755Z"
-      }
-    },
-    {
-      "id": "578283",
-      "tipo": "FREELANCE",
-      "titulo": "Website Designer",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578283/Website-Designer",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "SETS",
-      "contacto": "Rita Abou Abdallah",
-      "solicitantes": 26,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Job Overview\nWe are seeking a creative and experienced Website Designer (UI/UX) to redesign our corporate website, delivering a modern, professional, user-friendly digital experience that reflects our brand identity and international presence.\nKey Responsibilities\n- Redesign the corporate website with a modern, clean, and professional visual identity.\n- Develop website layouts, wireframes, and high-fidelity UI designs.\n- Create intuitive navigation and an optimized user experience (UX).\n- Design responsive layouts for desktop, tablet, and mobile devices.\n- Ensure visual consistency across all website pages and components.\n- Design engaging sections for services, projects, industries, company information, careers, and news.\n- Incorporate UX/UI best practices, accessibility standards, and SEO-friendly design principles.\n- Prepare interactive prototypes for internal review and approval.\n - Deliver organized, developer-ready design files, including components, styles, and design specific.",
-      "vista": "2026-12-02T14:26:02.242Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Rediseño de web corporativa (UI/UX): encaja de lleno con el diseño web de Leo y tiene un presupuesto razonable.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Rita,\n\nYour redesign covers a lot of ground: services, projects, industries, careers and news, all responsive and handed over developer-ready.\nI'm Leo, creative director at LeoVisual.nl. Closest work, websites I designed and built:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nMy approach: sitemap and wireframes first, then high-fidelity desktop, tablet and mobile UI in Figma, a clickable prototype for your review, and organized files with components and styles.\n1000 USD, 50% upfront, 2–3 weeks, 2 rounds of changes.\nDo you already have brand guidelines (logo, colors, fonts) I should build on, or is the visual direction open too?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–3 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 688,
-          "salida": 1313,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053347,
-        "generada": "2026-12-02T14:26:00.860Z"
       }
     }
   ]
