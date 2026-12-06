@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-06T04:25:16.839Z",
+  "actualizado": "2026-12-06T05:25:34.102Z",
   "ofertas": [
+    {
+      "id": "581041",
+      "tipo": "FREELANCE",
+      "titulo": "Premium Graphic Design Portfolio for YUSRIBINYOOUSF MP",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581041/Premium-Graphic-Design-Portfolio-for-YUSRIBINYOOUSF-MP",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "INKNPIXELS",
+      "contacto": "Xspy Xspy",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a professional graphic designer to create a premium PDF portfolio for my personal brand, YUSRIBINYOOUSF MP. The portfolio should showcase my logo designs, brand identities, social media posters, marketing creatives, and other graphic design projects, using a modern, elegant dark coffee theme with beige and gold accents, professional typography, and clean layouts.\n– High-quality, professionally designed PDF portfolio\n– Cohesive portfolio layouts showcasing logo designs, brand identities, social media posters, marketing creatives, and other graphic design projects\nProfessional graphic designer with experience creating premium, polished design portfolios.\nModern and elegant, featuring a dark coffee theme with beige and gold accents, professional typography, and clean layouts.\nThe portfolio is intended for the hirer’s personal brand, YUSRIBINYOOUSF MP.",
+      "vista": "2026-12-06T05:25:34.102Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Maquetar un portfolio en PDF es diseño editorial o de presentaciones y Leo no tiene una pieza igual, así que se ofrece una doble página de muestra antes del pago.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nA dark coffee portfolio with beige and gold accents can make your logos, brand identities and social media posters feel truly premium, as long as each project gets room to breathe.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one sample spread: the YUSRIBINYOOUSF MP cover plus one logo case laid out in your palette and typography.\nHow I'd do it: set the grid and type system, design a layout per project type (logos, identities, posters, marketing creatives), place all your work and export a high-quality PDF.\nPrice: 250 USD, 50% upfront. Delivery: 7–10 days, with 2 rounds of changes.\nHow many projects do you want to include, and do you have high-resolution files for each one?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 705,
+          "salida": 1292,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.052995,
+        "generada": "2026-12-06T05:25:21.076Z"
+      }
+    },
+    {
+      "id": "581039",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Design for a Clothing Brand",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581039/Brand-Design-for-a-Clothing-Brand",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ayan Khan",
+      "solicitantes": 13,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for a brand designer to create branding for my clothing brand. I need a cohesive visual identity that represents the brand effectively.\n– Cohesive brand identity for the clothing brand\n– Core visual branding assets, including color palette and typography",
+      "vista": "2026-12-06T05:25:34.102Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Identidad de marca para ropa: no hay una pieza igual de moda, pero Leo puede enseñar el concepto SESTEO y ofrecer una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Ayan,\n\nYour clothing brand needs one identity that holds together from the hang tag to the feed, with a color palette and typography that speak with one voice.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity I designed, from palette and type to packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one logo direction mocked up on a tee and a hang tag.\nHow I'd do it: a short brief on your audience and style, 2–3 directions, then the final logo, color palette, typography and a simple brand guide.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhat is the brand name, and what style of clothing do you make?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 474,
+          "salida": 1265,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0281694,
+        "generada": "2026-12-06T05:25:32.841Z"
+      }
+    },
     {
       "id": "581035",
       "tipo": "FREELANCE",
@@ -3163,84 +3241,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "578261",
-      "tipo": "FREELANCE",
-      "titulo": "Social Media Management and Adobe Graphic Creation",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578261/Social-Media-Management-and-Adobe-Graphic-Creation",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Akhil Imark",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a social media manager with experience creating graphics using Adobe tools. The work should support ongoing social media content with professionally designed visual assets.\n– Social media graphics designed for publishing across relevant platforms\n– Editable source files for the created Adobe graphics\nExperience in social media management and creating graphics with Adobe tools is required.",
-      "vista": "2026-12-02T13:31:11.319Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Leo puede hacer los gráficos para redes con Adobe, pero no hay proyecto de redes ni experiencia confirmada en gestión de cuentas: se ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Akhil,\n\nYou need ongoing social media graphics designed in Adobe, delivered with editable source files your team can reuse.\nI'm Leo Gómez, creative director at LeoVisual.nl. I design graphics, motion and ad visuals with Adobe tools and After Effects.\nBefore you pay anything, I'll send you one post designed for your brand in feed and story sizes, with its layered source file.\nHow I'd work: a short monthly content plan, a consistent template system, each graphic sized for every platform you use, and clean, organised editable files.\nPrice: 500 USD, 50% upfront, first batch in 7–10 days, 2 rounds of changes.\nWhich platforms do you publish on, and how many posts per week do you need?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 487,
-          "salida": 1443,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.055143,
-        "generada": "2026-12-02T13:30:55.807Z"
-      }
-    },
-    {
-      "id": "578249",
-      "tipo": "FREELANCE",
-      "titulo": "Organic Cotton Pads Packaging Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578249/Organic-Cotton-Pads-Packaging-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Irena Panajotovic Pesic",
-      "solicitantes": 22,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a packaging design for organic cotton pads. The design should clearly present the product as organic cotton pads and be suitable for retail packaging.\n– Retail-ready packaging design for organic cotton pads\n– Print-ready packaging artwork files",
-      "vista": "2026-12-02T13:31:11.319Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Leo puede hacer packaging, pero solo tiene un proyecto conceptual, así que la carta ofrece una muestra antes de cobrar; el presupuesto es bajo pero válido.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Irena,\n\nOn a retail shelf, your pack needs to say \"organic cotton pads\" at first glance, so I'd build the whole design around that.\nThe closest piece is a concept identity and packaging I designed for a consumer brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: 2 front-of-pack directions, then the chosen one applied to the full dieline (front, sides and back panel). I'd deliver print-ready artwork files.\nBefore you pay anything, I'll send you one front-of-pack direction mocked up on your cotton pad pack.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already have the dieline and pack size from your printer?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 466,
-          "salida": 1265,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0281374,
-        "generada": "2026-12-02T13:31:09.448Z"
       }
     }
   ]
