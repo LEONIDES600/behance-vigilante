@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T01:25:39.214Z",
+  "actualizado": "2026-12-06T04:25:16.839Z",
   "ofertas": [
+    {
+      "id": "581035",
+      "tipo": "FREELANCE",
+      "titulo": "Logo And Typography Refinement For Two Premium Australian Consumer Brands",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581035/Logo-And-Typography-Refinement-For-Two-Premium-Australian-Consumer-Brands",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Harry Evans",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for a talented graphic designer to refine and finalise the logos and typography for two premium Australian consumer brands. One is an organic maple syrup brand requiring a playful, sophisticated, and timeless identity; the other is a functional latte and wellness brand requiring an elegant, celestial-inspired identity. I already have logo concepts, visual references, and packaging mock-ups for both brands. Please share relevant portfolio examples and an indicative price; there is potential for ongoing packaging and product design work.\n– Refined and finalised logo designs for the organic maple syrup and functional latte/wellness brands\n– Final typography direction and custom typographic treatments for both brand identities\n– Logo files suitable for use across packaging and product applications\nA designer with a strong eye for typography, custom illustration, and premium branding. Relevant portfolio examples are requested.\nPremium branding; playful, sophisticated, and timeless for the organic maple syrup brand; elegant and celestial-inspired for the functional latte and wellness brand.\nExisting logo concepts, visual references, and packaging mock-ups are available for both brands. The project may extend into ongoing packaging and product design work.",
+      "vista": "2026-12-06T04:25:16.839Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Refinar logo y tipografía de marcas de consumo es branding: encaja con la identidad conceptual de SESTEO, pero Leo no tiene un cliente real igual, así que la carta ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Harry,\nTwo premium brands with very different moods: a playful, timeless maple syrup mark and an elegant, celestial latte identity, both built on concepts you already have.\nI'm Leo, creative director at LeoVisual.nl. Closest piece, a concept identity I designed with logo and packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nBefore you pay anything, I'll send you one refined direction of the maple syrup logo on your packaging mock-up.\nSteps: review your concepts, refine each logo and type treatment, test them on your mock-ups, deliver vector files for packaging.\n500 USD for both brands, 50% upfront, 7–10 days, 2 rounds of revisions.\nWhich concept for each brand do you want to stay closest to?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 784,
+          "salida": 1484,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.057151,
+        "generada": "2026-12-06T04:25:15.528Z"
+      }
+    },
     {
       "id": "581009",
       "tipo": "FREELANCE",
@@ -3202,26 +3241,6 @@
         },
         "costeUSD": 0.0281374,
         "generada": "2026-12-02T13:31:09.448Z"
-      }
-    },
-    {
-      "id": "373797",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor Production Staff",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373797/Video-Editor-Production-Staff",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:29:36.504Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
