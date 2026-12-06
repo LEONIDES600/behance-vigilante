@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T12:26:20.981Z",
+  "actualizado": "2026-12-06T14:25:26.738Z",
   "ofertas": [
+    {
+      "id": "581115",
+      "tipo": "FREELANCE",
+      "titulo": "Illustration De Couverture De Livre",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581115/Illustration-De-Couverture-De-Livre",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "zefzg",
+      "contacto": "Atelier Grammatical",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Je recherche un illustrateur pour créer la couverture de mon livre. J’ai besoin d’une illustration adaptée au format et au contenu de la couverture.\n– Illustration originale pour la couverture du livre\n– Fichier final prêt à être utilisé pour la couverture",
+      "vista": "2026-12-06T14:25:26.738Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Ilustración de portada que Leo puede hacer con IA; no hay pieza igual en el portfolio, así que se ofrece una muestra antes de pagar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi!\nYour book needs an original cover illustration that fits its content and the exact cover format, delivered as a ready-to-use final file.\nI'm Leo Gómez, creative director at LeoVisual.nl. I work with AI image tools (GPT Image, Nano Banana Pro) and refine every image in Adobe.\nBefore you pay anything, I'll send you one cover sketch based on your book's theme, mocked up at your cover size.\nMy process: read your synopsis, propose a direction, refine it with you, and deliver a high-resolution file at your exact trim size.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes included.\nWhat is the genre of your book, and what are the cover dimensions (or the printer/platform you're using)?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 477,
+          "salida": 1608,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.058403,
+        "generada": "2026-12-06T14:25:24.959Z"
+      }
+    },
     {
       "id": "581105",
       "tipo": "FREELANCE",
@@ -3316,26 +3355,6 @@
         },
         "costeUSD": 0.053347,
         "generada": "2026-12-02T14:26:00.860Z"
-      }
-    },
-    {
-      "id": "373765",
-      "tipo": "FULLTIME",
-      "titulo": "Packaging Design Manager",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373765/Packaging-Design-Manager",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:55:05.430Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
