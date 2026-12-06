@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-06T10:10:00.654Z",
+  "actualizado": "2026-12-06T12:15:00.831Z",
   "ofertas": [
+    {
+      "id": "remote-talent-latam/jobs/b2b-social-media-manager-remote-latam-only-91003",
+      "tipo": "FULL_TIME",
+      "titulo": "B2B Social Media Manager | Remote | LATAM Only | 91003",
+      "presupuesto": "1500 USD/mes",
+      "enlace": "https://himalayas.app/companies/remote-talent-latam/jobs/b2b-social-media-manager-remote-latam-only-91003?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Uruguay, Venezuela",
+      "empresa": "Remote Talent LATAM",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us\n At Remote Talent LATAM , we connect top Latin American talent with leading U.S. marketing agencies and high-growth firms. We guide businesses and candidates through each step of the hiring process to ensure the right match in skills, culture, and long-term goals.\n About the Client\n A leading B2B digital marketing agency specializing in the U.S. legal sector. The company helps U.S. law firms attract Spanish speaking clients through culturally adapted marketing strategies, including paid media, SEO, social media, and bilingual web development.\n About the Role\n The B2B Social Media Manager will build and grow the agency's social media presence among U.S. law firm owners and decision makers, with a strong focus on video content. This person will own the content engine from start to f",
+      "vista": "2026-12-06T12:15:00.831Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Solo para residentes en LATAM (Leo vive en Países Bajos), con horario laboral de EE. UU. (PST/CST) y 3+ años de marketing B2B como requisito.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1385,
+          "salida": 310,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.036075,
+        "generada": "2026-12-06T12:15:00.082Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "golden-hire/jobs/charge-e-des-operations-outils-no-code-freelance-h-f",
       "tipo": "CONTRACTOR",
@@ -3948,48 +3988,6 @@
         },
         "costeUSD": 0.0329174,
         "generada": "2026-12-04T04:57:28.002Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "everyday-dose-inc/jobs/senior-performance-creative-editor-contract-5725442753",
-      "tipo": "CONTRACTOR",
-      "titulo": "Senior Performance Creative Editor (Contract)",
-      "presupuesto": "4000–5000 USD/mes",
-      "enlace": "https://himalayas.app/companies/everyday-dose-inc/jobs/senior-performance-creative-editor-contract-5725442753?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Grenada, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Serbia, Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Åland Islands",
-      "empresa": "Everyday Dose Inc.",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "We sell mushroom coffee direct to consumers. Paid ads on Meta and Google are how we grow, and the creative is the variable that decides whether it works. We test continuously and we measure what wins, so the feedback you get here is specific rather than taste-based.\n Our creative strategists write the scripts and own the angle. You own the execution and, specifically, the first five seconds. You will ship 15 to 25 finished ads a month, deliberately fewer than most performance shops expect, because we would rather you spend the hours deciding what to change than cutting another variant nobody learns from.\n What you will do\n Cut paid ads for Meta and Google from scripts and angles handed to you by a strategist. Vertical, sound-on, short, fast-paced.\n Own the hook. The script arrives written;",
-      "vista": "2026-12-04T04:58:37.444Z",
-      "carta": {
-        "decision": "espera",
-        "motivo": "Encaja (anuncios de rendimiento con IA, remoto con Países Bajos y España), pero exigen una cifra de rendimiento que Leo moviera y una marca que pueda nombrar, y piden 3 años frente a sus 2.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi!\nOwning the first five seconds of a mushroom coffee ad and building variants that change one thing on purpose is the kind of editing I want to do every week.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam. I've spent 2 years cutting short performance ads, including listing videos for a home brand selling on Amazon across Europe.\nClosest piece:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nFor your cadence I cut in Premiere and After Effects or CapCut, use Kling and Seedance for video and GPT Image and Nano Banana Pro for stills, and I finish my own sound. The AI stays invisible: it gives me speed and variant volume, not the look.\nOn a winner I'd keep the body, swap only the hook, and read spend and acquisition cost over its first week before changing anything else.\nHappy to do a test: send me one of your current winners and I'll return three hook variants, each changing one thing. Which opener formats are working best for you right now?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "¿Qué cifra de rendimiento concreta (antes y después, p. ej. CPA o ROAS) moviste tú con un anuncio, y qué marca que pagó por distribuir tus anuncios puedes nombrar (que no sea la del NDA)?",
-        "avisos": [
-          "menciona años"
-        ],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2188,
-          "salida": 2342,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0565654,
-        "generada": "2026-12-04T04:57:49.720Z"
       },
       "fuente": "himalayas"
     }
