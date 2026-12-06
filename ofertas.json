@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T05:43:31.362Z",
+  "actualizado": "2026-12-06T08:25:17.597Z",
   "ofertas": [
+    {
+      "id": "581059",
+      "tipo": "FREELANCE",
+      "titulo": "Freelance Designers Wanted – Creative Projects for AI Training",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581059/Freelance-Designers-Wanted-Creative-Projects-for-AI-Training",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "SME Careers",
+      "contacto": "Eric Bennett",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "# Freelance Designers Wanted – Creative Projects for AI Training\n**SME Careers by SuperAnnotate**\nWe are expanding our network of talented creative professionals and looking for experienced designers interested in remote freelance opportunities involving artificial intelligence, design evaluation, and creative content development.\nWe welcome designers with backgrounds in:\n- Graphic Design\n- UI/UX Design\n- Web Design\n- Branding and Visual Identity\n- Product Design\n- Illustration and Digital Art\n- Typography and Layout Design\n- Motion Graphics\nSelected professionals may contribute their creative expertise to AI training and evaluation projects, helping assess visual quality, design principles, usability, creativity, and professional standards.\n**What we're looking for:**\n- A strong design portfolio.\n- Professional experience in your creative field.\n- Good visual communication and attention to detail.\n- Ability to evaluate and explain design decisions.\n- Strong written communication skills.\n- Ability to work independently on remote projects.\n**What we offer:**\n- Remote freelance project opportunities.\n- Flexible project-based collaboration.\n- Opportunities to contribute your professional expertise to AI-related projects.\n- Potential for ongoing collaboration depending on project availability.\n**Company:** SME Careers by SuperAnnotate \n**Industry:** Artificial Intelligence / Creative Technology \n**Work arrangement:** Remote \n**Engagement:** Freelance / Project-based\n### Intereste",
+      "vista": "2026-12-06T08:25:17.597Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Es evaluar diseños e imágenes de IA, no producirlos, y piden escribir bien en inglés; se envía con una tarea de prueba, y el enlace de Calendly es solo para una llamada.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Eric,\n\nYou need designers who can judge AI-generated visuals and explain composition, typography, color and layout decisions clearly.\nAs creative director at LeoVisual.nl, I create and art-direct AI images and video in paid projects (GPT Image, Nano Banana Pro, Kling), so catching visual errors is part of my work:\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nI'd read your guidelines, compare outputs side by side and write structured feedback per item.\nBefore you pay anything, I'll complete one test task from your guidelines.\n1000 USD per project, 50% upfront, 2–4 weeks or your project deadlines, 2 rounds of revisions.\nWould I start on AI image evaluation or UI/UX review?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1474,
+          "salida": 2676,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.083751,
+        "generada": "2026-12-06T08:25:16.876Z"
+      }
+    },
     {
       "id": "357149",
       "tipo": "FULLTIME",
@@ -3209,26 +3248,6 @@
       "titulo": "Social Media Intern",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373697/Social-Media-Intern",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:55:05.430Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373691",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373691/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
