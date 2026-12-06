@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-06T01:55:31.295Z",
+  "actualizado": "2026-12-06T04:00:23.016Z",
   "ofertas": [
+    {
+      "id": "graspium/jobs/coding-expert-ai-code-reviewer",
+      "tipo": "FULL_TIME",
+      "titulo": "Coding Expert, AI Code Reviewer",
+      "presupuesto": "100 USD/h",
+      "enlace": "https://himalayas.app/companies/graspium/jobs/coding-expert-ai-code-reviewer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Ireland, Italy, Mexico, Netherlands, New Zealand, Norway, Poland, Portugal, Spain, Sweden, Switzerland, United Kingdom, United States",
+      "empresa": "Graspium ",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About this role\n Graspium is hiring experienced engineers to review code. AI coding agents ship plausible changes fast, and a good engineer can still tell what they got wrong: the edge case nobody covered, the fix that breaks something nearby, the test that passes without proving anything. In this role you review our own code and agent-written pull requests the way you would review a colleague's work, and you help us improve the quality of the code that ships at Graspium. Fully remote contractor role, at least 10 hours per week. No on-call and no shifts. How clearly you write up your reasoning counts as much as the code.\n What you will do\n Review pull requests across Graspium's codebase, including changes written by AI coding agents, and judge them as you would a teammate's work\n Compare t",
+      "vista": "2026-12-06T04:00:23.016Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es programación pura: piden ingeniero senior con más de 10 años o nivel Staff y un inglés profesional pleno, muy lejos del perfil de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1341,
+          "salida": 299,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.035679,
+        "generada": "2026-12-06T04:00:21.637Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "avail-project/jobs/senior-graphic-designer",
       "tipo": "FULL_TIME",
@@ -3950,46 +3990,6 @@
         },
         "costeUSD": 0.019185400000000002,
         "generada": "2026-12-04T02:53:50.050Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "skinbro-gmbh/jobs/junior-influencer-manager-m-w-d-ai-native-e-commerce-remote",
-      "tipo": "FULL_TIME",
-      "titulo": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/skinbro-gmbh/jobs/junior-influencer-manager-m-w-d-ai-native-e-commerce-remote?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "SKINBRO GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "SKINBRO GmbH · Vollzeit · Remote \n Du hast noch nie eine Influencer-Kooperation verhandelt? Kein Problem. Das bringen wir dir bei.\n Was wir dir nicht beibringen können: die Lust, mit KI zu arbeiten. Die musst du mitbringen.\n Influencer ist bei uns kein Nebenprojekt, sondern einer unserer stärksten Wachstumskanäle, mit klarem Fokus auf YouTube. Wir bauen dafür gerade ein eigenes Team auf, und du bist von Anfang an dabei. Du startest in der operativen Arbeit, also Creator finden, anschreiben und Kooperationen sauber abwickeln. Schritt für Schritt übernimmst du dann eigene Verhandlungen und eigene Creator-Beziehungen.\n Bevor du weiterliest, der wichtigste Punkt: Wir arbeiten AI-nativ. Das schreibt inzwischen jeder, deshalb konkret. Wir bauen eigene AI-Werkzeuge und Workflows, statt Aufgaben v",
-      "vista": "2026-12-04T02:53:54.598Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige alemán fluido hablado y escrito, y el puesto es de gestión de influencers y negociación, no de creación.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2246,
-          "salida": 337,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0166974,
-        "generada": "2026-12-04T02:53:54.131Z"
       },
       "fuente": "himalayas"
     }
