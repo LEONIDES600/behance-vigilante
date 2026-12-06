@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T08:25:17.597Z",
+  "actualizado": "2026-12-06T10:24:39.332Z",
   "ofertas": [
+    {
+      "id": "581073",
+      "tipo": "FREELANCE",
+      "titulo": "Monochromatic Studio Product Mockups for a Digital Printing House",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581073/Monochromatic-Studio-Product-Mockups-for-a-Digital-Printing-House",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Michał M.",
+      "solicitantes": 5,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Midjourney, Gemini, Canva - zbudowanie zasobu graficznego drukarni cyfrowej - około 500 mockupów produktowych w konwencji monochromatycznych makiet studyjnych. Mockupy powinny prezentować produkty w spójnym, studyjnym stylu monochromatycznym.\n– Około 500 monochromatycznych mockupów produktowych w stylu studyjnym\n– Spójny zestaw makiet przeznaczonych do wykorzystania przez drukarnię cyfrową\nMonochromatyczne, studyjne makiety produktowe o spójnym wyglądzie.",
+      "vista": "2026-12-06T10:24:39.332Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Encaja con imágenes de producto con IA para un catálogo grande y el presupuesto es bueno; es mucho volumen.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Michał,\n\nFor 500 monochrome studio mockups to be useful to a printing house, every one needs the same light, backdrop and angle, so consistency is the core of this job.\nI'm Leo, creative director at LeoVisual.nl. My closest work is product images for e-commerce listings:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nHow I'd do it: lock one studio style guide (tone, shadows, framing), build fixed prompts in Gemini (Nano Banana Pro) and GPT Image, produce in batches by product family and check each batch side by side before delivery.\nPrice: 2500 USD, 50% upfront, 3–4 weeks, 2 rounds of changes.\nWhich product categories should come first: business cards, packaging, banners?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "3–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 601,
+          "salida": 1404,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.054819,
+        "generada": "2026-12-06T10:24:38.624Z"
+      }
+    },
     {
       "id": "581059",
       "tipo": "FREELANCE",
@@ -3229,26 +3268,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373705/Remote-Social-Video-Editor-(Part-Time-Contract)-Magnafire-Media",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:55:05.430Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373697",
-      "tipo": "FULLTIME",
-      "titulo": "Social Media Intern",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373697/Social-Media-Intern",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
