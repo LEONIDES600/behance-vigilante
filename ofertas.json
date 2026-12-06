@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-06T22:25:23.612Z",
+  "actualizado": "2026-12-06T23:26:05.135Z",
   "ofertas": [
+    {
+      "id": "581221",
+      "tipo": "FREELANCE",
+      "titulo": "UX Designer With Strong Graphic Design Skills",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581221/UX-Designer-With-Strong-Graphic-Design-Skills",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "You'reRight",
+      "contacto": "Michael James",
+      "solicitantes": 5,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a skilled UX/UI designer with strong visual/graphic design fundamentals to transform AI-generated concepts into polished, production-ready mobile and web interface designs.\nOur core user flows and visual concepts are currently mapped out using AI generation tools. While these provide a great baseline for layout and vibe, they need a true human designer with STRONG artistic skill to fix inconsistencies, refine typography and spacing, rebuild assets cleanly, and turn them into functional design files ready for engineering. We do NOT want somebody who just uses AI - this is what we have been encountering, and it has been a problem.\nKey Responsibilities\n⚬ Recreate & Refine: Take rough, AI-generated UI concepts and rebuild them cleanly from scratch in Figma.\n⚬ Graphic & Visual Design: Craft custom icons, layout elements, and visual assets with human precision and artistic polish (no raw AI artifacts).\n⚬ UX & Micro-Interactions: Improve layout hierarchy, user flows, state changes (hover, active, disabled), and edge-case screens.\n⚬ Developer Handoff: Organize files with clean component libraries, auto-layout, design tokens, clear responsive specs, and exportable assets.\nRequired Qualifications\n⚬ Deep expertise in Figma (Auto-layout, Components, Variants, Design Systems).\n⚬ Strong traditional graphic design skills (color theory, typography, vector illustration, visual balance).\n⚬ Demonstrated experience preparing files specifically for developer handoff.\n⚬ Critical",
+      "vista": "2026-12-06T23:26:05.135Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden confirmar que se diseña sin IA y dominar Figma a fondo como requisito duro, y Leo solo usa Figma dentro de su flujo con IA.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1113,
+          "salida": 522,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039227,
+        "generada": "2026-12-06T23:25:48.439Z"
+      }
+    },
+    {
+      "id": "581215",
+      "tipo": "FREELANCE",
+      "titulo": "Apparel And Merchandise Design by Black Graphic Designers",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581215/Apparel-And-Merchandise-Design-by-Black-Graphic-Designers",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Solutions Not Punishment Collaborative",
+      "contacto": "Toni-Michelle Williams",
+      "solicitantes": 8,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m seeking Black graphic designers who specialize in apparel and merchandise design for a design project. I need a designer with relevant experience creating graphics suitable for clothing and merchandise.\n– Apparel and merchandise graphic designs\n– Production-ready design files suitable for merchandise printing\nBlack graphic designers with specialization in apparel and merchandise design.",
+      "vista": "2026-12-06T23:26:05.135Z",
+      "carta": {
+        "decision": "espera",
+        "motivo": "El encargo de camisetas y merch encaja, pero la oferta pide explícitamente diseñadores negros y ese dato no está en tu perfil.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Toni-Michelle,\n\nThe apparel and merch graphics for Solutions Not Punishment Collaborative need to carry your message clearly and print cleanly on every item.\nI'm Leo Gómez, creative director at LeoVisual.nl, working in graphic design, motion graphics and 3D.\nBefore you pay anything, I'll send you one design direction mocked up on a T-shirt.\nMy approach: agree on the key messages, sketch 2–3 directions, refine the one you choose, then deliver production-ready vector and PNG files sized for your printer.\nPrice: 1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich items do you want to print first, and which printing method will your printer use?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "La oferta busca solo diseñadores negros. ¿Cumples ese requisito? Si no, se descarta.",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 523,
+          "salida": 1410,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0312654,
+        "generada": "2026-12-06T23:26:04.374Z"
+      }
+    },
     {
       "id": "581199",
       "tipo": "FREELANCE",
@@ -3292,46 +3370,6 @@
         },
         "costeUSD": 0.034167,
         "generada": "2026-12-02T17:25:35.585Z"
-      }
-    },
-    {
-      "id": "578357",
-      "tipo": "FREELANCE",
-      "titulo": "Five Unique Bilingual Company Logo Designs",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/578357/Five-Unique-Bilingual-Company-Logo-Designs",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T17:06:38.150Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373969",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373969/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T17:06:38.150Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
