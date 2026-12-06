@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T18:25:29.061Z",
+  "actualizado": "2026-12-06T22:25:23.612Z",
   "ofertas": [
+    {
+      "id": "581199",
+      "tipo": "FREELANCE",
+      "titulo": "EP design, Logo, T-shirt",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581199/EP-design-Logo-T-shirt",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Mike Binding",
+      "solicitantes": 30,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I am a music producer, I make mainly techno music. I have my individual logo as an artist and I want to start a record label which i will release my music on. I have a large vomit folder and attempts using photoshop and AI of constructing how i envision my project, but I am not a graphic designer artist so I am quite limited in my abilities to realise the project. \n- I already have a personal artist logo, but would be interested to see what you come up with.\n- I have a terrible label logo\n- I have my own version of EP cover and vinyl stickers\n- One terrible t shirt design\nI would be looking for the above initially with the view for continued work keeping to a theme once developed.\nI would like to meet with you (online) to show you what I have as it would be easier for me than trying to describe in writing and then you could provide a quote. \nMike",
+      "vista": "2026-12-06T22:25:23.612Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Branding para sello techno (logo, portada de EP, pegatinas y camiseta) con IA permitida; no hay una pieza igual, así que se ofrece una muestra antes de pagar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Mike,\n\nTurning your folder of Photoshop and AI attempts into one coherent techno label identity is a great brief.\nA concept identity I designed, built as a system across logo and packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy plan: review your folder on a call, set the theme, then design the label logo, a new take on your artist logo, the EP cover, vinyl stickers and tee, using AI for exploration and Adobe for final files.\nBefore you pay anything, I'll send you one label logo direction mocked up on a vinyl sticker.\n1000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHappy to meet online: when suits you, and does the label have a name yet?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 636,
+          "salida": 1814,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.063159,
+        "generada": "2026-12-06T22:25:22.827Z"
+      }
+    },
     {
       "id": "581169",
       "tipo": "FREELANCE",
@@ -3293,45 +3332,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "578341",
-      "tipo": "FREELANCE",
-      "titulo": "Logo for new start up ",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578341/Logo-for-new-start-up-",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Amy Fahey",
-      "solicitantes": 22,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Floga is a creative exploration studio, bringing together brand strategy, storytelling, creative direction and creative workshops. The philosophy behind Floga is that creativity is a process of exploration — allowing ideas to evolve, experimenting and finding clarity through curiosity.\nCreative Direction: I want Floga to feel fluid, artistic and slightly abstract. The visual identity should take inspiration from the ocean, capturing its depth, movement and unpredictability. I'm drawn to a slightly conceptual, understated aesthetic that feels creative and distinctive, rather than corporate or overly polished.\nVisual Inspiration: Deep, inky blues and ocean tones, warm off-whites and natural neutrals\nFluid, organic shapes and movement, abstract, artistic and conceptual elements\nInteresting typography and considered use of space\nLogo: a distinctive, considered logo that feels creative and timeless. I'm open to exploring typography, abstract symbols or a more conceptual interpretatio",
-      "vista": "2026-12-02T16:38:34.824Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Logo de marca encaja con lo que Leo puede entregar, pero en el portfolio solo hay un proyecto conceptual de identidad, así que se ofrece una muestra antes del pago.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Amy,\n\nA logo for Floga that moves like the ocean, with inky blues, warm off-whites and fluid shapes, and never feels corporate, is a beautiful brief.\nThe closest piece is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: a moodboard from your references, three directions (typographic, abstract symbol, conceptual), then refining the one you choose with palette and spacing.\nBefore you pay anything, I'll send you one Floga logo direction on deep blue and off-white.\nPrice: 1000 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich pulls you more right now: pure typography, an abstract symbol, or something in between?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 732,
-          "salida": 1204,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.051343,
-        "generada": "2026-12-02T16:38:33.805Z"
       }
     }
   ]
