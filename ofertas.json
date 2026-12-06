@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-06T10:24:39.332Z",
+  "actualizado": "2026-12-06T10:32:25.865Z",
   "ofertas": [
+    {
+      "id": "370793",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/370793/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-06T10:32:25.865Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "581073",
       "tipo": "FREELANCE",
@@ -3248,26 +3268,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373735/Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T13:55:05.430Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373705",
-      "tipo": "FULLTIME",
-      "titulo": "Remote Social Video Editor (Part Time Contract) Magnafire Media",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373705/Remote-Social-Video-Editor-(Part-Time-Contract)-Magnafire-Media",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
