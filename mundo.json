@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-07T17:17:46.618Z",
+  "actualizado": "2026-12-07T18:38:15.359Z",
   "ofertas": [
+    {
+      "id": "keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "tipo": "DESIGN",
+      "titulo": "Keeper Security — Senior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anywhere in the World",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Headquarters: Remote, US Description Keeper Security is hiring a talented and execution-oriented Senior Graphic Designer to join our design team. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and be responsible for taking our creative content to the next level. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer",
+      "vista": "2026-12-07T18:38:15.359Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto fijo de EE. UU. («select locations», E-Verify, 401K, híbrido en Chicago) que pide como requisito duro más de 5 años de diseño gráfico sénior y preparar diseños para imprenta, muy por encima de lo que tiene Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 2128,
+          "salida": 671,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.046267,
+        "generada": "2026-12-07T18:38:13.992Z"
+      },
+      "fuente": "wwr"
+    },
     {
       "id": "167922",
       "tipo": "FULL_TIME",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.022353400000000002,
         "generada": "2026-12-04T13:05:01.604Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "lifted-an-upwork-company/jobs/ai-creative-intelligence-analyst-eastern-europe-6753174468",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Creative Intelligence Analyst - Eastern Europe",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analyst-eastern-europe-6753174468?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Bulgaria",
-      "empresa": "Lifted (an Upwork Company)",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Review video and audio assets to accurately identify and evaluate relevant creative elements.\n Identify brand and product mentions across both audio and visual content.\n Annotate calls-to-action, editorial text overlays, and other on-screen text.\n Evaluate product visibility, human presence, and the positioning of visual elements.\n Analyze video pacing and other creative characteristics in accordance with defined criteria.\n Follow detailed system prompts, operational instructions, and exclusion criteria to ensure consistent, accurate, and reliable outputs.\n Generate structured JSON outputs capturing brand occurrences, text overlays, and video pacing metrics.\n Ensure annotations are accurate, consistent, and grounded in observable evidence rather than assumptions, hallucinations, or inferen",
-      "vista": "2026-12-04T13:05:12.641Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden polaco, eslovaco, húngaro o estonio nativo, y es anotación de datos, no trabajo creativo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1476,
-          "salida": 362,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0141174,
-        "generada": "2026-12-04T13:05:06.096Z"
       },
       "fuente": "himalayas"
     }
