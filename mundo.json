@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-07T14:54:08.089Z",
+  "actualizado": "2026-12-07T17:17:46.618Z",
   "ofertas": [
+    {
+      "id": "167922",
+      "tipo": "FULL_TIME",
+      "titulo": "Commercial Director",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/167922-commercial-director",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Canada,  Europe,  USA",
+      "empresa": "KoBold Metals Zambia",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Commercial Director \n About the company: \n In the coming decades, demand for critical minerals such as copper, lithium, and cobalt will continue to grow. These minerals are needed to build electric infrastructure, vehicles, data centers, and electronics. However, the mining industry is making 10x fewer discoveries per dollar spent on exploration compared to 30 years ago because the easy-to-find, near surface deposits have largely been discovered.\n KoBold was founded to be the first AI native mineral exploration, mine development, and technology development company. Our goal is to turn mineral exploration into a repeatable science to discover the minerals the world needs—by integrating artificial intelligence, human intelligence, and new technology. Our multidisciplinary teams of data scien",
+      "vista": "2026-12-07T17:17:46.618Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de director comercial y de compras para un proyecto minero de más de 2.000 millones de dólares, y exige experiencia que Leo no tiene.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1430,
+          "salida": 366,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.037375,
+        "generada": "2026-12-07T17:17:45.269Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "remote-talent-latam/jobs/commerce-designer-remote-latam-only-82016",
       "tipo": "FULL_TIME",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.0141174,
         "generada": "2026-12-04T13:05:06.096Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-northern-europe-8138340706",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Creative Intelligence Analysts - Northern Europe",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-northern-europe-8138340706?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Norway",
-      "empresa": "Lifted (an Upwork Company)",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Review video and audio assets to accurately identify and evaluate relevant creative elements.\n Identify brand and product mentions across both audio and visual content.\n Annotate calls-to-action, editorial text overlays, and other on-screen text.\n Evaluate product visibility, human presence, and the positioning of visual elements.\n Analyze video pacing and other creative characteristics in accordance with defined criteria.\n Follow detailed system prompts, operational instructions, and exclusion criteria to ensure consistent, accurate, and reliable outputs.\n Generate structured JSON outputs capturing brand occurrences, text overlays, and video pacing metrics.\n Ensure annotations are accurate, consistent, and grounded in observable evidence rather than assumptions, hallucinations, or inferen",
-      "vista": "2026-12-04T13:05:12.641Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exigen sueco, noruego o danés nativo o casi nativo, y además es un trabajo de etiquetado de datos, no un encargo creativo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1458,
-          "salida": 398,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0147654,
-        "generada": "2026-12-04T13:05:11.827Z"
       },
       "fuente": "himalayas"
     }
