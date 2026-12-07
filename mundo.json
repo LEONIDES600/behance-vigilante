@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-07T04:35:56.420Z",
+  "actualizado": "2026-12-07T06:41:02.071Z",
   "ofertas": [
+    {
+      "id": "the-global-talent-co/jobs/technical-operations-manager-ai-process-4140846703",
+      "tipo": "FULL_TIME",
+      "titulo": "TECHNICAL OPERATIONS MANAGER (AI & Process)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/the-global-talent-co/jobs/technical-operations-manager-ai-process-4140846703?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "The Global Talent Co.",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "TECHNICAL OPERATIONS MANAGER (AI & Process) \n Full-Time | Hybrid | Wrocław, Poland (on-site presence required) \nCheck out The Global Talent Co. ’s talent network: \n About the company \nA fast-growing European company that designs and manufactures custom logo signage for businesses across Europe. Founded in 2014, it operates in Germany, Poland and Sweden, and is moving toward AI-driven operations.\n The role \nWe are looking for a hands-on, technically savvy operator to improve and scale how our operations run across Design, Warehouse, Assembly and Service Coordination.\n You will lead the teams in these areas while staying close to the work: digging into the data, using AI tools and automation, and building better processes yourself.\n What you'll do\n Lead, coach and develop the teams across De",
+      "vista": "2026-12-07T06:41:02.071Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto híbrido con presencia obligatoria en Breslavia (Polonia), pide inglés C1 o superior y es de gestión de operaciones, no un servicio creativo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1232,
+          "salida": 338,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.036023,
+        "generada": "2026-12-07T06:41:01.268Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "kf-brands/jobs/werkstudent-influencer-marketing-m-w-d",
       "tipo": "INTERN",
@@ -3952,46 +3992,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-04T06:40:40.690Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "158741",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Lao",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158741-ai-trainers-network-lao",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-04T06:40:47.610Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige lao nativo o casi nativo y es etiquetado de datos para IA, no un servicio creativo de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1107,
-          "salida": 285,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.011101399999999999,
-        "generada": "2026-12-04T06:40:44.319Z"
       },
       "fuente": "jobicy"
     }
