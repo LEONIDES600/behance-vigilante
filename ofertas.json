@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T17:25:32.500Z",
+  "actualizado": "2026-12-07T18:26:17.928Z",
   "ofertas": [
+    {
+      "id": "582843",
+      "tipo": "FREELANCE",
+      "titulo": "Identidade visual e logo para nova marca ",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/582843/Identidade-visual-e-logo-para-nova-marca-",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Desiree Barros",
+      "solicitantes": 23,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Projeto para uma nova marca, em estágio de criação. Precisamos de: \n- Logo (tipografia) \n- Identidade visual \n- Manual de marca",
+      "vista": "2026-12-07T18:26:17.928Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Identidad y logo encajan con lo que hace, pero solo tiene un proyecto de branding de concepto; se ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Desiree!\nA new brand still taking shape needs a typographic logo that sets the tone for everything else, plus a visual identity and a brand manual that keep it consistent.\nI'm Leo, creative director at LeoVisual.nl. Closest example, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: a short brief on your values and audience, 2–3 typographic logo directions, then colour palette, type system and key applications, closed with a brand manual PDF.\nBefore you pay anything, I'll send you one typographic logo direction for your brand.\n500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhat is the brand name, and what sector will it be in?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 454,
+          "salida": 1487,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.055891,
+        "generada": "2026-12-07T18:26:16.571Z"
+      }
+    },
     {
       "id": "582653",
       "tipo": "FREELANCE",
@@ -3381,26 +3420,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373903/Video-Editing-Intern-(Paid-Internship)",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T14:24:27.563Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373889",
-      "tipo": "FULLTIME",
-      "titulo": "Multimedia Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373889/Multimedia-Graphic-Designer",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
