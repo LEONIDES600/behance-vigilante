@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T20:25:02.557Z",
+  "actualizado": "2026-12-07T20:37:45.873Z",
   "ofertas": [
+    {
+      "id": "583245",
+      "tipo": "FREELANCE",
+      "titulo": "Company Website Design",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/583245/Company-Website-Design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Loomneexa",
+      "contacto": "joshua padua",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for a designer to create or improve our company website. The work will focus on delivering a professional website design that supports our business presence online.\n– Professional company website design\n– Website page layouts ready for development",
+      "vista": "2026-12-07T20:37:45.873Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Diseño web de empresa con maquetas listas para desarrollo: encaja con las webs que hace Leo.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Joshua,\n\nLoomneexa needs a professional website and page layouts your developer can build from without guessing.\nI'm Leo, creative director at LeoVisual.nl. My closest work, websites I designed and built in code:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nHow I'd do it: review your current site and goals, define the page structure, then design each layout in Figma with clear spacing, type and components ready for development.\nPrice: 500 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many pages do you need, and do you already have a logo and brand colors?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 428,
+          "salida": 1033,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.046707,
+        "generada": "2026-12-07T20:37:44.441Z"
+      }
+    },
     {
       "id": "583149",
       "tipo": "FREELANCE",
@@ -3438,26 +3477,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-03T16:11:43.013Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374073",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374073/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T15:21:21.420Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
