@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T11:26:34.327Z",
+  "actualizado": "2026-12-07T12:25:34.114Z",
   "ofertas": [
+    {
+      "id": "581867",
+      "tipo": "FREELANCE",
+      "titulo": "AI UGC Video Production for Fashion Brand TikTok Shop Launch",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581867/AI-UGC-Video-Production-for-Fashion-Brand-TikTok-Shop-Launch",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Gerard Flaquer Riera",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We’re launching our fashion brand’s TikTok Shop and need junior AI video producers or graphic artists to create approximately 20 AI-generated UGC-style vertical videos per month for TikTok and Instagram. You will follow our art direction, deliver monthly batches consistently and on time, and share your approximate per-video and 20-video package rates when applying.\n– Approximately 20 AI-generated UGC-style vertical short-form videos per month for TikTok and Instagram\n– Monthly batch delivery of videos aligned with the brand’s art direction\nJunior AI video producers or graphic artists with experience using AI video and avatar tools, a portfolio of AI UGC-style work, and the ability to work reliably in monthly batches.\nAI-generated, UGC-style vertical social media content following the brand’s art direction.\nApplicants should provide examples of previous AI UGC-style work and quote both a per-video rate and a monthly package rate for 20 videos.",
+      "vista": "2026-12-07T12:25:34.114Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Vídeos UGC con IA para una marca de moda en TikTok Shop: encaja con su trabajo de vídeo con IA y avatares de moda.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Gerard,\nA TikTok Shop launch needs a steady flow of UGC-style vertical videos that all feel like the same brand, month after month.\nI'm Leo, creative director at LeoVisual.nl. My closest work, AI fashion video with a consistent model:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nHow I'd do it: set fixed avatars and looks from your art direction, generate clips in Kling and Seedance, then edit hooks, captions and sound in Premiere for 9:16.\nBefore you pay anything, I'll send you one sample UGC video featuring one of your pieces.\nRate: 500 USD for the monthly batch of 20 videos, 50% upfront, first batch in 2–3 weeks, 2 rounds of changes per batch.\nWhich products do you want to feature in the first batch?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–3 semanas (primer lote), luego mensual",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 724,
+          "salida": 1649,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.060211,
+        "generada": "2026-12-07T12:25:33.013Z"
+      }
+    },
     {
       "id": "581791",
       "tipo": "FREELANCE",
@@ -3278,45 +3317,6 @@
         },
         "costeUSD": 0.0432574,
         "generada": "2026-12-03T12:27:21.251Z"
-      }
-    },
-    {
-      "id": "373897",
-      "tipo": "CONTRACT",
-      "titulo": "AI Video Producer",
-      "presupuesto": "5–15 USD/h",
-      "enlace": "https://www.behance.net/joblist/fulltime/373897/AI-Video-Producer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Briko",
-      "contacto": "Tiago Saito",
-      "solicitantes": 2,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "Empresa: Briko\n Localização: Remoto – Brasil\n Contratação: Freelancer por projeto, com possibilidade de parceria recorrente\n Senioridade: Pleno ou Sênior\n Sobre a Briko\n A Briko é uma fintech americana que está construindo uma plataforma de serviços financeiros voltada à comunidade latina nos Estados Unidos, oferecendo soluções de seguros e expandindo sua atuação para crédito e outros produtos financeiros.\n Sobre a posição\n Buscamos um profissional criativo, com experiência em produção audiovisual e inteligência artificial generativa, para desenvolver comerciais de alta qualidade visual destinados à televisão, YouTube Ads, Instagram e demais canais digitais.\n Queremos produzir campanhas publicitárias com qualidade cinematográfica, utilizando inteligência artificial como principal ferramenta de produção.",
-      "vista": "2026-12-03T12:27:32.619Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Encaja con sus servicios (anuncios cinematográficos con IA), pero la oferta es para trabajar en remoto desde Brasil y paga de 5 a 15 USD/h, por debajo de su tarifa (25 USD/h).",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 568,
-          "salida": 1112,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.025485400000000002,
-        "generada": "2026-12-03T12:27:31.350Z"
       }
     }
   ]
