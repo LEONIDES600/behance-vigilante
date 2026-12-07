@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-07T03:24:41.449Z",
+  "actualizado": "2026-12-07T06:35:45.992Z",
   "ofertas": [
+    {
+      "id": "374345",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374345/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-07T06:35:45.992Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374343",
+      "tipo": "FULLTIME",
+      "titulo": "Motion Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374343/Motion-Graphic-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-07T06:35:45.992Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374341",
+      "tipo": "FULLTIME",
+      "titulo": "GRAPHIC DESIGNER",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374341/GRAPHIC-DESIGNER",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-07T06:35:45.992Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "581269",
       "tipo": "FREELANCE",
@@ -3272,123 +3332,6 @@
         },
         "costeUSD": 0.0266534,
         "generada": "2026-12-03T01:26:34.986Z"
-      }
-    },
-    {
-      "id": "578441",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity Project",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578441/Brand-Identity-Project",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Tamara Adedeji",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm the founder of a small-batch sparkling ginger beer brand. The full story is in the brief I'll share with shortlisted candidates. The drink is inspired by the ginger-based drinks from my culture: non-alcoholic, ready to drink, with a proper ginger bite — made for drinkers and non-drinkers alike, on its own or as a mixer.\nI sell at farmers markets now, and I'm building toward a permanent location of my own — a welcoming spot built around the drink, for everyone: high schoolers after school, a lunch break, a casual date night.\nThis is Phase 1 of the brand identity. You are not starting from zero: positioning and voice are settled , and a mood board with palette direction exists for you to refine. A full two-page brief and the mood board are ready to share with shortlisted candidates.\nBudget: $750 fixed for the Phase 1 scope in the Deliverables section, paid 50% to start and 50% on delivery of final files. Timeline: 2–3 weeks. If your fixed fee for this exact scope is different, state it plainly in your application.\n- Two wordmark directions for the brand name (shared with shortlisted candidates); I choose one\n- Refinement of the chosen wordmark — up to 2 revision rounds\n- Colour palette with exact values for print (CMYK) and screen, refined from my mood-board direction\n- Typography pairing (display + text); flag any font licensing costs\n- Compact stamp/avatar version of the mark — must work in one colour at small sizes\n- Legibility test: the chosen wordmark applied at bottle",
-      "vista": "2026-12-02T20:38:42.764Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Branding y logotipo para una marca de bebida: encaja con el concepto SESTEO, pero no hay identidades reales de clientes del sector y la clienta no acepta pruebas gratis.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Tamara,\nA ginger beer with a proper bite needs a warm, mid-century wordmark made just for it, one that still reads on a 2-inch label and a one-colour stamp.\nClosest piece, a concept identity and packaging I designed for a sun tea brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nPlan: I'll explore letterforms with AI and draw two custom wordmark directions as vectors. Then I'll do the palette (CMYK + screen), the type pairing with licences flagged, the stamp, the label test and the usage sheet.\nFixed fee: 750 USD, 50% upfront, 50% on delivery. 2–3 weeks, 2 revision rounds. Source files (AI, EPS, SVG, PDFs) and full IP transfer on final payment are included.\nWhich of the eight palette colours do you see leading on the bottle label?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 750,
-        "anticipoPct": 50,
-        "plazo": "2–3 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1441,
-          "salida": 2045,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.070999,
-        "generada": "2026-12-02T20:38:20.596Z"
-      }
-    },
-    {
-      "id": "578439",
-      "tipo": "FREELANCE",
-      "titulo": "Freelance Designer - Marketing Assets",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578439/Freelance-Designer-Marketing-Assets",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Wesams Company",
-      "contacto": "Abdulrahman Alshalfi",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We're looking for a freelance 2D/3D designer to support our marketing team, starting next week, ahead of our coming season and Ramadan.\nThe role (Freelance Designer – Marketing Assets) covers:\n• Adapting campaign key visuals for social media, e-commerce, retailer websites and CRM\n• Seasonal campaigns: Ramadan, Eid, White Friday\n• PR boxes, gifting and influencer activation materials\n• In-store POSM (showcards, wobblers, shelf strips, banners) with print-ready files\n• Working in English and Arabic\nWhat we're looking for:\n• Strong Illustrator, Photoshop and InDesign skills\n• Marketing, digital and packaging work in your portfolio\n• Beauty, retail or FMCG experience is a big plus, as are Arabic typesetting and motion skills\nThe work is remote and ongoing. We'll start next week, see how the collaboration goes and build on it from there.",
-      "vista": "2026-12-02T20:38:42.764Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "El puesto exige trabajar en árabe (además de inglés) y preparar POSM listos para imprenta; Leo no habla árabe.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 720,
-          "salida": 830,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0204534,
-        "generada": "2026-12-02T20:38:30.026Z"
-      }
-    },
-    {
-      "id": "578435",
-      "tipo": "FREELANCE",
-      "titulo": "Themed Event T-Shirt Design From Existing Logo and Concept",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578435/Themed-Event-T-Shirt-Design-From-Existing-Logo-and-Concept",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Campervan Brands",
-      "contacto": "Mark Lavigne",
-      "solicitantes": 8,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to transform an existing event logo and concept into a cohesive themed T-shirt design. The final artwork should translate the event identity clearly for apparel use.\n– Print-ready themed T-shirt artwork based on the supplied event logo and concept\n– Apparel design file suitable for production\nThemed event-focused design.\nThe event logo and concept will serve as the source material for the T-shirt design.",
-      "vista": "2026-12-02T20:38:42.764Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño de camiseta a partir de un logo que ya existe: es diseño gráfico que Leo puede hacer, pero no tiene ninguna pieza de ropa en el portfolio, así que se ofrece una muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Mark,\n\nYou need your existing event logo and concept turned into one cohesive T-shirt design that reads clearly on fabric, delivered as a print-ready file for production.\nI'm Leo Gómez, creative director at LeoVisual.nl. Before you pay anything, I'll send you one design direction built from your event logo, mocked up on a T-shirt.\nHow I'd do it: study your logo and concept, sketch two layout options (front/back), refine the chosen one and deliver print-ready vector artwork with the colour specs your printer needs.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes included.\nWhich print method and how many ink colours are you planning for the shirts?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 521,
-          "salida": 1153,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.026117400000000002,
-        "generada": "2026-12-02T20:38:41.447Z"
       }
     }
   ]
