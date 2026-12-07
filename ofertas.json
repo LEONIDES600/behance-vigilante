@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-07T19:25:37.536Z",
+  "actualizado": "2026-12-07T20:25:02.557Z",
   "ofertas": [
+    {
+      "id": "583149",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Designer: New Year's Card on Specialty Paper (Rush, 10 Days)",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/583149/Graphic-Designer-New-Years-Card-on-Specialty-Paper-(Rush-10-Days)",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ledger Inc",
+      "solicitantes": 18,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Every year I send a New Year's card to friends and colleagues. People keep them. This year's writing is done, and I need a designer who loves print to turn it into something people want to hold.\nNo standard folded card. I'm leaning toward translucent paper, but surprise me, as long as it can be printed in time. Original work only. No templates, no AI-generated designs.\n- 2 concepts, then print-ready files (one line changes per person)\n- Work with the printer through proofing\n- Envelope spec and postage check\nTimeline: start Dec 8 / concepts Dec 10 / files Dec 12 / cards in hand Dec 18.\nBudget: $1,200-1,500 flat, plus printing. Remote OK.\nTo apply: send 2-3 printed pieces and one sentence on the format you'd try.",
+      "vista": "2026-12-07T20:25:02.557Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "no quieren IA: «no AI»",
+        "filtro": "sin-ia",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-07T20:25:01.374Z"
+      }
+    },
     {
       "id": "583039",
       "tipo": "FREELANCE",
@@ -3423,26 +3458,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-03T15:21:21.420Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373951",
-      "tipo": "FULLTIME",
-      "titulo": "Content Creator (AI)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373951/Content-Creator-(AI)",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T14:24:27.563Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
