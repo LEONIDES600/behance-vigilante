@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-07T07:44:34.526Z",
+  "actualizado": "2026-12-07T08:43:34.056Z",
   "ofertas": [
+    {
+      "id": "supportyourapp/jobs/creator-sourcing-onboarding-specialist-latam-remotely",
+      "tipo": "CONTRACTOR",
+      "titulo": "Creator Sourcing & Onboarding Specialist (LATAM, remotely)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/supportyourapp/jobs/creator-sourcing-onboarding-specialist-latam-remotely?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "SupportYourApp",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who are we? \n SupportYourApp is a global Intelligent Support-as-a-Service leader, partnering with tech companies and industry leaders like MasterCard, Calm and MacPaw in 30+ countries since 2010 to deliver secure customer and technical support. We operate globally, supporting clients in 60 languages across diverse industries. So what if you had a chance to be a part of the world’s leading SaaS, software, or hardware solutions?\n Join our community as a Creator Sourcing & Onboarding Specialist today and thrive in a multicultural and multilingual environment while enjoying your home office. Unlock your potential by mastering new skills and achieving challenging goals in cooperation with our People First management approach. Excited? Let’s see what it takes.\n What you will do:\n Source niche an",
+      "vista": "2026-12-07T08:43:34.056Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de captación de creadores y marketing de influencers, no de creación; además solo admite residentes en LATAM, exige inglés C1 y tiene horario fijo de EE. UU. (9–18 EST).",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 2003,
+          "salida": 317,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038687,
+        "generada": "2026-12-07T08:43:33.360Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "159432",
       "tipo": "FULL_TIME",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.011021399999999999,
         "generada": "2026-12-04T06:40:33.855Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "158791",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Persian",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158791-ai-trainers-network-persian",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-04T06:40:47.609Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pide persa nativo y residir en Afganistán; además es etiquetado de datos, no un servicio creativo de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1108,
-          "salida": 286,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.011125399999999999,
-        "generada": "2026-12-04T06:40:36.995Z"
       },
       "fuente": "jobicy"
     }
