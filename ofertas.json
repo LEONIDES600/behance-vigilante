@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-07T00:37:11.741Z",
+  "actualizado": "2026-12-07T01:26:04.731Z",
   "ofertas": [
+    {
+      "id": "581247",
+      "tipo": "FREELANCE",
+      "titulo": "Ongoing Instagram Management for Sanctulade Clothing and Gifting Brand",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581247/Ongoing-Instagram-Management-for-Sanctulade-Clothing-and-Gifting-Brand",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Sara Alyami",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a freelance social media manager to support Sanctulade, an independent clothing and gifting brand based in Qatar, with an immediate remote start and ongoing monthly collaboration following a paid trial. The budget is QAR 600–1,000 ($165–275) per month, depending on deliverables. I will provide all raw photography and video content, and I need help managing Instagram through creative reel editing, content planning and scheduling, caption writing, Stories, community engagement, organic growth and marketing strategies, and creative campaign development. I welcome students, junior freelancers, and emerging creatives with a strong artistic eye and an understanding of visual storytelling.\n– Edited creative Instagram Reels using supplied raw photography and video content\n– Monthly Instagram content plan and posting schedule\n– Captions, Instagram Stories, and community engagement support\n– Organic growth, marketing, and creative campaign ideas\nStudents, junior freelancers, and emerging creatives are welcome. Candidates should have a strong artistic eye, understand visual storytelling, and submit a portfolio with relevant work samples.\nArtistically driven visual storytelling that goes beyond generic social media trends.\nThe client will provide all raw photography and video assets. The Instagram account is @sanctulade, and the engagement begins with a paid trial.",
+      "vista": "2026-12-07T01:26:04.731Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Edición de Reels y contenido de Instagram para una marca de ropa con material del cliente: encaja, y el pago mensual no es tan bajo como para descartarla.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Sara,\n\nSanctulade needs Reels that tell a real story from your own photos and footage, beyond generic social media trends.\nI'm Leo, creative director at LeoVisual.nl. The closest example is a fashion piece with a model:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nHow I'd work: review @sanctulade, build a monthly content plan and posting schedule, edit Reels and Stories from your raw content, and write captions in your brand voice.\nBefore you pay anything, I'll send you one short Reel cut from a few of your clips.\n250 USD per month, 50% upfront, first trial Reel in 2–5 days, 2 rounds of changes per piece.\nWhich collection or gift line would you like the trial to focus on?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "Colaboración mensual; primer Reel de prueba en 2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 848,
+          "salida": 1812,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.063967,
+        "generada": "2026-12-07T01:25:52.593Z"
+      }
+    },
+    {
+      "id": "581241",
+      "tipo": "FREELANCE",
+      "titulo": "Visual Identity Design for a New Print Magazine",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581241/Visual-Identity-Design-for-a-New-Print-Magazine",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Jenna Herzog",
+      "solicitantes": 18,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m launching a new print magazine and need a designer to create its complete brand visual identity. The identity should establish a cohesive visual foundation for the magazine across its print presence.\n– Brand visual identity system for the print magazine\n– Core brand assets, including logo, color palette, and typography direction\nThe project is for a new print magazine.",
+      "vista": "2026-12-07T01:26:04.731Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Identidad visual de revista impresa: encaja como branding, pero no hay pieza editorial, así que se ofrece una muestra de cabecera antes de pagar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Jenna,\nA new print magazine needs an identity that holds up from the masthead on the cover to the last page, so logo, colours and type have to work as one system.\nClosest example, a concept identity I designed with logo, palette, typography and packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: short brief on tone and readers, 2–3 logo/masthead directions, then palette, type pairing and a mini guide with cover and spread mockups.\nBefore you pay anything, I'll send you one masthead direction mocked up on a sample cover.\nPrice: 2500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhat's the magazine about, and do you already have a name and a first-issue date?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 505,
+          "salida": 1287,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.028733400000000003,
+        "generada": "2026-12-07T01:26:04.077Z"
+      }
+    },
     {
       "id": "581235",
       "tipo": "FREELANCE",
@@ -3311,65 +3389,6 @@
         },
         "costeUSD": 0.068551,
         "generada": "2026-12-02T20:25:59.802Z"
-      }
-    },
-    {
-      "id": "578425",
-      "tipo": "FREELANCE",
-      "titulo": "Logo for business",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578425/Logo-for-business",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Jimmy Darmody",
-      "solicitantes": 23,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Hi,\nI’m working on a company called ClipTrade, and I’m looking for a designer to create a logo, typography, and visual identity for the brand.\nClipTrade provides video production packages for businesses exhibiting at trade shows across all industries. We partner with show organizers to offer our services to exhibitors, providing each participating booth with a collection of content we call a “private media vault.”\nThe idea behind ClipTrade is to help exhibitors extend their reach beyond the trade show floor. We capture what makes each business, product, and booth interesting, then give them media they can share with a much wider audience long after the event ends.\nSome ideas that feel central to the business are connection, reach, discovery, storytelling, movement, and turning an in-person experience into something shareable.\nIf you’re interested, I’d love to hear about your process, pricing, and availability.\nThanks!",
-      "vista": "2026-12-02T20:26:16.987Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Piden logo e identidad visual; Leo solo tiene una identidad de concepto (Sun Tea), así que se envía con honestidad a 250 USD.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Jimmy,\nClipTrade's identity should carry movement and reach: an in-person booth moment turned into media people share long after the show.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity I designed (logo, type and system):\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nProcess: a short brief, 2–3 logo directions built around the \"private media vault\" idea, then the chosen one refined into typography, colours and a one-page brand guide.\nPricing: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nShould the mark work mainly on video (intros, watermarks) or also on booth signage and print?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 646,
-          "salida": 1590,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.035357400000000004,
-        "generada": "2026-12-02T20:26:15.987Z"
-      }
-    },
-    {
-      "id": "578389",
-      "tipo": "FREELANCE",
-      "titulo": "Symbol and Logo Design for a Motorsport Identity",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/578389/Symbol-and-Logo-Design-for-a-Motorsport-Identity",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-02T19:08:18.508Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
