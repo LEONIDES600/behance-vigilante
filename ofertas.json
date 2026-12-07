@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T01:26:04.731Z",
+  "actualizado": "2026-12-07T03:24:41.449Z",
   "ofertas": [
+    {
+      "id": "581269",
+      "tipo": "FREELANCE",
+      "titulo": "Video thumbnail illustration for pro-wrestling adajcent series",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581269/Video-thumbnail-illustration-for-pro-wrestling-adajcent-series",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "DEADLOCK LLC",
+      "contacto": "James Darnell",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Looking for unique 16:9 illustrations for a pro-wrestling (& pro-wrestling adjacent, mostly) video series. Knowing even a little bit about pro-wrestling is a bonus but you will get direct references for the project so not necessarily needed. Illustrations for events such as WCW Mayhem 2000, The Scorpion King, WWE Summerslam 2002, and even more out there movies like Jason X. The more out there the style the better. We got a weird brand and the illustrations can reflect that. Budget is for 1x illustration, but we have multiple videos on this project so can be 2,3,4x.\nHigh quality illustration in 16:9 resolution",
+      "vista": "2026-12-07T03:24:41.449Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Ilustración para miniaturas: Leo puede hacerla, pero aún no tiene una pieza igual en el portfolio, así que ofrecemos una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi James,\n\nAn out-there 16:9 illustration for WCW Mayhem 2000 or Jason X is a great brief, and a weird brand deserves thumbnails that lean into it.\nI'm Leo Gómez, creative director at LeoVisual.nl. Before you pay anything, I'll send you one rough style direction for one of your episodes, built from your references.\nHow I'd work: your refs and video title, a quick style sketch, then the final high-resolution 16:9 illustration with clear space for the title.\nPrice: 500 USD per illustration, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich event should we start with, and is there a style reference that already feels like your brand?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 604,
+          "salida": 1160,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.049951,
+        "generada": "2026-12-07T03:24:40.738Z"
+      }
+    },
     {
       "id": "581247",
       "tipo": "FREELANCE",
@@ -3350,45 +3389,6 @@
         },
         "costeUSD": 0.026117400000000002,
         "generada": "2026-12-02T20:38:41.447Z"
-      }
-    },
-    {
-      "id": "578429",
-      "tipo": "FREELANCE",
-      "titulo": "Custom Challenge Coin Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578429/Custom-Challenge-Coin-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Strategic Cyber Ventures",
-      "contacto": "Evan Riley",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Strategic Cyber Ventures (SCV) is commissioning a custom challenge coin for its annual Warning Order dinner, taking place January 21, 2027, at the Cosmos Club in Washington, D.C.\nSCV is a Washington, D.C.-based venture capital firm investing in early-stage companies across cybersecurity, national security, and adjacent technology sectors. Founded by Hank Thomas, a former military leader, SCV brings together founders, industry executives, and leaders working across the national security and cybersecurity communities.\nThe Story Behind the Coin\nThe name Warning Order comes from military terminology. A warning order is an advance notice of an upcoming operation, giving those involved the information they need to prepare for what's ahead. It represents readiness, preparation, leadership, and a shared understanding of the mission.\nThe concept also has a personal connection to Hank Thomas and his military background, which has helped shape SCV's identity and approach to building relationships.\nChallenge coins carry a similar sentiment. Rooted in military tradition, they represent camaraderie, recognition, shared experiences, and belonging. They're meant to be kept, not discarded.\nWe want this coin to capture that spirit: a meaningful keepsake recognizing the people in the room, the relationships we've built, and the work ahead.\nCreative Direction\nWe're looking for a custom, premium challenge coin that balances traditional military coin design with SCV's modern brand identity.\nThe ae",
-      "vista": "2026-12-02T20:26:16.987Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño de moneda conmemorativa cercano a logo/branding; sin pieza igual en el portfolio, se ofrece muestra previa.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Evan,\n\nA Warning Order coin should feel like something worth keeping: your owl at the center, black and gold, raised lettering, military in spirit without reading as official insignia.\nI'm Leo, creative director at LeoVisual.nl. Closest piece, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy steps: 2–3 directions (front: owl + \"Strategic Cyber Ventures\"; back: readiness theme + \"Warning Order 2027\"), shape/size/finish advice, realistic 3D mockups, then production-ready vectors.\nBefore you pay anything, I'll send you one front direction mocked up in antique gold and black nickel.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already have a coin manufacturer, so I can match their file specs?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1309,
-          "salida": 1949,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.068551,
-        "generada": "2026-12-02T20:25:59.802Z"
       }
     }
   ]
