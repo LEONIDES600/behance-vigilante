@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T21:26:01.109Z",
+  "actualizado": "2026-12-07T23:25:19.456Z",
   "ofertas": [
+    {
+      "id": "583635",
+      "tipo": "FREELANCE",
+      "titulo": "Long-Term 2.5D Racing Game Design",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/583635/Long-Term-25D-Racing-Game-Design",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "joshua padua",
+      "solicitantes": 3,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for a 2.5D game designer to support a racing game on a long-term basis. The work will focus on designing game visuals and assets suited to a 2.5D racing experience.\n– 2.5D visual designs and game assets for the racing game\n– Design concepts supporting race environments, vehicles, and gameplay presentation\nSeeking a game designer with experience creating 2.5D racing game visuals and assets.\n2.5D game design.\nThis is a long-term engagement for a racing game project.",
+      "vista": "2026-12-07T23:25:19.456Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Leo puede hacer visuales 3D y motion, pero no tiene recursos de videojuegos en el portfolio, así que la carta ofrece una muestra antes de cobrar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Joshua,\nA 2.5D racer depends on tracks, cars and speed reading clearly from that angled camera, so environments and vehicles need one visual language from the start.\nI'm Leo, creative director at LeoVisual.nl. I design 3D worlds and motion. Here are environments I built:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nHow I'd work: a style frame of one race environment, then vehicle concepts, then the asset set and the gameplay presentation.\nBefore you pay anything, I'll send you one style frame of a track section with a car in your 2.5D view.\n500 USD for the first block of work, 50% upfront, 2–4 weeks, 2 rounds of revisions.\nWhich engine are you using, and is the camera side-on or isometric?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 537,
+          "salida": 1648,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.059443,
+        "generada": "2026-12-07T23:25:18.138Z"
+      }
+    },
     {
       "id": "583357",
       "tipo": "FREELANCE",
@@ -3460,45 +3499,6 @@
         },
         "costeUSD": 0.068711,
         "generada": "2026-12-03T17:25:55.434Z"
-      }
-    },
-    {
-      "id": "578851",
-      "tipo": "FREELANCE",
-      "titulo": "Food Product Label Design for a Food Company",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578851/Food-Product-Label-Design-for-a-Food-Company",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Smak Dab Foods Ltd.",
-      "contacto": "Carly Minish",
-      "solicitantes": 14,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m seeking a label designer for our food company, with a budget of $500–$1,000 per label. The work involves creating professional product label designs suitable for food packaging.\n– Professionally designed food product label artwork\n– Print-ready label files suitable for food packaging",
-      "vista": "2026-12-03T16:37:58.058Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño de etiquetas de comida encaja como packaging: solo hay un concepto de marca en el portfolio, así que se ofrece una muestra gratis.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Carly,\n\nSmak Dab Foods needs food labels that look professional on the shelf and arrive as print-ready files.\nThe closest piece in my work is a concept identity and packaging I designed for a sun tea brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: review your products and brand, show two label directions on your pack, refine the chosen one, and deliver print-ready files to your printer's specs.\nBefore you pay anything, I'll send you one label direction mocked up on one of your products.\nPrice: 1,000 USD per label, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich product comes first, and do you already have your printer's dieline?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 470,
-          "salida": 1605,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.058315,
-        "generada": "2026-12-03T16:37:56.996Z"
       }
     }
   ]
