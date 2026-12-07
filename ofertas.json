@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T06:35:45.992Z",
+  "actualizado": "2026-12-07T08:24:44.421Z",
   "ofertas": [
+    {
+      "id": "581353",
+      "tipo": "FREELANCE",
+      "titulo": "Instagram Magazine Design by an Experienced Editorial Designer",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581353/Instagram-Magazine-Design-by-an-Experienced-Editorial-Designer",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "pov official",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "인스타 매거진 디자인을 맡아주실 페이지사 출신 디자이너를 찾고 있습니다. 예산은 100만원이며, 인스타그램용 매거진 콘텐츠를 전문적으로 제작해 주시면 됩니다. 파이팅 합시다\n– 인스타그램 매거진용 디자인 콘텐츠\n– 게시 가능한 완성본 디자인 파일\n페이지사 출신 또는 인스타 매거진·편집 디자인 경험이 있는 디자이너를 찾습니다.\n페이지사 또는 편집 디자인 분야 경력이 있는 디자이너를 선호합니다.",
+      "vista": "2026-12-07T08:24:44.421Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Diseño para redes que Leo puede hacer, pero piden experiencia editorial o de «page company», no tiene una pieza igual y el contenido probablemente irá en coreano.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nYou need Instagram magazine content with a clean editorial look, delivered as final design files ready to post.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one sample carousel page in your magazine style, so you can check the layout and typography first.\nMy approach: set up a magazine grid and type system, design the cover slide and inner pages, then export final files ready to post.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of revisions included.\nHow many posts or carousel slides do you need per issue, and will the text be in Korean?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 610,
+          "salida": 1476,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.056295,
+        "generada": "2026-12-07T08:24:43.689Z"
+      }
+    },
     {
       "id": "374345",
       "tipo": "FULLTIME",
@@ -3293,45 +3332,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-03T01:26:23.596Z"
-      }
-    },
-    {
-      "id": "578533",
-      "tipo": "FREELANCE",
-      "titulo": "Poster Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578533/Poster-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Jennifer Qiao",
-      "solicitantes": 15,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a graphic designer to create a framed poster for my home. I have a family mission statement that I would like framed - I like minimalist, clean designs. I would like to see at least 3-4 options.\n– Finished poster design\n– Print-ready poster file",
-      "vista": "2026-12-03T01:26:36.076Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Póster minimalista de diseño gráfico que Leo puede hacer, pero no tiene un cartel parecido en el portfolio, así que se ofrece una muestra previa.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Jennifer,\nA framed family mission statement deserves a calm, minimalist layout where every word has room to breathe.\nI'm Leo Gómez, creative director at LeoVisual.nl. Before you pay anything, I'll send you one clean layout direction with your mission statement mocked up in a frame on a wall.\nThen I'll design 3–4 minimalist options (typography, spacing, a soft color palette). You pick one, I refine it and deliver a print-ready PDF at your frame size.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhat frame size do you have in mind, and could you share the text of your mission statement?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 445,
-          "salida": 1195,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0266534,
-        "generada": "2026-12-03T01:26:34.986Z"
       }
     }
   ]
