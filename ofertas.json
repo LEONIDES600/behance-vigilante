@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-07T12:37:24.452Z",
+  "actualizado": "2026-12-07T14:25:46.976Z",
   "ofertas": [
+    {
+      "id": "582201",
+      "tipo": "FREELANCE",
+      "titulo": "Editor de vídeo para canal no YouTube de LoL",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/582201/Editor-de-video-para-canal-no-YouTube-de-LoL",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Luiz Emerenciano",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Tenho um canal no YouTube iniciante e procuro um editor para editar meus vídeos. O meu canal no YT é do nicho gamer, onde posto partidas de League of Legends que jogo em lives na Twitch. Então a edição do vídeo seria de um corte da live de eu jogando uma partida de LoL. Por isso, procuro um editor que tenha experiência / saiba / ou joga LoL e conheça os criadores do meio, que é de onde tiro minhas referências. Acredito que assim a edição do vídeo saia com mais qualidade mostrando as partes que mais importam no vídeo. Também o meu canal está passando por problema de retenção, ou seja, as pessoas que entram nos meus vídeos estão saindo nos primeiros segundos, e é por isso que estou procurando o trabalho de um editor, para meus vídeos ficarem com mais qualidade na edição e gerar retenção. De novo, por isso reforço a ideia de que o editor tenha experiência com LoL e conheça os criadores do meio, assim ele sabe quais os primeiros segundos colocar no vídeo e as demais partes que realmente importam para segurar a pessoa até o final, e sabe de onde pegar as referências, de vídeos que foram comprovados de quem assiste conteúdo do LoL gosta do formato. De referência para meus vídeos, utilizo criadores do meio, como Kami, Riyuuka, Squallzera e etc. Voltando à questão da retenção, acredito eu que, para a solução desse problema, além de seguir as referências citadas pela comprovação de gosto do público, seja fazer uma edição frenética: muitos cortes, transições, músicas animadas de fundo,",
+      "vista": "2026-12-07T14:25:46.976Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Edición de vídeo de gameplay en remoto: encaja; la oferta no da una cifra concreta, así que va con 250 USD y una muestra de 60 s para cubrir lo de conocer LoL.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Luiz!\nIf viewers leave your LoL live cuts in the first seconds, the opening has to show the best play or the funniest moment before anything else.\nClosest work of mine (fast cuts, motion, sound):\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nMy plan: study the pacing of Kami, Riyuuka and Squallzera, pick the key fights, open with a strong hook, then keep it frenetic for 10–15 min with cuts, zooms, transitions and upbeat music.\nBefore you pay anything, I'll edit the first 60 seconds of one of your matches as a sample.\nOne 10–15 min video: 250 USD, 50% upfront, delivered in 3–5 days, 2 rounds of changes.\nCan you share the Twitch VOD of the match you want edited first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "3–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1072,
+          "salida": 1703,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.062683,
+        "generada": "2026-12-07T14:25:41.551Z"
+      }
+    },
+    {
+      "id": "582133",
+      "tipo": "FREELANCE",
+      "titulo": "Photographers",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/582133/Photographers",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Mohd Al Marzooqi",
+      "solicitantes": 5,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hi, we are The Key Flowers Boutique, a luxury flower boutique based in Sharjah.\nWe are looking for a freelance product photographer for regular flower bouquet photography for our e-commerce website.\nWe prefer clean, elegant and premium product images, with photography sessions taking place at our boutique.\nCould you please share your product photography portfolio, rates per session and availability for long-term collaboration?\nThank you.",
+      "vista": "2026-12-07T14:25:46.976Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden un fotógrafo para sesiones presenciales en su tienda de Sharjah, y Leo está en Ámsterdam.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 507,
+          "salida": 346,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0099214,
+        "generada": "2026-12-07T14:25:45.936Z"
+      }
+    },
     {
       "id": "581991",
       "tipo": "FREELANCE",
@@ -3258,65 +3336,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374019",
-      "tipo": "FULLTIME",
-      "titulo": "graphic designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374019/graphic-designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T14:12:31.949Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "578687",
-      "tipo": "FREELANCE",
-      "titulo": "Social Media Graphic Design for Fashion Content",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578687/Social-Media-Graphic-Design-for-Fashion-Content",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "مرآى",
-      "contacto": "Amani Redwan",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "نحن وكالة تسويق نبحث عن مصمم جرافيك لديه خبرة في تصميم بوستات السوشيال ميديا، مع تخصص أو خبرة واضحة في مجال الأزياء تحديدًا. أحتاج إلى تصاميم جذابة ومناسبة لعرض محتوى ومنتجات الموضة على منصات التواصل الاجتماعي.\nالعمل عن بعد بدوام جزئي وراتب ثابت\n– تصاميم بوستات سوشيال ميديا مخصصة لمحتوى الأزياء\n– ملفات تصميم جاهزة للنشر على منصات التواصل الاجتماعي\nمصمم جرافيك لديه خبرة في تصميم محتوى السوشيال ميديا وقطاع الأزياء.\nولا يمانع من آداء اختبار يسلمه في غضون يومين للتأكد من التوافق مع متطلبات الوظيفة ورؤية الشركة",
-      "vista": "2026-12-03T12:27:32.619Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño de posts de redes para contenido de moda, en remoto: encaja con lo que hace Leo. Además piden una prueba de 2 días, y Leo acepta pruebas.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Amani,\nFashion posts have to stop the scroll and make each product feel premium, while staying clean and ready to publish.\nThe closest work to your brief is this fashion campaign I created as creative director at LeoVisual.nl:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nHow I'd approach it: set a visual system for your fashion content (grid, type, colour), design the posts around your products, and deliver files sized for each platform, ready to post.\nI'm happy to do your test and deliver it within 2 days.\nFor the first batch: 500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich platforms do you post on, and how many posts per month do you need?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 721,
-          "salida": 1317,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053559,
-        "generada": "2026-12-03T12:26:36.604Z"
       }
     }
   ]
