@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-06T22:29:57.270Z",
+  "actualizado": "2026-12-07T02:32:08.128Z",
   "ofertas": [
+    {
+      "id": "syngenta-group/jobs/content-designer-specialty-vegetables",
+      "tipo": "FULL_TIME",
+      "titulo": "Content Designer – Specialty & Vegetables",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/syngenta-group/jobs/content-designer-specialty-vegetables?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Belgium, France, Germany, Luxembourg, Netherlands, Poland, United Kingdom",
+      "empresa": "Syngenta Group",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location : The role can be based in France, the United Kingdom, Benelux, Germany or Poland.\n Function/Team: Specialty & Vegetables Crop Marketing Unit\n Geographic Scope: Europe / Continental, multi-market\n At Syngenta, our goal is to build the most collaborative and trustworthy team in agriculture, providing top-quality seeds and innovative crop protection solutions that improve farmers’ success.\n To support this mission, Syngenta’s Specialty & Vegetables Crop Marketing Unit is seeking a Content Designer – Specialty & Vegetables .\n This role will design and produce persona-based, multi-format content that supports customer engagement across Europe. You will translate agronomic and commercial topics into clear, useful and on-brand experiences for growers throughout their customer journey, u",
+      "vista": "2026-12-07T02:32:08.128Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto sénior de estrategia de contenidos que pide 5–8 años, título universitario y experiencia en agricultura o B2B técnico, muy por encima del perfil de Leo.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1568,
+          "salida": 605,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.042707,
+        "generada": "2026-12-07T02:32:07.389Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "syngenta-group/jobs/content-designer-specialty-vegetables-cdi-h-f",
       "tipo": "FULL_TIME",
@@ -3954,46 +3994,6 @@
         "generada": "2026-12-04T06:23:08.623Z"
       },
       "fuente": "remoteok"
-    },
-    {
-      "id": "finanzklar-gmbh/jobs/performance-marketing-manager-meta-ads-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Performance Marketing Manager / Meta Ads (m/w/d)",
-      "presupuesto": "40.000–55.000 EUR/año",
-      "enlace": "https://himalayas.app/companies/finanzklar-gmbh/jobs/performance-marketing-manager-meta-ads-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Finanzklar GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Wer sind wir?\n Entstanden sind wir aus Deutschlands größter Finanzbildungsorganisation. Über 250.000 jungen Menschen haben wir gezeigt, wie Finanzen wirklich funktionieren. Aus dieser Mission ist Finanzklar entstanden. Denn Wissen allein reicht nicht – die meisten Menschen scheitern nicht am Verstehen, sondern an der Umsetzung.\n Genau hier setzen wir an: Wir helfen ganz konkret dabei, die richtigen Finanzentscheidungen zu treffen. Ohne Provisionslogik gegen den Kunden. Ohne undurchsichtige Produkte. Sondern mit echter, unabhängiger Beratung.\n Unsere Mission: Gute Finanzentscheidungen dürfen nicht länger nur den Experten überlassen sein – wir demokratisieren sie.\n Und dafür suchen wir dich. Als Performance Marketing Manager (m/w/d) entscheidest du mit darüber, ob Menschen Finanzklar überhau",
-      "vista": "2026-12-04T04:58:37.444Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden alemán perfecto, hablado y escrito, como requisito obligatorio, y el puesto se centra en gestionar Meta Ads, algo que Leo no tiene confirmado.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2237,
-          "salida": 409,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.041463,
-        "generada": "2026-12-04T04:56:37.430Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
