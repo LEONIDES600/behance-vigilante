@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-07T09:26:01.600Z",
+  "actualizado": "2026-12-07T09:48:35.944Z",
   "ofertas": [
+    {
+      "id": "366645",
+      "tipo": "FULLTIME",
+      "titulo": "UIUX Designer (AI Assisted)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/366645/UIUX-Designer-(AI-Assisted)",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-07T09:48:35.944Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "581509",
       "tipo": "FREELANCE",
@@ -3297,45 +3317,6 @@
         },
         "costeUSD": 0.030977400000000002,
         "generada": "2026-12-03T08:25:55.224Z"
-      }
-    },
-    {
-      "id": "578595",
-      "tipo": "FREELANCE",
-      "titulo": "Meta Ads Poster Design for Insurance",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578595/Meta-Ads-Poster-Design-for-Insurance",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "GAJERA INSURANCE",
-      "contacto": "Gajera insurance",
-      "solicitantes": 19,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a poster designed for Meta ads promoting insurance services. The design should be optimized for use in paid social media advertising.\n– Insurance-focused Meta ads poster design\n– Social-media-ready final artwork for ad placement\nThe poster is intended for insurance promotion through Meta ads.",
-      "vista": "2026-12-03T07:26:09.755Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Póster de anuncio para Meta: diseño gráfico de anuncios para redes, encaja con sus servicios y el presupuesto es bueno.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi!\nAn insurance poster for Meta ads has to make one clear promise that people can read in a second while they scroll.\nI'm Leo, creative director at LeoVisual.nl. My closest work is this product campaign:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd do it: one strong headline with the key benefit, a visual that builds trust, your logo and a clear call to action. Then I'd export the final artwork in 1:1, 4:5 and 9:16 for feed, stories and reels placements.\nPrice: 1000 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich insurance service should the poster promote first (health, life, car or another), and do you already have brand colours?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 483,
-          "salida": 1351,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053287,
-        "generada": "2026-12-03T07:26:08.994Z"
       }
     }
   ]
