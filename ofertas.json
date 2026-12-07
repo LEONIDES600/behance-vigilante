@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T23:26:05.135Z",
+  "actualizado": "2026-12-07T00:37:11.741Z",
   "ofertas": [
+    {
+      "id": "581235",
+      "tipo": "FREELANCE",
+      "titulo": "Children’s Book Illustration",
+      "presupuesto": "2500–5000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/581235/Childrens-Book-Illustration",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ranfys Munoz",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for an illustrator to paint a personalized children's picture book, a bedtime adventure through the Amazon rainforest for ages 3 to 7. The child reading the book is the hero, and their name appears throughout the story. The story starts as a lively daytime adventure and slowly winds down to a calm, sleepy night.\n- 15 double-page spreads\n- 1 front cover\n- 1 child character, painted in 2 versions, on separate layers from the backgrounds so it can be swapped for each customer's order\n- Layered digital files at print size, 300 dpi, with bleed",
+      "vista": "2026-12-07T00:37:11.741Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Piden un ilustrador infantil que pinte un libro entero (15 dobles páginas, portada y personaje en capas para imprenta), Leo no tiene ese perfil y la oferta no habla de IA.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 5000,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 566,
+          "salida": 626,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039119,
+        "generada": "2026-12-07T00:37:10.817Z"
+      }
+    },
     {
       "id": "581221",
       "tipo": "FREELANCE",
@@ -3331,45 +3370,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373971",
-      "tipo": "FULLTIME",
-      "titulo": "Appointment Setter",
-      "presupuesto": "0 USD/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/373971/Appointment-Setter",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Marketer Granted",
-      "contacto": "Staffing Granted",
-      "solicitantes": 1,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "Are you a confident communicator who knows how to start meaningful conversations, build relationships, and turn potential prospects into qualified sales opportunities? \n Ramel Newerls is looking for a motivated Appointment Setter to engage with leads, qualify prospects, and book appointments for our high-ticket closing team.\n What You’ll Do: \n Initiate conversations with inbound and outbound leads through calls, text, and social media.\n Build rapport with prospects and identify their needs, goals, and business challenges.\n Qualify prospects based on established criteria, including interest, readiness, and ability to invest.\n Schedule qualified appointments for the closing team.\n Follow up consistently with prospects to increase booking and show-up rates.\n Maintain accurate lead information, conversations, and appointment statuses in the CRM.\n Coordinate with closers to ensure a smooth handoff and positive prospect experience.\n Meet daily and weekly appointment-setting targets and performance KPIs.\n What You Bring: \n Experience in appointment setting, lead generation, or high-ticket sales.\n Strong verbal and written communication skills.\n Confidence initiating conversations, building rapport, and handling basic objections.\n Ability to identify qualified prospects and recognize buying signals.\n Familiarity with CRM systems, sales trackers, and communication platforms.\n Strong follow-up, time management, and organizational skills.\n A competitive mindset with the ability to work ",
-      "vista": "2026-12-02T17:25:36.679Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de ventas (appointment setter con llamadas y objetivos de cierre), sin sueldo indicado y con contacto por Gmail: no encaja con los servicios de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 913,
-          "salida": 309,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.034167,
-        "generada": "2026-12-02T17:25:35.585Z"
       }
     }
   ]
