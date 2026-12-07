@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-07T20:37:45.873Z",
+  "actualizado": "2026-12-07T21:26:01.109Z",
   "ofertas": [
+    {
+      "id": "583357",
+      "tipo": "FREELANCE",
+      "titulo": "Website Graphics Illustration",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/583357/Website-Graphics-Illustration",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Story Meets Design",
+      "contacto": "Andrea Rojas",
+      "solicitantes": 10,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need an Illustrator to create graphics for my upcoming website. The visuals should support the website’s content and provide a polished, engaging user experience.\n– Custom website graphics in editable vector format\n– Web-ready exported graphic files",
+      "vista": "2026-12-07T21:26:01.109Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Son gráficos vectoriales para una web y encajan con el diseño gráfico y web de Leo, pero no hay proyecto de ilustración, así que se ofrece una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Andrea,\n\nGraphics that support your website's content and give it a polished, engaging feel need one consistent visual style across every page.\nI'm Leo Gómez, creative director at LeoVisual.nl, working in graphic design, motion and 3D.\nMy approach: review your pages and copy, propose a style direction, then design each graphic in editable vector format and export web-ready files (SVG, PNG, WebP).\nBefore you pay anything, I'll send you one sample graphic for your homepage in the proposed style.\nPrice: 1000 USD, 50% upfront, delivery in 7–10 days, with 2 rounds of revisions.\nHow many graphics do you need, and is the website copy ready to share?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 450,
+          "salida": 1192,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.049975,
+        "generada": "2026-12-07T21:25:44.024Z"
+      }
+    },
+    {
+      "id": "583309",
+      "tipo": "FREELANCE",
+      "titulo": "UXUI Designer",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/583309/UXUI-Designer",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Leena Bakooree",
+      "solicitantes": 7,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "What you will do\nDesign game lobbies, gameplay screens, menus, and onboarding flows for mobile and desktop.\nBuild wireframes and interactive prototypes in Figma, and work with developers through release.\nCreate game logos, thumbnails, banners, and other promotional graphics.\nWhat you will bring\nA portfolio showing both game UI/UX and graphic design work.\nStrong Figma skills, including Auto Layout, components, and prototyping.\nHands-on experience with ChatGPT, Claude or similar AI tools and a willingness to use them regularly to explore concepts, refine designs, and review player flows.\nGood written and spoken English for day-to-day remote collaboration and clear in-game copy.\nNice to have \nExperience creating UI transitions, gameplay effects, or animated promotional assets. \nFamiliarity with poker, casino, or multiplayer games.",
+      "vista": "2026-12-07T21:26:01.109Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja por la parte de diseño web, Figma y gráficos promocionales, pero no tiene UI de juegos en el portfolio; se ofrece una pantalla de muestra.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Leena,\n\nYour game lobbies, menus and onboarding need to read clearly on mobile and desktop, with logos, thumbnails and banners in the same visual language.\nI'm Leo, creative director at LeoVisual.nl. Closest work, interactive sites built in code:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nMy process: map player flows, Figma wireframes and prototypes with components and Auto Layout, final UI and promo graphics, then support your developers through release. I use AI daily to explore concepts and review flows.\nBefore you pay anything, I'll send you one lobby screen designed in Figma for your game.\n2500 USD, 50% upfront, 3–4 weeks, 2 rounds of changes.\nWhich screen or flow should come first?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "3–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 697,
+          "salida": 1518,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0341214,
+        "generada": "2026-12-07T21:25:59.676Z"
+      }
+    },
     {
       "id": "583245",
       "tipo": "FREELANCE",
@@ -3421,65 +3499,6 @@
         },
         "costeUSD": 0.058315,
         "generada": "2026-12-03T16:37:56.996Z"
-      }
-    },
-    {
-      "id": "578835",
-      "tipo": "FREELANCE",
-      "titulo": "Diseñador Experto para Agencia de Marketing Automotriz",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578835/Disenador-Experto-para-Agencia-de-Marketing-Automotriz",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Marketera",
-      "contacto": "Alejandra Espinoza",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Busco un diseñador experto en la industria automotriz para colaborar con mi agencia de marketing. Necesito creatividad y conocimiento del sector para desarrollar materiales visuales orientados a marcas y campañas automotrices.\n– Piezas gráficas para campañas de marketing automotriz\n– Archivos finales listos para su uso en canales digitales\nSe requiere experiencia demostrable en diseño para la industria automotriz.\nEl trabajo está enfocado específicamente en la industria automotriz.",
-      "vista": "2026-12-03T16:25:39.405Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja con el diseño de campañas y redes, pero exige experiencia demostrable en automoción y Leo no tiene piezas del sector, así que se ofrece una muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "es",
-        "carga": "media",
-        "texto": "¡Hola, Alejandra!\nEn una campaña automotriz, cada pieza tiene que vender el vehículo de un vistazo y funcionar igual de bien en el feed que en stories.\nSoy Leo, director creativo de LeoVisual.nl. Mi campaña de producto más cercana:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nAntes de que pagues nada, te envío una pieza de muestra para una de tus marcas automotrices, en formato feed y story.\nCómo lo haría: reviso el brief y la identidad de la marca, propongo una línea visual, diseño las piezas y entrego archivos finales listos para cada canal digital.\nPropuesta: 250 USD, 50 % por adelantado, entrega en 7–10 días y 2 rondas de cambios.\n¿Cuántas piezas y para qué canales necesitas en la primera campaña?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 560,
-          "salida": 1587,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.058315,
-        "generada": "2026-12-03T16:25:37.656Z"
-      }
-    },
-    {
-      "id": "578825",
-      "tipo": "FREELANCE",
-      "titulo": "Cinematic Brand Reveal Video Production",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/578825/Cinematic-Brand-Reveal-Video-Production",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T16:11:43.013Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
