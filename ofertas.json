@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T16:40:40.979Z",
+  "actualizado": "2026-12-07T17:25:32.500Z",
   "ofertas": [
+    {
+      "id": "582653",
+      "tipo": "FREELANCE",
+      "titulo": "Favicon And Font Design For A Website",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/582653/Favicon-And-Font-Design-For-A-Website",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Sensuali",
+      "contacto": "Clare Carmody",
+      "solicitantes": 26,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for a favicon and a font for my website. I need cohesive visual assets that support the site's identity and can be used across the web experience.\n– Website favicon in standard web-ready formats and sizes\n– Font files suitable for website use",
+      "vista": "2026-12-07T17:25:32.500Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "La mitad del encargo es diseñar una tipografía propia y entregar los archivos de fuente para web, una especialidad técnica que Leo no puede entregar.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 1000,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 463,
+          "salida": 875,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.043687,
+        "generada": "2026-12-07T17:25:31.108Z"
+      }
+    },
     {
       "id": "369745",
       "tipo": "FULLTIME",
@@ -3361,26 +3400,6 @@
       "titulo": "Multimedia Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/373889/Multimedia-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T14:24:27.563Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "373867",
-      "tipo": "FULLTIME",
-      "titulo": "GRAPHIC DESIGN VEDIO EDITOR INTERN",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/373867/GRAPHIC-DESIGN-VEDIO-EDITOR-INTERN",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
