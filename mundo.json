@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-07T08:43:34.056Z",
+  "actualizado": "2026-12-07T10:47:09.373Z",
   "ofertas": [
+    {
+      "id": "cascination/jobs/ui-graphic-designer",
+      "tipo": "FULL_TIME",
+      "titulo": "UI & Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/cascination/jobs/ui-graphic-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Netherlands",
+      "empresa": "CASCINATION",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Your mission\n Design UI for our internal apps, hand designs over to developers and review the implementation\n Create pages, layouts and visual assets for our website, through to development handover\n Shape print and digital materials for international congresses, workshops and seminars\n Lay out brochures and our annual report, from first concept to print-ready file\n Build presentations, documents and templates used across the company\n Turn concepts into illustrations and prototypes together with our Lead Product Designer\n Your profile\n Degree in visual, graphic or communication design, or a related field\n 3+ years of hands-on experience as a UI, graphic or visual designer\n Strong Figma skills, with experience designing websites or app interfaces\n Proficient in Adobe Creative Suite (InDesig",
+      "vista": "2026-12-07T10:47:09.373Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja por web, Figma, Adobe, 3D, vídeo y Ámsterdam, pero pide 3+ años, título y mucha imprenta/UI de apps sin pieza igual en el portfolio.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\n\nShaping how surgeons and clinical teams experience CASCINATION's technology, across internal app UI, the website and congress materials, calls for one consistent visual language from the first sketch to the print-ready file.\nI'm Leo Gómez, creative director at LeoVisual.nl, based in Amsterdam and an EU citizen. I designed LUMEN, FORJA and MORVAIN, 3D scroll websites built in code (three.js + GSAP):\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nI work with Figma, Adobe tools, graphic design, motion graphics, 3D and video editing, so I can take a page from layout to developer handover and add 3D or video when a congress or product story needs it.\nMy approach: first review your current templates and brand assets, then build a shared Figma and Adobe library so apps, web, brochures and presentations stay consistent.\nI'm happy to do a test first, for example one congress brochure spread and one internal app screen designed in your style.\nWhich is the priority for the team right now: the internal apps or the congress and annual report materials?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 984,
+          "salida": 1928,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.066831,
+        "generada": "2026-12-07T10:47:08.511Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "supportyourapp/jobs/creator-sourcing-onboarding-specialist-latam-remotely",
       "tipo": "CONTRACTOR",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.0111734,
         "generada": "2026-12-04T06:40:28.563Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "158788",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Maori",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158788-ai-trainers-network-maori",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-04T06:40:47.609Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige maorí nativo o casi nativo y es anotación de datos, no un servicio creativo de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1107,
-          "salida": 281,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.011021399999999999,
-        "generada": "2026-12-04T06:40:33.855Z"
       },
       "fuente": "jobicy"
     }
