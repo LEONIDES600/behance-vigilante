@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-08T05:37:10.194Z",
+  "actualizado": "2026-12-08T07:00:47.173Z",
   "ofertas": [
+    {
+      "id": "584115",
+      "tipo": "FREELANCE",
+      "titulo": "Ongoing Multimedia Design Partnership for a Christian Ministry",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/584115/Ongoing-Multimedia-Design-Partnership-for-a-Christian-Ministry",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Christian ministry",
+      "contacto": "Renee Thomas",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We’re seeking recommendations for a talented freelance multimedia designer to support an ongoing creative partnership with our Christian ministry. This is a paid opportunity with potential for a long-term working relationship. We need support with brand identity, visual consistency, event promotion graphics, social media content, video editing, reels, motion graphics, presentation design, and editable Canva templates. Our aesthetic is modern, sophisticated, bold, minimalist, and intentional. We value a creative professional who can capture our vision, show initiative, and execute work with excellence. Please send your portfolio and contact information.\n– Consistent brand identity and visual assets for ministry communications\n– Event promotion graphics and social media content\n– Edited videos, reels, and motion graphics\n– Presentation designs and editable Canva templates\nTalented freelance multimedia designer with a strong portfolio. Should think creatively, capture a vision, demonstrate initiative, and execute with excellence.\nModern, sophisticated, bold, minimalist, and intentional.\nThe designer will support an ongoing range of creative needs and should be able to translate ministry vision into polished visual communications.",
+      "vista": "2026-12-08T07:00:47.173Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Colaboración continua de edición de vídeo, reels, motion y gráficos para redes, que encaja con sus servicios; branding y presentaciones se cubren ofreciendo una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Renee,\nA modern, bold and minimalist ministry brand needs one clear visual system across event graphics, reels and presentations.\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nI'm Leo Gómez, creative director at LeoVisual.nl. I'd start with a short brand guide (type, colour, layout rules), then build event and social templates and edit reels with matching motion graphics.\nBefore you pay anything, I'll send you one event promotion graphic in your style.\n500 USD for the first batch, 50% upfront, 2–4 weeks, 2 rounds of revisions.\nWhich upcoming event should we design for first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 780,
+          "salida": 1433,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.056115,
+        "generada": "2026-12-08T07:00:26.529Z"
+      }
+    },
+    {
+      "id": "584099",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Identity Setup",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/584099/Brand-Identity-Setup",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Ashman Candles",
+      "contacto": "Jacob Moncur",
+      "solicitantes": 32,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for a designer to help me set up a cohesive brand identity for my business. The work should establish a clear visual foundation that can be used consistently across brand materials.\n– Core brand identity concept\n– Brand color palette and typography selection",
+      "vista": "2026-12-08T07:00:47.173Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Identidad de marca para velas: encaja con el proyecto conceptual de branding SESTEO, pero no hay una identidad hecha para un cliente real, así que se envía como dudosa.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Jacob,\n\nA candle brand lives on mood, so the core concept, palette and type need to feel right on a label, a box and a screen alike.\nI'm Leo, creative director at LeoVisual.nl. Closest piece, a concept identity I designed for a tea brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\n\nHow I'd do it: a short brief on your audience and scents, 2 concept directions, then the chosen one refined into a color palette and type pairing, shown on a candle label mockup.\n\n500 USD, 50% upfront, 7–10 days, 2 rounds of changes.\n\nWhich feeling should Ashman Candles give first: calm and minimal, or warm and handcrafted?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 500,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 456,
+          "salida": 1228,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0273574,
+        "generada": "2026-12-08T07:00:38.987Z"
+      }
+    },
     {
       "id": "584095",
       "tipo": "FREELANCE",
@@ -3444,61 +3522,6 @@
         },
         "costeUSD": 0.0282694,
         "generada": "2026-12-03T23:26:17.183Z"
-      }
-    },
-    {
-      "id": "374107",
-      "tipo": "FULLTIME",
-      "titulo": "Disenadora Grafica Digital Content Creator",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374107/Disenadora-Grafica-Digital-Content-Creator",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-03T23:08:59.531Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "579327",
-      "tipo": "FREELANCE",
-      "titulo": "Logo Design for a Travel Agency",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/579327/Logo-Design-for-a-Travel-Agency",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Allison Sheffieck Travel",
-      "contacto": "Allison Sheffieck",
-      "solicitantes": 17,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a logo designer to create a professional logo for my travel agency. The design should establish a clear and appealing visual identity for the business. Please visit my website for a feel for my personality. \nAllisonsheffieck.com \nI have also attached a concept that I made. I like the idea of the passport/postage stamp but it feels cluttered\nPlease NO AI designs\n– Professional logo design for the travel agency\n– Final logo files suitable for digital and print use\n- Primary, secondary and submark",
-      "vista": "2026-12-03T21:25:58.712Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «NO AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-03T21:25:57.613Z"
       }
     }
   ]
