@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-08T01:05:45.144Z",
+  "actualizado": "2026-12-08T03:06:58.809Z",
   "ofertas": [
+    {
+      "id": "blogseo/jobs/creative-strategist-freelance-contractor",
+      "tipo": "CONTRACTOR",
+      "titulo": "Creative Strategist (Freelance / Contractor)",
+      "presupuesto": "1500–5000 USD/mes",
+      "enlace": "https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "BlogSEO",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "🚀 About BlogSEO \n BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them.\n We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations.\n Our website: \n 🔑 Key facts: \n Founded in 2024\n Based in Paris, France\n A small and agile team of 3\n 50,000+ articles generated\n Fully bootstrapped\n 600% Monthly Recurring Revenue growth in 2026\n 💙 Our values \n Setting the bar high: We expect a lot from ourselves, what we produce, and from others. We believe constructive feedback is a gift and share it transparently with empathy to help each other improve. We don",
+      "vista": "2026-12-08T03:06:58.809Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exigen inglés perfecto hablado y escrito, y Leo tiene B1; además el puesto es de CMO, con gestión diaria de 15–30 creadores y salir en cámara.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1746,
+          "salida": 429,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.039899,
+        "generada": "2026-12-08T03:06:57.873Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mai/jobs/ai-automation-consultant-all-genders",
       "tipo": "FULL_TIME",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.0205294,
         "generada": "2026-12-04T23:12:23.580Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-1314725817",
-      "tipo": "TEMPORARY",
-      "titulo": "Record Videos at Home for AI - $70 One-Time Task",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-1314725817?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Record a set of short videos at home with your iPhone and TV, and get $70.\n One-time task. $70 for one approved task, done once. About 1 to 1.5 hours, plus upload time on Wi-Fi.\n Help train AI for smart TVs. You'll film a short video of your face, then a series of short videos in your living room while a set clip plays on your TV. Step-by-step instructions on YouTube show you exactly what to do, and you upload everything through the Mindrift app.\n Mindrift connects people with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based.\n What this opportunity involves\n We're looking for participants based in the EU to record a short set of videos at home for a smart TV AI project. There is no prior expe",
-      "vista": "2026-12-04T23:12:44.169Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "No es un encargo creativo: es una tarea de recogida de datos (grabarse en casa con un iPhone 15 Pro o posterior y objetos concretos) que no encaja con los servicios de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1967,
-          "salida": 789,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0246214,
-        "generada": "2026-12-04T23:12:34.429Z"
       },
       "fuente": "himalayas"
     }
