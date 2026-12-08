@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-08T02:09:25.966Z",
+  "actualizado": "2026-12-08T04:25:04.209Z",
   "ofertas": [
+    {
+      "id": "584043",
+      "tipo": "FREELANCE",
+      "titulo": "Creative Video Editing for Comedy, Satire, and Social Storytelling",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/584043/Creative-Video-Editing-for-Comedy-Satire-and-Social-Storytelling",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Beyondwood",
+      "contacto": "PCS FILMS",
+      "solicitantes": 2,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a creative video editor to produce engaging content focused on comedy, satire, and social storytelling. The editor should shape footage into entertaining, narrative-driven videos with strong comedic timing and social relevance.\n– Edited comedy, satire, and social storytelling videos\n– Final export-ready video files optimized for the intended platform\nA creative video editor with experience in comedy, satire, and social storytelling.\nComedic, satirical, socially driven, and narrative-focused.",
+      "vista": "2026-12-08T04:25:04.209Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Edición de vídeo narrativo y de comedia en remoto: encaja con sus servicios y el presupuesto es aceptable.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi!\nComedy and satire live or die on timing, so for Beyondwood I'd shape each video around the setup, the pause and the punchline, while keeping the social message clear.\nI'm Leo Gómez, creative director at LeoVisual.nl. Closest example of my narrative editing:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nHow I'd do it: review your footage, build the story beats, tighten the cuts for rhythm, add sound, music and captions, then export for each platform.\nBefore you pay anything, I'll edit a short test from one of your clips so you can judge the timing.\n250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many videos are in this first batch, and which platform are they for?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 560,
+          "salida": 1466,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.055895,
+        "generada": "2026-12-08T04:25:02.934Z"
+      }
+    },
     {
       "id": "583931",
       "tipo": "FREELANCE",
@@ -3460,45 +3499,6 @@
         },
         "costeUSD": 0.053623,
         "generada": "2026-12-03T19:25:22.794Z"
-      }
-    },
-    {
-      "id": "578989",
-      "tipo": "FREELANCE",
-      "titulo": "Logo and Digital Brand Design for a Technology, AI, and Video Creation Business",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578989/Logo-and-Digital-Brand-Design-for-a-Technology-AI-and-Video-Creation-Business",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Zaenin",
-      "contacto": "Liz H",
-      "solicitantes": 30,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a logo designer for my new business in technology, AI, and video creation. I also want to discuss website creation, social media branding, and marketing with someone who has relevant skills in these areas.\n– Custom logo concept and final logo files for the new business\n– Social media branding assets and visual direction\n– Website design consultation or proposed website design approach\nDesigner should have skills in logo design, website creation, social media branding, and marketing.\nThe business operates in the technology, AI, and video creation sectors.",
-      "vista": "2026-12-03T19:25:42.968Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja con web y redes, pero el logo y el branding no tienen pieza igual en el portfolio; se ofrece una muestra antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Liz,\nA new brand that covers technology, AI and video creation needs one mark that works as a favicon, a video watermark and a social avatar.\nA concept identity I designed, and my 3D scroll websites:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nAs creative director at LeoVisual.nl I work with AI as a tool: 3 logo directions, one refined into final files (SVG, PNG, light/dark), then social templates and a proposed website structure.\nBefore you pay anything, I'll send you one logo direction mocked up on a Zaenin social profile.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nDo you already have colours or a style in mind for Zaenin?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 559,
-          "salida": 1393,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0310694,
-        "generada": "2026-12-03T19:25:36.510Z"
       }
     }
   ]
