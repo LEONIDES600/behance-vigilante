@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-08T04:25:04.209Z",
+  "actualizado": "2026-12-08T05:37:10.194Z",
   "ofertas": [
+    {
+      "id": "584095",
+      "tipo": "FREELANCE",
+      "titulo": "UX/UI Design for a Website",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/584095/UXUI-Design-for-a-Website",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Dinmukhamed Koshkenov",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Нужен UX/UI-дизайнер с опытом от 3 лет для проектирования интерфейса веб-сервиса. Предстоит проработать пользовательские сценарии, создать прототипы ключевых страниц и собрать дизайн-систему. Важен опыт работы со сложными интерфейсами. Бюджет обсуждаем и готовы рассмотреть ваши предложения после знакомства с задачей. Свободный русский язык (для созвонов и работы с текстами интерфейса)\n– UX/UI-дизайн ключевых страниц сайта\n– Редактируемые макеты интерфейса для передачи в разработку\nОпыт работы в UX/UI-дизайне от 3 лет.",
+      "vista": "2026-12-08T05:37:10.194Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Exige ruso fluido para llamadas y textos de interfaz, y además pide más de 3 años de experiencia en UX/UI.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": 2500,
+        "anticipoPct": 50,
+        "plazo": "2–4 semanas",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 643,
+          "salida": 339,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.033687,
+        "generada": "2026-12-08T05:37:09.101Z"
+      }
+    },
     {
       "id": "584043",
       "tipo": "FREELANCE",
@@ -3460,45 +3499,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-03T21:25:57.613Z"
-      }
-    },
-    {
-      "id": "579099",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity and Logo Design for Savant Sports IQ",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/579099/Brand-Identity-and-Logo-Design-for-Savant-Sports-IQ",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Thomas Stinnette",
-      "solicitantes": 12,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m seeking an experienced brand identity and logo designer for Savant Sports IQ, an upcoming sports analytics and intelligence platform. The project covers custom typography, primary and secondary logos, an SSIQ lettermark, brand guidelines, color palettes, social media assets, and a cohesive visual identity for our website and marketing campaigns. I want a distinctive aesthetic that combines vintage digital sports scoreboards with modern, premium, data-driven design, avoiding generic sports or esports branding. Existing design references will be provided, and all final assets must be supplied as fully editable vector and source files. Remote designers worldwide are welcome.\n– Primary and secondary logo variations for Savant Sports IQ\n– Custom SSIQ lettermark and custom typography\n– Brand guidelines covering logo usage, color palette, typography, and visual identity\n– Social media design assets for marketing use\n– Fully editable vector files and source files for all final assets\nExperienced brand identity and logo designer. Remote designers worldwide are welcome.\nVintage digital sports scoreboard influence combined with modern, premium, data-driven design; distinctive and original rather than generic sports or esports branding.\nExisting design references will be provided. The visual identity will be used across the website and marketing campaigns.",
-      "vista": "2026-12-03T19:25:42.968Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Branding y logo encajan con lo que Leo puede hacer, pero solo tiene un proyecto de identidad conceptual: se envía ofreciendo una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Thomas,\n\nAn SSIQ lettermark inspired by vintage scoreboards that still feels premium and data-driven, not generic esports, is a great brief for Savant Sports IQ.\nThe closest piece is a concept identity I designed, with logo, palette and packaging system:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nPlan: review your references, explore dot-matrix scoreboard type, then build primary/secondary logos, the SSIQ lettermark, palette, guidelines and social assets, all in editable vector and source files.\nBefore you pay anything, I'll send you one SSIQ lettermark direction on a scoreboard-style mockup.\n250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich matters most in your references: the scoreboard type or the color mood?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 827,
-          "salida": 1299,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.053623,
-        "generada": "2026-12-03T19:25:22.794Z"
       }
     }
   ]
