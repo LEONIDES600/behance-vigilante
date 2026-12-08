@@ -1,6 +1,86 @@
 {
-  "actualizado": "2026-12-08T13:02:30.222Z",
+  "actualizado": "2026-12-08T17:45:46.685Z",
   "ofertas": [
+    {
+      "id": "374561",
+      "tipo": "FULLTIME",
+      "titulo": "Junior Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374561/Junior-Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T17:45:46.685Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374559",
+      "tipo": "FULLTIME",
+      "titulo": "Junior Social Media Manager",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374559/Junior-Social-Media-Manager",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T17:45:46.685Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374557",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374557/Senior-Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T17:45:46.685Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374545",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374545/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T17:45:46.685Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "584231",
       "tipo": "FREELANCE",
@@ -3438,124 +3518,6 @@
         },
         "costeUSD": 0.055267,
         "generada": "2026-12-04T12:26:18.027Z"
-      }
-    },
-    {
-      "id": "579847",
-      "tipo": "FREELANCE",
-      "titulo": "Card Designer / Design Studio – Dongguan",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/579847/Card-Designer-Design-Studio-Dongguan",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "NCC",
-      "contacto": "ALFRED W.",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We are seeking an experienced design studio or creative team based in Dongguan, China, to undertake the graphic design and artwork development of cards.\nThe project requires a combination of creative design expertise and technical knowledge of card printing and special finishing processes, with artwork developed for commercial production.\nOriginal card face and reverse designs.\nFully editable, layered artwork and design source files.\nHigh-resolution, print-ready artwork.\nColour separations and dedicated artwork layers for special printing and finishing processes.\nFinal production files compliant with the manufacturer's technical specifications.\nIndependent design studio or creative team based in Dongguan, China.\nDemonstrable experience in collectible card design.\nStrong graphic design and artistic direction capabilities.\nIn-depth knowledge of printing materials, prepress preparation and special finishing techniques.\nExperience in preparing artwork for commercial card production.\nAbility to liaise with manufacturers on technical artwork requirements.\nA relevant portfolio demonstrating both design quality and successful physical production is essential.\nPremium, visually striking and detail-oriented, with sophisticated graphic compositions and creative use of colours, textures and special printing effects.\nReference products include premium Pokémon TCG cards featuring holographic, full-art, metallic and textured finishes.\nThe creative direction is open to professional recommend",
-      "vista": "2026-12-04T12:26:23.344Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige un estudio con sede en Dongguan (China) y experiencia demostrable en preimpresión y producción física de cartas coleccionables con acabados especiales.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 953,
-          "salida": 363,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0120454,
-        "generada": "2026-12-04T12:26:22.603Z"
-      }
-    },
-    {
-      "id": "364665",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor  (Remote - India)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/364665/Video-Editor-(Remote-India)",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Dobby Ads",
-      "contacto": "Geetanjali S",
-      "solicitantes": 62,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "Dobby Ads is a design-first creative studio creating high-impact visual content, AI-powered videos, and digital experiences for global consumer brands. Our fully remote team combines human creativity with cutting-edge AI tools to deliver exceptional work at scale.\n We are now looking for a talented Video Editor to join our growing team.\n This is a full-time entry-level role for candidates who are passionate about video editing and motion graphics.\n Key Responsibilities\n Understand creative briefs and project requirements\n Assist in developing video concepts and visual approaches\n Create simple storyboards and organize production assets\n Edit videos primarily using Adobe Premiere Pro\n Add animations, transitions, and motion graphics using Adobe After Effects\n Ensure final videos meet brand guidelines and quality standards\n Use AI-assisted tools for image generation, upscaling, and video enhancement\n Manage multiple projects and deliver outputs within deadlines\n Stay updated with the latest editing techniques, trends, and AI innovations.\n What We’re Looking For\n Strong working knowledge of Adobe Premiere Pro\n Practical experience with Adobe After Effects\n Basic proficiency in Photoshop and Illustrator\n Good sense of timing, composition, and storytelling\n Attention to detail and quality\n Ability to take feedback and iterate quickly\n Effective communication and teamwork skills\n Basic hands-on experience with AI image or AI video tools\n Understanding of AI-based features in modern",
-      "vista": "2026-12-04T09:37:37.883Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "El puesto es «Remote - India» (exige residir en India) y es un rol de entrada para recién graduados.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1137,
-          "salida": 343,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.035743,
-        "generada": "2026-12-04T09:37:37.130Z"
-      }
-    },
-    {
-      "id": "374155",
-      "tipo": "FULLTIME",
-      "titulo": "Creative Social Media Specialist Luxury Beauty",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374155/Creative-Social-Media-Specialist-Luxury-Beauty",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-04T08:15:20.684Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374153",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374153/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-04T08:15:20.684Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
