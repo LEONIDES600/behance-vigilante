@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-08T05:08:28.860Z",
+  "actualizado": "2026-12-08T07:00:49.372Z",
   "ofertas": [
+    {
+      "id": "1138703",
+      "tipo": "REMOTE",
+      "titulo": "Intermedia — Sr. Product Manager - AI Builder",
+      "presupuesto": "",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Intermedia",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "product Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it with your engineering team? If so, Intermediaâs AI &amp; Data Product Management team is seeking a hands-on Product Manager to help deliver the next generation of AI-powered capabilities across our UCaaS and CCaaS products. This is a role for a product manager ready to own a slice of the roadmap end to end â more ownership and customer-facing discovery than a product owner, working shoulder-to-shoulder with engineering and UX to turn ideas into products customers love. About Intermedia Intermedia is a leading provider of cloud-based communication and collaboration solutions, ",
+      "vista": "2026-12-08T07:00:49.372Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de Product Manager que exige más de 3 años gestionando producto SaaS e inglés B2 o superior. Leo no tiene ninguna de las dos cosas y no es uno de sus servicios.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1943,
+          "salida": 481,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0183654,
+        "generada": "2026-12-08T07:00:46.068Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "tameson/jobs/head-of-technical-content",
       "tipo": "CONTRACTOR",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.0145934,
         "generada": "2026-12-05T01:12:38.447Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "micro1/jobs/ai-video-evaluator",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Video Evaluator",
-      "presupuesto": "12–15 USD/h",
-      "enlace": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "micro1",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Role Title: AI Video Evaluator\n Role Type: Contractor with flexible hours\n Location: Remote\n micro1 is engaging AI Video Evaluators to contribute to a customer's innovative robotics project. In this role, you'll watch short AI-generated video clips of hands and robot grippers interacting with everyday objects, and judge whether what happens is physically believable. Your timestamped ratings and side-by-side preferences will help train the next generation of video models used in robotics.\n Key responsibilities\n Review short AI-generated video continuations that start from real human and robot demonstrations (doors, drawers, objects being grasped or moved).\n Grade each clip against a task-specific rubric: whether events happen in a plausible order, whether objects move or change state in res",
-      "vista": "2026-12-04T23:12:44.169Z",
-      "carta": {
-        "decision": "espera",
-        "motivo": "Trabajo de vídeo con IA en remoto, pero exige 1+ año de anotación o evaluación de IA, un dato que no tengo, y paga menos que tu tarifa.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nCatching the exact frame where a door opens before the hand touches the handle is the kind of detail I look for when I review AI-generated video.\nI'm Leo Gómez, creative director at LeoVisual.nl in Amsterdam. I generate and edit AI video with Kling and Seedance, and I check every clip frame by frame in Premiere and After Effects for broken contact, objects that move on their own and wrong cause and effect.\nOne of my AI cinematic pieces:\nhttps://www.behance.net/gallery/254527569/Where-Imagination-Becomes-Real-AI-Cinematic-Short\nHow I'd work on your batches: read the rubric first, timestamp the first visible physical error, flag expected events that can't be seen instead of guessing, and in pairwise comparisons write a short justification that names the event that decided it.\nI'm happy to do a test batch with your guidelines before you decide.\nHow many clips per batch do you expect, and is there a qualification test first?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "Piden como requisito al menos 1 año de anotación de datos, evaluación con rúbricas o rating de IA (RLHF, rankings de preferencia). ¿Lo tienes? Y pagan 12–15 USD/h, por debajo de tus 25 USD/h: ¿te vale?",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1192,
-          "salida": 2030,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.069703,
-        "generada": "2026-12-04T23:12:10.877Z"
       },
       "fuente": "himalayas"
     }
