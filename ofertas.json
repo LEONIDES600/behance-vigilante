@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-08T19:01:41.033Z",
+  "actualizado": "2026-12-08T21:02:16.718Z",
   "ofertas": [
+    {
+      "id": "374587",
+      "tipo": "FULLTIME",
+      "titulo": "YouTube Thumbnails for Reaction Videos",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374587/YouTube-Thumbnails-for-Reaction-Videos",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T21:02:16.718Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "584681",
       "tipo": "FREELANCE",
@@ -3471,26 +3491,6 @@
       "titulo": "Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374213/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-04T18:00:26.748Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374187",
-      "tipo": "FULLTIME",
-      "titulo": "Social Media Executive",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374187/Social-Media-Executive",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
