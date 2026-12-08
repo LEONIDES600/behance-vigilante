@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-08T21:02:16.718Z",
+  "actualizado": "2026-12-08T23:55:20.088Z",
   "ofertas": [
+    {
+      "id": "585147",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Kit Development Using an Existing Logo",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/585147/Brand-Kit-Development-Using-an-Existing-Logo",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T23:55:20.088Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374593",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374593/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-08T23:55:20.088Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374587",
       "tipo": "FULLTIME",
@@ -3463,46 +3503,6 @@
         },
         "costeUSD": 0.052387,
         "generada": "2026-12-04T18:25:24.925Z"
-      }
-    },
-    {
-      "id": "580181",
-      "tipo": "FREELANCE",
-      "titulo": "Conversion Oriented Website Design for a Financial Audit Consulting Firm",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/580181/Conversion-Oriented-Website-Design-for-a-Financial-Audit-Consulting-Firm",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-04T18:00:26.748Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374213",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374213/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-04T18:00:26.748Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
