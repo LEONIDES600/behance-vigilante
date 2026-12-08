@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-07T23:25:19.456Z",
+  "actualizado": "2026-12-08T00:25:31.381Z",
   "ofertas": [
+    {
+      "id": "583727",
+      "tipo": "FREELANCE",
+      "titulo": "Logo Design for Brand Marketing and Packaging",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/583727/Logo-Design-for-Brand-Marketing-and-Packaging",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "malik taylor",
+      "solicitantes": 19,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for an illustrator to create a logo for my brand, with consideration for its use across marketing design and packaging.\n– Custom logo concept for the brand\n– Final logo files suitable for marketing materials and packaging use\nIllustration skills are requested.\nThe logo should support both brand marketing design and packaging applications.",
+      "vista": "2026-12-08T00:25:31.381Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Logo con uso en marketing y packaging: encaja con IA y muestra previa, pero no hay logo de cliente real en el portfolio, solo el concepto SESTEO.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "Hi Malik!\n\nA logo that has to work on packaging as well as in marketing needs a strong, illustrated mark that stays clear at small sizes, on a box or label and in ads.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity I designed, with logo and packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy process: a short brief on your brand, 2–3 logo directions, refine the chosen one, then final vector and PNG files in colour and black and white.\nBefore you pay anything, I'll send you one logo direction mocked up on a package and a social post.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhat does your brand sell, and what kind of packaging will the logo go on?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "2–5 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 490,
+          "salida": 1579,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.057875,
+        "generada": "2026-12-08T00:25:30.548Z"
+      }
+    },
     {
       "id": "583635",
       "tipo": "FREELANCE",
@@ -3460,45 +3499,6 @@
         },
         "costeUSD": 0.0316294,
         "generada": "2026-12-03T18:26:31.995Z"
-      }
-    },
-    {
-      "id": "578865",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Design for a Field Guide Graphics Series",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/578865/Graphic-Design-for-a-Field-Guide-Graphics-Series",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Nature's Boon",
-      "contacto": "ADAM SANDERS",
-      "solicitantes": 8,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Icon Designer for a Printed Bird Field Guide Series (21 piece custom icon set)\nWe publish a popular series of printed bird field guides for US states. Each guide covers about 200 birds, and every bird entry carries a small row of information graphics beside the bird photo.\nWe need one matched set of those graphics, designed to the standard of a National Geographic or Smithsonian field guide. The same set will be used in every guide in the series, so this is work that will be seen in many printed books.\nWHAT YOU WILL DESIGN\n1. Seasons. One compact mark that shows which seasons a bird is present, built from spring, summer, fall and winter. It counts as a single graphic and is delivered in every combination, from one season through all four.\n2. Size. Eight graphics, each showing a bird silhouette against our spiral bound field guide, drawn true to scale. The eight size bands run from birds under 5 inches to birds over 40 inches.\n3. Habitat. Eleven icons. Backyard, Towns and Cities, Pine Forest, Oak Woodland, Fields and Prairie, Desert and Brush, Mountains and Canyons, Lakes and Ponds, Rivers and Streams, Marshes and Wetlands, Beaches and Coast.\n4. Rarity. One feather design shown as one, two or three feathers.\nThat is 21 graphics in total. One seasons mark, eight size graphics, eleven habitat icons and one rarity mark.\nVector artwork for every graphic in SVG and PDF, ready to place in Adobe InDesign.\nCMYK color, with the values listed for each color in the set.\nNo live fonts in ",
-      "vista": "2026-12-03T17:25:56.952Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es diseño gráfico vectorial que Leo puede hacer, pero piden sets de iconos en el portfolio y no hay ninguno, así que la carta ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Adam,\nIcons that read at 8 mm under gloss, next to a bird photo, need one strict system: same stroke, same corners, few shapes.\nA concept identity I designed, with a small considered palette:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nFor legibility: solid fills, one heavy uniform stroke, no thin details, and every icon test-printed at 8 mm before delivery.\nBefore you pay anything, I'll send you two habitat icons, Pine Forest and Lakes and Ponds, in a muted CMYK palette.\nI work in Adobe. 1000 USD for all 21 graphics as outlined SVG/PDF plus key page, 50% upfront, 7–10 days, 2 rounds of changes.\nShould the size silhouettes share the palette or stay one neutral tone?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1499,
-          "salida": 1919,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.068711,
-        "generada": "2026-12-03T17:25:55.434Z"
       }
     }
   ]
