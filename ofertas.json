@@ -1,6 +1,84 @@
 {
-  "actualizado": "2026-12-09T19:00:52.358Z",
+  "actualizado": "2026-12-09T19:02:17.431Z",
   "ofertas": [
+    {
+      "id": "586183",
+      "tipo": "FREELANCE",
+      "titulo": "Modern Mobile-Responsive Business Website Design and Development",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/586183/Modern-Mobile-Responsive-Business-Website-Design-and-Development",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Abdulmujeeb Adebajo",
+      "solicitantes": 43,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need an experienced freelance Website Designer/Developer to create a modern, professional, mobile-responsive business website, with a budget of $500–$800 USD. The site should apply strong UI/UX principles and be designed to support high conversions. I value a designer with a strong portfolio of effective business websites.\n– Modern, professional mobile-responsive business website design\n– Developed website optimized for user experience and conversions\nExperienced freelance website designer/developer with a strong portfolio, solid UI/UX skills, and experience building high-converting websites.\nModern, professional, mobile-responsive.\nThe website should be optimized for high conversions.",
+      "vista": "2026-12-09T19:02:17.431Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Web de negocio responsive y orientada a conversión: encaja con las webs en código de Leo y el presupuesto es razonable.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "Hi Abdulmujeeb,\n\nA modern business website that works on mobile and is built to convert needs clear structure first: one goal per page, a strong hero, trust sections and obvious calls to action.\n\nI'm Leo, creative director at LeoVisual.nl. Recent web work (LUMEN, FORJA, MORVAIN, built in code):\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\n\nHow I'd do it: map your pages and main conversion goal, design the layout mobile-first, then build it responsive and fast, testing on phone, tablet and desktop.\n\n800 USD, 50% upfront, 7–10 days, 2 rounds of changes.\n\nWhat is the main action you want visitors to take: call, book or buy?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": 800,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 616,
+          "salida": 1276,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0289574,
+        "generada": "2026-12-09T19:02:08.099Z"
+      }
+    },
+    {
+      "id": "586157",
+      "tipo": "FREELANCE",
+      "titulo": "Print-Ready Packaging Design for Six Equine Nutrition Pouches (No new design!!!)",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/586157/Print-Ready-Packaging-Design-for-Six-Equine-Nutrition-Pouches-(No-new-design)",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Anna M",
+      "solicitantes": 41,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are launching a new premium equine nutrition brand. We already have well-developed design drafts for six products and are looking for someone to turn them into print-ready files quickly. The designs are about 80% complete: the creative direction is established, and we mainly need precise execution and a good eye for detail.\nThe packaging consists of flat-bottom pouches; we will provide the printing templates. The front and back will have a matte finish, with a metallic effect on the side gussets. A corresponding white ink layer or white underprint is required.\nAll six variants follow the same layout. Product text and colours vary on the front and back; the side gussets are identical across all six.\nScope of work:\n• Front panels: Fine-tune sizes, spacing and positioning. The layout is already established.\n• Back panels: Refine the layout using the existing text and draft arrangement. Improve hierarchy, font sizes and readability, particularly for mandatory product information.\n• Side gussets: Refine the existing concept, adjusting the flow, repetition and positioning of the lettering where needed.\n• Wordmark: Recreate the existing wordmark as clean vector artwork.\n• Icons: Review four recurring icons and six additional existing icons. Make minor adjustments and vectorise them if needed, as agreed.\n• Print files: Prepare artwork for all six pouches, including the front, back and side panels, according to the print partner’s specifications and with the white ink layer require",
+      "vista": "2026-12-09T19:02:17.431Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es arte final técnico de imprenta (tinta blanca, efecto metálico, ajustes de la imprenta) como requisito principal y piden proyectos reales de packaging impreso.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": 250,
+        "anticipoPct": 50,
+        "plazo": "7–10 días",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1609,
+          "salida": 762,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0226494,
+        "generada": "2026-12-09T19:02:16.733Z"
+      }
+    },
     {
       "id": "586281",
       "tipo": "FREELANCE",
@@ -3387,65 +3465,6 @@
         },
         "costeUSD": 0.0291334,
         "generada": "2026-12-06T18:25:28.182Z"
-      }
-    },
-    {
-      "id": "581143",
-      "tipo": "FREELANCE",
-      "titulo": "Artist Profile Icon Redesign",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581143/Artist-Profile-Icon-Redesign",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Club Copy",
-      "contacto": "Luke Guthrie",
-      "solicitantes": 18,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Looking for a talented graphic designer to refine and rework my existing artist profile icon into a distinctive, polished visual identity.\nCreative direction:\nUnderground electronic music / 90s rave culture.\nJungle, UKG and DIY street graphics influences.\nMinimal, abstract and character-driven.\nStrong, recognizable silhouette.\nUnique, timeless and visually striking.\nI want to preserve the original concept while elevating its execution. No generic DJ logos or corporate branding.\nDeliverables: Refined logo, profile icon, black-and-white variations and editable vector files.\nPlease share relevant portfolio work and pricing.\n– Reworked artist profile icon\n– Final high-resolution digital icon file suitable for profile use",
-      "vista": "2026-12-06T17:25:53.111Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es un rediseño de logo o icono de artista: Leo puede hacerlo, pero no tiene ningún logo igual en el portfolio, así que la carta ofrece una muestra antes de que el cliente pague.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Luke!\n\nKeeping your original concept while giving it a sharper, rave-era silhouette that still reads at profile size is a great brief, especially with that jungle and UKG street-graphics edge.\nClosest work, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: study your current icon, push 2–3 refined directions on the silhouette, then deliver the editable vector logo, profile icon and black-and-white versions.\nBefore you pay anything, I'll send you one refined direction of your icon in black and white.\nPrice: 250 USD, 50% upfront, 2–5 days, 2 rounds of changes.\nWhich part of the current icon feels most essential to keep?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 620,
-          "salida": 1209,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.050995,
-        "generada": "2026-12-06T17:25:52.417Z"
-      }
-    },
-    {
-      "id": "374313",
-      "tipo": "FULLTIME",
-      "titulo": "Junior Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374313/Junior-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-06T14:40:33.483Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
