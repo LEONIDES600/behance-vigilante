@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-09T13:49:40.210Z",
+  "actualizado": "2026-12-09T15:53:20.526Z",
   "ofertas": [
+    {
+      "id": "kreato-global/jobs/english-spanish-opi-vri-interpreter-sign-on-bonus-7673005791",
+      "tipo": "FULL_TIME",
+      "titulo": "English-Spanish OPI/VRI Interpreter - Sign-On Bonus",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/kreato-global/jobs/english-spanish-opi-vri-interpreter-sign-on-bonus-7673005791?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Kreato Global",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Kreato Global \n Founded in 2020, Kreato Language Group LLC provides business process outsourcing and professional language services that help organizations overcome communication barriers across healthcare, legal, financial, customer service, and social service settings.\n Our services include Over-the-Phone Interpretation (OPI), Video Remote Interpretation (VRI), On-Site Interpretation, and American Sign Language (ASL). We are committed to delivering accurate, reliable, and culturally sensitive communication while building a supportive environment for our remote professionals.\n About the Role\n We are looking for experienced English-Spanish interpreters based in Latin America to join our remote team in a blended Over-the-Phone Interpretation (OPI) and Video Remote Interpretation (VRI)",
+      "vista": "2026-12-09T15:53:20.525Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de intérprete inglés-español que exige residir en Latinoamérica, inglés C1 y experiencia en interpretación; no tiene que ver con los servicios de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1933,
+          "salida": 308,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038227,
+        "generada": "2026-12-09T15:53:19.436Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "s-p-global/jobs/sr-analyst-data-integration-workflows",
       "tipo": "FULL_TIME",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.038847,
         "generada": "2026-12-05T11:27:43.324Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "dygitized/jobs/ai-product-manager-builder-m-w-d",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Product Manager & Builder (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/dygitized/jobs/ai-product-manager-builder-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "DYGITIZED®",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Dies ist ein Remote Job.\n AI Product Manager & Builder (m/w/d) | AI-Use-Cases von der Discovery über das MVP bis in den Betrieb im D2C-Health-Umfeld \n Freelance · ca. 3 bis 4 Tage/Woche · Start: asap · Laufzeit: 6 Monate mit Option auf Verlängerung Über den Kunden \n Unser Kunde ist ein junges D2C-Unternehmen aus Hamburg im Bereich Health und Beauty. Es gehört zu einer etablierten Consumer-Health-Gruppe, vertreibt deren Marken online und entwickelt zusätzlich eigene Marken und neue Produkte, unter anderem Nahrungsergänzungsmittel und Kosmetik. Den konkreten Kundennamen nennen wir Dir im Briefing Call. \n Auf einen Blick \n Start: asap \n Dauer: 6 Monate · Option auf Verlängerung \n Auslastung: ca. 3 bis 4 Tage/Woche \n Setup: remote first \n Sprache: Deutsch und Englisch\n Über das Projekt \n Der K",
-      "vista": "2026-12-05T09:23:22.115Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden alemán como idioma de trabajo y varios años de experiencia como product manager, que Leo no tiene.",
-        "categoria": "AGENTES",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2191,
-          "salida": 357,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.040239,
-        "generada": "2026-12-05T09:23:10.242Z"
       },
       "fuente": "himalayas"
     }
