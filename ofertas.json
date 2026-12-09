@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-09T07:12:31.369Z",
+  "actualizado": "2026-12-09T11:23:31.805Z",
   "ofertas": [
+    {
+      "id": "374641",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374641/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T11:23:31.805Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586049",
       "tipo": "FREELANCE",
@@ -3483,45 +3503,6 @@
         },
         "costeUSD": 0.0379894,
         "generada": "2026-12-06T01:25:37.999Z"
-      }
-    },
-    {
-      "id": "580859",
-      "tipo": "FREELANCE",
-      "titulo": "Logo Design for a Music and Dance Brand",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/580859/Logo-Design-for-a-Music-and-Dance-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Mohmmad Kalvani",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for an illustrator to create a logo for my music and dance brand. The logo should visually represent the brand’s connection to music and dance.\n– Custom logo concept for the music and dance brand\n– Final logo files suitable for digital use\nAn illustrator with logo-design experience.",
-      "vista": "2026-12-05T18:25:37.849Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es un logo y no hay ninguna pieza igual en el portfolio, así que se envía ofreciendo una muestra gratis antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Mohmmad,\nA logo for a music and dance brand has to show movement and rhythm at a glance, not just a note icon next to a name.\nThe closest work is a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: a short brief on your style and audience, then 3 sketch directions that blend sound and dancing figures, then I refine one into the final mark.\nBefore you pay anything, I'll send you one logo direction shown on a social profile and an event poster.\nPrice: 1000 USD, 50% upfront. Delivery in 2–5 days, with 2 rounds of changes. Final files in SVG, PNG and PDF for digital use.\nWhich music and dance styles should the logo speak to most?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 475,
-          "salida": 1181,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.049855,
-        "generada": "2026-12-05T18:25:36.570Z"
       }
     }
   ]
