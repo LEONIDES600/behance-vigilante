@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-09T11:23:31.805Z",
+  "actualizado": "2026-12-09T12:28:22.046Z",
   "ofertas": [
+    {
+      "id": "374657",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer AmarSons Chandigarh",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374657/Graphic-Designer-AmarSons-Chandigarh",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T12:28:22.046Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374641",
       "tipo": "FULLTIME",
@@ -3464,45 +3484,6 @@
         },
         "costeUSD": 0.056091,
         "generada": "2026-12-06T01:25:22.159Z"
-      }
-    },
-    {
-      "id": "581003",
-      "tipo": "FREELANCE",
-      "titulo": "Bold Podcast Brand Design for Mercury’s Not the Problem",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581003/Bold-Podcast-Brand-Design-for-Mercurys-Not-the-Problem",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "The Revenue Collective Academy",
-      "contacto": "Cami Ragano",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a bold, standalone brand identity for my podcast, Mercury’s Not the Problem, with a $2,000 budget and completion required by mid-January. The podcast features unfiltered conversations about how go-to-market teams really work, using the tagline “Blame the system, not the stars.” It should build on The Revenue Collective Academy’s existing brand while taking it in a creative, unexpected direction that still feels connected. I need branding for the logo, podcast cover art, color palette, typography, episode and social templates, conference merchandise, and print collateral.\n– Primary brand portfolio for Mercury’s Not the Problem\n– Podcast cover art\n-incorporating the hosts \n– Brand color palette and typography selection\n– Guest episode template\n– Instagram and TikTok post templates\n– Conference merchandise designs\n– One-page collateral, folder, and business card designs\nSeeking a bold brand designer who can evolve an existing parent brand into a creative, unexpected, standalone podcast identity.\nCelestial and old-money aesthetic combining antique almanacs, star charts, engraving details, and gold with a witty, modern edge. Avoid tech gradients and cartoon zodiac imagery.\nThe new podcast identity must relate to The Revenue Collective Academy’s main brand without duplicating it. The tagline is “Blame the system, not the stars.”",
-      "vista": "2026-12-06T01:25:39.214Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Identidad de marca completa para un pódcast, buen presupuesto; no hay un proyecto igual en el portfolio, así que se ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Cami,\n\"Blame the system, not the stars\" gives Mercury's Not the Problem a great hook: antique almanacs, star charts and gold engraving, with a witty edge instead of cartoon zodiacs.\nAs creative director at LeoVisual.nl, here's a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy plan: study The Revenue Collective Academy brand, set the logo, palette and type, then roll out cover art with the hosts, episode and social templates, merch and print.\nBefore you pay anything, I'll send you one logo direction on a mock podcast cover.\n2,000 USD, 50% upfront, delivered by mid-January, 2 rounds of changes.\nWhich parts of the parent brand must stay: colors, type or logo?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2000,
-        "anticipoPct": 50,
-        "plazo": "antes de mediados de enero",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 864,
-          "salida": 1678,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0379894,
-        "generada": "2026-12-06T01:25:37.999Z"
       }
     }
   ]
