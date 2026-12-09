@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-09T03:20:56.027Z",
+  "actualizado": "2026-12-09T05:32:39.326Z",
   "ofertas": [
+    {
+      "id": "blackstar-haus/jobs/writer",
+      "tipo": "CONTRACTOR",
+      "titulo": "Writer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/blackstar-haus/jobs/writer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Blackstar Haus",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About The Role \n Editorial Contributors are the voice of BLACKSTAR Haus. We are looking for writers, interviewers, and reporters who are already embedded in the scenes they cover. That means people who know the culture from the inside, move fast when a story breaks, and can write with the authority that comes from actually being there.\n This isn't just a desk job. You’re our eyes and ears to find the stories everyone else is missing and giving them the high-end, cinematic treatment they deserve. You will work with a global team to find Ghanaian stories that move beyond standard reporting and give them editorial treatment. This is a chance to help set a new standard for Ghanaian media from the ground up.\n Responsibilities \n Pitch and produce features, interviews, cultural commentary, and ne",
+      "vista": "2026-12-09T05:32:39.326Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de redactor y periodista cultural dentro de la escena creativa de Ghana, con asistencia presencial a eventos y 50 USD por artículo, y no encaja con los servicios de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "media",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1263,
+          "salida": 433,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038047,
+        "generada": "2026-12-09T05:32:38.578Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "1138743",
       "tipo": "REMOTE",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.0121534,
         "generada": "2026-12-05T07:00:12.661Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "158734",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Irish",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158734-ai-trainers-network-irish",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-05T07:00:20.946Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige irlandés nativo o casi nativo y residir en Irlanda; además es anotación de datos, no un servicio de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1106,
-          "salida": 289,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.011177399999999999,
-        "generada": "2026-12-05T07:00:15.417Z"
       },
       "fuente": "jobicy"
     }
