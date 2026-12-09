@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-09T13:12:21.337Z",
+  "actualizado": "2026-12-09T15:05:12.677Z",
   "ofertas": [
+    {
+      "id": "586205",
+      "tipo": "FREELANCE",
+      "titulo": "Motion Designer Jeux vido Web Illustration",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586205/Motion-Designer-Jeux-vido-Web-Illustration",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T15:05:12.677Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "586203",
+      "tipo": "FREELANCE",
+      "titulo": "Cration de logo identit visuelle Studio de jeux vido",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586203/Cration-de-logo-identit-visuelle-Studio-de-jeux-vido",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T15:05:12.677Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374669",
       "tipo": "FULLTIME",
@@ -3425,65 +3465,6 @@
         },
         "costeUSD": 0.029593400000000002,
         "generada": "2026-12-06T12:26:20.259Z"
-      }
-    },
-    {
-      "id": "370793",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/370793/Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-06T10:32:25.865Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "581073",
-      "tipo": "FREELANCE",
-      "titulo": "Monochromatic Studio Product Mockups for a Digital Printing House",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581073/Monochromatic-Studio-Product-Mockups-for-a-Digital-Printing-House",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Michał M.",
-      "solicitantes": 5,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Midjourney, Gemini, Canva - zbudowanie zasobu graficznego drukarni cyfrowej - około 500 mockupów produktowych w konwencji monochromatycznych makiet studyjnych. Mockupy powinny prezentować produkty w spójnym, studyjnym stylu monochromatycznym.\n– Około 500 monochromatycznych mockupów produktowych w stylu studyjnym\n– Spójny zestaw makiet przeznaczonych do wykorzystania przez drukarnię cyfrową\nMonochromatyczne, studyjne makiety produktowe o spójnym wyglądzie.",
-      "vista": "2026-12-06T10:24:39.332Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Encaja con imágenes de producto con IA para un catálogo grande y el presupuesto es bueno; es mucho volumen.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Michał,\n\nFor 500 monochrome studio mockups to be useful to a printing house, every one needs the same light, backdrop and angle, so consistency is the core of this job.\nI'm Leo, creative director at LeoVisual.nl. My closest work is product images for e-commerce listings:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nHow I'd do it: lock one studio style guide (tone, shadows, framing), build fixed prompts in Gemini (Nano Banana Pro) and GPT Image, produce in batches by product family and check each batch side by side before delivery.\nPrice: 2500 USD, 50% upfront, 3–4 weeks, 2 rounds of changes.\nWhich product categories should come first: business cards, packaging, banners?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "3–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 601,
-          "salida": 1404,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.054819,
-        "generada": "2026-12-06T10:24:38.624Z"
       }
     }
   ]
