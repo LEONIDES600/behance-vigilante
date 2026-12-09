@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-09T04:08:37.809Z",
+  "actualizado": "2026-12-09T06:20:57.843Z",
   "ofertas": [
+    {
+      "id": "374605",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374605/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T06:20:57.843Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "585777",
       "tipo": "FREELANCE",
@@ -3464,26 +3484,6 @@
         },
         "costeUSD": 0.055011,
         "generada": "2026-12-04T23:37:11.620Z"
-      }
-    },
-    {
-      "id": "580269",
-      "tipo": "FREELANCE",
-      "titulo": "Restaurant Branding Visual Identity Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/580269/Restaurant-Branding-Visual-Identity-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-04T22:12:22.483Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
