@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-08T23:55:20.088Z",
+  "actualizado": "2026-12-09T04:08:37.809Z",
   "ofertas": [
+    {
+      "id": "585777",
+      "tipo": "FREELANCE",
+      "titulo": "Hyper feminine Fashion Logo Brand Launch Strategy and Photoshoot Design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/585777/Hyper-feminine-Fashion-Logo-Brand-Launch-Strategy-and-Photoshoot-Design",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T04:08:37.809Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "585147",
       "tipo": "FREELANCE",
@@ -3464,45 +3484,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "580187",
-      "tipo": "FREELANCE",
-      "titulo": "Illustration for Beverage Brand Packaging",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/580187/Illustration-for-Beverage-Brand-Packaging",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Isaiah Pheiffer",
-      "solicitantes": 15,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for an illustrator to create artwork for beverage brand packaging. The illustrations should support the product packaging and communicate the beverage brand effectively.\n– Custom illustration artwork for beverage packaging. 3-4 unique flavours",
-      "vista": "2026-12-04T18:25:26.481Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja con packaging de bebidas (concepto SESTEO), pero no hay ilustración en el portfolio: se envía y se ofrece una muestra antes de que pague.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Isaiah,\n\nCustom artwork for 3-4 flavours needs one shared style, with each flavour still easy to tell apart on the shelf.\nI'm Leo, creative director at LeoVisual.nl. The closest piece is a concept identity and packaging I designed for a sun tea brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy steps: define the illustration style, create one key artwork per flavour, then mock each one up on your pack format.\nBefore you pay anything, I'll send you one flavour illustration placed on your packaging.\nPrice: 1000 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhat are the flavours, and is the format a can, bottle or carton?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 473,
-          "salida": 1308,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.052387,
-        "generada": "2026-12-04T18:25:24.925Z"
       }
     }
   ]
