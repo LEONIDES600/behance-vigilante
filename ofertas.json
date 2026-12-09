@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-09T13:01:33.571Z",
+  "actualizado": "2026-12-09T13:12:21.337Z",
   "ofertas": [
+    {
+      "id": "374669",
+      "tipo": "FULLTIME",
+      "titulo": "Продуктовый дизайнер (UX/UI)",
+      "presupuesto": "200.000–250.000 RUB/mes",
+      "enlace": "https://www.behance.net/joblist/fulltime/374669/produktovyj-dizajner-(UXUI)",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "Yudaev School",
+      "contacto": "Анастасия Линькова",
+      "solicitantes": 0,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "Behance",
+      "descripcion": "Yudaev School — онлайн-школа дизайна. Ищем дизайнера, который проектирует интерфейсы на основе данных и исследований, а не только рисует красиво\n Задачи \n • Развивать нашу LMS и агрегатор нейросетей, проектировать новые функции.\n • Повышать конверсию сайтов и лендингов: гипотезы, A/B-тесты, анализ в Метрике и Вебвизоре.\n • Проводить UX-исследования: интервью, JTBD, CJM, юзабилити-тесты.\n • Создавать и развивать дизайн-системы в Figma.\n • Делать прототипы на коде в Claude Code или Codex и готовить их к передаче в разработку.\n Требования \n • От 2 лет в UX/UI или продуктовом дизайне.\n • Опыт проектирования веб-приложений и лендингов.\n • Опыт самостоятельных исследований и работы с аналитикой.\n • Знание CRO, A/B-тестов, эвристик Нильсена.\n • Продвинутый Figma, опыт с дизайн-системами.\n • Опыт с AI-инструментами для создания интерфейсов на коде.\n • Портфолио с продуктовыми кейсами и результатами.\n Будет плюсом \n Опыт в EdTech, SaaS или AI-продуктах, кейсы с ростом конверсии, Git, React, Tailwind.\n Условия \n Удаленный формат, 200 000 – 250 000 ₽ на руки, реальное влияние на продукты школы",
+      "vista": "2026-12-09T13:12:21.337Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Puesto de producto UX/UI en ruso que exige Figma avanzado, más de 2 años de UX, investigación y casos de conversión, cosas que Leo no tiene, y paga en rublos.",
+        "categoria": "WEB",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 803,
+          "salida": 560,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038747,
+        "generada": "2026-12-09T13:12:20.306Z"
+      }
+    },
     {
       "id": "586133",
       "tipo": "FREELANCE",
@@ -3445,45 +3484,6 @@
         },
         "costeUSD": 0.054819,
         "generada": "2026-12-06T10:24:38.624Z"
-      }
-    },
-    {
-      "id": "581059",
-      "tipo": "FREELANCE",
-      "titulo": "Freelance Designers Wanted – Creative Projects for AI Training",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581059/Freelance-Designers-Wanted-Creative-Projects-for-AI-Training",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "SME Careers",
-      "contacto": "Eric Bennett",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "# Freelance Designers Wanted – Creative Projects for AI Training\n**SME Careers by SuperAnnotate**\nWe are expanding our network of talented creative professionals and looking for experienced designers interested in remote freelance opportunities involving artificial intelligence, design evaluation, and creative content development.\nWe welcome designers with backgrounds in:\n- Graphic Design\n- UI/UX Design\n- Web Design\n- Branding and Visual Identity\n- Product Design\n- Illustration and Digital Art\n- Typography and Layout Design\n- Motion Graphics\nSelected professionals may contribute their creative expertise to AI training and evaluation projects, helping assess visual quality, design principles, usability, creativity, and professional standards.\n**What we're looking for:**\n- A strong design portfolio.\n- Professional experience in your creative field.\n- Good visual communication and attention to detail.\n- Ability to evaluate and explain design decisions.\n- Strong written communication skills.\n- Ability to work independently on remote projects.\n**What we offer:**\n- Remote freelance project opportunities.\n- Flexible project-based collaboration.\n- Opportunities to contribute your professional expertise to AI-related projects.\n- Potential for ongoing collaboration depending on project availability.\n**Company:** SME Careers by SuperAnnotate \n**Industry:** Artificial Intelligence / Creative Technology \n**Work arrangement:** Remote \n**Engagement:** Freelance / Project-based\n### Intereste",
-      "vista": "2026-12-06T08:25:17.597Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es evaluar diseños e imágenes de IA, no producirlos, y piden escribir bien en inglés; se envía con una tarea de prueba, y el enlace de Calendly es solo para una llamada.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Eric,\n\nYou need designers who can judge AI-generated visuals and explain composition, typography, color and layout decisions clearly.\nAs creative director at LeoVisual.nl, I create and art-direct AI images and video in paid projects (GPT Image, Nano Banana Pro, Kling), so catching visual errors is part of my work:\nhttps://www.behance.net/gallery/254628055/Generative-MotionAI-Visual-Art-Cinematic-Storytelling\nI'd read your guidelines, compare outputs side by side and write structured feedback per item.\nBefore you pay anything, I'll complete one test task from your guidelines.\n1000 USD per project, 50% upfront, 2–4 weeks or your project deadlines, 2 rounds of revisions.\nWould I start on AI image evaluation or UI/UX review?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1474,
-          "salida": 2676,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.083751,
-        "generada": "2026-12-06T08:25:16.876Z"
       }
     }
   ]
