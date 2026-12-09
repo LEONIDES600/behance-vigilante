@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-09T12:28:22.046Z",
+  "actualizado": "2026-12-09T12:49:59.538Z",
   "ofertas": [
+    {
+      "id": "572843",
+      "tipo": "FREELANCE",
+      "titulo": "Packaging Design for a Baby Formula and Nutrition Brand",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/572843/Packaging-Design-for-a-Baby-Formula-and-Nutrition-Brand",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T12:49:59.538Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374657",
       "tipo": "FULLTIME",
@@ -3445,45 +3465,6 @@
         },
         "costeUSD": 0.057151,
         "generada": "2026-12-06T04:25:15.528Z"
-      }
-    },
-    {
-      "id": "581009",
-      "tipo": "FREELANCE",
-      "titulo": "High-Fashion Portfolio Photo Retouching for Elite Model Management",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581009/High-Fashion-Portfolio-Photo-Retouching-for-Elite-Model-Management",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Jacquelin Winter",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a high-fashion photo editor to retouch photographs for a modeling portfolio for Elite Model Management. The edits should support a polished, professional portfolio presentation.\n– Professionally retouched high-fashion modeling portfolio photographs\n– High-resolution edited image files suitable for portfolio presentation\nA photo editor with high-fashion retouching experience and a strong modeling or editorial portfolio.\nHigh-fashion, polished, professional editorial retouching.\nThe retouching is intended for a modeling portfolio associated with Elite Model Management.",
-      "vista": "2026-12-06T01:25:39.214Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Retoque de moda para un portfolio: Leo puede hacerlo con Adobe, pero no tiene una pieza de retoque editorial igual, así que se ofrece una foto de muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Jacquelin,\nA modeling portfolio for Elite Model Management needs retouching that looks polished and editorial while keeping skin real, not overdone.\nI'm Leo, creative director at LeoVisual.nl. Closest fashion work with a model:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nHow I'd work: skin and blemish cleanup with texture kept, flyaway hair and background fixes, consistent colour across the whole set, then high-resolution files ready for the book.\nBefore you pay anything, I'll retouch one of your photos so you can judge the finish.\n250 USD for the set, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many photos are in the set, and do you have a reference for the look the agency prefers?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 574,
-          "salida": 1473,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.056091,
-        "generada": "2026-12-06T01:25:22.159Z"
       }
     }
   ]
