@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-09T19:58:17.394Z",
+  "actualizado": "2026-12-09T22:01:52.098Z",
   "ofertas": [
+    {
+      "id": "ensono/jobs/product-manager",
+      "tipo": "FULL_TIME",
+      "titulo": "Product Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/ensono/jobs/product-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "Ensono",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "At Ensono , our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.\n Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things.\n We can Do Great Things because we have great Associates. The Ensono Core Value",
+      "vista": "2026-12-09T22:01:52.098Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto fijo de Product Manager en remoto desde Polonia, piden más de 3 años como PM/PO y no es un servicio de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1526,
+          "salida": 405,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038539,
+        "generada": "2026-12-09T22:01:51.434Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-1293460567",
       "tipo": "CONTRACTOR",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.0597014,
         "generada": "2026-12-05T15:38:31.852Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "solvo-global/jobs/graphic-designer-full-time",
-      "tipo": "FULL_TIME",
-      "titulo": "Graphic Designer – Full Time",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/solvo-global/jobs/graphic-designer-full-time?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Colombia, Guatemala, Honduras, Peru",
-      "empresa": "Solvo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Graphic Designer – Full Time (Remote) Eligible Countries: Colombia, Guatemala, Honduras, Peru \n Schedule: Monday–Friday, 8:30 AM – 4:30 PM EST \n Remote Position \n Eligible Countries \n You must currently reside in one of the following countries to apply: Colombia, Guatemala, Honduras, Peru \n We are looking for a creative, detail‑oriented Graphic Designer to support the design, production, and execution of visual assets across multiple digital platforms. The ideal candidate has strong technical skills in Adobe Creative Suite, excellent aesthetic judgment, and the ability to produce high‑quality designs aligned with brand guidelines.\n This role is perfect for someone who is organized, proactive, and enjoys working on a wide variety of visual projects for marketing, branding, and corporate com",
-      "vista": "2026-12-05T15:38:36.638Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige residir en Colombia, Guatemala, Honduras o Perú, inglés C1 obligatorio y horario fijo de EE. UU. (EST).",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1192,
-          "salida": 300,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.011741399999999999,
-        "generada": "2026-12-05T15:38:35.659Z"
       },
       "fuente": "himalayas"
     }
