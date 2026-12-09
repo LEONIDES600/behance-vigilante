@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-09T01:29:38.111Z",
+  "actualizado": "2026-12-09T03:20:56.027Z",
   "ofertas": [
+    {
+      "id": "1138743",
+      "tipo": "REMOTE",
+      "titulo": "Ensono — Senior Project Manager, Automation & AI Transformation",
+      "presupuesto": "",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Ensono",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "programming Ensono is a fast-paced, global hybrid IT services provider whose purpose is to be a relentless ally , disrupt the status quo , and unleash clients to do great things . The Senior Project Manager, Automation &amp; AI Transformation leads cross-functional projects that improve how Ensono operates through automation, AI-enabled workflows, and digital transformation. Reporting to the Director, Automation &amp; AI Portfolio Value, you will turn agreed business priorities into practical plans and guide initiatives from kick-off through implementation and operational adoption. You will bring together teams across Operations, Technology, Product, Finance, and AI &amp; Innovation, aligning milestones, managing dependencies, removing delivery barriers, and helping stakeholders make timel",
+      "vista": "2026-12-09T03:20:56.027Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de project manager sénior en TI corporativa que exige como mínimo 5 años dirigiendo proyectos complejos de transformación, y eso no es el perfil de Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 2060,
+          "salida": 472,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.042015,
+        "generada": "2026-12-09T03:20:55.235Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "remote-talent-latam/jobs/paid-social-media-buyer-remote-79001",
       "tipo": "FULL_TIME",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.011177399999999999,
         "generada": "2026-12-05T07:00:15.417Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "158940",
-      "tipo": "FULL_TIME",
-      "titulo": "Product Manager - AI",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158940-product-manager-ai",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "EMEA",
-      "empresa": "Canonical",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\n The company is founder led, profitable and growing.\n Canonical’s product management team are technologists who have a passion for delivering pr",
-      "vista": "2026-12-05T07:00:20.946Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de Product Manager técnico (open source, MLOps, Kubernetes, telco) que pide experiencia como ingeniero de software, y no tiene que ver con los servicios creativos ni de agentes de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1440,
-          "salida": 428,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0152934,
-        "generada": "2026-12-05T07:00:20.085Z"
       },
       "fuente": "jobicy"
     }
