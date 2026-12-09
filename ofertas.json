@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-09T15:05:12.677Z",
+  "actualizado": "2026-12-09T16:42:01.335Z",
   "ofertas": [
+    {
+      "id": "374687",
+      "tipo": "FULLTIME",
+      "titulo": "Female Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374687/Female-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-09T16:42:01.335Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586205",
       "tipo": "FREELANCE",
@@ -3426,45 +3446,6 @@
         },
         "costeUSD": 0.0295854,
         "generada": "2026-12-06T12:26:07.376Z"
-      }
-    },
-    {
-      "id": "581093",
-      "tipo": "FREELANCE",
-      "titulo": "Création De Miniatures Pour Une Chaîne YouTube Suisse",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581093/Cration-De-Miniatures-Pour-Une-Chane-YouTube-Suisse",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Nicolas JACQUOT",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Je recherche un designer spécialisé dans la création de miniatures pour une chaîne YouTube suisse. Les visuels devront être conçus pour attirer l’attention et soutenir les performances des vidéos sur YouTube.\n– Miniatures YouTube attractives et adaptées au format de la plateforme\n– Fichiers visuels prêts à être publiés sur YouTube",
-      "vista": "2026-12-06T12:26:20.981Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Miniaturas de YouTube encajan con diseño gráfico para redes; presupuesto aceptable y remoto.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Nicolas,\nThumbnails for your Swiss YouTube channel need to grab attention at a small size, so I'd build each one around one clear face or object, a short bold title and strong contrast, exported at 1280x720 and ready to publish.\nI'm Leo Gómez, creative director at LeoVisual.nl, working in graphic design, motion and video editing.\nBefore you pay anything, I'll send you one thumbnail mock-up for one of your recent videos.\nProcess: you share the video topic and key frames, I send 2 directions, we refine the chosen one.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, with 2 rounds of changes.\nHow many thumbnails do you need per month, and is the channel in French or German?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 520,
-          "salida": 1327,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.029593400000000002,
-        "generada": "2026-12-06T12:26:20.259Z"
       }
     }
   ]
