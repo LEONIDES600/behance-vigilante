@@ -1,6 +1,88 @@
 {
-  "actualizado": "2026-12-09T05:32:39.326Z",
+  "actualizado": "2026-12-09T07:38:47.827Z",
   "ofertas": [
+    {
+      "id": "kreato-global/jobs/english-spanish-opi-vri-interpreter-sign-on-bonus-8691916179",
+      "tipo": "FULL_TIME",
+      "titulo": "English-Spanish OPI/VRI Interpreter – Sign-On Bonus",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/kreato-global/jobs/english-spanish-opi-vri-interpreter-sign-on-bonus-8691916179?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Kreato Global",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Kreato Global \n Founded in 2020, Kreato Language Group LLC provides business process outsourcing and professional language services that help organizations overcome communication barriers across healthcare, legal, financial, customer service, and social service settings.\n Our services include Over-the-Phone Interpretation (OPI), Video Remote Interpretation (VRI), On-Site Interpretation, and American Sign Language (ASL). We are committed to delivering accurate, reliable, and culturally sensitive communication while building a supportive environment for our remote professionals.\n About the Role\n We are looking for experienced English-Spanish interpreters based in Latin America to join our remote team in a blended Over-the-Phone Interpretation (OPI) and Video Remote Interpretation (VRI)",
+      "vista": "2026-12-09T07:38:47.827Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de intérprete: pide inglés C1, residir en Latinoamérica y 6 meses de experiencia en OPI/VRI, nada de eso encaja con Leo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1944,
+          "salida": 307,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.038251,
+        "generada": "2026-12-09T07:38:28.804Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "bold-ai/jobs/production-artist",
+      "tipo": "CONTRACTOR",
+      "titulo": "Production Artist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/bold-ai/jobs/production-artist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Anguilla, Antigua and Barbuda, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bulgaria, Canada, Cayman Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, El Salvador, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Martinique, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Poland, Portugal, Puerto Rico, Romania, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Serbia, Sint Maarten (Dutch part), Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, United States, United States Minor Outlying Islands, Virgin Islands, British, Virgin Islands, U.S., Åland Islands",
+      "empresa": "Bold AI",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Bold AI helps brands move from AI spectators to AI practitioners. Flywheel, our content supply chain, produces high-volume, on-brand creative across every channel, and every piece goes through human review before it ships. AI gives us speed. People make sure it stay human.\n As our Production Artist, you're that human in the loop. You'll take creative from concept to final file across digital channels, using AI tools and traditional design tools side by side. If you love craft as much as new tools, and get a kick out of turning one idea into fifty perfect deliverables, this role is for you.\n This is a remote contract role.\n What you'll do\n Digital production\n Turn creative concepts (masters, to spec) into finished assets for social, display, web, email, etc\n Move between Figma and Photoshop",
+      "vista": "2026-12-09T07:38:47.827Z",
+      "carta": {
+        "decision": "enviar",
+        "motivo": "Contrato remoto abierto a Países Bajos y España para hacer y adaptar piezas gráficas y motion con IA en varios formatos, encaja con su trabajo de anuncios, redes y listings.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi!\nTurning one master concept into fifty on-brand deliverables for social, display, web and email, with a human checking every safe zone and small detail before it ships, is the kind of careful volume work I enjoy.\nI'm Leo Gómez, creative director at LeoVisual.nl, based in Amsterdam (EU citizen). For a home brand selling on Amazon in several European countries (under NDA), I produced a large set of listing images, videos and A+ content across many formats:\nhttps://www.behance.net/gallery/251447375/Premium-Amazon-Listing-Design-for-Living-Logic\nI have 2 years making short performance ads. I work with Adobe (Photoshop, After Effects, Premiere) alongside Figma, and I use GPT Image and Nano Banana Pro for retouching, background extension and cleanup.\nMy view on good AI-assisted output: you shouldn't be able to tell where the tool stopped and the designer took over, and it always has to follow the brand guidelines.\nI'm happy to do a test: send me one master and I'll return it resized, versioned to your platform specs and checked.\nWhich tools does Flywheel use for automated versioning today?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [
+          "menciona años"
+        ],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1558,
+          "salida": 1966,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0465254,
+        "generada": "2026-12-09T07:38:46.883Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "blackstar-haus/jobs/writer",
       "tipo": "CONTRACTOR",
@@ -3918,86 +4000,6 @@
         "generada": "2026-12-05T07:23:17.582Z"
       },
       "fuente": "himalayas"
-    },
-    {
-      "id": "158800",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Trainers Network - Swahili",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-05T07:00:20.946Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden swahili nativo y residir en Kenia, Tanzania o RD Congo; además es anotación de datos, no creatividad.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1122,
-          "salida": 289,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.034603,
-        "generada": "2026-12-05T07:00:08.350Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "158798",
-      "tipo": "CONTRACT",
-      "titulo": "AI Trainers Network - Somali",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/158798-ai-trainers-network-somali",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Welo Data, part of Welocalize, is a global AI data company with 500,000+ contributors delivering high-quality, ethical data to train the world’s most advanced AI systems. We’re building smarter, more human AI with a diverse community in 100+ countries.\n At Welo Data, Limitless AI. Limitless You. isn’t just a slogan—it’s our promise. We build smarter AI through the power of human contribution, offering limitless opportunities for our global community to grow, contribute, and work on their terms.\n Are you detail-oriented and curious about tech? \n Welo Data is building a global network of linguists, language enthusiasts, and culturally aware contributors to shape safer, smarter AI.\n By joining our talent community, you’ll be first in line for flexible, remote projects in annotation, evaluatio",
-      "vista": "2026-12-05T07:00:20.946Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pide somalí nativo o casi nativo y es anotación de datos, no un servicio creativo de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1105,
-          "salida": 338,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0121534,
-        "generada": "2026-12-05T07:00:12.661Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
