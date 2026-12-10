@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-10T08:17:26.623Z",
+  "actualizado": "2026-12-10T08:22:41.004Z",
   "ofertas": [
+    {
+      "id": "168269",
+      "tipo": "FULL_TIME",
+      "titulo": "Applied Researcher - Scientific AI",
+      "presupuesto": "150.000–300.000 USD/año",
+      "enlace": "https://jobicy.com/jobs/168269-applied-researcher-scientific-ai",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany,  UK,  USA",
+      "empresa": "Prime Intellect",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Own Your Intelligence \n Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team.\n Our platform, Lab, unifies compute, environments, evaluations, secure sandboxes, high-performance training, and deployment into one full-stack system for post-training at frontier scale - from SFT and RL to tool use, agent workflows, and continuously improving production models. We are building open frontier AI: open-source models trained end to end for long-horizon tasks like autonomous research, and the full-stack platform our own research team uses to build them. The next generation of AI companies, enterprises, and research teams do not just need more GPUs. They need the ability to turn their own workflow",
+      "vista": "2026-12-10T08:22:41.004Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto de investigación en ML (RL, post-training, agentes científicos) que pide formación técnica profunda que Leo no tiene, y además limita la residencia a Alemania, Reino Unido o EE. UU.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1553,
+          "salida": 319,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.036927,
+        "generada": "2026-12-10T08:22:40.032Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "remote-talent-latam/jobs/senior-graphic-designer-social-media-remote-latam-only-82019",
       "tipo": "TEMPORARY",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.042707,
         "generada": "2026-12-07T02:32:07.389Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "syngenta-group/jobs/content-designer-specialty-vegetables-cdi-h-f",
-      "tipo": "FULL_TIME",
-      "titulo": "Content Designer – Specialty & Vegetables CDI (H/F)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/syngenta-group/jobs/content-designer-specialty-vegetables-cdi-h-f?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belgium, France, Germany, Luxembourg, Netherlands, Poland, United Kingdom",
-      "empresa": "Syngenta Group",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Location : The role can be based in France, the United Kingdom, Benelux, Germany or Poland.\n Function/Team: Specialty & Vegetables Crop Marketing Unit\n Geographic Scope: Europe / Continental, multi-market\n At Syngenta, our goal is to build the most collaborative and trustworthy team in agriculture, providing top-quality seeds and innovative crop protection solutions that improve farmers’ success.\n To support this mission, Syngenta’s Specialty & Vegetables Crop Marketing Unit is seeking a Content Designer – Specialty & Vegetables .\n This role will design and produce persona-based, multi-format content that supports customer engagement across Europe. You will translate agronomic and commercial topics into clear, useful and on-brand experiences for growers throughout their customer journey, u",
-      "vista": "2026-12-06T22:29:57.270Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Puesto senior de estrategia de contenidos que exige 5-8 años de experiencia, título universitario y experiencia en agricultura o B2B técnico: muy por encima del perfil de Leo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1572,
-          "salida": 727,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.021801400000000002,
-        "generada": "2026-12-06T22:29:39.955Z"
       },
       "fuente": "himalayas"
     }
