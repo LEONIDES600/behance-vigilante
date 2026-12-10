@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-09T19:02:17.431Z",
+  "actualizado": "2026-12-10T00:44:14.626Z",
   "ofertas": [
+    {
+      "id": "586329",
+      "tipo": "FREELANCE",
+      "titulo": "Dark Art Gothic Metal and Horror Inspired Graphic Design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586329/Dark-Art-Gothic-Metal-and-Horror-Inspired-Graphic-Design",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T00:44:14.626Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "586313",
+      "tipo": "FREELANCE",
+      "titulo": "Motion Graphics for a Commercial",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586313/Motion-Graphics-for-a-Commercial",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T00:44:14.626Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586183",
       "tipo": "FREELANCE",
@@ -3391,80 +3431,6 @@
         },
         "costeUSD": 0.0375094,
         "generada": "2026-12-06T18:25:15.536Z"
-      }
-    },
-    {
-      "id": "581167",
-      "tipo": "FREELANCE",
-      "titulo": "AI-Generated Artwork Conversion",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581167/AI-Generated-Artwork-Conversion",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Monolith X Entertainment",
-      "contacto": "Phonchallar Bright",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I am looking for a skilled Dark Fantasy Concept Artist / Digital Illustrator to create a complete, hand-painted human redraw of my attached reference poster, \"The 12,\" for my entertainment company, Monolith X Entertainment. I want to keep the core composition—The Rap Reaper (Kaelar) centered in a dark hood with two glowing red eyes, a detailed chrome skull scythe, and a glowing cross, backed by a fire-breathing dragon, full moon, and surrounding Reapers—while upgrading all anatomy, faces, weapons, and lighting into original, print-grade master artwork.\n​Complete human-drawn digital illustration based on the attached reference (no AI paintovers or raw AI elements)\n​Layered master PSD file (with separate layers for characters, background, effects, and typography)\n​Print-ready 300 DPI high-resolution PNG and TIFF files\n​Clean, sharp print lettering \n​Full Work-For-Hire & Commercial Copyright Buyout transferred to Shielded Crest Ventures LLC upon final payment\nComplete human-drawn digital illustration based on the attached reference (no AI paintovers or raw AI elements). Layered master PSD file (with separate layers for characters, background, effects, and typography). Print-ready 300 DPI high-resolution PNG and TIFF files. Clean, sharp print lettering. Full Work-For-Hire & Commercial Copyright Buyout transferred to Shielded Crest Ventures LLC upon final payment.",
-      "vista": "2026-12-06T18:25:29.061Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «no AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-06T18:25:15.994Z"
-      }
-    },
-    {
-      "id": "581153",
-      "tipo": "FREELANCE",
-      "titulo": "Research and Presentation Design for Programmable Logic Arrays in Digital Logic",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581153/Research-and-Presentation-Design-for-Programmable-Logic-Arrays-in-Digital-Logic",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Habiba Mahmoud",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a presentation designer who can research Programmable Logic Arrays (PLA) in digital logic and create a professional, well-organized, visually engaging presentation. My budget is 500. The presentation must explain PLA clearly and accurately, include detailed research and key concepts, and follow the specific requirements and specifications I will provide. Please include diagrams and illustrations where needed, and share relevant previous work and pricing.\n– Professionally designed presentation explaining Programmable Logic Arrays (PLA) in digital logic\n– Research-backed slide content covering key PLA concepts\n– Visual diagrams and illustrations to support technical explanations\nPlease share previous relevant presentation work and pricing.\nCreative, professional, well-organized, and visually engaging.\nThe designer must handle both subject research and presentation design, and will receive specific requirements and specifications from the hirer.",
-      "vista": "2026-12-06T18:25:29.061Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño de presentaciones técnicas: Leo puede hacerlo, pero no tiene una pieza igual, así que la carta ofrece una diapositiva de muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Habiba,\n\nA PLA deck depends on its diagrams: the AND plane, the OR plane and how product terms map to outputs must read clearly at a glance.\nI'm Leo, creative director at LeoVisual.nl. Before you pay anything, I'll send you one finished slide explaining the PLA structure with its AND/OR array diagram.\nMy approach: research PLA from solid digital logic sources, outline key concepts (structure, programming, PLA vs PAL/ROM, a worked example), then design clean slides with custom diagrams following your specifications.\nPrice: 500 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many slides do you need, and is it for a class or a technical audience?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 680,
-          "salida": 1272,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0291334,
-        "generada": "2026-12-06T18:25:28.182Z"
       }
     }
   ]
