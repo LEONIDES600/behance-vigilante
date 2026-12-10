@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-10T13:01:56.931Z",
+  "actualizado": "2026-12-10T13:03:20.823Z",
   "ofertas": [
+    {
+      "id": "374075",
+      "tipo": "CONTRACT",
+      "titulo": "Brand & Design Systems Designer",
+      "presupuesto": "0 USD/año",
+      "enlace": "https://www.behance.net/joblist/fulltime/374075/Brand-Design-Systems-Designer",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "Jiro Health",
+      "contacto": "Christopher Fellows",
+      "solicitantes": 15,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "Behance",
+      "descripcion": "About Jiro Health\n Jiro Health is building a clinician-first analytics and decision-support platform that makes complex healthcare data useful for clinicians and healthcare organizations. We're a small, fast-moving team designing products that help customers understand their performance and make better decisions.\n The opportunity\n We're looking for a hands-on designer to help shape and elevate Jiro's brand while bringing our product marketing and creative needs to life across Sales and Marketing. You'll design compelling materials across channels, from presentations and campaign assets to social content, website updates, and events, translating complex healthcare concepts into clear, engaging visual stories.\n You'll also help develop and evolve our brand guidelines, build reusable templates, and establish a consistent visual language that can scale as Jiro grows. Beyond day-to-day execution, there's an opportunity to contribute fresh ideas and help define how our brand shows up in the market.\n Alongside this brand and marketing focus, you'll strengthen our product design system by improving components, consistency, and design-to-development workflows. You'll collaborate closely with Design, Marketing, Sales, Product, and Engineering, bringing ideas from early briefs through polished, finished work.\n What you'll own\n 1. Brand and marketing design execution (primary focus)\n Design marketing and sales collateral, including one-page PDFs, reports, presentations, case studies, soc",
+      "vista": "2026-12-10T13:03:20.823Z",
+      "carta": {
+        "decision": "dudosa",
+        "motivo": "Encaja por branding, plantillas, landings y automatización con IA, pero piden Figma avanzado con sistemas de diseño y Lovable, que no están en el portfolio; se ofrece una muestra.",
+        "categoria": "CREATIVO",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "Hi Christopher,\n\nTurning complex clinical data into clear one-pagers, decks and landing pages that Sales can reuse fits Jiro's stage well.\nA concept identity I designed, with its full system of applications:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nLanding pages I built in code:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nI'd audit your current assets, build reusable templates and guidelines, then use AI to speed up resizing and variations.\nBefore you pay anything, I'll send you one case-study one-pager in Jiro's identity.\nRate: 25 USD/h, 50% upfront per batch, 2 rounds of changes; first templates in 7–10 days.\nWhich asset does Sales need most urgently?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 2125,
+          "salida": 2071,
+          "cacheLeida": 4867,
+          "cacheEscrita": 0
+        },
+        "costeUSD": 0.0508934,
+        "generada": "2026-12-10T13:03:19.507Z"
+      }
+    },
     {
       "id": "586631",
       "tipo": "FREELANCE",
@@ -2707,26 +2746,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374559/Junior-Social-Media-Manager",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-08T17:45:46.685Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374557",
-      "tipo": "FULLTIME",
-      "titulo": "Senior Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374557/Senior-Video-Editor",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
