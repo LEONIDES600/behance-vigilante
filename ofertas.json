@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T08:34:14.831Z",
+  "actualizado": "2026-12-10T09:32:51.354Z",
   "ofertas": [
+    {
+      "id": "586353",
+      "tipo": "FREELANCE",
+      "titulo": "Plant care service landing page design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586353/Plant-care-service-landing-page-design",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T09:32:51.354Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374759",
       "tipo": "FULLTIME",
@@ -3360,26 +3380,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374343/Motion-Graphic-Designer",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-07T06:35:45.992Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374341",
-      "tipo": "FULLTIME",
-      "titulo": "GRAPHIC DESIGNER",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374341/GRAPHIC-DESIGNER",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
