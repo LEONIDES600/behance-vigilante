@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T22:43:42.268Z",
+  "actualizado": "2026-12-10T23:47:30.343Z",
   "ofertas": [
+    {
+      "id": "586859",
+      "tipo": "FREELANCE",
+      "titulo": "Cinematic AI Short Film Creation and Editing",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586859/Cinematic-AI-Short-Film-Creation-and-Editing",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T23:47:30.343Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "368051",
       "tipo": "FULLTIME",
@@ -2699,45 +2719,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "584681",
-      "tipo": "FREELANCE",
-      "titulo": "Perfume Brand Identity Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/584681/Perfume-Brand-Identity-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Lujain Albaker",
-      "solicitantes": 22,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a designer to create a complete brand identity for a perfume brand within one week. The identity should establish a cohesive and recognizable visual foundation for the brand.\n– Brand identity concept for the perfume brand\n– Core visual identity assets, including logo, color palette, and typography",
-      "vista": "2026-12-08T19:01:41.033Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Identidad de marca para perfume: encaja con su concepto de branding, pero no hay un cliente real de perfumería, así que ofrece una muestra antes del pago.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Lujain,\nA perfume brand needs its logo, colours and type to work as one, so I'd build your identity around one clear concept, delivered within your one-week window.\nI'm Leo, creative director at LeoVisual.nl. Closest example, a concept identity and packaging I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: brand concept and moodboard, logo directions, then the final logo, colour palette and typography in a short guide.\nBefore you pay anything, I'll send you one logo direction mocked up on a perfume bottle.\n250 USD, 50% upfront, delivered in 7 days with 2 rounds of revisions.\nWhat feeling should the brand convey: classic luxury, clean minimal or bold and modern?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 493,
-          "salida": 1226,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.050827,
-        "generada": "2026-12-08T19:00:16.485Z"
       }
     }
   ]
