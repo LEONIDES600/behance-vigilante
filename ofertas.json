@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T14:06:32.569Z",
+  "actualizado": "2026-12-10T15:10:54.457Z",
   "ofertas": [
+    {
+      "id": "586671",
+      "tipo": "FREELANCE",
+      "titulo": "Logo Design for an IT Company",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/586671/Logo-Design-for-an-IT-Company",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T15:10:54.457Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374803",
       "tipo": "FULLTIME",
@@ -2734,26 +2754,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-08T18:44:15.183Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374561",
-      "tipo": "FULLTIME",
-      "titulo": "Junior Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374561/Junior-Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-08T17:45:46.685Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
