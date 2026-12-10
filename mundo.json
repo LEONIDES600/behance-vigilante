@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-10T20:41:06.009Z",
+  "actualizado": "2026-12-10T22:43:44.298Z",
   "ofertas": [
+    {
+      "id": "fdj-united/jobs/social-media-manager-finland",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Media Manager - Finland",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/fdj-united/jobs/social-media-manager-finland?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Finland",
+      "empresa": "FDJ United",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "The Social Media Manager will play a key role in executing our social media strategy, reporting directly to the Head of Social Strategy. This position requires a strategic thinker with a passion for sports and gaming, capable of developing innovative content that aligns with our brand and engages our target customers.\n For this role, the successful candidate will require fluency in the Finnish language as well as possess a strong understanding of the local sporting landscape, social trends and culture.\n Key Responsibilities:\n Execute the approved social media strategy and content calendar across all OBG brands.\n Ensure a consistent, engaging, and brand-aligned presence on all platforms.\n Plan, schedule, and publish posts that drive impressions and engagement while supporting specific campa",
+      "vista": "2026-12-10T22:43:44.297Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVbLixYcvLiqzdSJEG\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-10T22:43:40.964Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "experience-it/jobs/community-manager-in-mit-deutsch-c1-c2",
+      "tipo": "CONTRACTOR",
+      "titulo": "Community Manager/in mit Deutsch C1-C2",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/experience-it/jobs/community-manager-in-mit-deutsch-c1-c2?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Experience IT",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Brennst du für Social Media und kannst professionell auf Deutsch kommunizieren? Wir suchen eine/n freiberufliche/n Community Manager/in mit sehr hohem Deutschniveau (mindestens C1) zur Betreuung von ca. 25 kleinen und mittleren deutschen Unternehmen aus verschiedenen Branchen.\n Aufgaben:\n Planung, Erstellung und Veröffentlichung von Inhalten auf Deutsch für Instagram, Facebook und LinkedIn.\n Tägliche Interaktion mit der Community sowie Beantwortung von Nachrichten und Kommentaren.\n Analyse von Kennzahlen und Erstellung monatlicher Berichte.\n Entwicklung von Strategien zur Steigerung der Sichtbarkeit und des Engagements.\n Rahmenbedingungen:\n 100 % remote Arbeit.\n Flexible Arbeitszeiten, monatliche Zusammenarbeit.\n Freiberuflicher Vertrag.\n Vergütung nach Erfahrung und Vereinbarung.\n Wenn du",
+      "vista": "2026-12-10T22:43:44.298Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVcc8akL2wrca429B7\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-10T22:43:41.255Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-pov-videos-with-your-phone-2800198224",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV Videos with Your Phone",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-2800198224?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Belize",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-10T22:43:44.298Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVdrXqghsJqQbtK3gz\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-10T22:43:41.556Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "rws-group/jobs/ai-language-evaluators-spanish-dominican-republic",
       "tipo": "CONTRACTOR",
@@ -3857,126 +3926,6 @@
         "generada": "2026-12-07T21:01:13.334Z"
       },
       "fuente": "himalayas"
-    },
-    {
-      "id": "remazing/jobs/amazon-advertising-manager-ppc-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Amazon Advertising Manager (PPC) (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/remazing/jobs/amazon-advertising-manager-ppc-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Remazing",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "deine aufgaben\n Mit Remazing Nova unterstützen wir unsere Kund:innen wie Purelei, Rosental, Henkel oder Emma dabei, ihre Produkte auf allen internationalen Amazon Marktplätzen ideal zu positionieren, Sales zu steigern sowie die eigenen Produkte an die Voraussetzungen der Plattform anzupassen.\n AMAZON ADVERTISING: Du übernimmst die Konzeption, Steuerung und kontinuierliche Optimierung von Amazon-Advertising-Kampagnen für nationale und internationale Brands. Dabei arbeitest du datengetrieben entlang relevanter KPIs wie ACoS, CPC, CTR, Organic Rank oder Sponsored Rank.\n PERFORMANCE ANALYSE & REPORTING: Du analysierst Kampagnen- und Performance-Daten, identifizierst Wachstumspotenziale und leitest konkrete Handlungsempfehlungen für unsere Kund:innen ab. Die Ergebnisse bereitest du strukturiert",
-      "vista": "2026-12-07T21:01:18.856Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige alemán casi nativo y experiencia práctica en campañas PPC de Amazon (Sponsored Ads), que Leo no tiene.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2017,
-          "salida": 353,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0161014,
-        "generada": "2026-12-07T21:01:17.652Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "tipo": "DESIGN",
-      "titulo": "Keeper Security — Senior Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere in the World",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Headquarters: Remote, US Description Keeper Security is hiring a talented and execution-oriented Senior Graphic Designer to join our design team. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and be responsible for taking our creative content to the next level. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer",
-      "vista": "2026-12-07T18:38:15.359Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto fijo de EE. UU. («select locations», E-Verify, 401K, híbrido en Chicago) que pide como requisito duro más de 5 años de diseño gráfico sénior y preparar diseños para imprenta, muy por encima de lo que tiene Leo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2128,
-          "salida": 671,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.046267,
-        "generada": "2026-12-07T18:38:13.992Z"
-      },
-      "fuente": "wwr"
-    },
-    {
-      "id": "167922",
-      "tipo": "FULL_TIME",
-      "titulo": "Commercial Director",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/167922-commercial-director",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Canada,  Europe,  USA",
-      "empresa": "KoBold Metals Zambia",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Commercial Director \n About the company: \n In the coming decades, demand for critical minerals such as copper, lithium, and cobalt will continue to grow. These minerals are needed to build electric infrastructure, vehicles, data centers, and electronics. However, the mining industry is making 10x fewer discoveries per dollar spent on exploration compared to 30 years ago because the easy-to-find, near surface deposits have largely been discovered.\n KoBold was founded to be the first AI native mineral exploration, mine development, and technology development company. Our goal is to turn mineral exploration into a repeatable science to discover the minerals the world needs—by integrating artificial intelligence, human intelligence, and new technology. Our multidisciplinary teams of data scien",
-      "vista": "2026-12-07T17:17:46.618Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de director comercial y de compras para un proyecto minero de más de 2.000 millones de dólares, y exige experiencia que Leo no tiene.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1430,
-          "salida": 366,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.037375,
-        "generada": "2026-12-07T17:17:45.269Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
