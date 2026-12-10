@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-10T16:36:04.837Z",
+  "actualizado": "2026-12-10T18:36:55.317Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/record-pov-videos-with-your-phone-156413452",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV Videos with Your Phone",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-156413452?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Hungary",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-10T18:36:55.317Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Pagan 5 USD por hora de vídeo aceptada (por debajo del mínimo de 8 USD/h) y es grabar datos para entrenar IA, no trabajo creativo.",
+        "categoria": "OTRO",
+        "idioma": "en",
+        "carga": "baja",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1249,
+          "salida": 367,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.036671,
+        "generada": "2026-12-10T18:36:54.252Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "better-collective/jobs/creative-lead-shows-brand-identity",
       "tipo": "FULL_TIME",
@@ -3952,46 +3992,6 @@
         },
         "costeUSD": 0.037727,
         "generada": "2026-12-07T14:54:02.191Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-south-asia-central-asia",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Creative Intelligence Analysts - South Asia & Central Asia",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-south-asia-central-asia?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Afghanistan, Bangladesh, Bhutan, India, Iran, Kazakhstan, Kyrgyzstan, Maldives, Nepal, Pakistan, Sri Lanka, Tajikistan, Turkmenistan, Uzbekistan",
-      "empresa": "Lifted (an Upwork Company)",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Review video and audio assets to accurately identify and evaluate relevant creative elements.\n Identify brand and product mentions across both audio and visual content.\n Annotate calls-to-action, editorial text overlays, and other on-screen text.\n Evaluate product visibility, human presence, and the positioning of visual elements.\n Analyze video pacing and other creative characteristics in accordance with defined criteria.\n Follow detailed system prompts, operational instructions, and exclusion criteria to ensure consistent and reliable annotations.\n Generate structured JSON outputs capturing brand occurrences, text overlays, and video pacing metrics.\n Ensure annotations are accurate, consistent, and supported by observable evidence.\n Avoid assumptions, hallucinations, or inferences beyond",
-      "vista": "2026-12-07T14:54:08.089Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Solo admite residentes de Asia del Sur y Central (no España ni Países Bajos), y es anotación de datos, no sus servicios creativos.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1448,
-          "salida": 384,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.014445399999999999,
-        "generada": "2026-12-07T14:54:07.106Z"
       },
       "fuente": "himalayas"
     }
