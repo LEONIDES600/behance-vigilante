@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-10T19:02:34.122Z",
+  "actualizado": "2026-12-10T22:43:42.268Z",
   "ofertas": [
+    {
+      "id": "368051",
+      "tipo": "FULLTIME",
+      "titulo": "Marketing Graphic Designer Visual Communications Specialist Remote",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/368051/Marketing-Graphic-Designer-Visual-Communications-Specialist-Remote",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T22:43:42.268Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "368047",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer Marketing Creative Production (Remote)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/368047/Graphic-Designer-Marketing-Creative-Production-(Remote)",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T22:43:42.268Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "560211",
       "tipo": "FREELANCE",
@@ -2698,84 +2738,6 @@
         },
         "costeUSD": 0.050827,
         "generada": "2026-12-08T19:00:16.485Z"
-      }
-    },
-    {
-      "id": "584633",
-      "tipo": "FREELANCE",
-      "titulo": "Videógrafo Profesional para Producción Mensual de Reels en Guayaquil",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/584633/Videografo-Profesional-para-Produccion-Mensual-de-Reels-en-Guayaquil",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Krystel Nurnberg",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Somos una agencia de publicidad en Guayaquil y buscamos un videógrafo profesional especializado en producir reels creativos de alta calidad audiovisual para marcas y redes sociales. Ofrecemos un contrato de 12 meses con pagos mensuales y buscamos una tarifa preferencial para agencia bajo un paquete mensual competitivo frente a proyectos puntuales. Es indispensable contar con equipos profesionales de grabación; no aceptamos producciones realizadas con celulares. Los interesados deben enviar su CV, portafolio de reels y propuesta económica para evaluar creatividad, calidad audiovisual y costos.\n– Reels creativos de alta calidad audiovisual para marcas y redes sociales\n– Producción audiovisual mensual bajo un paquete de servicio para agencia\nVideógrafo profesional con experiencia en producción de reels para marcas, portafolio comprobable y equipos profesionales de grabación; no se aceptan producciones realizadas con celulares.\nCreativo, profesional y de alta calidad audiovisual para contenido de marcas y redes sociales.\nLas postulaciones deben enviarse por WhatsApp e incluir CV, portafolio de reels y propuesta económica.",
-      "vista": "2026-12-08T19:01:41.033Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden un videógrafo que grabe en Guayaquil con equipo profesional propio (no aceptan móvil), y Leo está en Ámsterdam y no graba en el lugar.",
-        "categoria": "CREATIVO",
-        "idioma": "es",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "2–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 837,
-          "salida": 542,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0151614,
-        "generada": "2026-12-08T19:00:22.012Z"
-      }
-    },
-    {
-      "id": "584471",
-      "tipo": "FREELANCE",
-      "titulo": "Branding And Packaging Design For Valance Performance Hydration Beverages",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/584471/Branding-And-Packaging-Design-For-Valance-Performance-Hydration-Beverages",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ramon Solà i Roca",
-      "solicitantes": 17,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Busco un diseñador especializado en branding y packaging para Valance, una nueva marca de bebidas de Performance Hydration nacida en el mediterráneo. El proyecto incluye estrategia de marca y dirección creativa, con posicionamiento, tono de marca y moodboard; identidad visual completa y manual de marca; diseño de packaging para latas y activos digitales para marketing y distribuidores. Necesito una estética minimalista, contemporánea y premium, con experiencia relevante en bebidas, nutrición deportiva, wellness o gran consumo, y moda/lifestyle.\nContamos con una propuesta creativa inicial que buscamos evolucionar y perfeccionar. Los materiales existentes se compartirán de forma confidencial con los perfiles preseleccionados.\nBuscamos criterio creativo, capacidad de diferenciación y una identidad visual escalable a nivel internacional.\n– Estrategia de marca y dirección creativa, incluyendo posicionamiento, tono de marca y moodboard\n– Identidad visual completa con logotipo, isotipo, paleta de colores, tipografías, elementos gráficos y brand book\n– Diseño de lata adaptable a diferentes sabores, con artes finales listas para producción\n– Plantillas para redes sociales y mockups de producto para web, marketing y presentaciones a distribuidores\nSe busca un profesional con experiencia en marcas de bebidas, nutrición deportiva, wellness o gran consumo y moda/lifestyle\nMinimalista, contemporánea y premium, con la esencia que representa el mediterráneo\nLa marca se enfocará en bebidas de",
-      "vista": "2026-12-08T19:01:41.033Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Branding y packaging de bebidas: no hay cliente real del sector, pero sí el concepto SESTEO y se ofrece una muestra de lata antes de pagar.",
-        "categoria": "CREATIVO",
-        "idioma": "es",
-        "carga": "alta",
-        "texto": "¡Hola, Ramon!\nValance necesita una identidad mediterránea, minimalista y premium que funcione en una lata adaptable a cada sabor y que escale a nivel internacional.\nSoy director creativo de LeoVisual.nl. Esta es una identidad y packaging de bebida que diseñé como concepto:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nCómo lo haría: partir de vuestra propuesta inicial; posicionamiento, tono y moodboard; logotipo, isotipo, paleta, tipografías y brand book; sistema de lata por sabores con artes finales; plantillas de redes y mockups para distribuidores.\nAntes de que pagues nada, te envío una dirección de lata de Valance para un sabor.\nPrecio: 2500 USD, 50 % por adelantado, 3–4 semanas y 2 rondas de cambios.\n¿Cuántos sabores tendrá la gama en el lanzamiento?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 2500,
-        "anticipoPct": 50,
-        "plazo": "3–4 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1020,
-          "salida": 1571,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0364734,
-        "generada": "2026-12-08T19:00:34.551Z"
       }
     }
   ]
