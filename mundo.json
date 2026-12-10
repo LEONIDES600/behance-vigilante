@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-10T00:07:08.638Z",
+  "actualizado": "2026-12-10T02:09:15.519Z",
   "ofertas": [
+    {
+      "id": "qts-data-centers/jobs/manager-ai-implementation",
+      "tipo": "FULL_TIME",
+      "titulo": "Manager, AI Implementation",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/qts-data-centers/jobs/manager-ai-implementation?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Netherlands",
+      "empresa": "QTS Data Centers",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who we are: \n As a global leader in digital infrastructure, QTS designs, builds and operates advanced data centers that support strategic AI, cloud and digital transformation initiatives. We are driven by a mission to connect the world for good and our people make it possible. Every single day, the creativity, dedication and genuine care for our communities are what push us forward and make this a truly special place to be. \n The Manager, AI Implementation is responsible for leading the intake, planning, delivery, and adoption of new AI solutions, as well as the ongoing maintenance and enhancement of AI products already in production, to drive operational outcomes for internal teams as well as customers. As part of the AI & Analytics Innovation Team, this role will partner with business st",
+      "vista": "2026-12-10T02:09:15.519Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "Es un puesto corporativo de gestión de programas de IA que pide como requisito 5+ años de gestión de proyectos tecnológicos, con informes a la dirección, y Leo no tiene ese perfil.",
+        "categoria": "AGENTES",
+        "idioma": "en",
+        "carga": "alta",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "claude-opus-5-5",
+        "tokens": {
+          "entrada": 1508,
+          "salida": 776,
+          "cacheLeida": 0,
+          "cacheEscrita": 4867
+        },
+        "costeUSD": 0.045887,
+        "generada": "2026-12-10T02:09:14.374Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "micro1/jobs/iphone-video-recorder-germany",
       "tipo": "CONTRACTOR",
@@ -3956,46 +3996,6 @@
         },
         "costeUSD": 0.035679,
         "generada": "2026-12-06T04:00:21.637Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "avail-project/jobs/senior-graphic-designer",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/avail-project/jobs/senior-graphic-designer?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Avail Project",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "This is a remote position.\n As the Senior Graphic Designer at Avail, you will be responsible for driving the visual identity and creative execution of our brand in the Web3 ecosystem. You will create engaging visuals that resonate with crypto-native communities across channels. You’ll have a deep understanding of unique designs for web3 on CT, while understanding and incorporating emerging trends in design, memes, and crypto culture. This role requires fast and iterative execution, an understanding of creative workflows, and the ability to think organizationally while managing creative assets for both internal and external teams.\n 1. Visual Identity & Brand Strategy\n Work with the CMO to evolve Avail’s visual identity, ensuring it aligns with the fast-paced, innovative nature of the Web3 e",
-      "vista": "2026-12-06T01:55:31.295Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden como requisito duro más de 5 años liderando diseño gráfico y cultura cripto/degen muy profunda, muy por encima de la experiencia que tiene Leo.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1592,
-          "salida": 592,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.042543,
-        "generada": "2026-12-06T01:55:03.812Z"
       },
       "fuente": "himalayas"
     }
