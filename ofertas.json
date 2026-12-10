@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T13:03:20.823Z",
+  "actualizado": "2026-12-10T14:06:32.569Z",
   "ofertas": [
+    {
+      "id": "374803",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Graphic Design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374803/Senior-Graphic-Design",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T14:06:32.569Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374075",
       "tipo": "CONTRACT",
@@ -2726,26 +2746,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374561/Junior-Video-Editor",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-08T17:45:46.685Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374559",
-      "tipo": "FULLTIME",
-      "titulo": "Junior Social Media Manager",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374559/Junior-Social-Media-Manager",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
