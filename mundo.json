@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-10T18:36:55.317Z",
+  "actualizado": "2026-12-10T20:41:06.009Z",
   "ofertas": [
+    {
+      "id": "rws-group/jobs/ai-language-evaluators-spanish-dominican-republic",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI Language Evaluators - Spanish (Dominican Republic)",
+      "presupuesto": "14 USD/h",
+      "enlace": "https://himalayas.app/companies/rws-group/jobs/ai-language-evaluators-spanish-dominican-republic?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Dominican Republic",
+      "empresa": "RWS Group",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Spanish (Dominican Republic). \n Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences.\n Job Type: Freelance\n Location: Work from home\n Work Schedule: Approximately 1.5 hours total per participant\n Start Date: Immediately\n End Date: Late December\n Qualification Requirement: Completion of an Intake Survey\n Tools Required: No special software or platform access needed; all surveys are completed via Google Forms\n Rate: USD 14/h\n What You'll Do\n The role involves participating in a ",
+      "vista": "2026-12-10T20:41:06.009Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chth9LokZkDdK9HffxbFZ\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-10T20:41:04.848Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/record-pov-videos-with-your-phone-156413452",
       "tipo": "CONTRACTOR",
@@ -3954,46 +3977,6 @@
         "generada": "2026-12-07T17:17:45.269Z"
       },
       "fuente": "jobicy"
-    },
-    {
-      "id": "remote-talent-latam/jobs/commerce-designer-remote-latam-only-82016",
-      "tipo": "FULL_TIME",
-      "titulo": "Commerce Designer | Remote | LATAM Only | 82016",
-      "presupuesto": "2500 USD/mes",
-      "enlace": "https://himalayas.app/companies/remote-talent-latam/jobs/commerce-designer-remote-latam-only-82016?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Argentina, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Uruguay, Venezuela",
-      "empresa": "Remote Talent LATAM",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Us\n Remote Talent LATAM connects talented professionals across Latin America with growing companies in the U.S. and other international markets. We help professionals find long-term remote opportunities where they can grow their careers while making a meaningful impact on the teams they join.\n About the Client\n Our client is a leading digital commerce and marketing agency that helps major brands grow their presence across online retail platforms. The agency works with enterprise-level clients, combining creative, strategy, and data to develop impactful digital experiences that drive business results.\n About the Role\n We're looking for a talented Commerce Designer with hands-on Amazon design experience to create high-quality visual assets for well-known, enterprise-level brands.\n In t",
-      "vista": "2026-12-07T14:54:08.089Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Solo admite residentes en Latinoamérica y pide jornada en horario de EE. UU.; Leo vive en Países Bajos.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1693,
-          "salida": 331,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.037727,
-        "generada": "2026-12-07T14:54:02.191Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
