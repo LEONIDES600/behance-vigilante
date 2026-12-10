@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T07:02:32.072Z",
+  "actualizado": "2026-12-10T08:34:14.831Z",
   "ofertas": [
+    {
+      "id": "374759",
+      "tipo": "FULLTIME",
+      "titulo": "Meta Ads Creative Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374759/Meta-Ads-Creative-Graphic-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T08:34:14.831Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586491",
       "tipo": "FREELANCE",
@@ -3371,45 +3391,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "581269",
-      "tipo": "FREELANCE",
-      "titulo": "Video thumbnail illustration for pro-wrestling adajcent series",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581269/Video-thumbnail-illustration-for-pro-wrestling-adajcent-series",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "DEADLOCK LLC",
-      "contacto": "James Darnell",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Looking for unique 16:9 illustrations for a pro-wrestling (& pro-wrestling adjacent, mostly) video series. Knowing even a little bit about pro-wrestling is a bonus but you will get direct references for the project so not necessarily needed. Illustrations for events such as WCW Mayhem 2000, The Scorpion King, WWE Summerslam 2002, and even more out there movies like Jason X. The more out there the style the better. We got a weird brand and the illustrations can reflect that. Budget is for 1x illustration, but we have multiple videos on this project so can be 2,3,4x.\nHigh quality illustration in 16:9 resolution",
-      "vista": "2026-12-07T03:24:41.449Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Ilustración para miniaturas: Leo puede hacerla, pero aún no tiene una pieza igual en el portfolio, así que ofrecemos una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi James,\n\nAn out-there 16:9 illustration for WCW Mayhem 2000 or Jason X is a great brief, and a weird brand deserves thumbnails that lean into it.\nI'm Leo Gómez, creative director at LeoVisual.nl. Before you pay anything, I'll send you one rough style direction for one of your episodes, built from your references.\nHow I'd work: your refs and video title, a quick style sketch, then the final high-resolution 16:9 illustration with clear space for the title.\nPrice: 500 USD per illustration, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich event should we start with, and is there a style reference that already feels like your brand?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 604,
-          "salida": 1160,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.049951,
-        "generada": "2026-12-07T03:24:40.738Z"
       }
     }
   ]
