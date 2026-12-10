@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T00:44:14.626Z",
+  "actualizado": "2026-12-10T06:24:23.493Z",
   "ofertas": [
+    {
+      "id": "369939",
+      "tipo": "FULLTIME",
+      "titulo": "Retouch Graphic Designer (Photoshop Indesign)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/369939/Retouch-Graphic-Designer-(Photoshop-Indesign)",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T06:24:23.493Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586329",
       "tipo": "FREELANCE",
@@ -3392,45 +3412,6 @@
         },
         "costeUSD": 0.063159,
         "generada": "2026-12-06T22:25:22.827Z"
-      }
-    },
-    {
-      "id": "581169",
-      "tipo": "FREELANCE",
-      "titulo": "Custom Illustrated Portrait for Content Creator",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/581169/Custom-Illustrated-Portrait-for-Content-Creator",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Cody TunesIn",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm a full time entertainment content creator with over 1 million followers on TikTok (@CodyTunesIn), and I'm looking for an artist to create a custom profile picture that truly captures my personality.\nI've struggled to decide exactly what I want it to look like, which is why I'd love to give an artist creative freedom and see a wide range of styles.\nI'd encourage you to browse my TikTok videos to get a feel for my appearance, expressions, personality, and content. I've also attached a video to this posting for you to get an idea of what I look like. I'm open to digital illustration, traditional artwork, painting, mixed media, or something entirely unexpected. I tend to lean more towards realistic, cinematic styles but am willing to step outside of this!\nWhen applying, please pitch me your idea! Along with your portfolio, I'd love to hear what you envision after looking through my content. What style, expression, colors, or overall aesthetic immediately come to mind?\nI'm not asking for any unpaid sketches or sample artwork. I'd simply love to hear your creative ideas before choosing an artist.\nI'm excited to see how different artists interpret me!\nMy intended budget for this project is between $250-$300\nOne original, illustrated portrait of myself, primarily intended for use as my profile picture across TikTok, Instagram, Facebook, and YouTube.\nIdeally, the portrait would be framed from the shoulders up and recognizable at small sizes. My only specific request is that my ove",
-      "vista": "2026-12-06T18:25:29.061Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es un retrato ilustrado y el cliente prefiere un estilo realista y cinematográfico, que encaja con Leo, pero no tiene ninguna pieza de ilustración igual en el portfolio.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Cody!\n\nA shoulders-up portrait that still reads as you in a tiny profile circle, without the headphones, is a fun challenge.\nMy pitch: a realistic, cinematic painted look, one strong side light like a stage spot, a mid-laugh expression and a single bold background color (deep teal or warm orange) so it pops at small sizes.\nHow I'd work: choose your strongest expression from your videos and reference photos, send you the initial concept for feedback, then refine it and deliver square files for TikTok, Instagram, Facebook and YouTube.\nBefore you pay anything, I'll send you a quick color and lighting direction for that concept.\nPrice: 300 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich expression feels most like you: the big laugh or a calmer, confident look?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 300,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 934,
-          "salida": 1640,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0375094,
-        "generada": "2026-12-06T18:25:15.536Z"
       }
     }
   ]
