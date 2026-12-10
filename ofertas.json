@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-10T09:32:51.354Z",
+  "actualizado": "2026-12-10T09:38:51.076Z",
   "ofertas": [
+    {
+      "id": "374781",
+      "tipo": "FULLTIME",
+      "titulo": "Motion graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374781/Motion-graphic-designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-10T09:38:51.076Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586353",
       "tipo": "FREELANCE",
@@ -3360,26 +3380,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374345/Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-07T06:35:45.992Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374343",
-      "tipo": "FULLTIME",
-      "titulo": "Motion Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374343/Motion-Graphic-Designer",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
