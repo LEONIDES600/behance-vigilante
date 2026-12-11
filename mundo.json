@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-11T06:31:28.401Z",
+  "actualizado": "2026-12-11T06:52:30.437Z",
   "ofertas": [
+    {
+      "id": "micro1/jobs/paid-video-recording-opportunity-spain",
+      "tipo": "CONTRACTOR",
+      "titulo": "Paid Video Recording Opportunity (Spain)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/micro1/jobs/paid-video-recording-opportunity-spain?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "micro1",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Role Title: Paid Video Recording Opportunity (Spain)\n Role Type: Contractor\n Location: Spain, Remote\n As a Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone.\n This is a paid-per-task project . Every task shows exactly how much you’ll earn before you start (from $8 to $264). The more effort it takes (like recording in a group or in a public place), the more it pays.\n If friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at least 3 assignments (you can do up to 10), and keep each video at least 1 minute long . No acting or editing experience is needed. You just need an iPhone 15 or newer, a MacBook or iMac , and friends or family members w",
+      "vista": "2026-12-11T06:52:30.437Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuVmVpbDeNgQDiqiYxfn\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T06:52:29.123Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "power-digital-marketing/jobs/paid-social-media-supervisor-healthcare",
+      "tipo": "FULL_TIME",
+      "titulo": "Paid Social Media Supervisor, Healthcare",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/power-digital-marketing/jobs/paid-social-media-supervisor-healthcare?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru",
+      "empresa": "Power Digital Marketing",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who We Are:\n Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology. We help leading and emerging brands grow by combining deep vertical expertise, strategic thinking, and enterprise intelligence to drive measurable business outcomes.\n For more than a decade, we have built our business around one belief: the best technology makes great people better. Our teams of strategists, creatives, analysts, and technologists use Omega, our AI operating system, to surface opportunities faster, investigate what is driving performance, and execute approved work with greater speed and precision. Behind Omega is Iris, our proprietary intelligence layer, built on years of real performance data, strategic frameworks, testing, and learnings from a",
+      "vista": "2026-12-11T06:52:30.437Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuVmYWaTT8Yv68junp5a\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T06:52:29.755Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "161082",
       "tipo": "FULL_TIME",
@@ -3789,86 +3835,6 @@
         },
         "costeUSD": 0.014081399999999999,
         "generada": "2026-12-07T23:03:39.728Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "versus-trade/jobs/smm-community-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "SMM & Community Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/versus-trade/jobs/smm-community-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Brunei Darussalam, Bulgaria, Cambodia, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Indonesia, Ireland, Isle of Man, Italy, Jersey, Kosovo, Lao People's Democratic Republic, Latvia, Liechtenstein, Lithuania, Luxembourg, Malaysia, Malta, Moldova, Monaco, Montenegro, Myanmar, Netherlands, North Macedonia, Norway, Philippines, Poland, Portugal, Romania, San Marino, Serbia, Singapore, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Thailand, Timor-Leste, Ukraine, United Kingdom, Vietnam, Åland Islands",
-      "empresa": "Versus Trade",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Job Description\nWe are looking for an SMM & Community Specialist to support our SMM team in daily content, social media, community, and paid advertising activities.\nThis role is a great fit for a digital marketing talent who is proactive, detail-oriented, fast-learning, and genuinely interested in social media, online communities, and the trading/fintech industry.\nYou will work with international social media channels, primarily focused on Asian and MENA markets, and help the team create, publish, promote, and manage engaging content across different platforms.\n Requirements\n 1.5 – 2 years of experience in SMM and community management and with practical assignments, portfolio, or project examples.\n Previous experience from product IT companies or trading, igaming, gambling, crypto niches.\n",
-      "vista": "2026-12-07T23:03:59.017Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden ruso fluido como requisito, y además experiencia en SMM y community management en trading, iGaming o cripto.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1780,
-          "salida": 329,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0146734,
-        "generada": "2026-12-07T23:03:42.903Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "kf-brands/jobs/praktikum-influencer-marketing-m-w-d",
-      "tipo": "INTERN",
-      "titulo": "Praktikum Influencer Marketing (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/kf-brands/jobs/praktikum-influencer-marketing-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "KF Brands",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Du studierst, arbeitest gern selbstständig und willst früh Verantwortung übernehmen? Dann baust du mit uns den Influencer-Kanal bei TRETMANN auf.\n ⠀\n ÜBER TRETMANN \n Wir sind TRETMANN, eine junge und schnell wachsende Marke für innovative Sportgeräte. Unsere Mission? Hochwertige Rudergeräte, Pedaltrainer und mehr direkt zu unseren Kunden bringen – über unseren Onlineshop und über Amazon. Influencer Marketing bauen wir gerade richtig auf. Du bist von Tag eins dabei und gestaltest den Kanal mit. \n ⠀ \n DEINE AUFGABEN \n Research & Auswahl. Du findest Influencer, deren Community zu unseren Produkten passt, und begründest, warum ausgerechnet diese. \n Outreach & Abstimmung. Du schreibst Influencer an, stimmst Konditionen ab und bleibst dran, bis der Content live ist. \n Briefing & Versand. Du schr",
-      "vista": "2026-12-07T23:03:59.017Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Prácticas para estudiantes que exigen vivir en Alemania y un alemán muy bueno; además, el puesto es de captación de influencers, no creativo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2304,
-          "salida": 347,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.017129400000000003,
-        "generada": "2026-12-07T23:03:46.170Z"
       },
       "fuente": "himalayas"
     }
