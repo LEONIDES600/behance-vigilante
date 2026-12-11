@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-11T00:45:04.454Z",
+  "actualizado": "2026-12-11T04:50:31.368Z",
   "ofertas": [
+    {
+      "id": "telus-international-ai-inc/jobs/personalized-internet-assessor-spanish-speakers-in-spain",
+      "tipo": "PART_TIME",
+      "titulo": "Personalized Internet Assessor - Spanish speakers in Spain",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-spanish-speakers-in-spain?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "TELUS International AI Inc",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to their local context. But search engines only learn to return trustworthy information if human evaluators with deep research expertise and cultural knowledge verify and correct them. Your linguistic precision, fact-checking rigor, and understanding of how your culture communicates and values information is irreplaceable in building search systems that people can actually trust.\n In this role, you will evaluate search queries, results, and AI-generated content for factual accuracy, authority, relevance, and user intent alignment. Your judgment determines whether search systems return trustworthy, contextually appropriate information.\n Analyze multi-turn sea",
+      "vista": "2026-12-11T04:50:31.368Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "oferta trampa: enlace externo para aceptar o verificar («Verify your identity»)",
+        "filtro": "trampa",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-11T04:50:30.875Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mira/jobs/video-editor-ads-full-time-remote",
       "tipo": "CONTRACTOR",
@@ -3850,46 +3886,6 @@
         },
         "costeUSD": 0.0144054,
         "generada": "2026-12-07T23:03:49.693Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "pulse-advertising-gmbh/jobs/executive-influencer-marketing",
-      "tipo": "FULL_TIME",
-      "titulo": "Executive, Influencer Marketing",
-      "presupuesto": "66.000–72.000 USD/año",
-      "enlace": "https://himalayas.app/companies/pulse-advertising-gmbh/jobs/executive-influencer-marketing?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France, Germany, United Kingdom, United States",
-      "empresa": "Pulse Advertising GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Short title\n Plan and execute Influencer Marketing campaigns\n Salary: USD 66,000 to 72,000 per year. \n Introduction\n You love influencer marketing and want to own campaigns, not just support them. As an Influencer Marketing Executive at Pulse, you take campaigns from proposal through execution to reporting, working with creators and brands from all over the world (especially iconic brands in FMCG and Hospitality). You develop creative ideas, build strong creator relationships, and see your work go live for global clients. If you are ready for the next step in your career with a team that competes to win, apply now. You’ll be part of a small and growing US team, while receiving support from the 100+ Pulse staff around the globe. \n Your tasks\n You independently run influencer campaigns for c",
-      "vista": "2026-12-07T23:03:59.017Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de gestión de campañas con influencers y eventos, no de producción creativa, y solo admite residentes en Francia, Alemania, Reino Unido o EE. UU. (equipo de EE. UU.).",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1075,
-          "salida": 483,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0149334,
-        "generada": "2026-12-07T23:03:54.190Z"
       },
       "fuente": "himalayas"
     }
