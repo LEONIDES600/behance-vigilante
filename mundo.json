@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-11T17:02:44.781Z",
+  "actualizado": "2026-12-11T21:06:39.261Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-3846531345",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record First-Person Videos of Everyday Tasks",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-3846531345?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Fiji",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-11T21:06:39.261Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvcuGDqJzpACpdJ5G3Bd\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T21:06:37.859Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-pov-videos-with-your-phone-5194257318",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV Videos with Your Phone",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-5194257318?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Dominican Republic",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-11T21:06:39.261Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvcuK3kQm6hrvS3Li77u\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T21:06:38.519Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "fdj-united/jobs/senior-content-manager-finland",
       "tipo": "FULL_TIME",
@@ -3568,86 +3614,6 @@
         },
         "costeUSD": 0.0165894,
         "generada": "2026-12-08T15:23:31.007Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "stoyo/jobs/video-editor-graphic-designer-m-f-d",
-      "tipo": "FULL_TIME",
-      "titulo": "VIDEO EDITOR / GRAPHIC DESIGNER (m/f/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/stoyo/jobs/video-editor-graphic-designer-m-f-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Stoyo",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Your Tasks\n Create high-performing display and video ads for social media based on existing graphics and footage for some of the world’s largest Direct-to-Consumer brands\n Analyze and improve the performance of existing ads by making changes to style, cut, footage, copy, animation, etc.\n Collaborate with our international remote team to produce the best-performing creative\n Your Profile\n You have professional experience in graphic design and/or video editing; prior experience in social media is a plus\n You know your way around the Adobe Creative Cloud, particularly Premiere and Photoshop\n You like to be efficient and productive\n You are fluent in English\n We offer\n A fully remote & flexible job - work from anywhere you like! \n You are free to decide when to work as there are no deadlines i",
-      "vista": "2026-12-08T07:12:02.852Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Anuncios de vídeo y gráficos para redes con Premiere y Photoshop, 100 % remoto y sin reuniones: encaja con su trabajo de anuncios de rendimiento.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nTaking existing footage and graphics from DTC brands and reworking the cut, copy and animation until an ad performs better is the kind of work I enjoy most.\nI'm Leo Gómez, creative director at LeoVisual.nl, based in Amsterdam (EU citizen). I edit short performance ads in Premiere and After Effects and design static display ads in Photoshop.\nA recent product campaign:\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd approach each ad: a strong hook in the first seconds, 2–3 variations of cut, footage and copy to test, clean motion in After Effects, and exports in every social format (9:16, 1:1, 4:5).\nI'm happy to do a test edit on one of your existing ads.\nWhich brands or ad formats would I start with, and how do you share performance data with your editors?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 599,
-          "salida": 1404,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.054811,
-        "generada": "2026-12-08T07:11:56.032Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "jedox/jobs/social-media-communications-manager-m-f-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Media & Communications Manager (m/f/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/jedox/jobs/social-media-communications-manager-m-f-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Jedox",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "What is Jedox ?\n Jedox is a leading Enterprise Performance Management (EPM) software provider, helping organizations transform the way they plan, budget, forecast, and make decisions. Our innovative platform brings together financial and operational data, empowering businesses to gain valuable insights, improve performance, and plan with confidence.\nWith a global presence and a diverse, international team, we combine cutting-edge technology with a collaborative, people-centric culture. At Jedox , we believe that great ideas come from working together, embracing innovation, and continuously challenging ourselves to grow.\nJoin our #OneTeam and help shape the future of intelligent business planning!\n Your Responsibilities\n Are you passionate about storytelling, social media, and building a st",
-      "vista": "2026-12-08T07:12:02.852Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es un puesto de comunicación corporativa y relaciones públicas para quien viva en Alemania. Pide 4–6 años de experiencia, redactar textos para la dirección y notas de prensa, y un inglés escrito excelente, muy por encima del B1 de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1532,
-          "salida": 511,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0173214,
-        "generada": "2026-12-08T07:12:01.565Z"
       },
       "fuente": "himalayas"
     }
