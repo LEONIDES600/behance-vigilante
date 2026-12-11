@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-11T10:55:37.437Z",
+  "actualizado": "2026-12-11T11:48:23.864Z",
   "ofertas": [
+    {
+      "id": "168463",
+      "tipo": "FULL_TIME",
+      "titulo": "Commercial Renewals Specialist – EMEA & APAC",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/168463-commercial-renewals-specialist-emea-apac",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Ireland,  UK",
+      "empresa": "Semperis",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "At Semperis , our mission is to be a Force for Good. Starting with being a great place to work. We believe that when people feel valued, supported, and empowered, they do their best work. That’s why we focus on creating an employee experience rooted in purpose, growth, and balance. Semperis has been recognized as one of America’s Fastest-Growing Cybersecurity Companies by the Inc. 5000, a DUNS 100 Top Startup to Work For, and a multi-year Inc. Best Workplace awardee.\n What we are looking for: \n We’re looking for a commercially curious, proactive Commercial Renewals Specialist to help protect and grow Semperis’ SMB customer base across EMEA and APAC. You’ll own the commercial renewal journey for a high-volume portfolio, engaging customers early to secure timely renewals, build longer-term c",
+      "vista": "2026-12-11T11:48:23.864Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChutLBvZ9pBvNut8tE3Vn\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T11:48:22.683Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "mindrift/jobs/record-pov-videos-with-your-phone-8097150960",
       "tipo": "CONTRACTOR",
@@ -3727,46 +3750,6 @@
         },
         "costeUSD": 0.039899,
         "generada": "2026-12-08T03:06:57.873Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mai/jobs/ai-automation-consultant-all-genders",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Automation Consultant (all genders)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mai/jobs/ai-automation-consultant-all-genders?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Austria, Germany",
-      "empresa": "MAI Group",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "dein platz in der mai group\n Als AI Automation Consultant (all genders) in unserer neuen Einheit AI Transformation gehst Du in die Fachbereiche unserer Kunden, schaust Dir an, wie dort wirklich gearbeitet wird, und zeigst innerhalb von Tagen, was ein KI-Agent daraus machen kann - nicht auf Folien, sondern als Prototyp. Du führst Kunden vom ersten Workshop bis in den Betrieb. Dabei arbeitest Du im Tandem mit einem Agentic Software Engineer und unterstützt unseren Vertrieb fachlich, in einem von drei Feldern: Versicherungen und Banken, Energieversorger oder Handel und produzierende Unternehmen.\nMAI ist eine starke Gruppe mit acht Agenturen verteilt auf die Standorte Hamburg, Berlin, Paderborn, Köln, Augsburg, München, Wien - verbunden durch gemeinsame Ziele, gegenseitigen Austausch und die Z",
-      "vista": "2026-12-08T01:05:45.143Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exige alemán C2 y al menos 3 años en consultoría con clientes; Leo no cumple ninguno de los dos requisitos.",
-        "categoria": "AGENTES",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 2065,
-          "salida": 340,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.039395,
-        "generada": "2026-12-08T01:05:35.138Z"
       },
       "fuente": "himalayas"
     }
