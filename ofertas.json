@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-11T07:00:49.904Z",
+  "actualizado": "2026-12-11T07:19:02.900Z",
   "ofertas": [
+    {
+      "id": "366139",
+      "tipo": "FULLTIME",
+      "titulo": "Mid Level Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/366139/Mid-Level-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-11T07:19:02.900Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "586959",
       "tipo": "FREELANCE",
@@ -2578,45 +2598,6 @@
         },
         "costeUSD": 0.0267294,
         "generada": "2026-12-09T07:02:04.562Z"
-      }
-    },
-    {
-      "id": "586021",
-      "tipo": "FREELANCE",
-      "titulo": "Beer Bottle Label Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586021/Beer-Bottle-Label-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Northmen Group",
-      "contacto": "Viking Kings Beer",
-      "solicitantes": 13,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to create labels for beer bottles. The labels should be suitable for product packaging and ready for use on the bottles.\n– Beer bottle label design artwork\n– Print-ready label files for bottle application",
-      "vista": "2026-12-09T07:03:39.239Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Etiquetas de cerveza: packaging que Leo puede hacer y tiene un concepto de bebida parecido; se ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nViking Kings Beer needs a bottle label that stands out on the shelf and goes to print without surprises.\nI'm Leo, creative director at LeoVisual.nl. Here is a concept identity and packaging I designed for a drink brand:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd do it: 2 label directions built around the Viking Kings name, then the chosen one refined and delivered as print-ready files (CMYK, bleed, sized to your bottle).\nBefore you pay anything, I'll send you one label direction mocked up on a beer bottle.\nPrice: 250 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nWhat bottle size and label shape are you using, and does your printer have a template?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 443,
-          "salida": 1499,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0327254,
-        "generada": "2026-12-09T07:02:18.367Z"
       }
     }
   ]
