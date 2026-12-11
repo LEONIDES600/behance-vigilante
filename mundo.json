@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-11T06:52:30.437Z",
+  "actualizado": "2026-12-11T08:53:51.397Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/record-pov-videos-with-your-phone-3722682433",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV Videos with Your Phone",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3722682433?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Jamaica",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-11T08:53:51.397Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chuf2Ez6YeTkR7PrPrRmn\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T08:53:50.531Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "micro1/jobs/paid-video-recording-opportunity-spain",
       "tipo": "CONTRACTOR",
@@ -3795,46 +3818,6 @@
         },
         "costeUSD": 0.033651,
         "generada": "2026-12-07T23:03:35.157Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "weareamplify/jobs/social-media-producer",
-      "tipo": "TEMPORARY",
-      "titulo": "Social Media Producer",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/weareamplify/jobs/social-media-producer?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Morocco",
-      "empresa": "Amplify",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Amplify \n Amplify is a global digital entertainment, talent management, and creator agency operating at the dynamic intersection of talent, content, and culture. Founded and headquartered in Australia and now spanning the Asia Pacific, United States, and beyond, we sit at the heart of creator culture as we set out to redefine entertainment for the modern world. We collaborate with the world’s biggest brands and top digital talent to craft original campaigns, live events, and high-impact digital experiences that truly connect with audiences everywhere.\n At our core, we give brands the ultimate advantage on social feeds by doing something simple yet transformative: we help them create like a creator. Our specialty is helping brands work with creators—whether through creator-led campaig",
-      "vista": "2026-12-07T23:03:59.017Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pide estar en Marruecos para el mercado local, con rodajes y eventos presenciales allí.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1507,
-          "salida": 354,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.014081399999999999,
-        "generada": "2026-12-07T23:03:39.728Z"
       },
       "fuente": "himalayas"
     }
