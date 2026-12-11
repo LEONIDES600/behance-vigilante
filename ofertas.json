@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-11T03:03:57.651Z",
+  "actualizado": "2026-12-11T05:11:59.430Z",
   "ofertas": [
+    {
+      "id": "374853",
+      "tipo": "FULLTIME",
+      "titulo": "Junior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374853/Junior-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-11T05:11:59.430Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374849",
       "tipo": "FULLTIME",
@@ -2699,26 +2719,6 @@
         },
         "costeUSD": 0.0402454,
         "generada": "2026-12-09T07:03:38.156Z"
-      }
-    },
-    {
-      "id": "374605",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374605/Video-Editor",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-09T06:20:57.843Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
