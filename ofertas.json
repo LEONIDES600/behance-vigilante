@@ -1,6 +1,116 @@
 {
-  "actualizado": "2026-12-11T12:05:06.661Z",
+  "actualizado": "2026-12-11T13:00:37.100Z",
   "ofertas": [
+    {
+      "id": "587045",
+      "tipo": "FREELANCE",
+      "titulo": "Experto/a en Framer que hable español fluído",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587045/Expertoa-en-Framer-que-hable-espanol-fluido",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "CL.Studio",
+      "contacto": "Carolina Lettieri",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Busco contactar a un/a experto/a en Framer que hable español con fluidez para posibles proyectos futuros. Solemos crear sitios web simples que requieren muchas correcciones, por lo que necesito a alguien que domine Framer a la perfección y pueda comunicarse conmigo claramente en español.\n– Sitios web simples creados y configurados en Framer\n– Implementación de correcciones y ajustes iterativos solicitados durante el proyecto\nExperto/a con dominio avanzado de Framer y español fluido.\nLa colaboración está orientada a posibles trabajos recurrentes y requiere una comunicación fluida en español.",
+      "vista": "2026-12-11T13:00:37.100Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqSWHTLQoqiLPcdKff\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T13:00:33.610Z"
+      }
+    },
+    {
+      "id": "587023",
+      "tipo": "FREELANCE",
+      "titulo": "Cohesive Brand Identity, Packaging, and Dining Design for a Pet Café",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587023/Cohesive-Brand-Identity-Packaging-and-Dining-Design-for-a-Pet-Caf",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Dristi Wadhawan",
+      "solicitantes": 37,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for an illustrator to refresh the visual identity for our pet café. I need cohesive branding, packaging design, and designs for dining-related materials that create a consistent customer experience.\n– Cohesive illustrated brand identity for the pet friendly café\n– Packaging design concepts aligned with the refreshed brand\n– Branded designs for dining-related café materials\nAn illustrator with experience creating cohesive hospitality or food-service branding and packaging designs.\nThe project is a small revamp focused on creating a unified visual identity across packaging and dining touchpoints.",
+      "vista": "2026-12-11T13:00:37.100Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqXLWVqe8HVU8XXSxw\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T13:00:34.737Z"
+      }
+    },
+    {
+      "id": "587019",
+      "tipo": "FREELANCE",
+      "titulo": "Food Character Design for a Food Business",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587019/Food-Character-Design-for-a-Food-Business",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Gabriel Armstrong",
+      "solicitantes": 27,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a character design for my food business. The character should support the business's food-focused branding and be suitable for promotional use.\n– Custom food-themed character design for the business\n– Final character artwork suitable for promotional branding use",
+      "vista": "2026-12-11T13:00:37.100Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqYVhhc51VufgMdCEp\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T13:00:35.008Z"
+      }
+    },
+    {
+      "id": "587013",
+      "tipo": "FREELANCE",
+      "titulo": "Christmas Dinner Event (Theme: The Great Gatsby)",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587013/Christmas-Dinner-Event-(Theme-The-Great-Gatsby)",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Kiara Naemi Prado Marrero",
+      "solicitantes": 24,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Looking for a talented and creative graphic designer to help me develop a visually captivating, high-end event proposal for an exclusive NYE celebration aboard a luxury yacht in Dubai. The event concept, THE GREAT 2027, is inspired by The Great Gatsby, embracing the glamour, extravagance and timeless elegance of the Roaring Twenties, with a contemporary luxury twist. I already have a clear vision and numerous ideas for the event. However, I need someone with a strong creative eye who can help me translate those ideas into a cohesive, visually compelling and professionally designed presentation for my client. The presentation should include: event Concept & Storytelling, event Flow, Food & Beverage, Entertainment Proposals,Moodboards, Invitation Design, Decoration & Styling, Guest Experience, Midnight Celebration.I'm looking for a creative collaborator who can bring my ideas to life through visual storytelling, creating a bespoke luxury dossier rather than a conventional presentation.",
+      "vista": "2026-12-11T13:00:37.100Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqaAuTbhUEimu42Vro\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T13:00:35.400Z"
+      }
+    },
+    {
+      "id": "586985",
+      "tipo": "FREELANCE",
+      "titulo": "Brand kit for a QSR",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/586985/Brand-kit-for-a-QSR",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Asharib Aftab",
+      "solicitantes": 44,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m currently working on launching Matchbox, a chicken sandwich QSR in Lahore, Pakistan. \nI’m looking for a designer to work on the brand identity, packaging and storefront signage. We’re aiming to launch in mid-January, so it’s a fairly time-sensitive project, with packaging artwork ideally finalised by end of December.\nI have a detailed brief and visual references ready to share.",
+      "vista": "2026-12-11T13:00:37.100Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqbRK3ZwFGcNefv6B4\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T13:00:35.708Z"
+      }
+    },
     {
       "id": "587033",
       "tipo": "FREELANCE",
@@ -2308,144 +2418,6 @@
         },
         "costeUSD": 0.0306814,
         "generada": "2026-12-09T19:00:33.159Z"
-      }
-    },
-    {
-      "id": "586201",
-      "tipo": "FREELANCE",
-      "titulo": "Long-Term Esports Graphic Design for Team Branding and Social Media",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586201/Long-Term-Esports-Graphic-Design-for-Team-Branding-and-Social-Media",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "HYDROGEN Esports",
-      "solicitantes": 36,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a long-term esports graphic designer to create consistent team branding and social media content. The work should maintain a cohesive visual identity across ongoing team communications and posts.\nConsistent branded social media graphics for the esports team\nVisual assets that support a cohesive team identity across ongoing content\nDesigner should be able to support an ongoing content schedule and maintain visual consistency for an esports team.\nEsports-focused, cohesive team branding.\nThis is a long-term engagement focused on maintaining consistency across team branding and social content.",
-      "vista": "2026-12-09T19:00:52.358Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Encaja con diseño para redes y marca, pero no hay pieza de esports ni de redes en el portfolio; se ofrece muestra.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi!\nKeeping HYDROGEN's look consistent across match posts, roster news and updates is what makes an esports team feel like one brand.\nClosest piece, a concept identity I designed:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nMy plan: lock your palette, type and logo usage, build reusable templates (match day, results, roster), then deliver posts on your schedule.\nBefore you pay anything, I'll send you one match-day post in the HYDROGEN style.\n250 USD for the brand kit and first templates, 50% upfront, 7–10 days, 2 rounds of changes.\nWhich platforms do you post on most, and how many posts per week do you need?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 579,
-          "salida": 1898,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0412494,
-        "generada": "2026-12-09T19:00:51.177Z"
-      }
-    },
-    {
-      "id": "374687",
-      "tipo": "FULLTIME",
-      "titulo": "Female Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374687/Female-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-09T16:42:01.335Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "586205",
-      "tipo": "FREELANCE",
-      "titulo": "Motion Designer Jeux vido Web Illustration",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/586205/Motion-Designer-Jeux-vido-Web-Illustration",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-09T15:05:12.677Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "586203",
-      "tipo": "FREELANCE",
-      "titulo": "Cration de logo identit visuelle Studio de jeux vido",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/586203/Cration-de-logo-identit-visuelle-Studio-de-jeux-vido",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-09T15:05:12.677Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374669",
-      "tipo": "FULLTIME",
-      "titulo": "Продуктовый дизайнер (UX/UI)",
-      "presupuesto": "200.000–250.000 RUB/mes",
-      "enlace": "https://www.behance.net/joblist/fulltime/374669/produktovyj-dizajner-(UXUI)",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Yudaev School",
-      "contacto": "Анастасия Линькова",
-      "solicitantes": 0,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "Yudaev School — онлайн-школа дизайна. Ищем дизайнера, который проектирует интерфейсы на основе данных и исследований, а не только рисует красиво\n Задачи \n • Развивать нашу LMS и агрегатор нейросетей, проектировать новые функции.\n • Повышать конверсию сайтов и лендингов: гипотезы, A/B-тесты, анализ в Метрике и Вебвизоре.\n • Проводить UX-исследования: интервью, JTBD, CJM, юзабилити-тесты.\n • Создавать и развивать дизайн-системы в Figma.\n • Делать прототипы на коде в Claude Code или Codex и готовить их к передаче в разработку.\n Требования \n • От 2 лет в UX/UI или продуктовом дизайне.\n • Опыт проектирования веб-приложений и лендингов.\n • Опыт самостоятельных исследований и работы с аналитикой.\n • Знание CRO, A/B-тестов, эвристик Нильсена.\n • Продвинутый Figma, опыт с дизайн-системами.\n • Опыт с AI-инструментами для создания интерфейсов на коде.\n • Портфолио с продуктовыми кейсами и результатами.\n Будет плюсом \n Опыт в EdTech, SaaS или AI-продуктах, кейсы с ростом конверсии, Git, React, Tailwind.\n Условия \n Удаленный формат, 200 000 – 250 000 ₽ на руки, реальное влияние на продукты школы",
-      "vista": "2026-12-09T13:12:21.337Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Puesto de producto UX/UI en ruso que exige Figma avanzado, más de 2 años de UX, investigación y casos de conversión, cosas que Leo no tiene, y paga en rublos.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 803,
-          "salida": 560,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.038747,
-        "generada": "2026-12-09T13:12:20.306Z"
       }
     }
   ]
