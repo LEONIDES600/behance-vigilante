@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-11T00:03:03.004Z",
+  "actualizado": "2026-12-11T00:45:04.454Z",
   "ofertas": [
+    {
+      "id": "mira/jobs/video-editor-ads-full-time-remote",
+      "tipo": "CONTRACTOR",
+      "titulo": "Video Editor (Ads, Full time, Remote)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/mira/jobs/video-editor-ads-full-time-remote?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Portugal",
+      "empresa": "Mira",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the position\n We are looking for a Video Editor to help us scale Mira 's paid-social ads on TikTok, YouTube and Meta. You'll take creator and UGC footage and turn it into ad variants we can launch and test every week. The ideal candidate is experienced in short-form UGC ad editing, cutting openings that stop the scroll in the first 3 seconds, and delivering steady volume to platform specs.\n If you want to challenge yourself at a high-growth startup and make a difference for women's health, please join us!\n Details:\n The role is a remote, freelance position paid per video, with flexible working hours and occasional overlap with the US team. We start at around 40–60 videos a month, with a possible move to full-time based on performance.\n Responsibilities:\n Edit raw creator and UGC foot",
+      "vista": "2026-12-11T00:45:04.454Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chu1kQ2oJSKyjevP52S2J\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T00:45:03.200Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "1138828",
       "tipo": "REMOTE",
@@ -3867,46 +3890,6 @@
         },
         "costeUSD": 0.0149334,
         "generada": "2026-12-07T23:03:54.190Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator",
-      "tipo": "TEMPORARY",
-      "titulo": "2D UI Motion Designer / Spine Animator",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "iLogos Game Studios",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies.\n iLogos Game Studios is looking for a 2D UI Motion Designer / Spine Animator for a short paid project — a mobile 5v5 hero shooter.\n What we’re looking for:\n 3+ years of experience in 2D game animation.\n Strong proficiency in Spine, including bones, meshes, skins, rigging, and character animation.\n Proficiency in After Effects for UI motion and video production.\n Experience creating UI animations and screen transitions.\n Portfolio demonstrating both Spine character animation and UI ",
-      "vista": "2026-12-07T23:03:59.017Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden 3+ años de animación 2D para juegos, dominio fuerte de Spine (rigging, meshes, skins) y portfolio con animación de personajes en Spine, algo que Leo no tiene.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1007,
-          "salida": 470,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0144014,
-        "generada": "2026-12-07T23:03:58.265Z"
       },
       "fuente": "himalayas"
     }
