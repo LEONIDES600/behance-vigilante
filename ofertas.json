@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-11T15:17:05.522Z",
+  "actualizado": "2026-12-11T18:59:58.381Z",
   "ofertas": [
+    {
+      "id": "587141",
+      "tipo": "FREELANCE",
+      "titulo": "Branding and Identity Design for a Home-Furnishing Nonprofit",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587141/Branding-and-Identity-Design-for-a-Home-Furnishing-Nonprofit",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Nicholas Huffman",
+      "solicitantes": 20,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for branding and identity design for a nonprofit that helps furnish homes for people in need. The visual identity should communicate the organization’s mission and support its community-focused work.\n– Brand identity concept for the nonprofit\n– Core visual identity assets, including logo, color palette, and typography\nThe nonprofit’s mission is to help furnish homes for people in need.",
+      "vista": "2026-12-11T18:59:58.381Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvTEvT6MGvBadHnWA1Rw\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T18:59:56.343Z"
+      }
+    },
+    {
+      "id": "587097",
+      "tipo": "FREELANCE",
+      "titulo": "Sosyal Medya Reklam Ajansı İçin Videographer",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587097/Sosyal-Medya-Reklam-Ajans-cin-Videographer",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Media Crew Production",
+      "contacto": "Mehmet Aslan",
+      "solicitantes": 1,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Sosyal medya reklam ajansım için video prodüksiyon çalışmalarını yürütecek bir videographer arıyorum. Reklam odaklı sosyal medya video içeriklerinin hazırlanmasına destek vermesini istiyorum.\n– Sosyal medya reklamları için video içeriklerinin çekimi ve düzenlenmesi\n– Yayınlanmaya hazır video dosyalarının teslimi\n- Belirli projelerde kurgu dışında çekimlerin yapılması",
+      "vista": "2026-12-11T18:59:58.381Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvTF1PFciaVCVt3DcvnW\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T18:59:57.493Z"
+      }
+    },
     {
       "id": "374921",
       "tipo": "FULLTIME",
@@ -2302,46 +2346,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-10T07:02:31.202Z"
-      }
-    },
-    {
-      "id": "369939",
-      "tipo": "FULLTIME",
-      "titulo": "Retouch Graphic Designer (Photoshop Indesign)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/369939/Retouch-Graphic-Designer-(Photoshop-Indesign)",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-10T06:24:23.493Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "586329",
-      "tipo": "FREELANCE",
-      "titulo": "Dark Art Gothic Metal and Horror Inspired Graphic Design",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/586329/Dark-Art-Gothic-Metal-and-Horror-Inspired-Graphic-Design",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-10T00:44:14.626Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
