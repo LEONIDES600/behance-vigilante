@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-10T22:43:44.298Z",
+  "actualizado": "2026-12-11T00:03:03.004Z",
   "ofertas": [
+    {
+      "id": "1138828",
+      "tipo": "REMOTE",
+      "titulo": "Hadley Designs — Amazon Marketplace Manager",
+      "presupuesto": "",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Hadley Designs",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "amazon exec marketing virtual assistant sales ecommerce full time Urgent Hiring. Applications are reviewed on a rolling basis. The selection process may take up to 4 weeks, but early applicants are strongly encouraged. Own Your Catalog Like a Business, and Win on Amazon. Hadley Designs is seeking an Amazon Marketplace Manager to take full ownership of a multi-million dollar group of our products on Amazon, as the product manager, the merchandiser, and the CEO of that catalog. This is a high-impact role for an e-commerce brand builder who brings real judgment, reads a market quickly, and knows how to grow net profit, not just sales. You will report to the leader of our Amazon channel and work as part of a small, high-performing Amazon team. While this role operates deeply within Amazon, we ",
+      "vista": "2026-12-11T00:03:03.004Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtxYYmykEtFeUb5d2vRR\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T00:03:01.997Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "fdj-united/jobs/social-media-manager-finland",
       "tipo": "FULL_TIME",
@@ -3884,46 +3907,6 @@
         },
         "costeUSD": 0.0144014,
         "generada": "2026-12-07T23:03:58.265Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "time-to-hire/jobs/freelance-technical-product-owner-enterprise-ai-aws-cloud-m-w-d-remote",
-      "tipo": "CONTRACTOR",
-      "titulo": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/time-to-hire/jobs/freelance-technical-product-owner-enterprise-ai-aws-cloud-m-w-d-remote?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Time to Hire",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Projektumfeld\n Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform.\n Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitenden einen effizienten Zugang zu modernen KI-Technologien ermöglicht. Gesucht wird eine Persönlichkeit, die technisches Verständnis mit ausgeprägter Produktmanagementkompetenz verbindet und die Schnittstelle zwischen Business und technischen Umsetzungsteams bildet.\n Aufgaben und Verantwortlichkeiten\n Definition einer nachhaltigen Produktstrategie und Roadmap unter Berücksichtigung geschäftlicher Anforderungen, strategischer Unternehmensziele und konkreter Anwenderbedürfniss",
-      "vista": "2026-12-07T21:01:18.856Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Rol de Technical Product Owner empresarial que exige alemán e inglés de nivel negociación y conocimientos obligatorios de Amazon Bedrock, SageMaker y Python que Leo no tiene.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1776,
-          "salida": 390,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.039239,
-        "generada": "2026-12-07T21:01:13.334Z"
       },
       "fuente": "himalayas"
     }
