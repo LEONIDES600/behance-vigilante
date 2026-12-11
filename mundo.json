@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-11T04:50:31.368Z",
+  "actualizado": "2026-12-11T06:31:28.401Z",
   "ofertas": [
+    {
+      "id": "161082",
+      "tipo": "FULL_TIME",
+      "titulo": "3D Environment & Prop Artist",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/161082-3d-environment-prop-artist",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Cyprus",
+      "empresa": "HyperHug",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for motivated individuals who want to grow with us, contribute their creativity, and help shape the future of our games.\n As a 3D Environment & Prop Artist, you will be responsible for creating immersive, high-quality environments. You will work closely with the design and development teams to create believable open-world locations that support gameplay, exploration, and player immersion.\n What You'll Be Doing: \n Create high-quality 3D environment assets and props from concept to ",
+      "vista": "2026-12-11T06:31:28.401Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuUAUab6kQwtjgrS2MzB\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T06:31:27.216Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "telus-international-ai-inc/jobs/personalized-internet-assessor-spanish-speakers-in-spain",
       "tipo": "PART_TIME",
@@ -3846,46 +3869,6 @@
         },
         "costeUSD": 0.017129400000000003,
         "generada": "2026-12-07T23:03:46.170Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "holidaypirates-group/jobs/team-lead-social-media-dach-f-m-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Team Lead Social Media DACH (f/m/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/holidaypirates-group/jobs/team-lead-social-media-dach-f-m-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany, Italy, Netherlands, Poland, Spain, United Kingdom",
-      "empresa": "HolidayPirates Group",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "AHOY MATE!\n Founded in 2011, the HolidayPirates Group has been making waves in the travel world ever since!\n To achieve our mission of delivering the best travel deals, we want to attract talented people from all over the world. \n That’s why our pirates can work all across Europe - Germany, France, the Netherlands, Italy, Spain, the UK, Poland and the US. Whether it’s fully remote or enjoying regular workations and flexible hours, we make your job fit your life (not the other way around!)\n MISSION AT HAND\n We’re looking for a Team Lead Social Media DACH (m/f/d) with a strong data and content background to drive our social media results across the DACH area - from audience growth and reach, to traffic and conversion.\n You’ll lead a team of Social Media Managers, set priorities and coach eac",
-      "vista": "2026-12-07T23:03:59.017Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Piden alemán nativo y 2 años mínimo dirigiendo un equipo de redes sociales; Leo no cumple ninguno de los dos requisitos.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1633,
-          "salida": 345,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0144054,
-        "generada": "2026-12-07T23:03:49.693Z"
       },
       "fuente": "himalayas"
     }
