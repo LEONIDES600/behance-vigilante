@@ -1,6 +1,86 @@
 {
-  "actualizado": "2026-12-11T13:00:37.100Z",
+  "actualizado": "2026-12-11T13:04:12.537Z",
   "ofertas": [
+    {
+      "id": "374905",
+      "tipo": "FULLTIME",
+      "titulo": "MID LEVEL GRAPHIC DESIGNER",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374905/MID-LEVEL-GRAPHIC-DESIGNER",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-11T13:04:12.537Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374653",
+      "tipo": "FULLTIME",
+      "titulo": "Web Designer para E commerce PJ (Sao PauloSP)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374653/Web-Designer-para-E-commerce-PJ-(Sao-PauloSP)",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-11T13:04:12.537Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374603",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374603/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-11T13:04:12.537Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374599",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor Social Media Content Specialist (Reels Editor)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374599/Video-Editor-Social-Media-Content-Specialist-(Reels-Editor)",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-11T13:04:12.537Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587045",
       "tipo": "FREELANCE",
@@ -2262,162 +2342,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "586183",
-      "tipo": "FREELANCE",
-      "titulo": "Modern Mobile-Responsive Business Website Design and Development",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586183/Modern-Mobile-Responsive-Business-Website-Design-and-Development",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Abdulmujeeb Adebajo",
-      "solicitantes": 43,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need an experienced freelance Website Designer/Developer to create a modern, professional, mobile-responsive business website, with a budget of $500–$800 USD. The site should apply strong UI/UX principles and be designed to support high conversions. I value a designer with a strong portfolio of effective business websites.\n– Modern, professional mobile-responsive business website design\n– Developed website optimized for user experience and conversions\nExperienced freelance website designer/developer with a strong portfolio, solid UI/UX skills, and experience building high-converting websites.\nModern, professional, mobile-responsive.\nThe website should be optimized for high conversions.",
-      "vista": "2026-12-09T19:02:17.431Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Web de negocio responsive y orientada a conversión: encaja con las webs en código de Leo y el presupuesto es razonable.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Abdulmujeeb,\n\nA modern business website that works on mobile and is built to convert needs clear structure first: one goal per page, a strong hero, trust sections and obvious calls to action.\n\nI'm Leo, creative director at LeoVisual.nl. Recent web work (LUMEN, FORJA, MORVAIN, built in code):\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\n\nHow I'd do it: map your pages and main conversion goal, design the layout mobile-first, then build it responsive and fast, testing on phone, tablet and desktop.\n\n800 USD, 50% upfront, 7–10 days, 2 rounds of changes.\n\nWhat is the main action you want visitors to take: call, book or buy?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 800,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 616,
-          "salida": 1276,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0289574,
-        "generada": "2026-12-09T19:02:08.099Z"
-      }
-    },
-    {
-      "id": "586157",
-      "tipo": "FREELANCE",
-      "titulo": "Print-Ready Packaging Design for Six Equine Nutrition Pouches (No new design!!!)",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586157/Print-Ready-Packaging-Design-for-Six-Equine-Nutrition-Pouches-(No-new-design)",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Anna M",
-      "solicitantes": 41,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We are launching a new premium equine nutrition brand. We already have well-developed design drafts for six products and are looking for someone to turn them into print-ready files quickly. The designs are about 80% complete: the creative direction is established, and we mainly need precise execution and a good eye for detail.\nThe packaging consists of flat-bottom pouches; we will provide the printing templates. The front and back will have a matte finish, with a metallic effect on the side gussets. A corresponding white ink layer or white underprint is required.\nAll six variants follow the same layout. Product text and colours vary on the front and back; the side gussets are identical across all six.\nScope of work:\n• Front panels: Fine-tune sizes, spacing and positioning. The layout is already established.\n• Back panels: Refine the layout using the existing text and draft arrangement. Improve hierarchy, font sizes and readability, particularly for mandatory product information.\n• Side gussets: Refine the existing concept, adjusting the flow, repetition and positioning of the lettering where needed.\n• Wordmark: Recreate the existing wordmark as clean vector artwork.\n• Icons: Review four recurring icons and six additional existing icons. Make minor adjustments and vectorise them if needed, as agreed.\n• Print files: Prepare artwork for all six pouches, including the front, back and side panels, according to the print partner’s specifications and with the white ink layer require",
-      "vista": "2026-12-09T19:02:17.431Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Es arte final técnico de imprenta (tinta blanca, efecto metálico, ajustes de la imprenta) como requisito principal y piden proyectos reales de packaging impreso.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1609,
-          "salida": 762,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0226494,
-        "generada": "2026-12-09T19:02:16.733Z"
-      }
-    },
-    {
-      "id": "586281",
-      "tipo": "FREELANCE",
-      "titulo": "Portfolio Presentation Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586281/Portfolio-Presentation-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Aya Al Agha",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "أرغب في عرض أعمالي بطريقة احترافية ومنظمة بدلًا من توظيف مصمم. أحتاج إلى تصميم يساعدني على تقديم نماذج أعمالي بوضوح وجاذبية.\n– تصميم عرض احترافي لأعمالي المختارة\n– ملف عرض قابل للتعديل لاستخدامه عند تقديم نماذج الأعمال\nالمطلوب هو عرض الأعمال وليس توظيف مصمم كموظف.",
-      "vista": "2026-12-09T19:00:52.358Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño de presentación de portfolio en remoto: Leo puede hacerlo, pero no tiene una pieza igual, así que la carta ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Aya,\nYou want your selected work shown in a clear, attractive and organised way, plus an editable presentation file you can reuse every time you present your work.\nI'm Leo, creative director at LeoVisual.nl.\nBefore you pay anything, I'll send you one cover and one project slide designed with your own work.\nHow I'd do it: review your selected pieces, set a clean layout system (grid, type, colour), design each project slide with a short caption, and deliver an editable file you can update yourself.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of revisions.\nHow many projects do you want to include, and which program would you like to edit the file in (PowerPoint, Keynote or Google Slides)?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 553,
-          "salida": 1417,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.054887,
-        "generada": "2026-12-09T19:00:19.739Z"
-      }
-    },
-    {
-      "id": "586223",
-      "tipo": "FREELANCE",
-      "titulo": "Kıyafet Markası İçin UGC İçerik Üretimi",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586223/Kyafet-Markas-cin-UGC-cerik-UEretimi",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "IPHEK",
-      "contacto": "Asuman Kırıkçı",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Kıyafet markam için kullanıcı tarafından oluşturulmuş tarzda (UGC) içerikler üretecek bir içerik üreticisine ihtiyacım var. Markanın ürünlerini tanıtan, sosyal medya kullanımına uygun özgün içerikler hazırlanmasını istiyorum.\n– Kıyafet markasının ürünlerini öne çıkaran UGC tarzı sosyal medya içerikleri\n– Sosyal medya kanallarında kullanıma hazır içerik dosyaları\nUGC içerik üretimi ve moda ürünlerinin sosyal medya tanıtımı konusunda deneyimli bir içerik üreticisi.\nUGC (kullanıcı tarafından oluşturulmuş içerik) tarzı",
-      "vista": "2026-12-09T19:00:52.358Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Contenido UGC para redes de una marca de ropa: encaja con sus anuncios UGC y su trabajo de moda con modelo, y el presupuesto es aceptable.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Asuman!\nYour clothing brand needs UGC-style content that shows your pieces the way real customers would share them, ready to post on your social channels.\nI'm Leo, creative director at LeoVisual.nl. The closest example of my fashion work with models:\nhttps://www.behance.net/gallery/255880675/MASTER-AVATAR-AI-Swimwear-2026\nHow I'd do it: you send your product photos and key pieces, I write short UGC-style scripts (try-on, styling, outfit ideas), produce the videos and images, and deliver ready-to-post vertical files for Instagram and TikTok.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nHow many pieces do you need, and which products should we start with?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 662,
-          "salida": 1353,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0306814,
-        "generada": "2026-12-09T19:00:33.159Z"
       }
     }
   ]
