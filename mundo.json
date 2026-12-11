@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-11T11:48:23.864Z",
+  "actualizado": "2026-12-11T16:04:22.342Z",
   "ofertas": [
+    {
+      "id": "168487",
+      "tipo": "FULL_TIME",
+      "titulo": "SEO & AI Search Specialist",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/168487-seo-ai-search-specialist",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "saas.group",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "This role is part of our ScraperAPI team, one of our growing brands at saas.group .\n ScraperAPI is an enterprise-scale web scraping solution, trusted by businesses across a wide range of industries to extract crucial data at scale. From e-commerce, travel to real estate and market research, we support companies in turning the web into actionable insights. We're currently on an exciting growth journey, scaling rapidly as demand for reliable, high-performance web scraping and data keeps rising.\n Profile Overview \n Developers now ask ChatGPT, Claude, Perplexity and Google's AI Overviews which tool to use, often before they ever open a results page. Those answers lean on sources outside our own site: Reddit threads, GitHub discussions, comparison sites, listicles and review platforms. When som",
+      "vista": "2026-12-11T16:04:22.342Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvDrLqNruFoBHv1Ki5nm\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-11T16:04:21.354Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "168463",
       "tipo": "FULL_TIME",
@@ -3710,46 +3733,6 @@
         },
         "costeUSD": 0.0158974,
         "generada": "2026-12-08T05:08:27.963Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "blogseo/jobs/creative-strategist-freelance-contractor",
-      "tipo": "CONTRACTOR",
-      "titulo": "Creative Strategist (Freelance / Contractor)",
-      "presupuesto": "1500–5000 USD/mes",
-      "enlace": "https://himalayas.app/companies/blogseo/jobs/creative-strategist-freelance-contractor?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "BlogSEO",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "🚀 About BlogSEO \n BlogSEO is a tech startup helping small and medium businesses get the visibility their brand deserves by deploying marketing AI agents that work for them.\n We specialize in search engine optimization (SEO) and AI visibility, and help many kinds of businesses such as e-commerce stores, local businesses, SaaS, but also SEO agencies that want smoother operations.\n Our website: \n 🔑 Key facts: \n Founded in 2024\n Based in Paris, France\n A small and agile team of 3\n 50,000+ articles generated\n Fully bootstrapped\n 600% Monthly Recurring Revenue growth in 2026\n 💙 Our values \n Setting the bar high: We expect a lot from ourselves, what we produce, and from others. We believe constructive feedback is a gift and share it transparently with empathy to help each other improve. We don",
-      "vista": "2026-12-08T03:06:58.809Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Exigen inglés perfecto hablado y escrito, y Leo tiene B1; además el puesto es de CMO, con gestión diaria de 15–30 creadores y salir en cámara.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1746,
-          "salida": 429,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.039899,
-        "generada": "2026-12-08T03:06:57.873Z"
       },
       "fuente": "himalayas"
     }
