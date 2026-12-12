@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-12T13:18:26.637Z",
+  "actualizado": "2026-12-12T15:19:37.836Z",
   "ofertas": [
+    {
+      "id": "wondercom/jobs/web-designer-m-f-100-remoto",
+      "tipo": "FULL_TIME",
+      "titulo": "Web Designer (m/f) - 100% remoto",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/wondercom/jobs/web-designer-m-f-100-remoto?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Portugal",
+      "empresa": "Wondercom",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "WONDERCOM | Creating the Future Together\n Há mais de 25 anos a impulsionar o futuro das Telecomunicações e da Tecnologia.\n Vem criar o futuro connosco! \n Procuramos um/a Web Designer para integrar um projeto num cliente de referência na região de Setúbal (100% remoto) , ligado à promoção e valorização do território, com uma forte componente turística e cultural.\n O projeto terá como principal foco a revisão, atualização e melhoria contínua da presença digital da organização, através da otimização de conteúdos, estrutura e design do website, desenvolvido em WordPress.\n Requisitos\n Curso Profissional Web Designer/Multimédia;\n Min. 3 anos de experiência;\n Experiência comprovada na revisão e manutenção de sites WordPress em funcionamento, incluindo gestão de temas e plugins;\n Capacidade de rev",
+      "vista": "2026-12-12T15:19:37.836Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chx4FNcXrKYjYYRisvMUc\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-12T15:19:36.863Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "electrify-video-partners/jobs/video-editor-motion-designer-m-w-d-fur-ubersetzungen-deutsch-englisch-fur",
       "tipo": "CONTRACTOR",
@@ -3181,46 +3204,6 @@
         },
         "costeUSD": 0.038539,
         "generada": "2026-12-09T22:01:51.434Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-1293460567",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-1293460567?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Portugal",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-09T19:58:17.394Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pagan 5 USD/h, por debajo del mínimo de 8 USD/h, y es grabar vídeos para entrenar IA, no un servicio creativo de Leo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1261,
-          "salida": 380,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.036979,
-        "generada": "2026-12-09T19:58:04.553Z"
       },
       "fuente": "himalayas"
     }
