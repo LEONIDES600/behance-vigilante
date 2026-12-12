@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-12T00:00:25.575Z",
+  "actualizado": "2026-12-12T01:03:56.055Z",
   "ofertas": [
+    {
+      "id": "587191",
+      "tipo": "FREELANCE",
+      "titulo": "Professional Logo and Branding Design for USA and Europe Based Companies",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587191/Professional-Logo-and-Branding-Design-for-USA-and-Europe-Based-Companies",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T01:03:56.055Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374953",
+      "tipo": "FULLTIME",
+      "titulo": "Web Designer Content Creator (Foreign Nationals Welcome)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374953/Web-Designer-Content-Creator-(Foreign-Nationals-Welcome)",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T01:03:56.055Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587189",
       "tipo": "FREELANCE",
@@ -2200,86 +2240,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "586491",
-      "tipo": "FREELANCE",
-      "titulo": "Calm, Premium Shopify Store Design for Pet Parents",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586491/Calm-Premium-Shopify-Store-Design-for-Pet-Parents",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Petnimo Inc",
-      "contacto": "Quan Nghiem",
-      "solicitantes": 8,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to create our Shopify store from the ground up, with a budget of USD 1,000. The site should feel calm, premium, and easy to use for pet parents, allowing the products to speak for themselves.\n– Custom Shopify storefront design and setup\n– Responsive product, collection, cart, and checkout-ready page layouts\nCalm, premium, minimalist, and user-friendly.\nThe website is intended for pet parents, very easy to use and should prioritize a product-focused shopping experience. The customer knows what to look for when they visit the website",
-      "vista": "2026-12-10T07:02:32.072Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Diseño web de tienda remoto con presupuesto razonable; encaja con sus webs, aunque Shopify no está en el portfolio y por eso se ofrece una muestra.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Quan,\n\nYou need a calm, minimal Shopify store where Petnimo's products speak for themselves and pet parents find what they need fast.\nI'm Leo, creative director at LeoVisual.nl; this is my closest work:\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nFor Petnimo: soft palette, white space, large product photos, clear collections and a short path to cart. Steps: homepage and product page in Figma, your approval, then responsive collection, cart and checkout-ready pages set up in Shopify.\nBefore you pay anything, I'll send you one homepage direction for Petnimo.\nPrice: 1,000 USD, 50% upfront, 7–10 days, 2 rounds of changes.\nHow many products and collections will the store launch with?\n\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 1000,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 588,
-          "salida": 1979,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.066267,
-        "generada": "2026-12-10T07:01:35.852Z"
-      }
-    },
-    {
-      "id": "586481",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Designer Proficient in Adobe Creative Tools and Figma",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586481/Graphic-Designer-Proficient-in-Adobe-Creative-Tools-and-Figma",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "FAIZ Shaikh",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm looking for a graphic designer with proficiency in Adobe Photoshop, Adobe Illustrator, Adobe InDesign, and Figma to support design projects.\n– Design assets created in Adobe Photoshop, Illustrator, InDesign, and Figma\n– Editable source files in the appropriate native formats\nProficiency in Adobe Photoshop, Adobe Illustrator, Adobe InDesign, and Figma is required.",
-      "vista": "2026-12-10T07:02:32.072Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Diseño gráfico remoto con Adobe y Figma; el encargo es vago y Leo no tiene confirmado InDesign, así que se envía con cuidado.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Faiz!\nYou need design assets built in Photoshop, Illustrator, InDesign and Figma, delivered as clean, editable native source files. I'm Leo Gómez, creative director at LeoVisual.nl.\nHere is a concept identity I designed, from logo to packaging:\nhttps://www.behance.net/gallery/258755737/Sun-Tea-Brand-Identity-Packaging-SESTEO-(Concept)\nHow I'd work: confirm the asset list and formats with you, design each piece in the right tool, then hand over organised, layered PSD, AI, INDD and Figma files.\nPrice: 250 USD, 50% upfront, delivery in 7–10 days, 2 rounds of changes.\nWhich assets do you need first, and do you already have brand guidelines?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "7–10 días",
-        "pregunta": "",
-        "avisos": [
-          "habla de IA y la oferta no"
-        ],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 564,
-          "salida": 1460,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.032429400000000004,
-        "generada": "2026-12-10T07:01:50.026Z"
       }
     }
   ]
