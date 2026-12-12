@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-11T20:48:39.277Z",
+  "actualizado": "2026-12-12T00:00:25.575Z",
   "ofertas": [
+    {
+      "id": "587189",
+      "tipo": "FREELANCE",
+      "titulo": "Personalizacion Ilustrada para Pagina Web de Anime",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587189/Personalizacion-Ilustrada-para-Pagina-Web-de-Anime",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T00:00:25.575Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587163",
       "tipo": "FREELANCE",
@@ -2260,45 +2280,6 @@
         },
         "costeUSD": 0.032429400000000004,
         "generada": "2026-12-10T07:01:50.026Z"
-      }
-    },
-    {
-      "id": "586415",
-      "tipo": "FREELANCE",
-      "titulo": "Short-Form Content Video Editing",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586415/Short-Form-Content-Video-Editing",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "2-Socks",
-      "contacto": "Stephen Phillips",
-      "solicitantes": 18,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Hello! We are looking for video editors to work with our clients when our platform 2-Socks launches in February. The work ranges from short-form social media cuts to long-form explainers and ads.\nStephen\nwww.2-socks.com\nTalking-head reels \nUGC-style video advertisements\nPaid advertising variations\nBusiness Showcase reels\nMotion graphics and promotional videos\nPodcast repurposing\nShort character animated videos\nCharacter branded product videos",
-      "vista": "2026-12-10T07:02:32.072Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Encaja de lleno: edición de vídeo corto, anuncios UGC y motion graphics, en remoto.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Stephen,\nTalking-head reels, UGC-style ads and paid variations for 2-Socks clients need fast, clean cuts with a strong hook in the first seconds. I'm Leo, creative director at LeoVisual.nl, and I edit short ads and motion graphics.\nhttps://www.behance.net/gallery/254580183/Cinematic-AI-Eyewear-Campaign-LeoVisualnl\nHow I'd work: hook first, tight cuts, captions and motion graphics in each client's brand style, then export in 9:16, 1:1 and 16:9.\nPrice: 250 USD for a first short-form edit, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nWhich format do you expect most from clients at launch: talking-head reels or UGC ads?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 548,
-          "salida": 1320,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.029565400000000002,
-        "generada": "2026-12-10T07:02:02.837Z"
       }
     }
   ]
