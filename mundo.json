@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-12T01:09:27.557Z",
+  "actualizado": "2026-12-12T03:10:21.911Z",
   "ofertas": [
+    {
+      "id": "hire-hangar/jobs/video-editor-youtube-podcast-content",
+      "tipo": "FULL_TIME",
+      "titulo": "Video Editor (YouTube & Podcast Content)",
+      "presupuesto": "800–1500 USD/mes",
+      "enlace": "https://himalayas.app/companies/hire-hangar/jobs/video-editor-youtube-podcast-content?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Argentina, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, South Africa, Uruguay",
+      "empresa": "Hire Hangar",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.\n Job Title: Video Editor (YouTube & Podcast Content)\n Location: Remote\n Time Zone: US Time Zones (EST–PST)\n Role Overview\n We are seeking a Junior Video Editor with hands-on experience editing YouTube videos and podcast content. This role is ideal for an early-career editor who understands modern YouTube-style storytelling, pacing, and audience retention , and who actively uses emerging AI -powered tools to enhance editing speed, quality, and creativity. You will work closely with content creators, producers, and marketers to turn long-form and short-form recordings into polished, engaging video content optimized for digital platforms.\n Key Responsibilities\n Edit long-form YouTube videos and vid",
+      "vista": "2026-12-12T03:10:21.911Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw6dwhC7AaqZMdiCio2H\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-12T03:10:21.026Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-9724392001",
       "tipo": "CONTRACTOR",
@@ -3525,46 +3548,6 @@
         "generada": "2026-12-08T18:33:03.765Z"
       },
       "fuente": "wwr"
-    },
-    {
-      "id": "mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-7199683927",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record Videos at Home for AI - $70 One-Time Task",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-7199683927?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Record a set of short videos at home with your iPhone and TV, and get $70.\n One-time task. $70 for one approved task, done once. About 1 to 1.5 hours, plus upload time on Wi-Fi.\n Help train AI for smart TVs. You'll film a short video of your face, then a series of short videos in your living room while a set clip plays on your TV. Step-by-step instructions on YouTube show you exactly what to do, and you upload everything through the Mindrift app.\n Mindrift connects people with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. Participation is project-based.\n What this opportunity involves\n We're looking for participants based in the EU to record a short set of videos at home for a smart TV AI project. There is no prior expe",
-      "vista": "2026-12-08T17:27:37.462Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "No es un encargo creativo: piden participantes que se graben en casa para entrenar IA, con un iPhone 15 Pro o superior que no sabemos si tienes.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1795,
-          "salida": 656,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.044635,
-        "generada": "2026-12-08T17:27:36.582Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
