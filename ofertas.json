@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-12T12:14:43.648Z",
+  "actualizado": "2026-12-12T13:00:15.533Z",
   "ofertas": [
+    {
+      "id": "587323",
+      "tipo": "FREELANCE",
+      "titulo": "Hard-Shell Jacket Graphics for BORN Technical Outerwear Brand",
+      "presupuesto": "100–250 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587323/Hard-Shell-Jacket-Graphics-for-BORN-Technical-Outerwear-Brand",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Ben Clark",
+      "solicitantes": 20,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Hey, I’m developing BORN, a new technical outerwear brand initially focused on freeride skiing, and I need a freelance graphic designer to create distinctive graphics for our first hard-shell jacket or technical fleece. I have a relatively small starting budget and would like to build a relationship with an independent designer rather than an agency. The artwork should combine experimental streetwear influences, photographic manipulation, and technical outdoor apparel, delivering bold, high-quality visuals that stand apart from traditional ski brands. I have initial concepts, visual references, and a clear brand direction ready to develop into professional, production-ready graphics. Please share relevant work and your potential rates.\n– Production-ready graphic artwork for BORN’s first hard-shell ski jacket\n– Professional design files prepared for technical outerwear manufacturing\nIndependent freelance designer preferred over an agency; should provide relevant portfolio work and discuss rates.\nExperimental streetwear-inspired, bold, photographic manipulation, and technical outdoor apparel-focused.\nThe brand is initially focused on freeride skiing and has existing concepts, visual references, and a defined creative direction.",
+      "vista": "2026-12-12T13:00:15.533Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chwscv1xWwH2V3ZFyJe5C\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-12T13:00:14.055Z"
+      }
+    },
+    {
+      "id": "587305",
+      "tipo": "FREELANCE",
+      "titulo": "CPG Brand Development",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587305/CPG-Brand-Development",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Jace Hollern",
+      "solicitantes": 33,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I’m looking for someone to help me develop branding for my CPG business. I need a cohesive brand direction that supports the product and its market presence.\n– Cohesive CPG brand identity direction\n– Core visual branding assets for product market presence",
+      "vista": "2026-12-12T13:00:15.533Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwscwT2i8CSdn5vFjJ9W\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-12T13:00:14.392Z"
+      }
+    },
     {
       "id": "375001",
       "tipo": "FULLTIME",
@@ -2211,65 +2255,6 @@
         },
         "costeUSD": 0.027769400000000003,
         "generada": "2026-12-10T13:01:49.494Z"
-      }
-    },
-    {
-      "id": "374223",
-      "tipo": "FULLTIME",
-      "titulo": "UXUI Designer",
-      "presupuesto": "12.000–15.000 USD/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/374223/UXUI-Designer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Whoah Labs",
-      "contacto": "Leena Bakooree",
-      "solicitantes": 11,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "About Whoah Labs: Whoah Labs is a fully remote, forward-thinking technology company dedicated to revolutionizing iGaming. We pride ourselves on fostering innovation and delivering high-quality online gaming solutions to our clients across the globe. We are growing fast and looking for a creative gaming artist who shares our passion for gaming, innovation, and intuitive design. What you will do ● Design game lobbies, gameplay screens, menus, and onboarding flows for mobile and desktop. ● Build wireframes and interactive prototypes in Figma, and work with developers through release. ● Create game logos, thumbnails, banners, and other promotional graphics. What you will bring ● A portfolio showing both game UI/UX and graphic design work. ● Strong Figma skills, including Auto Layout, components, and prototyping. ● Hands-on experience with ChatGPT, Claude or similar AI tools and a willingness to use them regularly to explore concepts, refine designs, and review player flows. ● Good written and spoken English for day-to-day remote collaboration and clear in-game copy",
-      "vista": "2026-12-10T13:01:56.931Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Sueldo de 12.000–15.000 USD/año a jornada completa, unos 6–7 USD/h, por debajo del mínimo de 8 USD/h; además pide un portfolio de UI/UX de juegos que Leo no tiene.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 618,
-          "salida": 582,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.015085399999999999,
-        "generada": "2026-12-10T13:01:55.642Z"
-      }
-    },
-    {
-      "id": "374349",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374349/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-10T12:23:18.843Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
