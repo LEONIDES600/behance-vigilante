@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-12T01:03:56.055Z",
+  "actualizado": "2026-12-12T02:07:34.092Z",
   "ofertas": [
+    {
+      "id": "587215",
+      "tipo": "FREELANCE",
+      "titulo": "Logo and Brand Identity Design for a New Smoking Paper Line",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587215/Logo-and-Brand-Identity-Design-for-a-New-Smoking-Paper-Line",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T02:07:34.092Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587191",
       "tipo": "FREELANCE",
@@ -2217,26 +2237,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-10T09:32:51.354Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374759",
-      "tipo": "FULLTIME",
-      "titulo": "Meta Ads Creative Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374759/Meta-Ads-Creative-Graphic-Designer",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-10T08:34:14.831Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
