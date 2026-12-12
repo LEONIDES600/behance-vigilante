@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-12T16:28:38.199Z",
+  "actualizado": "2026-12-12T18:35:43.691Z",
   "ofertas": [
+    {
+      "id": "375037",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375037/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T18:35:43.691Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587393",
       "tipo": "FREELANCE",
@@ -2197,45 +2217,6 @@
         },
         "costeUSD": 0.013609399999999999,
         "generada": "2026-12-10T13:01:22.100Z"
-      }
-    },
-    {
-      "id": "586529",
-      "tipo": "FREELANCE",
-      "titulo": "Character Design Project",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586529/Character-Design-Project",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Philemon Gesk",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Ich suche einen Charakterdesigner für ein Character-Design-Projekt mit einem Budget von 250 EUR. Bitte erstellen Sie eine eigenständige Charakterillustration. Im Stil spätes 19. Jh.\nEs soll für Thumbnails und Logos eines Podcasts dienen.\n1. Charackter: Holmberg; älterer, dicklicher Privatdetektiv, etwas grummelig und versessen. Mit Mütze und Lupe und Schnautzbart.\n2. Charackter: von Wendt; schlank, vollbärtig. gut gekleidet. Monockel, Gehstock, graues Haar. gewitzt, freundlich.\n– Eine ausgearbeitete Charakterillustration\n– Finales digitales Charakterdesign in einem gängigen Bildformat",
-      "vista": "2026-12-10T13:01:56.931Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Ilustración de dos personajes de época para un pódcast: Leo puede entregarla, pero no tiene ninguna pieza igual, así que se ofrece una muestra antes de cobrar.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "media",
-        "texto": "Hi Philemon,\nHolmberg and von Wendt make a great late-19th-century duo: the stout, grumpy detective with cap, magnifier and moustache next to the slim, grey-bearded gentleman with monocle and cane.\nI'm Leo, creative director at LeoVisual.nl. Before you pay anything, I'll send you a rough sketch of both characters side by side so you can check the period style.\nThen I'd refine faces and costumes, finish one detailed illustration, and make sure it still reads well when cropped for thumbnails and a logo.\nPrice: 250 USD, 50% upfront, delivery in 2–5 days, 2 rounds of changes.\nShould the logo version show both characters, or only their faces?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 250,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 655,
-          "salida": 1499,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0335734,
-        "generada": "2026-12-10T13:01:37.543Z"
       }
     }
   ]
