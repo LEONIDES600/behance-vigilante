@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-12T11:15:54.077Z",
+  "actualizado": "2026-12-12T13:12:54.231Z",
   "ofertas": [
+    {
+      "id": "168619",
+      "tipo": "FULL_TIME",
+      "titulo": "Test Automation Engineer",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/168619-test-automation-engineer",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "Lingaro",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. \n What you'll be doing\n Develop comprehensive test plans based on project requirements and specifications. Work with stakeholders to define testing scope, objectives, and strategies.  \n Create detailed and effective test cases covering various scenarios, edge cases, and user workflows. Ensure test cases align with business requirements and acceptance criteria.  \n Execute automated te",
+      "vista": "2026-12-12T13:12:54.231Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwtassHiRYb8ee4zadSC\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-12T13:12:53.237Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-2413773022",
       "tipo": "CONTRACTOR",
@@ -3249,46 +3272,6 @@
         },
         "costeUSD": 0.042207,
         "generada": "2026-12-09T17:56:33.520Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "laude/jobs/experto-a-en-diseno-y-optimizacion-ran-5g-ia-cloud",
-      "tipo": "FULL_TIME",
-      "titulo": "Experto/a en Diseño y Optimización RAN (5G/IA/Cloud)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/laude/jobs/experto-a-en-diseno-y-optimizacion-ran-5g-ia-cloud?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "LAUDE",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "¿Te apasiona la evolución de las redes móviles y quieres trabajar en la intersección entre telecomunicaciones, Inteligencia Artificial y automatización?\n Buscamos un/a Experto/a en Diseño y Optimización RAN para liderar iniciativas innovadoras en tecnologías 5G, Machine Learning, IA Generativa y soluciones cloud aplicadas a la optimización de redes.\n Formarás parte de un entorno internacional y altamente tecnológico, participando en la definición y desarrollo de soluciones software de nueva generación para servicios avanzados de diseño y optimización de redes radio.\n ¿Qué harás?\n Liderar y guiar a los equipos de desarrollo desde la perspectiva del dominio NDO/RAN.\n Definir frameworks y algoritmos de optimización de red (NDO) con impacto real para clientes.\n Evaluar resultados de modelos y ",
-      "vista": "2026-12-09T17:56:43.905Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Puesto de ingeniería de telecomunicaciones RAN/5G que exige más de 10 años, titulación técnica y Python avanzado; no encaja con el perfil de Leo.",
-        "categoria": "OTRO",
-        "idioma": "es",
-        "carga": "alta",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1917,
-          "salida": 307,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.0147814,
-        "generada": "2026-12-09T17:56:38.651Z"
       },
       "fuente": "himalayas"
     }
