@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-12T13:00:15.533Z",
+  "actualizado": "2026-12-12T16:28:38.199Z",
   "ofertas": [
+    {
+      "id": "587393",
+      "tipo": "FREELANCE",
+      "titulo": "Criacao de Banners e Identidade Visual Completa",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587393/Criacao-de-Banners-e-Identidade-Visual-Completa",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T16:28:38.199Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587323",
       "tipo": "FREELANCE",
@@ -2216,45 +2236,6 @@
         },
         "costeUSD": 0.0335734,
         "generada": "2026-12-10T13:01:37.543Z"
-      }
-    },
-    {
-      "id": "586507",
-      "tipo": "FREELANCE",
-      "titulo": "Instagram Post Design for a Premium Niche Perfume Brand",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586507/Instagram-Post-Design-for-a-Premium-Niche-Perfume-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Mubasheer Majeed M V",
-      "solicitantes": 49,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need an Instagram post designed for an aesthetic premium niche perfume brand. The brand currently has four products, which should be represented appropriately in the post design.\n– Instagram post design featuring the premium niche perfume brand and its four products\n– Social-media-ready final artwork\nAesthetic, premium, niche fragrance branding.\nThe brand currently offers four products.",
-      "vista": "2026-12-10T13:01:56.931Z",
-      "carta": {
-        "decision": "enviar",
-        "motivo": "Es un post de Instagram para una marca de producto, encaja con diseño gráfico para redes; es remoto y el presupuesto está bien.",
-        "categoria": "CREATIVO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "Hi Mubasheer!\nA premium niche perfume brand needs a post where all four bottles feel like one collection, with space, light and texture doing the work instead of loud graphics.\nI'm Leo Gómez, creative director at LeoVisual.nl. My approach: a quiet, editorial layout, the four products arranged by height and tone, one consistent light direction and minimal type in your brand font.\nBefore you pay anything, I'll send you one rough layout direction with your four bottles placed in it.\nPrice: 500 USD, 50% upfront, delivery in 2–5 days, 2 rounds of revisions, final artwork ready for Instagram.\nWhich mood are you after for the brand: dark and moody, or light and minimal?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–5 días",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 509,
-          "salida": 1238,
-          "cacheLeida": 4867,
-          "cacheEscrita": 0
-        },
-        "costeUSD": 0.027769400000000003,
-        "generada": "2026-12-10T13:01:49.494Z"
       }
     }
   ]
