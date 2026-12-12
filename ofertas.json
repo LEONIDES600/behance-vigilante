@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-12T07:18:12.035Z",
+  "actualizado": "2026-12-12T12:14:43.648Z",
   "ofertas": [
+    {
+      "id": "375001",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375001/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-12T12:14:43.648Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "374903",
       "tipo": "FULLTIME",
@@ -2238,26 +2258,6 @@
       "titulo": "Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374349/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-10T12:23:18.843Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "346705",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic design",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/346705/Graphic-design",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
