@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-13T17:38:19.333Z",
+  "actualizado": "2026-12-13T19:40:02.539Z",
   "ofertas": [
+    {
+      "id": "clarity-formerly-hiive/jobs/business-consultant-ai",
+      "tipo": "FULL_TIME",
+      "titulo": "Business Consultant (AI)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/clarity-formerly-hiive/jobs/business-consultant-ai?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Latvia",
+      "empresa": "Clarity (formerly Hiive)",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "RECUIREMENTS\n Business consulting expertise (2+ years), ideally in manufacturing or distribution.\n Hands-on GenAI, AI agents experience.\n Strong workshop leading and stakeholder management skills (up to C-level).\n Fluent Business English.\n Nice to have: SAP Business AI / Joule experience.\n RESPONSIBILITIES\n Run L2C workshops; capture problems, bottlenecks, opportunities.\n Target process and AI use cases (quotes, orders, PO/invoice matching).\n Set KPI baselines and build business cases.\n Presales demos, proposals, RFP answers.\n Turn needs into specs for AI implementation.\n Create reusable assets, case studies, articles.\n Work responsibly with AI to deliver efficiently.\n Originally posted on Himalayas",
+      "vista": "2026-12-13T19:40:02.539Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzHv1KUCgho4tELgswZf\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T19:40:00.914Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "babel-audio/jobs/spanish-conversation-partner-ai-training-grabacion-de-conversaciones-grupale",
+      "tipo": "CONTRACTOR",
+      "titulo": "Spanish Conversation Partner (AI Training) - Grabación de conversaciones grupale",
+      "presupuesto": "7–17,5 USD/h",
+      "enlace": "https://himalayas.app/companies/babel-audio/jobs/spanish-conversation-partner-ai-training-grabacion-de-conversaciones-grupale?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Mexico, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United States",
+      "empresa": "Babel Audio",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "## Sobre Babel Audio \n Babel Audio colabora con empresas tecnológicas líderes para recopilar datos de voz de alta calidad con los que se entrena la próxima generación de IA. Junto con miles de participantes de todo el mundo, grabamos conversaciones reales entre personas para que la IA comprenda mejor a la gente y se comunique mejor con ella.\n ## Sobre el proyecto\n En este proyecto participarás en conversaciones breves en grupo, en español, con otras personas hispanohablantes. Las conversaciones se graban y el grupo elige un tema cotidiano de nuestra lista.\n Por ejemplo, podrías hablar de:\n - Comida - Viajes - Música - Cine\n No hay guion ni personajes, y no tienes que actuar. Participas desde casa y lo importante es que la conversación sea animada y natural: escuchar, reaccionar, intervenir",
+      "vista": "2026-12-13T19:40:02.539Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzHv3aAEYrmZoH6mACUy\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T19:40:01.436Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "actura-partners-gmbh/jobs/junior-product-builder-ai-automation",
+      "tipo": "FULL_TIME",
+      "titulo": "Junior Product Builder - AI & Automation",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/actura-partners-gmbh/jobs/junior-product-builder-ai-automation?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Actura Partners GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Über uns\n Actura ist ein spezialisierter Dienstleister im Gesundheitswesen – von Kliniken für Kliniken. Wir übernehmen operative Verantwortung in den Bereichen Prozessmanagement, Personal, Einkauf, Controlling, Buchhaltung, Marketing, IT und Management. Unser Ansatz ist pragmatisch und ergebnisorientiert: Nicht die Beratung, sondern die direkte Umsetzung steht im Mittelpunkt. Mit einem erfahrenen Team aus dem Gesundheitswesen helfen wir Krankenhäusern, wirtschaftlich zukunftsfähig zu werden – gemeinsam, pragmatisch und erfolgsgetrieben.\n Dein Impact\n Wir suchen keinen klassischen Softwareentwickler. \nWir suchen jemanden, der Geschäftsmodelle, Prozesse und Zahlen versteht – und moderne AI-, Automation- und Development-Tools nutzt, um daraus funktionierende digitale Lösungen zu bauen.\nAI und",
+      "vista": "2026-12-13T19:40:02.539Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzHv4eeA2Zz7c7czfYUB\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T19:40:01.692Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "moyasar-financial-company/jobs/ui-ux-designer",
       "tipo": "FULL_TIME",
@@ -2255,92 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVcc8akL2wrca429B7\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-10T22:43:41.255Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-2800198224",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-2800198224?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Belize",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-10T22:43:44.298Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVdrXqghsJqQbtK3gz\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-10T22:43:41.556Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "rws-group/jobs/ai-language-evaluators-spanish-dominican-republic",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Language Evaluators - Spanish (Dominican Republic)",
-      "presupuesto": "14 USD/h",
-      "enlace": "https://himalayas.app/companies/rws-group/jobs/ai-language-evaluators-spanish-dominican-republic?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Dominican Republic",
-      "empresa": "RWS Group",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Spanish (Dominican Republic). \n Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences.\n Job Type: Freelance\n Location: Work from home\n Work Schedule: Approximately 1.5 hours total per participant\n Start Date: Immediately\n End Date: Late December\n Qualification Requirement: Completion of an Intake Survey\n Tools Required: No special software or platform access needed; all surveys are completed via Google Forms\n Rate: USD 14/h\n What You'll Do\n The role involves participating in a ",
-      "vista": "2026-12-10T20:41:06.009Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chth9LokZkDdK9HffxbFZ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-10T20:41:04.848Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-156413452",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-156413452?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Hungary",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-10T18:36:55.317Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "Pagan 5 USD por hora de vídeo aceptada (por debajo del mínimo de 8 USD/h) y es grabar datos para entrenar IA, no trabajo creativo.",
-        "categoria": "OTRO",
-        "idioma": "en",
-        "carga": "baja",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1249,
-          "salida": 367,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.036671,
-        "generada": "2026-12-10T18:36:54.252Z"
       },
       "fuente": "himalayas"
     }
