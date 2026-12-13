@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-13T19:40:02.539Z",
+  "actualizado": "2026-12-13T21:42:26.323Z",
   "ofertas": [
+    {
+      "id": "italian-itinerary/jobs/ai-marketing-research-internship",
+      "tipo": "INTERN",
+      "titulo": "AI Marketing & Research Internship",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/italian-itinerary/jobs/ai-marketing-research-internship?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Italy",
+      "empresa": "Italian Itinerary",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Italian Itinerary is offering a dynamic internship opportunity for undergraduate and graduate students passionate about digital marketing, market research, and AI integration within the travel design industry. This role presents a chance to delve into the vibrant landscape of Italian slow travel while gaining practical, portfolio-worthy experience.\n Role Overview\n The AI Marketing & Research Intern will focus on strengthening Italian Itinerary 's online presence and positioning — improving our Google Business Profile and social visibility, increasing engagement, and conducting niche market research that generates new creative marketing ideas and better ways to promote content we already have.\n Primary Duties & Responsibilities:\n Digital Positioning & Online Presence: \n Research and help op",
+      "vista": "2026-12-13T21:42:26.323Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzTFNLLzxTAGbh73KQMi\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T21:42:24.958Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "grab-global-resource-advisory-board/jobs/digital-engagement-insights-specialist-voluntary",
+      "tipo": "VOLUNTEER",
+      "titulo": "Digital Engagement & Insights Specialist (Voluntary)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/grab-global-resource-advisory-board/jobs/digital-engagement-insights-specialist-voluntary?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador, Greenland, Grenada, Guadeloupe, Guatemala, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "GRAB Global Resource Advisory Board",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the Role\n GRAB (Global Resource Advisory Board) is a not-for-profit platform championing gender-balanced global innovation by matching startups with Tier 1 MBA talent. We are seeking a proactive, data-savvy Digital Engagement & Insights Specialist to help shape and amplify our digital voice, especially on LinkedIn and across strategic ecosystems.\n This volunteer role will strengthen GRAB’s thought leadership, digital presence, and engagement, while directly supporting our mission.\n Key Responsibilities\n Performance Tracking & Optimization.\n Monitor LinkedIn & website analytics.\n Identify engagement patterns and deliver actionable insights.\n Track KPIs for content performance and audience growth.\n Strategic Engagement & Thought Leadership\n Track ecosystem conversations to identify str",
+      "vista": "2026-12-13T21:42:26.323Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzTFQJAT5yqQFQEzxVBK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T21:42:25.415Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "lxera/jobs/digital-marketing-specialist",
+      "tipo": "CONTRACTOR",
+      "titulo": "Digital Marketing Specialist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/lxera/jobs/digital-marketing-specialist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kosovo, Kuwait, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Russian Federation, San Marino, Saudi Arabia, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Turkey, Ukraine, United Arab Emirates, United Kingdom, Yemen, Åland Islands",
+      "empresa": "Lxera",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the company\n LXERA is a next-gen learning and innovation platform built for organizations committed to digital capability, innovation, and measurable skill growth. We go beyond traditional LMSs and LXPs by combining AI-personalized learning journeys, real-time behavioral nudges, and an innovation sandbox — all in one seamless experience.\n About the Role\n Qualifications:\n Bachelor's degree in Marketing, Business, or a related field.\n 2+ years of experience in digital marketing, preferably in the SaaS ecosystem.\n Strong understanding of digital marketing tactics, including social media advertising, content creation, and email marketing.\n Background with digital marketing tools, including Google Ads, LinkedIn Ads, and email marketing platforms.\n Excellent written and verbal communicatio",
+      "vista": "2026-12-13T21:42:26.323Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzTFRTcPXofazQHhWJGm\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T21:42:25.690Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "clarity-formerly-hiive/jobs/business-consultant-ai",
       "tipo": "FULL_TIME",
@@ -2255,75 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chu1kQ2oJSKyjevP52S2J\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T00:45:03.200Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "1138828",
-      "tipo": "REMOTE",
-      "titulo": "Hadley Designs — Amazon Marketplace Manager",
-      "presupuesto": "",
-      "enlace": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Hadley Designs",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "amazon exec marketing virtual assistant sales ecommerce full time Urgent Hiring. Applications are reviewed on a rolling basis. The selection process may take up to 4 weeks, but early applicants are strongly encouraged. Own Your Catalog Like a Business, and Win on Amazon. Hadley Designs is seeking an Amazon Marketplace Manager to take full ownership of a multi-million dollar group of our products on Amazon, as the product manager, the merchandiser, and the CEO of that catalog. This is a high-impact role for an e-commerce brand builder who brings real judgment, reads a market quickly, and knows how to grow net profit, not just sales. You will report to the leader of our Amazon channel and work as part of a small, high-performing Amazon team. While this role operates deeply within Amazon, we ",
-      "vista": "2026-12-11T00:03:03.004Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtxYYmykEtFeUb5d2vRR\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T00:03:01.997Z"
-      },
-      "fuente": "remoteok"
-    },
-    {
-      "id": "fdj-united/jobs/social-media-manager-finland",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Media Manager - Finland",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/fdj-united/jobs/social-media-manager-finland?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Finland",
-      "empresa": "FDJ United",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "The Social Media Manager will play a key role in executing our social media strategy, reporting directly to the Head of Social Strategy. This position requires a strategic thinker with a passion for sports and gaming, capable of developing innovative content that aligns with our brand and engages our target customers.\n For this role, the successful candidate will require fluency in the Finnish language as well as possess a strong understanding of the local sporting landscape, social trends and culture.\n Key Responsibilities:\n Execute the approved social media strategy and content calendar across all OBG brands.\n Ensure a consistent, engaging, and brand-aligned presence on all platforms.\n Plan, schedule, and publish posts that drive impressions and engagement while supporting specific campa",
-      "vista": "2026-12-10T22:43:44.297Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVbLixYcvLiqzdSJEG\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-10T22:43:40.964Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "experience-it/jobs/community-manager-in-mit-deutsch-c1-c2",
-      "tipo": "CONTRACTOR",
-      "titulo": "Community Manager/in mit Deutsch C1-C2",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/experience-it/jobs/community-manager-in-mit-deutsch-c1-c2?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Experience IT",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Brennst du für Social Media und kannst professionell auf Deutsch kommunizieren? Wir suchen eine/n freiberufliche/n Community Manager/in mit sehr hohem Deutschniveau (mindestens C1) zur Betreuung von ca. 25 kleinen und mittleren deutschen Unternehmen aus verschiedenen Branchen.\n Aufgaben:\n Planung, Erstellung und Veröffentlichung von Inhalten auf Deutsch für Instagram, Facebook und LinkedIn.\n Tägliche Interaktion mit der Community sowie Beantwortung von Nachrichten und Kommentaren.\n Analyse von Kennzahlen und Erstellung monatlicher Berichte.\n Entwicklung von Strategien zur Steigerung der Sichtbarkeit und des Engagements.\n Rahmenbedingungen:\n 100 % remote Arbeit.\n Flexible Arbeitszeiten, monatliche Zusammenarbeit.\n Freiberuflicher Vertrag.\n Vergütung nach Erfahrung und Vereinbarung.\n Wenn du",
-      "vista": "2026-12-10T22:43:44.298Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtrVcc8akL2wrca429B7\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-10T22:43:41.255Z"
       },
       "fuente": "himalayas"
     }
