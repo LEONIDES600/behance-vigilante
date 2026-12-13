@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-13T17:54:10.642Z",
+  "actualizado": "2026-12-13T19:01:07.811Z",
   "ofertas": [
+    {
+      "id": "587675",
+      "tipo": "FREELANCE",
+      "titulo": "Graphic Design Portfolio Creation",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587675/Graphic-Design-Portfolio-Creation",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "fatma khalfallah",
+      "solicitantes": 27,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need a professional portfolio created to showcase my graphic design work. The portfolio should present my projects clearly and effectively for potential clients or employers.\n– Professionally designed portfolio showcasing graphic design projects\n– Editable portfolio file suitable for sharing with clients or employers\ndifferent",
+      "vista": "2026-12-13T19:01:07.811Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzEww9QQReW8CCrFyL7x\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T19:01:06.603Z"
+      }
+    },
+    {
+      "id": "587653",
+      "tipo": "FREELANCE",
+      "titulo": "Stylized 3D Assets for the Marcians Cartoon Mobile Space Game",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587653/Stylized-3D-Assets-for-the-Marcians-Cartoon-Mobile-Space-Game",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Jordi Ciurana",
+      "solicitantes": 6,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We're building Marcians, a playable mobile space game, and need a 3D artist for a paid test followed by ongoing per-asset work if the visual style is a strong fit. The paid test includes two buildings, one ship, one troop, and a short style sheet; subsequent assets may include building upgrades, ships, troops, planets, and post-launch content. We want bright, polished, stylized low-poly game assets with chunky toy-like proportions, strong mobile-readable silhouettes, saturated colors, soft shading, and friendly sci-fi details. Please send a portfolio featuring stylized low-poly game pieces.\n– Paid test assets: two stylized 3D buildings, one ship, and one troop\n– Short visual style sheet for the test assets\n– Ongoing engine-ready, stylized low-poly game assets such as building upgrades, ships, troops, and planets\nArtist rather than solely a modeler, with mobile-game experience and shipped or engine-ready work. Must communicate in English or Spanish; Catalan is valued. Portfolio should include stylized low-poly game pieces.\nCartoony, playful, stylized low-poly 3D with rounded bouncy forms, chunky toy-like proportions, strong silhouettes, clean saturated colors, soft shading, and optimistic friendly sci-fi details. Avoid medieval, fantasy, dark, gritty, realistic, high-poly, noisy, or overly detailed aesthetics.\nAssets must read clearly from a high, top-down mobile camera angle. Building upgrades should visibly grow, gain components, and appear shinier across levels.",
+      "vista": "2026-12-13T19:01:07.811Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzEwxrqPEvKqapJ34cJh\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-13T19:01:07.001Z"
+      }
+    },
     {
       "id": "587705",
       "tipo": "FREELANCE",
@@ -2073,48 +2117,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQJE8DXcatdsdyi533\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T07:00:48.338Z"
-      }
-    },
-    {
-      "id": "586817",
-      "tipo": "FREELANCE",
-      "titulo": "Diseño de Presentación Animada para Webinar Regional sobre Tendencias de Consumo",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586817/Diseno-de-Presentacion-Animada-para-Webinar-Regional-sobre-Tendencias-de-Consumo",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "UNIMER, empresa de investigación de mercados",
-      "contacto": "Guido Romeo [PA]",
-      "solicitantes": 20,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "En UNIMER buscamos un/a diseñador/a freelance, preferentemente de Argentina, Colombia o Costa Rica para crear una presentación creativa y de alto impacto visual para un webinar regional sobre tendencias de consumo el 27 de enero de 2027. Queremos superar el formato corporativo tradicional mediante storytelling visual, diseño contemporáneo, animaciones, transiciones, elementos en movimiento y visualizaciones creativas de datos e insights. Proporcionaremos el contenido, los resultados de investigación y la identidad visual del evento. Necesitamos una presentación PowerPoint editable con animaciones funcionales para una exposición en vivo.\n– Presentación de PowerPoint editable para un webinar regional sobre tendencias de consumo\n– Animaciones, transiciones y elementos en movimiento funcionales para una exposición en vivo\n– Visualizaciones creativas de datos e insights alineadas con la identidad visual del evento\nProfesional creativo/a, preferentemente ubicado/a en Argentina, Colombia o Costa rica con portfolio de presentaciones animadas. Debe compartir disponibilidad y tarifas de referencia.\nVisual atractivo, contemporáneo y de alto impacto, con storytelling visual y recursos dinámicos para mantener la atención de la audiencia.",
-      "vista": "2026-12-11T07:00:49.904Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQKyJMXzPdtUWuZkQz\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T07:00:48.768Z"
-      }
-    },
-    {
-      "id": "374853",
-      "tipo": "FULLTIME",
-      "titulo": "Junior Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374853/Junior-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T05:11:59.430Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
