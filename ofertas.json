@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-13T19:01:07.811Z",
+  "actualizado": "2026-12-13T21:10:28.994Z",
   "ofertas": [
+    {
+      "id": "587741",
+      "tipo": "FREELANCE",
+      "titulo": "Pitch Deck Design for a TV Series",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587741/Pitch-Deck-Design-for-a-TV-Series",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-13T21:10:28.994Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587675",
       "tipo": "FREELANCE",
@@ -2095,28 +2115,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQFsV12Fw1NVJVQYBZ\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T07:00:47.786Z"
-      }
-    },
-    {
-      "id": "586819",
-      "tipo": "FREELANCE",
-      "titulo": "Rive State Machine Design",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586819/Rive-State-Machine-Design",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Shadi Alkhazendar",
-      "solicitantes": 14,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to create a Rive State Machine for an interactive animation project. The work should include configuring the state machine and its animation logic in Rive.\n– Configured Rive State Machine with animation states and transitions\n– Editable Rive project file",
-      "vista": "2026-12-11T07:00:49.904Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQJE8DXcatdsdyi533\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T07:00:48.338Z"
       }
     }
   ]
