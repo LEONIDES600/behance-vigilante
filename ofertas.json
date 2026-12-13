@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-13T13:00:09.634Z",
+  "actualizado": "2026-12-13T13:34:33.568Z",
   "ofertas": [
+    {
+      "id": "375059",
+      "tipo": "FULLTIME",
+      "titulo": "Marketing Graphic Designer Full Time",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375059/Marketing-Graphic-Designer-Full-Time",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-13T13:34:33.568Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587645",
       "tipo": "FREELANCE",
@@ -2083,26 +2103,6 @@
       "titulo": "Video Editing Lead Lider de Edicion de Video con IA (Remoto)",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374849/Video-Editing-Lead-Lider-de-Edicion-de-Video-con-IA-(Remoto)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T03:03:57.651Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374847",
-      "tipo": "FULLTIME",
-      "titulo": "Master Video Editor Bilingual (English Spanish)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374847/Master-Video-Editor-Bilingual-(English-Spanish)",
       "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
