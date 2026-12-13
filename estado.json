@@ -1,21 +1,21 @@
 {
   "version": "v3.5 · 20/11/2026",
-  "actualizado": "2026-12-13T21:17:54.472Z",
-  "ultimaPasadaConDatos": "2026-12-13T21:17:54.077Z",
+  "actualizado": "2026-12-13T21:48:37.323Z",
+  "ultimaPasadaConDatos": "2026-12-13T21:48:36.971Z",
   "ciegoDesde": null,
   "proxyBehance": "jina",
-  "pasadas": 46498,
+  "pasadas": 46527,
   "hoy": {
     "fecha": "2026-12-13",
-    "nuevas": 589,
+    "nuevas": 604,
     "alto": 13,
-    "medio": 45,
-    "bajo": 23,
-    "no": 186,
+    "medio": 48,
+    "bajo": 24,
+    "no": 192,
     "enCola": 17,
-    "enMundo": 41,
+    "enMundo": 44,
     "cartas": 0,
-    "cartasError": 51,
+    "cartasError": 54,
     "cartasSinDescripcion": 5,
     "costeCartasUSD": 0,
     "filtroTrampa": 0,
@@ -25,8 +25,8 @@
   "behance": {
     "buzon": "configurado",
     "ultimoLatidoVigia": "2026-12-13T19:11:29.459Z",
-    "ultimoDato": "2026-12-13T21:15:50.559Z",
-    "sondaPausadaHasta": "2026-12-13T21:44:28.716Z",
+    "ultimoDato": "2026-12-13T21:47:35.217Z",
+    "sondaPausadaHasta": "2026-12-13T22:44:29.624Z",
     "avisoEnviado": false
   },
   "fuentes": {
@@ -58,7 +58,7 @@
     "himalayas": {
       "fallosSeguidos": 0,
       "pausadaHasta": null,
-      "ultimaConsulta": "2026-12-13T19:39:57.020Z"
+      "ultimaConsulta": "2026-12-13T21:42:07.981Z"
     }
   }
 }
