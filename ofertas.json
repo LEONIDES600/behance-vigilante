@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-13T07:00:33.191Z",
+  "actualizado": "2026-12-13T08:17:01.138Z",
   "ofertas": [
+    {
+      "id": "587583",
+      "tipo": "FREELANCE",
+      "titulo": "Website Redesign",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587583/Website-Redesign",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-13T08:17:01.138Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587531",
       "tipo": "FREELANCE",
@@ -2085,45 +2105,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "560211",
-      "tipo": "FREELANCE",
-      "titulo": "Shopify Storefront Developer",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/560211/Shopify-Storefront-Developer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Hân Pham",
-      "solicitantes": 38,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "You’ll build a botanical ecom store on Shopify from a finished design and brand direction. \nPages: Home, one Collection with all 13 pieces, 13 Product pages, About, Contact, FAQ, shipping, returns and legal pages, 404, search, cart. Minimal navigation.\nWe provide the brief, brand guidelines, page structure, content and visual references. You provide the engineering: theme setup, custom sections, performance and a clean handover.\n• Using Atelier theme set up to the brand: colour schemes, header, footer, cart, product page blocks. \n• Custom fonts. The display typeface and a second font must be self-hosted or loaded properly, mapped to all theme text, with fallbacks. Please explain how you do this without breaking theme updates.\n• Product import for 13 products with variants and metafields (height, dimensions, material, finish). \n• Shopify Markets for NL, BE and DE, in EUR. Languages: Dutch and English, with separate URLs per language. \n• Tax, shipping and payment configuration\n• Cookie consent: configure Shopify's EU consent banner correctly (opt-in for tracking). \n• SEO basics: page titles, descriptions, alt text, clean structured data through Markets.\n• Transactional email styling and a brand-voiced search, 404 and empty states (we supply the text).\nand Technical supporting when connect official shopify integrations\nMobile first. Most visitors come from Instagram, Meta ads and Pinterest. Testing must include the Instagram and Facebook in-app browsers on iOS and Android, plus ",
-      "vista": "2026-12-10T19:02:34.122Z",
-      "carta": {
-        "decision": "dudosa",
-        "motivo": "Es montaje web pero en Shopify, que no está en su portfolio; se envía ofreciendo una muestra con las fuentes antes de cobrar.",
-        "categoria": "WEB",
-        "idioma": "en",
-        "carga": "alta",
-        "texto": "Hi Hân!\nA 13-piece botanical store with NL/EN URLs, Markets for NL, BE and DE, and checks in the Instagram and Facebook in-app browsers: a clear, well-scoped build.\nhttps://www.behance.net/gallery/257281965/3D-Scroll-Websites-11-Worlds-You-Scroll-Through\nFonts: files in Shopify Files, @font-face in a separate CSS asset, mapped to the theme font variables with fallbacks, so core Atelier files stay untouched through updates.\nBefore you pay anything, I'll set up your two fonts on a test Atelier theme and send you a preview.\nSteps: staging homepage and one product page for your approval, then the full build, setup and a short test report.\n500 USD, 50% upfront, 2–3 weeks, 2 rounds of changes.\nAre the variants and metafields for the 13 products already in a spreadsheet?\nbehance.net/leostudiocreative · leovisual.nl\nLeo Gómez · LeoVisual.nl",
-        "precioUSD": 500,
-        "anticipoPct": 50,
-        "plazo": "2–3 semanas",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "claude-opus-5-5",
-        "tokens": {
-          "entrada": 1028,
-          "salida": 2489,
-          "cacheLeida": 0,
-          "cacheEscrita": 4867
-        },
-        "costeUSD": 0.078227,
-        "generada": "2026-12-10T19:01:31.340Z"
       }
     }
   ]
