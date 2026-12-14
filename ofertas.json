@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-14T04:48:55.046Z",
+  "actualizado": "2026-12-14T06:59:57.313Z",
   "ofertas": [
+    {
+      "id": "587809",
+      "tipo": "FREELANCE",
+      "titulo": "Freelance Brand And Web Design Services",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587809/Freelance-Brand-And-Web-Design-Services",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm looking for a freelance brand and web designer to support my brand identity and website design needs.\nI’m looking for a designer to create a clean, typography-led identity for Aspire 360, my independent marketing consultancy, and a simple portfolio website built around two client case studies. I like how Aaron McGuire’s Function Health case study makes the thinking behind the work easy to follow. Please share one identity project and one website or case study you designed, along with your fee and timeline for each phase.",
+      "vista": "2026-12-14T06:59:57.313Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1BmBumFWrZ4FBQvUf5E\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T06:59:56.022Z"
+      }
+    },
+    {
+      "id": "587773",
+      "tipo": "FREELANCE",
+      "titulo": "Premium Photo Booth Rental Website UI/UX Redesign",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587773/Premium-Photo-Booth-Rental-Website-UIUX-Redesign",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Expressions Photo Booth",
+      "contacto": "",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I need an experienced website UI/UX designer and creative art director to redesign my premium photo booth rental website. Strong expertise in customer journeys, visual hierarchy, strategic content placement, conversion optimization, responsive design, and Figma is essential. I want an original, high-end result comparable to PictureAve, Pixster, and Majestic Photobooth.",
+      "vista": "2026-12-14T06:59:57.313Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1BmFKtTExHtffQsZcdY\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T06:59:56.815Z"
+      }
+    },
     {
       "id": "371801",
       "tipo": "FULLTIME",
@@ -2067,48 +2111,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "366139",
-      "tipo": "FULLTIME",
-      "titulo": "Mid Level Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/366139/Mid-Level-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T07:19:02.900Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "586959",
-      "tipo": "FREELANCE",
-      "titulo": "Faceless YouTube Exposé Video Production",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586959/Faceless-YouTube-Expos-Video-Production",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Ayabongt Gmail",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a creator to produce faceless YouTube videos focused on exposé-style content. My budget is around $350, and I need engaging videos that clearly present the topic without an on-camera host.\n– Faceless YouTube exposé-style video\n– Edited final video ready for YouTube publishing\nThe videos should use a faceless presentation format and focus on exposé content.",
-      "vista": "2026-12-11T07:00:49.904Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQ4HiXBqjwdsyuHXZQ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T07:00:45.094Z"
       }
     }
   ]
