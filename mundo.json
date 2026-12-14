@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-14T09:50:27.047Z",
+  "actualizado": "2026-12-14T11:42:20.236Z",
   "ofertas": [
+    {
+      "id": "168902",
+      "tipo": "FULL_TIME",
+      "titulo": "Head of People AI & Automation",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/168902-head-of-people-ai-automation",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Finland,  UK",
+      "empresa": "AlphaSense",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About AlphaSense : \n AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to n",
+      "vista": "2026-12-14T11:42:20.236Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («candidates based in the united states»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-14T11:42:19.322Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "the-ad-gency-gmbh/jobs/creative-designer",
       "tipo": "FULL_TIME",
@@ -2301,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvcuGDqJzpACpdJ5G3Bd\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T21:06:37.859Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-5194257318",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-5194257318?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Dominican Republic",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-11T21:06:39.261Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvcuK3kQm6hrvS3Li77u\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T21:06:38.519Z"
       },
       "fuente": "himalayas"
     }
