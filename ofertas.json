@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T03:45:37.965Z",
+  "actualizado": "2026-12-14T04:48:55.046Z",
   "ofertas": [
+    {
+      "id": "371801",
+      "tipo": "FULLTIME",
+      "titulo": "Motion Graphic Artist",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/371801/Motion-Graphic-Artist",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T04:48:55.046Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "371301",
       "tipo": "FULLTIME",
@@ -2089,28 +2109,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQ4HiXBqjwdsyuHXZQ\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T07:00:45.094Z"
-      }
-    },
-    {
-      "id": "586909",
-      "tipo": "FREELANCE",
-      "titulo": "SEO Consultant Job in India",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586909/SEO-Consultant-Job-in-India",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "My Advisers",
-      "contacto": "Biswajit Barman",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Freelance SEO Specialist – Technical SEO, Website Fixing & Lead Generation (Remote)\nCompany: My Advisers\nIndustry: Web Development & Digital Marketing\nJob Type: Freelance / Independent Contractor\nWork Mode: 100% Remote\nCompensation: Performance-Based\nEarning Potential: Up to USD 500 per Month\nFixed Salary: No fixed monthly salary\nAbout My Advisers\nMy Advisers is a web development and digital marketing agency in India, providing custom website development, mobile application development, SEO services, digital marketing, paid advertising, and technology consulting solutions.\nWe help startups, SMEs, entrepreneurs, and businesses strengthen their digital presence through practical, technology-driven solutions.\nWe are expanding our freelance team and inviting skilled SEO professionals to collaborate with us on website SEO fixing, technical optimisation, search engine visibility improvements, and qualified business lead generation.\nJob Description\nWe are looking for knowledgeable, analytical, and result-oriented freelance SEO specialists who can identify website optimisation issues, conduct SEO audits, implement effective fixes, and generate potential business leads for our SEO services.\nThis is a remote, performance-based freelance opportunity suitable for independent SEO consultants, WordPress SEO experts, digital marketing professionals, and experienced freelancers.\nKey Responsibilities\n1. Technical SEO & Website Fixing\n- Conduct comprehensive website SEO audits.\n- Identify craw",
-      "vista": "2026-12-11T07:00:49.904Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQBADnQ65iwFGeUPcF\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T07:00:46.698Z"
       }
     }
   ]
