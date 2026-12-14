@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T17:28:00.629Z",
+  "actualizado": "2026-12-14T18:32:14.520Z",
   "ofertas": [
+    {
+      "id": "588171",
+      "tipo": "FREELANCE",
+      "titulo": "Online Graphic Design Tutoring for a Child",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/588171/Online-Graphic-Design-Tutoring-for-a-Child",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T18:32:14.520Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588093",
       "tipo": "FREELANCE",
@@ -2103,28 +2123,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqSWHTLQoqiLPcdKff\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T13:00:33.610Z"
-      }
-    },
-    {
-      "id": "587023",
-      "tipo": "FREELANCE",
-      "titulo": "Cohesive Brand Identity, Packaging, and Dining Design for a Pet Café",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587023/Cohesive-Brand-Identity-Packaging-and-Dining-Design-for-a-Pet-Caf",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Dristi Wadhawan",
-      "solicitantes": 37,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for an illustrator to refresh the visual identity for our pet café. I need cohesive branding, packaging design, and designs for dining-related materials that create a consistent customer experience.\n– Cohesive illustrated brand identity for the pet friendly café\n– Packaging design concepts aligned with the refreshed brand\n– Branded designs for dining-related café materials\nAn illustrator with experience creating cohesive hospitality or food-service branding and packaging designs.\nThe project is a small revamp focused on creating a unified visual identity across packaging and dining touchpoints.",
-      "vista": "2026-12-11T13:00:37.100Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqXLWVqe8HVU8XXSxw\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T13:00:34.737Z"
       }
     }
   ]
