@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-14T13:00:33.853Z",
+  "actualizado": "2026-12-14T13:01:51.212Z",
   "ofertas": [
+    {
+      "id": "587943",
+      "tipo": "FREELANCE",
+      "titulo": "Social Media Graphic Design",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587943/Social-Media-Graphic-Design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Alla Tabeleva",
+      "solicitantes": 7,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Ищем дизайнера для личного блога фаундера о технологиях и AI\nНужно разработать единый визуальный стиль блога, в котором автор простым языком рассказывает о новых AI-стартапах, крупных сделках, оценках компаний и ключевых фигурах Кремниевой долины. Дизайн должен поддерживать подачу автора и помогать раскрывать каждую тему\nЧто предстоит делать:\n- Создавать обложки для Reels, которые привлекают внимание и передают тему ролика.\n- Оформлять карусели: превращать сложные идеи в понятные и увлекательные визуальные истории.\n- Разрабатывать оформление Reels: типографику, графику, субтитры и другие визуальные элементы.",
+      "vista": "2026-12-14T13:01:51.211Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fMnKJDb51cbRQdr8is\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T13:01:49.482Z"
+      }
+    },
+    {
+      "id": "587917",
+      "tipo": "FREELANCE",
+      "titulo": "Web design & development",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587917/Web-design-development",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Mariah F",
+      "solicitantes": 47,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Website design and development for a venture capital firm\nWe're an early-stage VC fund looking for a designer to design and build our new website. We want a sleek, modern, art-first site with bold typography, generous whitespace and purposeful motion, one that stands apart from the template look most funds use while staying effortless to navigate on mobile and desktop.\nScope covers UX and visual design for 5–7 pages in Figma, followed by a responsive build in Framer (preferred) or Webflow, with a CMS for portfolio companies and articles.\nYou should have live websites you've designed and built yourself, ideally for tech, fintech or investment firms, and a clear visual point of view.\nBudget: up to ₹50,000, flexible for the right portfolio.\nTo apply, send two or three live sites, your timeline and your quote.",
+      "vista": "2026-12-14T13:01:51.211Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fMqVJNoHe6Q7K3Ldur\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T13:01:50.226Z"
+      }
+    },
     {
       "id": "587991",
       "tipo": "FREELANCE",
@@ -2083,50 +2127,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqYVhhc51VufgMdCEp\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T13:00:35.008Z"
-      }
-    },
-    {
-      "id": "587013",
-      "tipo": "FREELANCE",
-      "titulo": "Christmas Dinner Event (Theme: The Great Gatsby)",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587013/Christmas-Dinner-Event-(Theme-The-Great-Gatsby)",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Kiara Naemi Prado Marrero",
-      "solicitantes": 24,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Looking for a talented and creative graphic designer to help me develop a visually captivating, high-end event proposal for an exclusive NYE celebration aboard a luxury yacht in Dubai. The event concept, THE GREAT 2027, is inspired by The Great Gatsby, embracing the glamour, extravagance and timeless elegance of the Roaring Twenties, with a contemporary luxury twist. I already have a clear vision and numerous ideas for the event. However, I need someone with a strong creative eye who can help me translate those ideas into a cohesive, visually compelling and professionally designed presentation for my client. The presentation should include: event Concept & Storytelling, event Flow, Food & Beverage, Entertainment Proposals,Moodboards, Invitation Design, Decoration & Styling, Guest Experience, Midnight Celebration.I'm looking for a creative collaborator who can bring my ideas to life through visual storytelling, creating a bespoke luxury dossier rather than a conventional presentation.",
-      "vista": "2026-12-11T13:00:37.100Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqaAuTbhUEimu42Vro\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T13:00:35.400Z"
-      }
-    },
-    {
-      "id": "586985",
-      "tipo": "FREELANCE",
-      "titulo": "Brand kit for a QSR",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586985/Brand-kit-for-a-QSR",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Asharib Aftab",
-      "solicitantes": 44,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m currently working on launching Matchbox, a chicken sandwich QSR in Lahore, Pakistan. \nI’m looking for a designer to work on the brand identity, packaging and storefront signage. We’re aiming to launch in mid-January, so it’s a fairly time-sensitive project, with packaging artwork ideally finalised by end of December.\nI have a detailed brief and visual references ready to share.",
-      "vista": "2026-12-11T13:00:37.100Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqbRK3ZwFGcNefv6B4\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T13:00:35.708Z"
       }
     }
   ]
