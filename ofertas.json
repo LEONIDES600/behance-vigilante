@@ -1,6 +1,226 @@
 {
-  "actualizado": "2026-12-14T19:00:59.353Z",
+  "actualizado": "2026-12-14T20:34:06.737Z",
   "ofertas": [
+    {
+      "id": "375099",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375099/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375077",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media Manager",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375077/Social-Media-Manager",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375065",
+      "tipo": "FULLTIME",
+      "titulo": "Video editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375065/Video-editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375053",
+      "tipo": "FULLTIME",
+      "titulo": "Junior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375053/Junior-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375025",
+      "tipo": "FULLTIME",
+      "titulo": "creative graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375025/creative-graphic-designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375011",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375011/Graphic-designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374989",
+      "tipo": "FULLTIME",
+      "titulo": "senior graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374989/senior-graphic-designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374985",
+      "tipo": "FULLTIME",
+      "titulo": "Digital Marketing Executive cum Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374985/Digital-Marketing-Executive-cum-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374983",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374983/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374977",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374977/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "374975",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/374975/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T20:34:06.737Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588197",
       "tipo": "FREELANCE",
@@ -1909,236 +2129,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-12T05:55:10.902Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587215",
-      "tipo": "FREELANCE",
-      "titulo": "Logo and Brand Identity Design for a New Smoking Paper Line",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/587215/Logo-and-Brand-Identity-Design-for-a-New-Smoking-Paper-Line",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T02:07:34.092Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587191",
-      "tipo": "FREELANCE",
-      "titulo": "Professional Logo and Branding Design for USA and Europe Based Companies",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/587191/Professional-Logo-and-Branding-Design-for-USA-and-Europe-Based-Companies",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T01:03:56.055Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374953",
-      "tipo": "FULLTIME",
-      "titulo": "Web Designer Content Creator (Foreign Nationals Welcome)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374953/Web-Designer-Content-Creator-(Foreign-Nationals-Welcome)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T01:03:56.055Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587189",
-      "tipo": "FREELANCE",
-      "titulo": "Personalizacion Ilustrada para Pagina Web de Anime",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/587189/Personalizacion-Ilustrada-para-Pagina-Web-de-Anime",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T00:00:25.575Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587163",
-      "tipo": "FREELANCE",
-      "titulo": "2D Frame-by-Frame Animation Project",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587163/2D-Frame-by-Frame-Animation-Project",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Stealth Raider",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a 2D frame-by-frame animator to create hand-drawn animation for my project. The work requires strong traditional animation skills and the ability to produce smooth, expressive motion.\n– Completed 2D frame-by-frame animation sequences\n– Animation files or rendered video output\nAnimator with demonstrated 2D frame-by-frame animation skills and a relevant portfolio.\nHand-drawn 2D frame-by-frame animation.",
-      "vista": "2026-12-11T20:48:39.277Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvbXc4hL9mmnwebiSrAg\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T20:48:37.230Z"
-      }
-    },
-    {
-      "id": "587159",
-      "tipo": "FREELANCE",
-      "titulo": "Fine Art Website Design and Creative Direction for a Multidisciplinary Artist",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587159/Fine-Art-Website-Design-and-Creative-Direction-for-a-Multidisciplinary-Artist",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Art of 1ness",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for fine art website design and creative direction for my multidisciplinary art practice. The site should present my work through a cohesive, artist-focused visual experience.\n– Artist portfolio website design with key pages and layouts\n– Creative direction for a cohesive visual presentation of the multidisciplinary practice\nFine art, artist-focused, and cohesive.\nBuilt using Shopify custom theme, WhiteWall integration for POD order fulfillment, catalog of 144 photographs, section for 144 POD poems, section for selling and listening to music,",
-      "vista": "2026-12-11T20:48:39.277Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvbXePrTQfmP6v53YEDU\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T20:48:37.772Z"
-      }
-    },
-    {
-      "id": "587145",
-      "tipo": "FREELANCE",
-      "titulo": "AI Agent Company Character Design for Seven Business Roles",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587145/AI-Agent-Company-Character-Design-for-Seven-Business-Roles",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "hossein tootoonchy",
-      "solicitantes": 14,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Hello, I need a set of matching characters for an AI agent company that automates work for clients. The set should include seven business-role characters, such as a CEO and CMO, with a consistent visual approach across the full group.\n– Seven cohesive character designs representing AI-agent business roles, including CEO and CMO characters\n– Final character artwork in a consistent visual style suitable for the company’s client-automation offering\nConsistent, cohesive character set.\nThe characters represent AI agents used to automate work for clients.",
-      "vista": "2026-12-11T20:48:39.277Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvbXhaqCJjWModaKJ3xC\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T20:48:38.518Z"
-      }
-    },
-    {
-      "id": "587141",
-      "tipo": "FREELANCE",
-      "titulo": "Branding and Identity Design for a Home-Furnishing Nonprofit",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587141/Branding-and-Identity-Design-for-a-Home-Furnishing-Nonprofit",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Nicholas Huffman",
-      "solicitantes": 20,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for branding and identity design for a nonprofit that helps furnish homes for people in need. The visual identity should communicate the organization’s mission and support its community-focused work.\n– Brand identity concept for the nonprofit\n– Core visual identity assets, including logo, color palette, and typography\nThe nonprofit’s mission is to help furnish homes for people in need.",
-      "vista": "2026-12-11T18:59:58.381Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvTEvT6MGvBadHnWA1Rw\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T18:59:56.343Z"
-      }
-    },
-    {
-      "id": "587097",
-      "tipo": "FREELANCE",
-      "titulo": "Sosyal Medya Reklam Ajansı İçin Videographer",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587097/Sosyal-Medya-Reklam-Ajans-cin-Videographer",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Media Crew Production",
-      "contacto": "Mehmet Aslan",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Sosyal medya reklam ajansım için video prodüksiyon çalışmalarını yürütecek bir videographer arıyorum. Reklam odaklı sosyal medya video içeriklerinin hazırlanmasına destek vermesini istiyorum.\n– Sosyal medya reklamları için video içeriklerinin çekimi ve düzenlenmesi\n– Yayınlanmaya hazır video dosyalarının teslimi\n- Belirli projelerde kurgu dışında çekimlerin yapılması",
-      "vista": "2026-12-11T18:59:58.381Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvTF1PFciaVCVt3DcvnW\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T18:59:57.493Z"
-      }
-    },
-    {
-      "id": "374921",
-      "tipo": "FULLTIME",
-      "titulo": "AI Video Editor Editora de anuncios con IA (Remoto)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374921/AI-Video-Editor-Editora-de-anuncios-con-IA-(Remoto)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T15:17:05.522Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374905",
-      "tipo": "FULLTIME",
-      "titulo": "MID LEVEL GRAPHIC DESIGNER",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374905/MID-LEVEL-GRAPHIC-DESIGNER",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T13:04:12.537Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
