@@ -1,6 +1,50 @@
 {
-  "actualizado": "2026-12-14T06:59:57.313Z",
+  "actualizado": "2026-12-14T07:01:15.769Z",
   "ofertas": [
+    {
+      "id": "587735",
+      "tipo": "FREELANCE",
+      "titulo": "EP Artwork Design for CD, Vinyl, and Digital Release",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587735/EP-Artwork-Design-for-CD-Vinyl-and-Digital-Release",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Arnau Brichs",
+      "solicitantes": 7,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "Looking for artwork for my EP across CD, vinyl, and digital formats. My budget is €250, and I need the completed design within four days. The scope includes covers and inner sleeves for the physical releases, plus a digital cover.\n– EP cover artwork adapted for CD and vinyl formats\n– Inner sleeve artwork for the physical release\n– Digital EP cover artwork\nThe artwork must be prepared for both physical CD and vinyl packaging as well as digital distribution. Style: electronic, jazz, IDM, classical, instrumental music. Mood: relaxed, chill out, experimental, positive.",
+      "vista": "2026-12-14T07:01:15.769Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1BrzeGEgd9eLN51dZHs\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T07:01:14.780Z"
+      }
+    },
+    {
+      "id": "587679",
+      "tipo": "FREELANCE",
+      "titulo": "Agency Logo Design",
+      "presupuesto": "500–1000 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/587679/Agency-Logo-Design",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "David Parker",
+      "solicitantes": 42,
+      "cierraEnDias": 13,
+      "dondeSolicitar": "",
+      "descripcion": "I need a logo designer to create an agency mark for our business. The logo should provide a clear, professional visual identity for the agency.\n– Primary agency logo/mark\n– Final logo files in suitable digital formats",
+      "vista": "2026-12-14T07:01:15.769Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1Bs2e5Bo7dmWW2Xf5FU\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T07:01:15.245Z"
+      }
+    },
     {
       "id": "587809",
       "tipo": "FREELANCE",
@@ -2059,46 +2103,6 @@
       "titulo": "Social Media Designer Content Lead (Arabic English)",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374503/Social-Media-Designer-Content-Lead-(Arabic-English)",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T12:05:06.661Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374491",
-      "tipo": "FULLTIME",
-      "titulo": "Digital Designer and Developer (Web UI UX E commerce and AI Solutions)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374491/Digital-Designer-and-Developer-(Web-UI-UX-E-commerce-and-AI-Solutions)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T12:05:06.661Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374473",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer (Social Media)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374473/Graphic-Designer-(Social-Media)",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
