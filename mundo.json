@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-14T13:54:26.217Z",
+  "actualizado": "2026-12-14T15:57:40.156Z",
   "ofertas": [
+    {
+      "id": "venon-solutions/jobs/1043-marketing-operations-coordinator",
+      "tipo": "CONTRACTOR",
+      "titulo": "#1043 - Marketing Operations Coordinator",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/venon-solutions/jobs/1043-marketing-operations-coordinator?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Venon Solutions",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Job Opportunity only available for professionals located in Latin America.\n We are looking for a detail-oriented Marketing Operations Coordinator to join our team in a fully remote position. The ideal candidate will have a strong background in marketing technology and processes, an analytical mindset, and the ability to keep the marketing engine running efficiently behind the scenes.\n This role requires someone who can work independently, manage multiple systems and workflows, and collaborate with different team members while maintaining data accuracy and process consistency.\n Requirements:\n At least 3 years of professional experience in marketing operations, marketing automation, or a similar role.\n Advanced English proficiency (B2–C1), with strong written and verbal communication skills.",
+      "vista": "2026-12-14T15:57:40.156Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1tmPMcJmdDqZ3ebqaCf\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T15:57:38.390Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "brandneo-gmbh/jobs/senior-social-media-manager-in-m-w-d",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Social Media Manager:in (m/w/d)",
+      "presupuesto": "50.010–62.000 EUR/año",
+      "enlace": "https://himalayas.app/companies/brandneo-gmbh/jobs/senior-social-media-manager-in-m-w-d?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "brandneo GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Wir sind eine Social-first Kreativagentur mit Standorten in Dortmund und Hamburg. Seit 2019 entwickeln wir starke Inhalte und Kampagnen für große Marken, NGOs und ambitionierte Startups - immer dort, wo Menschen wirklich aufmerksam sind: in Social Media.\n Unsere Stärke liegt in kreativer Markenkommunikation, relevanten Stories und datengetriebenen Entscheidungen. Wir denken Content nicht als Beiwerk, sondern als Herzstück moderner Markenführung.\n Werde als Senior Social Media Manager:in (m/w/d) Teil unseres Teams und entwickle mit uns Social Content, der nicht nur gut aussieht, sondern wirkt.\n Aufgaben\n Du brennst für digitale Kommunikationsstrategien, hast ein Händchen für Viralität und kennst jeden digitalen Trend. Du hast ein Gespür für Zielgruppen und relevanten Content? Dann join the ",
+      "vista": "2026-12-14T15:57:40.156Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1tmRrvvkNZf5TdUqjUM\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T15:57:38.973Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "elavate/jobs/dtc-lead-video-editor-europe",
+      "tipo": "FULL_TIME",
+      "titulo": "DTC Lead Video Editor (Europe)",
+      "presupuesto": "60.000–70.000 GBP/año",
+      "enlace": "https://himalayas.app/companies/elavate/jobs/dtc-lead-video-editor-europe?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Elavate",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "The role at a glance\n We're hiring a DTC Lead Video Editor to lead and develop our team of 15 performance video editors, so every editor gets better every month and our ads keep winning.\n Role: DTC Lead Video Editor\n Salary: £60,000 - £70,000 base, depending on experience\n Location: Remote-first, based anywhere in Europe\n Hours: Full-time, flexible\n Reports to: Alex, our founder\n About Elavate \n Elavate is a UK multi-collagen brand for women 40+, built to help them feel like themselves again through menopause and beyond.\n We launched in 2024 and have grown into one of the fastest-growing DTC brands in the UK. We're fully bootstrapped and have grown almost entirely through performance ads.\n It started when our founder, Alex, got fed up of buying his mum overpriced, low-quality, bad-tasting ",
+      "vista": "2026-12-14T15:57:40.156Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1tmT37tYyGdWvH7d9S5\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T15:57:39.249Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "moderna/jobs/senior-manager-customer-engagement-lead",
       "tipo": "FULL_TIME",
@@ -2268,75 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwFqM1kf49N1J4NoaMeU\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T05:10:57.097Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-2013029845",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-2013029845?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Bolivia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T05:10:57.935Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwFqNEgiJ4Yc4m8KMjwH\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T05:10:57.382Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "hire-hangar/jobs/video-editor-youtube-podcast-content",
-      "tipo": "FULL_TIME",
-      "titulo": "Video Editor (YouTube & Podcast Content)",
-      "presupuesto": "800–1500 USD/mes",
-      "enlace": "https://himalayas.app/companies/hire-hangar/jobs/video-editor-youtube-podcast-content?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Argentina, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, South Africa, Uruguay",
-      "empresa": "Hire Hangar",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.\n Job Title: Video Editor (YouTube & Podcast Content)\n Location: Remote\n Time Zone: US Time Zones (EST–PST)\n Role Overview\n We are seeking a Junior Video Editor with hands-on experience editing YouTube videos and podcast content. This role is ideal for an early-career editor who understands modern YouTube-style storytelling, pacing, and audience retention , and who actively uses emerging AI -powered tools to enhance editing speed, quality, and creativity. You will work closely with content creators, producers, and marketers to turn long-form and short-form recordings into polished, engaging video content optimized for digital platforms.\n Key Responsibilities\n Edit long-form YouTube videos and vid",
-      "vista": "2026-12-12T03:10:21.911Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw6dwhC7AaqZMdiCio2H\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T03:10:21.026Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-9724392001",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-9724392001?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Jamaica",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T01:09:27.556Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvwR9s2563ukR9VjfuRk\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T01:09:26.130Z"
       },
       "fuente": "himalayas"
     }
