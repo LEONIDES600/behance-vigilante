@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T07:54:08.268Z",
+  "actualizado": "2026-12-14T10:06:58.080Z",
   "ofertas": [
+    {
+      "id": "375127",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media Designer Tech AI Founders Personal Brand",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375127/Social-Media-Designer-Tech-AI-Founders-Personal-Brand",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T10:06:58.080Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587851",
       "tipo": "FREELANCE",
@@ -2084,26 +2104,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374539/Video-Animator-Motion-Designer-(Premiere-Pro-After-Effects)",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T12:05:06.661Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374537",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer with 3D animation",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374537/Graphic-Designer-with-3D-animation",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
