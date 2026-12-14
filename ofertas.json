@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T00:25:07.439Z",
+  "actualizado": "2026-12-14T03:45:37.965Z",
   "ofertas": [
+    {
+      "id": "371301",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/371301/Senior-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T03:45:37.965Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587783",
       "tipo": "FREELANCE",
@@ -2091,28 +2111,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQBADnQ65iwFGeUPcF\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T07:00:46.698Z"
-      }
-    },
-    {
-      "id": "586899",
-      "tipo": "FREELANCE",
-      "titulo": "Edição de Vídeos, Cortes e Shorts",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586899/Edicao-de-Videos-Cortes-e-Shorts",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Diogo Gomes",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Estou procurando um editor de vídeo para criar cortes e shorts a partir do meu conteúdo. Preciso de edições dinâmicas e prontas para publicação em formatos curtos e longos.\n– Vídeos longos editados a partir do conteúdo fornecido\n– Cortes e shorts prontos para publicação",
-      "vista": "2026-12-11T07:00:49.904Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQCb3i19hkD2uqGtkt\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T07:00:47.031Z"
       }
     }
   ]
