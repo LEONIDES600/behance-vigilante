@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T20:59:42.251Z",
+  "actualizado": "2026-12-14T21:42:15.547Z",
   "ofertas": [
+    {
+      "id": "588291",
+      "tipo": "FREELANCE",
+      "titulo": "Brand identity and logo design for an arts consultancy",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/588291/Brand-identity-and-logo-design-for-an-arts-consultancy",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T21:42:15.547Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375189",
       "tipo": "FULLTIME",
@@ -2101,26 +2121,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374969/Senior-Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T07:03:09.146Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374963",
-      "tipo": "FULLTIME",
-      "titulo": "Social Media Content Intern (Reels TikTok)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374963/Social-Media-Content-Intern-(Reels-TikTok)",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
