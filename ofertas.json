@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-13T21:10:28.994Z",
+  "actualizado": "2026-12-14T00:25:07.439Z",
   "ofertas": [
+    {
+      "id": "587783",
+      "tipo": "FREELANCE",
+      "titulo": "Short Form Video Editing Services",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587783/Short-Form-Video-Editing-Services",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T00:25:07.439Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587741",
       "tipo": "FREELANCE",
@@ -2093,28 +2113,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQCb3i19hkD2uqGtkt\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T07:00:47.031Z"
-      }
-    },
-    {
-      "id": "586831",
-      "tipo": "FREELANCE",
-      "titulo": "Kurumsal Kimlik Tasarımı",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/586831/Kurumsal-Kimlik-Tasarm",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Adem Filizkaya",
-      "solicitantes": 23,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Logo, e-mail kartvizit ve antet için kurumsal kimlik tasarımı yapılacak. İnternet sitesi yaptıracağım ve bunun için kurumsal kimlik tasarımı istediler. En başta logo tasarımı gerekli. Bununla birlikte logoyu kullanabileceğim mail imzası, kartvizit ve antet için uyarlanmasını istiyorum. Geri dönüş yapabilirseniz sevinirim",
-      "vista": "2026-12-11T07:00:49.904Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuWQFsV12Fw1NVJVQYBZ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T07:00:47.786Z"
       }
     }
   ]
