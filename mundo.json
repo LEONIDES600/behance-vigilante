@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-14T05:47:13.128Z",
+  "actualizado": "2026-12-14T06:24:02.913Z",
   "ofertas": [
+    {
+      "id": "161936",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Scientist (LATAM)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/161936-ai-scientist-latam",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "LATAM",
+      "empresa": "TRM Labs",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Build a Safer World.\n TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\n TRM Labs provides AI-powered intelligence solutions, including our AI investigations platform Ardence, that help public and private sector agencies investigate and disrupt crime and global security threats. At TRM, you'll join a mission-driven, fast-paced team made up of experts in law enforcement, data science, engineering, and financial intelligence, tackling complex global challenges daily.\n As an AI Scientist on our ",
+      "vista": "2026-12-14T06:24:02.913Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci192Q7J13AznBDssyCSQ\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T06:24:01.898Z"
+      },
+      "fuente": "jobicy"
+    },
+    {
+      "id": "155227",
+      "tipo": "CONTRACT",
+      "titulo": "Content Designer | LATAM",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/155227-content-designer-latam",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "LATAM",
+      "empresa": "Fueled",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location : Remote – Central or South America (Open to applicants anywhere in Central or South America)\n Fueled is a leading digital strategy, design, and engineering agency. We are a 300+ person team that has designed and built hundreds of digital products and experiences for brands like Google, Apple, The New York Times, ESPN, Victoria’s Secret, MGM Resorts, Albertsons, and CLEAR.\n As a Senior Content Designer at Fueled, you’ll bring clarity to complex product experiences through thoughtful, strategic content design. You’ll partner closely with design, product, and engineering teams to shape content systems that scale by moving beyond copy to define structure, meaning, and user understanding across digital products.\n Intentionally remote, our team thrives in a culture that values flexibil",
+      "vista": "2026-12-14T06:24:02.913Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci192RxB57FPPReWucDa4\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T06:24:02.326Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "alegra/jobs/creative-specialist-ai-first",
       "tipo": "FULL_TIME",
@@ -2265,52 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChupJixazfZPFAt6jfSAT\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-11T10:55:35.522Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-8828639585",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-8828639585?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Antigua and Barbuda",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-11T10:55:37.437Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChupJmnk4avgLpsFywfme\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T10:55:36.188Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "welo-global/jobs/multilingual-ai-quality-specialist",
-      "tipo": "TEMPORARY",
-      "titulo": "Multilingual AI Quality Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/welo-global/jobs/multilingual-ai-quality-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France, Germany, Greece, Ireland, Italy, Romania, Spain, United Kingdom",
-      "empresa": "Welo Global",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Welocalize\n Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale.\n Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and human expertise to coordinate content workflows across the lifecycle, improving speed, scalability, and operational control for global enterprises. These solutions operate within a secure and compliant e",
-      "vista": "2026-12-11T10:55:37.437Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChupJoXQzM8zuhcN1TJt3\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T10:55:36.590Z"
       },
       "fuente": "himalayas"
     }
