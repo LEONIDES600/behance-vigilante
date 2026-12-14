@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-14T11:42:20.236Z",
+  "actualizado": "2026-12-14T11:52:53.457Z",
   "ofertas": [
+    {
+      "id": "kittyspout/jobs/ai-video-editor",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Video Editor",
+      "presupuesto": "1500–3000 USD/mes",
+      "enlace": "https://himalayas.app/companies/kittyspout/jobs/ai-video-editor?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "India, Pakistan, Philippines, Poland, Romania, Ukraine",
+      "empresa": "KittySpout",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "KittySpout / DoggySpout is looking for an AI Video Editor to join our team! You will turn our strategists' briefs and storyboards into finished, high-performing video ads for Meta, with 4 openers on every ad . You build AI-first with your own dialed-in AI workflow: you direct an AI agent like Claude Code or Codex from the first image to the final cut, and it runs the image, video, voice and music tools (Higgsfield, Sume, VidLab, ElevenLabs, Suno or similar) for you.\n We spend $2,000,000+ per month on Meta , so your edits reach millions of people and you see fast what works. We are looking for a junior to mid-level editor with a portfolio of DTC direct-response ads made with AI. We are looking for people who already have their own dialed-in AI workflow, not someone who copy-pastes a brief i",
+      "vista": "2026-12-14T11:52:53.457Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1a6qEg3cDx5BFC7XvjE\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T11:52:52.572Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "168902",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvwRD4mMKrTNZLgtSjrA\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T01:09:26.874Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-3846531345",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-3846531345?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Fiji",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-11T21:06:39.261Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvcuGDqJzpACpdJ5G3Bd\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T21:06:37.859Z"
       },
       "fuente": "himalayas"
     }
