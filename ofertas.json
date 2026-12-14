@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T07:01:15.769Z",
+  "actualizado": "2026-12-14T07:54:08.268Z",
   "ofertas": [
+    {
+      "id": "587851",
+      "tipo": "FREELANCE",
+      "titulo": "brand identity",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/587851/brand-identity",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T07:54:08.268Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "587735",
       "tipo": "FREELANCE",
@@ -2083,26 +2103,6 @@
       "titulo": "Graphic Designer with 3D animation",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374537/Graphic-Designer-with-3D-animation",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T12:05:06.661Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374503",
-      "tipo": "FULLTIME",
-      "titulo": "Social Media Designer Content Lead (Arabic English)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374503/Social-Media-Designer-Content-Lead-(Arabic-English)",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
