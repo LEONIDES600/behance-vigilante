@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-14T11:52:53.457Z",
+  "actualizado": "2026-12-14T13:54:26.217Z",
   "ofertas": [
+    {
+      "id": "moderna/jobs/senior-manager-customer-engagement-lead",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Manager, Customer Engagement Lead",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/moderna/jobs/senior-manager-customer-engagement-lead?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Moderna",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "If you’re interested in this role, please apply in English and include an English version of your Resume/CV.\n The Role:\n Joining Moderna means advancing mRNA science to transform medicine. Work with exceptional global teams on a broad pipeline and build a career that makes a real difference for patients.\n As Senior Manager, Customer Engagement Lead, reporting to the Director, Customer Engagement Lead, you will lead strategic and operational customer engagement in a remote role covering Spain, building market awareness, account insights and engagement strategies for Moderna ’s respiratory vaccine portfolio and future products. You will contribute to public procurement and tendering, regional stakeholder engagement and vaccination campaign implementation, identifying and coordinating respons",
+      "vista": "2026-12-14T13:54:26.217Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1jNPqgi1ke7j4NxUisa\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T13:54:25.078Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "wavestone/jobs/stage-en-conseil-cto-advisory-coder-avec-l-ia-nouvelles-frontieres-du-develop",
+      "tipo": "INTERN",
+      "titulo": "Stage en conseil CTO Advisory – Coder avec l’IA, nouvelles frontières du dévelop",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/wavestone/jobs/stage-en-conseil-cto-advisory-coder-avec-l-ia-nouvelles-frontieres-du-develop?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Switzerland",
+      "empresa": "Wavestone",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Entreprises et particuliers sont touchés de plein fouet par la révolution de l’intelligence artificielle et notamment l’intelligence artificielle générative (GenIA) proposant une capacité unique de création de contenus. \n Ses capacités ont rapidement été étendues à la génération de code, permettant ainsi d’optimiser de manière importante le temps de développement de logiciels. De l’utilisation personnelle à des produits d’entreprises, l’IA est aujourd’hui présente dans une grande partie des activités du développeur. \n Tout comme les autres métiers dans la création (notamment artistique), le métier de développeur se retrouve ainsi radicalement impacté par l’essor de ces technologies. \n Ainsi, ce stage devra apporter des éléments de réponse à la problématique suivante :  \n L’Intelligence art",
+      "vista": "2026-12-14T13:54:26.217Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1jNRfLME8kcWoozQgep\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T13:54:25.504Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "kittyspout/jobs/ai-video-editor",
       "tipo": "FULL_TIME",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvwR9s2563ukR9VjfuRk\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T01:09:26.130Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-6796859282",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-6796859282?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Kazakhstan",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T01:09:27.556Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvwRC5DmEzcZ5XNWpLVX\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T01:09:26.644Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "bybit/jobs/senior-creative-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Creative Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/bybit/jobs/senior-creative-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "Bybit",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Us\n Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual custom",
-      "vista": "2026-12-12T01:09:27.557Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvwRD4mMKrTNZLgtSjrA\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T01:09:26.874Z"
       },
       "fuente": "himalayas"
     }
