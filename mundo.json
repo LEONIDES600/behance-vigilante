@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-13T21:42:26.323Z",
+  "actualizado": "2026-12-14T03:45:39.796Z",
   "ofertas": [
+    {
+      "id": "westwind-partners/jobs/acquisitions-manager-us-commercial-real-estate-part-time",
+      "tipo": "PART_TIME",
+      "titulo": "Acquisitions Manager, US Commercial Real Estate (Part-Time)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/westwind-partners/jobs/acquisitions-manager-us-commercial-real-estate-part-time?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "WestWind Partners",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "WestWind Partners buys value-add industrial and retail buildings across the US. I’m hiring an acquisitions manager who knows how to work up a deal and is great on the phone with brokers and owners.\n It’s part-time now, with a path to full-time. Remote, during US Eastern business hours, paid hourly, with commissions and a share of the profits on deals on top of that.\n You must already know how to read a rent roll and an operating statement, build NOI, use cap rates, account for capex and lease rollover, structure seller financing and negotiate a letter of intent. We’ll teach you our system and our pricing formula. Speaking Spanish is a plus.\n How to apply: email the address below within 3 days, with a subject line that starts with the word BROKER, and include:\n Your resume or LinkedIn\n A de",
+      "vista": "2026-12-14T03:45:39.796Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzvwnYPMa2JGuZ3cyP7D\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T03:45:37.458Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "italian-itinerary/jobs/ai-marketing-research-internship",
       "tipo": "INTERN",
@@ -2301,29 +2324,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-11T04:50:30.875Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mira/jobs/video-editor-ads-full-time-remote",
-      "tipo": "CONTRACTOR",
-      "titulo": "Video Editor (Ads, Full time, Remote)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mira/jobs/video-editor-ads-full-time-remote?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Portugal",
-      "empresa": "Mira",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the position\n We are looking for a Video Editor to help us scale Mira 's paid-social ads on TikTok, YouTube and Meta. You'll take creator and UGC footage and turn it into ad variants we can launch and test every week. The ideal candidate is experienced in short-form UGC ad editing, cutting openings that stop the scroll in the first 3 seconds, and delivering steady volume to platform specs.\n If you want to challenge yourself at a high-growth startup and make a difference for women's health, please join us!\n Details:\n The role is a remote, freelance position paid per video, with flexible working hours and occasional overlap with the US team. We start at around 40–60 videos a month, with a possible move to full-time based on performance.\n Responsibilities:\n Edit raw creator and UGC foot",
-      "vista": "2026-12-11T00:45:04.454Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chu1kQ2oJSKyjevP52S2J\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T00:45:03.200Z"
       },
       "fuente": "himalayas"
     }
