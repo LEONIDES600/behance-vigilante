@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-14T18:00:11.768Z",
+  "actualizado": "2026-12-14T20:02:59.510Z",
   "ofertas": [
+    {
+      "id": "elavate/jobs/content-coordinator-video-ads-europe",
+      "tipo": "FULL_TIME",
+      "titulo": "Content Coordinator - Video Ads (Europe)",
+      "presupuesto": "40.000–52.000 EUR/año",
+      "enlace": "https://himalayas.app/companies/elavate/jobs/content-coordinator-video-ads-europe?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Elavate",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "The role at a glance\n We're hiring a sharp, detail-obsessed Content Coordinator to make sure every video ad we launch is the best version of itself.\n Role: Content Coordinator (Video Ads)\n Salary: €40,000 - €52,000 base, depending on experience\n Location: Remote-first, based anywhere in Europe\n Hours: Full-time, flexible\n Reports to: a Senior Creative Strategist\n About Elavate \n Elavate is a UK multi-collagen brand for women 40+, built to help them feel like themselves again through menopause and beyond.\n We launched in 2024 and have grown into one of the fastest-growing DTC brands in the UK. We're fully bootstrapped and have grown almost entirely through performance ads.\n It started when our founder, Alex, got fed up of buying his mum overpriced, low-quality, bad-tasting collagen. So he m",
+      "vista": "2026-12-14T20:02:59.510Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2DUTojekyKZmx1eGhWJ\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T20:02:58.416Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "kittyspout/jobs/ai-video-editor-claude-code-generative-ai",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwFqJ1gcBuw5ivX8dZ6T\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T05:10:56.398Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-424591314",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-424591314?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Italy",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T05:10:57.935Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwFqL6Sp1hovJw44PWjy\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T05:10:56.881Z"
       },
       "fuente": "himalayas"
     }
