@@ -1,13 +1,13 @@
 {
   "version": "v3.5 · 20/11/2026",
-  "actualizado": "2026-12-14T15:07:59.780Z",
-  "ultimaPasadaConDatos": "2026-12-14T15:07:59.245Z",
+  "actualizado": "2026-12-14T15:38:25.695Z",
+  "ultimaPasadaConDatos": "2026-12-14T15:38:25.245Z",
   "ciegoDesde": null,
   "proxyBehance": "jina",
-  "pasadas": 47510,
+  "pasadas": 47538,
   "hoy": {
     "fecha": "2026-12-14",
-    "nuevas": 371,
+    "nuevas": 372,
     "alto": 11,
     "medio": 27,
     "bajo": 19,
@@ -25,7 +25,7 @@
   "behance": {
     "buzon": "configurado",
     "ultimoLatidoVigia": "2026-12-14T13:14:28.556Z",
-    "ultimoDato": "2026-12-14T15:03:50.497Z",
+    "ultimoDato": "2026-12-14T15:36:21.100Z",
     "sondaPausadaHasta": "2026-12-14T15:55:18.460Z",
     "avisoEnviado": false
   },
