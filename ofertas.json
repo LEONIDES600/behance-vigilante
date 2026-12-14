@@ -1,6 +1,107 @@
 {
-  "actualizado": "2026-12-14T18:32:14.520Z",
+  "actualizado": "2026-12-14T19:00:59.353Z",
   "ofertas": [
+    {
+      "id": "588197",
+      "tipo": "FREELANCE",
+      "titulo": "Figma Mobile UI/UX Prototype Design for a Web App",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/588197/Figma-Mobile-UIUX-Prototype-Design-for-a-Web-App",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Hayo",
+      "contacto": "Faide Ltd",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We're the founders of Hayo! a London-based startup building a more intuitive way for people to make plans, run communities and discover things to do together in-person. As community organisers ourselves, we know how much work goes into making things happen. Hayo brings it all into one seamless experience, with smart software handling the logistics so people can focus on the good part.\nWe've mapped out our product flows and wireframes, and we're looking for a talented designer to bring Hayo to life through a beautifully crafted, high-fidelity Figma prototype. We're after thoughtful UX, distinctive visual direction and a design that feels as effortless as the technology behind it.\nWe want Hayo to feel as good as it works: playful and full of personality, yet beautifully considered, polished and effortless to use.\nWhat we're looking for:\n- Strong UI/UX expertise across mobile and web.\n- Advanced Figma skills, including interactive prototyping.\n- A distinctive visual eye, with experience in illustration, branding and art direction.\n- Someone who cares about the finer details, from typography and layouts to micro-interactions and the overall product experience.\n- A creative thinker who can challenge our ideas and help shape a cohesive design language.\nScope: Transform our existing wireframes into a polished, high-fidelity Figma design and interactive prototype. No development or coding required.\nWe're looking for someone who can bring both creativity and thoughtful product thinkin",
+      "vista": "2026-12-14T19:00:59.353Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci28k29WBXYWTAekCGWyi\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T19:00:55.365Z"
+      }
+    },
+    {
+      "id": "588165",
+      "tipo": "FREELANCE",
+      "titulo": "Fantasy Environment Illustration or Concept Art",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/588165/Fantasy-Environment-Illustration-or-Concept-Art",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "Sheree Whitelock",
+      "solicitantes": 9,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "I'm an author currently working on my first fantasy novel, and I'm looking to commission an original fantasy landscape illustration for my author website.\nI want the website to feel like stepping into another world — atmospheric, magical, mysterious and sophisticated.\nCreative direction: Ancient, enchanted forests, Waterfalls and natural landscapes, Subtle magical elements, Deep forest greens, charcoal, warm ivory and touches of antique gold, Atmospheric lighting and rich textures, Painterly, immersive artwork with a timeless, literary quality\nI'd prefer something that feels like an original fantasy world rather than a traditional video game environment or generic fantasy background. I'm looking for original, artist-created artwork without generative AI.\nI'm open to the artist's creative interpretation and would love to establish an ongoing relationship for future illustrations, fictional environments and other book-related artwork.\nHigh-resolution landscape illustration\nMobile-friendly crop or alternate composition\nOriginal layered source file, if available\nWeb-ready image files\nCommercial usage rights for my author website, newsletter and social media marketing\nSeeking a freelancer with experience in fantasy environment illustration or concept art.\nFantasy",
+      "vista": "2026-12-14T19:00:59.353Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "no quieren IA: «without generative AI»",
+        "filtro": "sin-ia",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-14T19:00:56.289Z"
+      }
+    },
+    {
+      "id": "588083",
+      "tipo": "FREELANCE",
+      "titulo": "Senior CPG Graphic and E-Commerce Brand Design",
+      "presupuesto": "250–500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/588083/Senior-CPG-Graphic-and-E-Commerce-Brand-Design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Harbor And Trail Brands LLC",
+      "contacto": "Luxsy Inc",
+      "solicitantes": 34,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "We are an established and growing US consumer products company operating two brands, Clean Camper and Clean Captain, serving the RV and marine industries.\nWe are looking for a talented, experienced independent graphic designer for an ongoing freelance relationship.\nWe already have a professionally developed brand identity, extensive product photography and a large library of original Adobe source files.\nWe need someone who can take ownership of our creative design needs, maintain our existing brand standards and bring fresh creative ideas without requiring constant direction.\nWe have an established marketing team. We are not looking for a marketing manager or agency, but a highly skilled designer who understands consumer product marketing.\nWebsite: www.clean-camper.com\n- Product packaging and label design\n- Amazon and Walmart listing images and A+ content\n- Digital advertising and promotional graphics\n- Website banners and email marketing graphics\n- Retail marketing materials and product sell sheets\n- Product photo editing and compositing\n- Product instructions and infographics\n- Updating and modifying existing Adobe source files\n- Maintaining brand consistency across all marketing channels\n- Providing organized, editable source files for all completed projects\nThis is an ongoing, project-based relationship rather than a one-time assignment.\n- Minimum 5 years of professional graphic design experience\n- Strong portfolio featuring physical consumer products and established bran",
+      "vista": "2026-12-14T19:00:59.353Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci28k9cUWYC4QTySd9UtH\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T19:00:57.108Z"
+      }
+    },
+    {
+      "id": "375191",
+      "tipo": "FULLTIME",
+      "titulo": "Creative Project Manager (Full-Time)",
+      "presupuesto": "60.246–74.928 USD/año",
+      "enlace": "https://www.behance.net/joblist/fulltime/375191/Creative-Project-Manager-(Full-Time)",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "En cualquier lugar",
+      "empresa": "STN Digital",
+      "contacto": "STN Digital",
+      "solicitantes": 0,
+      "cierraEnDias": 30,
+      "dondeSolicitar": "web externa",
+      "descripcion": "Overview \n At STN Digital, we help the biggest brands in sports and entertainment win on social media. Our work powers global tentpole events, builds fanbases, launches shows, sells products, and shapes culture for partners like Netflix, the NFL, Hulu, Nike, NBA teams, and more.\n For over a decade, we’ve been the most trusted social-first agency in the industry. As we continue to grow, our ability to deliver high-quality creative work at scale depends on strong project leadership, clear communication, and disciplined execution.\n The Creative Project Manager is responsible for owning overall project delivery across STN Digital’s client and internal initiatives. This role ensures projects are delivered on time, within budget, and aligned with client expectations, creative standards, and business goals.\n You will manage project timelines, workflows, resource allocation, budgets, and cross-functional communication. This role sits within the Project Management team and partners closely with Creative, Social, Production, and Accounts teams to ensure successful project delivery.\n This role operates with a high level of accountability in project delivery, maintaining visibility across all moving parts while proactively identifying risks and driving solutions. We’re looking for a highly organized, solutions-oriented operator who thrives in fast-paced sports and entertainment environments and takes pride in leading cross-functional teams to deliver exceptional creative work.\n The Role ",
+      "vista": "2026-12-14T19:00:59.353Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci28kF4PanATKYUKM1g8D\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-14T19:00:58.380Z"
+      }
+    },
     {
       "id": "588171",
       "tipo": "FREELANCE",
@@ -2041,88 +2142,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374653",
-      "tipo": "FULLTIME",
-      "titulo": "Web Designer para E commerce PJ (Sao PauloSP)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374653/Web-Designer-para-E-commerce-PJ-(Sao-PauloSP)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T13:04:12.537Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374603",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374603/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T13:04:12.537Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374599",
-      "tipo": "FULLTIME",
-      "titulo": "Video Editor Social Media Content Specialist (Reels Editor)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374599/Video-Editor-Social-Media-Content-Specialist-(Reels-Editor)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T13:04:12.537Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587045",
-      "tipo": "FREELANCE",
-      "titulo": "Experto/a en Framer que hable español fluído",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587045/Expertoa-en-Framer-que-hable-espanol-fluido",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "CL.Studio",
-      "contacto": "Carolina Lettieri",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Busco contactar a un/a experto/a en Framer que hable español con fluidez para posibles proyectos futuros. Solemos crear sitios web simples que requieren muchas correcciones, por lo que necesito a alguien que domine Framer a la perfección y pueda comunicarse conmigo claramente en español.\n– Sitios web simples creados y configurados en Framer\n– Implementación de correcciones y ajustes iterativos solicitados durante el proyecto\nExperto/a con dominio avanzado de Framer y español fluido.\nLa colaboración está orientada a posibles trabajos recurrentes y requiere una comunicación fluida en español.",
-      "vista": "2026-12-11T13:00:37.100Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuyqSWHTLQoqiLPcdKff\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-11T13:00:33.610Z"
       }
     }
   ]
