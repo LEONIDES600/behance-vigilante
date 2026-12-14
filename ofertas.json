@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T10:06:58.080Z",
+  "actualizado": "2026-12-14T11:10:43.767Z",
   "ofertas": [
+    {
+      "id": "375139",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375139/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-14T11:10:43.767Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375127",
       "tipo": "FULLTIME",
@@ -2084,26 +2104,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374541/Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-11T12:05:06.661Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374539",
-      "tipo": "FULLTIME",
-      "titulo": "Video Animator Motion Designer (Premiere Pro After Effects)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374539/Video-Animator-Motion-Designer-(Premiere-Pro-After-Effects)",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
