@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-15T01:49:21.774Z",
+  "actualizado": "2026-12-15T04:59:08.572Z",
   "ofertas": [
+    {
+      "id": "375201",
+      "tipo": "FULLTIME",
+      "titulo": "3D Designer Events Exhibitions Experiential Design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375201/3D-Designer-Events-Exhibitions-Experiential-Design",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-15T04:59:08.572Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588323",
       "tipo": "FREELANCE",
@@ -2108,28 +2128,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwQUomJ4sW8BPJkQRwQW\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T07:04:19.864Z"
-      }
-    },
-    {
-      "id": "374677",
-      "tipo": "CONTRACT",
-      "titulo": "3D Character Artist & iClone Animator (Remote Contract)",
-      "presupuesto": "0 USD/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/374677/3D-Character-Artist-iClone-Animator-(Remote-Contract)",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Chaftop Animation Studio",
-      "contacto": "Decent Ngwenya",
-      "solicitantes": 0,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "ABOUT US\n Chaftop Animation Studio in Zimbabwe is producing an African children's animated television series. We need a character artist and animator to build the characters and animate the narrative sequences, working remotely from anywhere in the world. Final rendering, creative direction and post-production stay with the producer.\n THE ENGAGEMENT\n - Fully remote, part-time, deliverable-based freelance contract\n - EUR 400 per month for seven months\n - Assignments are typically narrative sequences of about three minutes; the volume per month will be agreed with shortlisted artists after we have reviewed their work\n - International applicants welcome\n - Essential software: Reallusion Character Creator (CC4 or CC5) and iClone 8. Unreal Engine is an added advantage only; we will not reject you for lacking it.\n YOU MUST HAVE\n - Advanced skill in Character Creator and iClone 8\n - A portfolio of high-quality stylised 3D characters, with a Disney/Pixar-inspired feel\n - Character customisation: clothing, hair, textures and accessories\n - Body animation and motion editing\n - Facial animation, expressions and lip sync with AccuLips\n - Familiarity with ActorCore and reusable animation assets\n - Strong character acting and visual storytelling\n - Ability to deliver editable Character Creator and iClone project files\n - A suitable computer and reliable internet\n ADDED ADVANTAGES (NOT REQUIRED)\n Unreal Engine 5, Live Link and Auto Setup, Sequencer, AccuFace and motion capture, previous chi",
-      "vista": "2026-12-12T07:04:21.085Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwQUpnZst9Bdwfi3rykm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T07:04:20.107Z"
       }
     }
   ]
