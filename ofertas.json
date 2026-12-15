@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-15T07:12:51.329Z",
+  "actualizado": "2026-12-15T08:16:19.999Z",
   "ofertas": [
+    {
+      "id": "296395",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor (Brand YouTube Social)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/296395/Video-Editor-(Brand-YouTube-Social)",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-15T08:16:19.999Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588449",
       "tipo": "FREELANCE",
@@ -2117,26 +2137,6 @@
       "titulo": "Sr Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374871/Sr-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T07:18:12.035Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374869",
-      "tipo": "FULLTIME",
-      "titulo": "Visual Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374869/Visual-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
