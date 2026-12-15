@@ -1,6 +1,28 @@
 {
-  "actualizado": "2026-12-15T07:00:27.007Z",
+  "actualizado": "2026-12-15T07:12:51.329Z",
   "ofertas": [
+    {
+      "id": "588449",
+      "tipo": "FREELANCE",
+      "titulo": "2D Animation for an Ongoing Brand Mascot Series",
+      "presupuesto": "1000–2500 USD",
+      "enlace": "https://www.behance.net/joblist/freelance/588449/2D-Animation-for-an-Ongoing-Brand-Mascot-Series",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "DJ Exports Pvt Ltd",
+      "contacto": "Dr Gouri Dutt",
+      "solicitantes": 0,
+      "cierraEnDias": 14,
+      "dondeSolicitar": "",
+      "descripcion": "**2D Animator**\nWe’re looking for a 2D animator to create an ongoing series featuring our brand mascot. The focus will be on bringing the character to life through its unique quirks, expressions and emotions, creating fun, relatable and engaging animations that build a distinct personality and strengthen our brand more importantly our mascot's connection with consumers.\n– 2D animated episodes or clips featuring the brand mascot\n– Animation-ready video files for the ongoing series\nThe series will feature the hirer’s existing brand mascot.",
+      "vista": "2026-12-15T07:12:51.329Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci36ZBDvCuBovqba2W5qb\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-15T07:12:50.259Z"
+      }
+    },
     {
       "id": "588443",
       "tipo": "FREELANCE",
@@ -2115,26 +2137,6 @@
       "titulo": "Visual Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/374869/Visual-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T07:18:12.035Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "374867",
-      "tipo": "FULLTIME",
-      "titulo": "dizajner reklamnyh kreativov s AI",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/374867/dizajner-reklamnyh-kreativov-s-AI",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
