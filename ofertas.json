@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-14T22:45:35.292Z",
+  "actualizado": "2026-12-15T01:49:21.774Z",
   "ofertas": [
+    {
+      "id": "588323",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Identity Designer for Dark and Handsome Chocolatier",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/588323/Brand-Identity-Designer-for-Dark-and-Handsome-Chocolatier",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-15T01:49:21.774Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588303",
       "tipo": "FREELANCE",
@@ -2110,28 +2130,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwQUpnZst9Bdwfi3rykm\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T07:04:20.107Z"
-      }
-    },
-    {
-      "id": "374671",
-      "tipo": "FULLTIME",
-      "titulo": "Social Media Graphic Designer",
-      "presupuesto": "800–1200 USD/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/374671/Social-Media-Graphic-Designer",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Mirror Media Marketing",
-      "contacto": "Mirror Media Team",
-      "solicitantes": 5,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "web externa",
-      "descripcion": "Are you a graphic designer with experience creating carousels for social media and are looking for your next opportunity?\n We are hiring our Graphic Designer to join our team! You will watch long-form content (like podcasts and YouTube videos), identify viral moments, and turn them into viral graphics for TikTok and Instagram.\n About Us:\n Here at Mirror Media we're the team behind 5+ billion views a year. Since 2021, we've worked with 75+ creators, and our goal is to help more than 500 creators grow over the next five years.\n What You'll Do: \n • Watch YouTube videos and podcasts to find the strongest stories, moments and topics to turn into graphics/carousels\n • Write compelling copy for your graphics to grab people's attention and keep them reading\n • Design carousels in Canva and/or Photoshop that fit each client's brand\n • Keep up with TikTok and Instagram trends and spot new formats we can test\n • Pitch and test new designs and formats every month to keep improving our results for clients\n Requirements: \n • 2+ years of graphic design experience, focused on social media\n • Strong skills in Canva and/or Adobe Photoshop\n • Excellent written and spoken English.\n • A strong eye for what makes people stop scrolling on social media\n • High attention to detail: no typos, clean alignment and consistent branding\n • Clear, proactive communication. You ask questions when something is unclear and flag problems early.\n • The ability to take creative direction and feedback and execute i",
-      "vista": "2026-12-12T07:04:21.085Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwQUqnbTkTz4VQSs77jQ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T07:04:20.341Z"
       }
     }
   ]
