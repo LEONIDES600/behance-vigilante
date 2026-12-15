@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-15T02:05:30.467Z",
+  "actualizado": "2026-12-15T04:06:01.899Z",
   "ofertas": [
+    {
+      "id": "superformula/jobs/senior-digital-program-manager-latam",
+      "tipo": "CONTRACTOR",
+      "titulo": "Senior Digital Program Manager - LATAM",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/superformula/jobs/senior-digital-program-manager-latam?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Superformula",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Superformula \n Superformula is a fully remote digital consultancy. Our product managers, designers, and engineers work alongside client teams to build and modernize the software their businesses run on.\n About the role\n As Senior Digital Program Manager at Superformula , you’ll partner directly with executive sponsors to lead enterprise digital programs in hospitality and entertainment. You’ll advise on investment, sequencing, and operational risk, then lead delivery across business units, technology teams, and properties.\n Executive program management\n Your assignment spans the decisions that connect mobile, web, and loyalty initiatives. You’ll give executives a clear view of where shared resources or conflicting commitments put business outcomes at risk.\n Mobile redesign — Coordina",
+      "vista": "2026-12-15T04:06:01.899Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2rJudY3cbbrzeUrnPL1\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-15T04:06:01.183Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "elavate/jobs/dtc-lead-video-editor-latam",
       "tipo": "FULL_TIME",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwaQsiEttZWHCX67ssjP\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T09:14:34.740Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "golden-hire/jobs/administrateur-no-code-ops-et-marketing-freelance-h-f",
-      "tipo": "CONTRACTOR",
-      "titulo": "Administrateur No-code Ops et marketing - Freelance H/F",
-      "presupuesto": "35 EUR/h",
-      "enlace": "https://himalayas.app/companies/golden-hire/jobs/administrateur-no-code-ops-et-marketing-freelance-h-f?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France",
-      "empresa": "Golden Hire",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Mentor Immo est un écosystème premium d'accompagnement en investissement immobilier et stratégie patrimoniale , dédié aux médecins et professions libérales.\n Nous accompagnons nos clients dans la construction d’un patrimoine ambitieux, structuré et sécurisé, via un accompagnement premium.\n Objectif : permettre à nos clients de structurer et mettre en place un patrimoine immobilier en 12 mois , avec clarté, sécurité et performance.\n Notre priorité : construire un écosystème d'accompagnement d'élite, avec une expérience client irréprochable et une croissance portée par la qualité et la recommandation.\n Notre équipe, organisée en pôles et 100 % en remote, s'appuie sur des outils déjà en place : Notion, Make, Slack, Calendly, Typeform, Fathom, LearnyBox, Hyros…\n Pour que ces outils tournent sa",
-      "vista": "2026-12-12T09:14:36.070Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwaQtvAfB94wkm3rJSUn\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T09:14:35.018Z"
       },
       "fuente": "himalayas"
     }
