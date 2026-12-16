@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-16T03:05:29.193Z",
+  "actualizado": "2026-12-16T03:42:49.448Z",
   "ofertas": [
+    {
+      "id": "1138976",
+      "tipo": "REMOTE",
+      "titulo": "Oscilar — Staff Product Designer, AI Agents",
+      "presupuesto": "505.900–570.500 USD/año",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Latin America",
+      "empresa": "Oscilar",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "product Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place . Â Why join us: Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer. Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward. Innovate at the cutting edge: Your work will shape how modern finance detects fraud and ",
+      "vista": "2026-12-16T03:42:49.448Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4iMAiXEDJPpsFHHJPaX\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T03:42:48.563Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "weareamplify/jobs/social-media-producer-9969312855",
       "tipo": "TEMPORARY",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfQXZvZu6XDnqoMhR4\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T11:15:53.265Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "description-ciklum/jobs/expert-microsoft-365-opilot-trainer",
-      "tipo": "FULL_TIME",
-      "titulo": "Expert Microsoft 365 Сopilot Trainer",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/description-ciklum/jobs/expert-microsoft-365-opilot-trainer?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Description Ciklum",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Ciklum is looking for an Expert Microsoft 365 Сopilot Trainer to join our team full-time in Poland.\n We are a custom product engineering company that supports both multinational organizations and scaling startups to solve their most complex business challenges. With a global team of over 3,000 highly skilled developers, consultants, analysts and product owners, we engineer technology that redefines industries and shapes the way people live.\n About the role:\n As an Expert Microsoft 365 Сopilot Trainer, become a part of a cross-functional development team engineering experiences of tomorrow. The trainers will design, update and deliver Microsoft 365 Copilot training for client colleagues at every level, from executive teams through to colleagues in our retail stores. They will translate what",
-      "vista": "2026-12-12T09:14:36.070Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwaQnwjdMZy5zt1nhtVK\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T09:14:33.624Z"
       },
       "fuente": "himalayas"
     }
