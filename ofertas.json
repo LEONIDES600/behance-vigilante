@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-16T14:16:03.278Z",
+  "actualizado": "2026-12-16T15:15:16.119Z",
   "ofertas": [
+    {
+      "id": "375389",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375389/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T15:15:16.119Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375391",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Creative Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375391/Senior-Creative-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T15:15:16.119Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375387",
       "tipo": "FULLTIME",
@@ -2037,50 +2077,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG7Ldg7hERKhSvpj4i\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-14T13:00:32.539Z"
-      }
-    },
-    {
-      "id": "587953",
-      "tipo": "FREELANCE",
-      "titulo": "Website Development for a Fitness Studio",
-      "presupuesto": "1000–2500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587953/Website-Development-for-a-Fitness-Studio",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Meillu",
-      "contacto": "Raquel Moreira",
-      "solicitantes": 21,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm looking for a website developer to create a professional website for my fitness studio. The site should clearly present the studio and its services to prospective clients.\n– Responsive fitness studio website design\n– Editable website pages presenting the studio and its services",
-      "vista": "2026-12-14T13:00:33.853Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG8oS4NZWqPwSF2yz6\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-14T13:00:32.879Z"
-      }
-    },
-    {
-      "id": "587951",
-      "tipo": "FREELANCE",
-      "titulo": "Packaging and Social Media Design for Kin Café Specialty Coffee Brand",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587951/Packaging-and-Social-Media-Design-for-Kin-Caf-Specialty-Coffee-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "bassam bb",
-      "solicitantes": 25,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "أرغب بالتعاون معكم على تصاميم براند قهوة جديد باسم Kin Café في السعودية، يشمل أكياس البن والستكرات والبوكس وكيس التسوق والأكواب، بالإضافة إلى أغلفة هايلايت إنستقرام وبوستات تشويقية. أحتاج عرض سعر مفصّل لكل بند، مع توضيح المدة المتوقعة للتنفيذ وعدد التعديلات المشمولة، وطريقة الدفع، وما إذا كانت ملفات جاهزة للطباعة متاحة ضمن التسليم.\n– تصاميم أكياس البن والستكرات الجاهزة للطباعة\n– تصميم بوكس المنتج وكيس التسوق والأكواب\n– أغلفة هايلايت إنستقرام وبوستات تشويقية للعلامة التجارية\n– ملفات التصميم النهائية الجاهزة للطباعة\nيُفضّل فريق لديه أعمال سابقة في تصميم علامات القهوة، وقد أشار العميل إلى إعجابه بمشاريع Nook Coffee وSIPPER على Behance.\nيرغب العميل في عرض سعر مفصّل لكل بند، وتحديد مدة التنفيذ وعدد التعديلات وطريقة الدفع.",
-      "vista": "2026-12-14T13:00:33.853Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG9gG7NXuvWRirUZYM\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-14T13:00:33.085Z"
       }
     }
   ]
