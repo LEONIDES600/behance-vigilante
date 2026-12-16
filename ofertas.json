@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T16:09:00.835Z",
+  "actualizado": "2026-12-16T19:32:33.382Z",
   "ofertas": [
+    {
+      "id": "589205",
+      "tipo": "FREELANCE",
+      "titulo": "Supplement Packaging Design ",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/589205/Supplement-Packaging-Design-",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T19:32:33.382Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "589089",
       "tipo": "FREELANCE",
@@ -2053,28 +2073,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG3k5krPPuvJc9L381\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-14T13:00:31.700Z"
-      }
-    },
-    {
-      "id": "587971",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Designer ",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587971/Graphic-Designer-",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Flying Industries",
-      "contacto": "Khushboo Arora",
-      "solicitantes": 28,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "About HOLYSHEET\nHOLYSHEET is a new-age tissue brand that believes everyday essentials don't have to be boring. With bold colours, playful communication and distinctive packaging, we're here to make an ordinary category extraordinary.\nWe're Looking For\nSomeone who understands modern branding, has a strong aesthetic sense, thinks beyond templates and can create bold, distinctive and scroll-stopping designs.\nInterested? Share your portfolio, Behance link and expected remuneration at [Your Email Address].\nLet's make everyday essentials anything but ordinary!",
-      "vista": "2026-12-14T13:00:33.853Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG5k8mRhVa4K91LmRA\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-14T13:00:32.169Z"
       }
     }
   ]
