@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-16T12:44:34.040Z",
+  "actualizado": "2026-12-16T13:17:05.496Z",
   "ofertas": [
+    {
+      "id": "experts-inside-ag/jobs/projektleiter-microsoft-copilot-und-ai-agents-m-w-d",
+      "tipo": "FULL_TIME",
+      "titulo": "Projektleiter Microsoft Copilot und AI Agents (m/w/d)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/experts-inside-ag/jobs/projektleiter-microsoft-copilot-und-ai-agents-m-w-d?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Experts Inside AG",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Worum geht es:\n Bei Experts Inside leitest du Projekte rund um Microsoft 365 Copilot, Copilot Studio und AI Agents. Du begleitest unsere Kunden dabei, KI sinnvoll in ihre Arbeitsabläufe und Geschäftsprozesse zu integrieren, von der ersten Idee über die Konzeption und Umsetzung bis zur erfolgreichen Einführung. Dabei geht es nicht nur um Technologie. Du verstehst die Anforderungen unserer Kunden, koordinierst unsere technischen Experten, behältst Zeitpläne, Budgets und Ressourcen im Blick und sorgst dafür, dass aus Ideen funktionierende Lösungen werden. Du bist die zentrale Ansprechperson für unsere Kunden und hältst alle Beteiligten auf Kurs. Auch dann, wenn Anforderungen sich ändern, technische Fragen auftauchen oder mehrere Themen gleichzeitig laufen.\n Deine Aufgaben:\n Copilot- und Agent",
+      "vista": "2026-12-16T13:17:05.496Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5U95MrPzLYPCGemWJVF\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T13:17:04.703Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "169284",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chx4FNcXrKYjYYRisvMUc\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T15:19:36.863Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "electrify-video-partners/jobs/video-editor-motion-designer-m-w-d-fur-ubersetzungen-deutsch-englisch-fur",
-      "tipo": "CONTRACTOR",
-      "titulo": "Video Editor & Motion Designer (m/w/d) für Übersetzungen (Deutsch/Englisch) für ",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-motion-designer-m-w-d-fur-ubersetzungen-deutsch-englisch-fur?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France, Germany, United Kingdom, United States",
-      "empresa": "Electrify Video Partners",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Video Editor & Motion Designer (m/w/d) für Übersetzungen (Deutsch/Englisch) für Simplicissimus & fern (Freelance)\n Werde Teil eines aufregenden und schnell wachsenden Unternehmens in der Creator Economy. \n Electrify ist ein modernes Medienunternehmen, das in Creator mit etablierten YouTube-Kanälen investiert und diese dabei unterstützt, zu wachsen.\n Simplicissimus ist einer der reichweitenstärksten YouTube-Kanäle im deutschsprachigen Raum. fern ist einer der am schnellsten wachsenden englischsprachigen, journalistischen YouTube-Kanäle. Wir kombinieren visuelles Storytelling, tiefgehende Recherche und gesellschaftlich relevante Themen – und erreichen damit ein Millionenpublikum. Unser Ziel: Komplexe Sachverhalte verständlich, überraschend und mit Haltung zu erzählen. Einige unserer Arbeiten",
-      "vista": "2026-12-12T13:18:26.637Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chwu1KBDEfcvPPgHjsU4W\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T13:18:24.739Z"
       },
       "fuente": "himalayas"
     }
