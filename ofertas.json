@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T07:40:35.376Z",
+  "actualizado": "2026-12-16T10:58:16.812Z",
   "ofertas": [
+    {
+      "id": "360995",
+      "tipo": "FULLTIME",
+      "titulo": "3D Modeler",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/360995/3D-Modeler",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T10:58:16.812Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375301",
       "tipo": "FULLTIME",
@@ -2075,28 +2095,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587645",
-      "tipo": "FREELANCE",
-      "titulo": "Minimalist Eyelash Serum Tube and Outer Packaging Design",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587645/Minimalist-Eyelash-Serum-Tube-and-Outer-Packaging-Design",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Stephanie Skene",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a beauty packaging designer to create a unique yet minimalist design for an eyelash serum tube and its outer packaging.\n– Eyelash serum tube packaging design\n– Coordinated outer packaging design\nUnique, minimalist beauty packaging.",
-      "vista": "2026-12-13T13:00:09.634Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChymRGB8B2ACvRjqsKJeV\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:00:06.354Z"
       }
     }
   ]
