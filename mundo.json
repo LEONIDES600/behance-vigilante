@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-16T11:14:20.662Z",
+  "actualizado": "2026-12-16T12:44:34.040Z",
   "ofertas": [
+    {
+      "id": "169284",
+      "tipo": "FULL_TIME",
+      "titulo": "Partner Manager – Cloud and AI Partners, EMEA",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/169284-partner-manager-cloud-and-ai-partners-emea",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Litmus",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who is Litmus \n Litmus is building the data foundation that powers industrial AI.\n AI doesn’t work without real-world, contextualized data - Litmus makes that data usable. As AI adoption accelerates, most industrial environments still can’t access or use their operational data. We solve that gap.\n We’re a growth-stage software company helping manufacturers access, structure, and use real-time data from machines, systems, and sensors at the edge. Our platform sits at the intersection of edge computing, AI, and industrial operations, enabling some of the world’s largest companies to run operations in real time, reduce downtime, and optimize production.\n Backed by leading investors and trusted by global manufacturers and partners like Google, Microsoft, Dell, Oracle, and Mitsubishi, Litmus is",
+      "vista": "2026-12-16T12:44:34.040Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5RfDP3RfDrD6bX1q3uK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T12:44:33.077Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "dremio/jobs/ai-solutions-manager-customer-experience",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chwu1KBDEfcvPPgHjsU4W\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T13:18:24.739Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-7540559700",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-7540559700?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T13:18:26.637Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chwu1NuhPhxhuuNEuaiPc\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T13:18:25.609Z"
       },
       "fuente": "himalayas"
     }
