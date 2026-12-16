@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T15:15:16.119Z",
+  "actualizado": "2026-12-16T16:09:00.835Z",
   "ofertas": [
+    {
+      "id": "589089",
+      "tipo": "FREELANCE",
+      "titulo": "Character Led Energy Drink Branding and Packaging Design ",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/589089/Character-Led-Energy-Drink-Branding-and-Packaging-Design-",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T16:09:00.835Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375389",
       "tipo": "FULLTIME",
@@ -2055,28 +2075,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG5k8mRhVa4K91LmRA\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-14T13:00:32.169Z"
-      }
-    },
-    {
-      "id": "587961",
-      "tipo": "FREELANCE",
-      "titulo": "Logo and Full Brand Identity Design for Perseverance",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587961/Logo-and-Full-Brand-Identity-Design-for-Perseverance",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Local Pro Media Production",
-      "contacto": "Viswa N",
-      "solicitantes": 37,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a logo designer to create a complete logo and brand identity for the brand “Perseverance.” My total budget for the project is $250.\n– Primary logo design for Perseverance\n– Complete brand identity system, including core visual branding elements\n– Final logo files in editable and web-ready formats\nBrand name: Perseverance.\nI am looking for a bold, professional, and vintage logo that conveys an elite feel, incorporating a design element that reflects wrestling.\nRequest to use the Typography.\nWe want the same Emirati Arabic bilingual for Branding",
-      "vista": "2026-12-14T13:00:33.853Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG7Ldg7hERKhSvpj4i\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-14T13:00:32.539Z"
       }
     }
   ]
