@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-16T03:42:49.448Z",
+  "actualizado": "2026-12-16T05:07:49.096Z",
   "ofertas": [
+    {
+      "id": "ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-latam",
+      "tipo": "CONTRACTOR",
+      "titulo": "Graphic Designer LATAM",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-latam?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "CEO Lawyer Personal Injury Law Firm",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Graphic Designer & Video Editor (Remote) - LATAM\n Job Details\n Job Type: Full-time\n Expected hours: 40 per week\n Work Location: Remote\n Job type: Independent Contractor\n This job is remote, and you will be responsible for your local taxes\n About Us\n The CEO Lawyer Personal Injury Law Firm is dedicated to educating, empowering, and fighting for victims. With offices across the country, no matter where someone is injured, our team of experienced lawyers is there to help.\n Job Summary\n We're looking for a full-time remote Graphic Designer & Video Editor to join our creative team. You'll turn legal education into content that's clear and easy to watch, for one of the most-followed personal injury brands on social media.\n What You'll Do\n Edit short-form video (Reels, TikToks, YouTube Shorts) wi",
+      "vista": "2026-12-16T05:07:49.096Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4ppy4XnYTtjMkVLac3U\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T05:07:46.614Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "1138976",
       "tipo": "REMOTE",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfPKPkzxH5XtkcdSr4\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T11:15:52.978Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-1947636291",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-1947636291?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Kazakhstan",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T11:15:54.077Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfQXZvZu6XDnqoMhR4\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T11:15:53.265Z"
       },
       "fuente": "himalayas"
     }
