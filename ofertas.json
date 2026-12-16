@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T03:11:10.896Z",
+  "actualizado": "2026-12-16T04:14:47.426Z",
   "ofertas": [
+    {
+      "id": "588799",
+      "tipo": "FREELANCE",
+      "titulo": "Freelance Brand And Web Design Refresh For Nivaan Care",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/588799/Freelance-Brand-And-Web-Design-Refresh-For-Nivaan-Care",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T04:14:47.426Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588781",
       "tipo": "FREELANCE",
@@ -2121,28 +2141,6 @@
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587407",
-      "tipo": "FREELANCE",
-      "titulo": "Urgent Sony Alpha IV Incomplete Video File Recovery",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587407/Urgent-Sony-Alpha-IV-Incomplete-Video-File-Recovery",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Manuel de Jesus Perez",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need urgent data recovery help for a video recorded on a Sony Alpha IV. The battery was changed abruptly during recording, and the unfinished video is missing from both the camera and computer preview; the file numbering skips from 91 to 93, with file 92 absent.\n– Recovery assessment for the missing Sony Alpha IV video file\n– Recovered playable video file, if the recording data is recoverable\nThe missing recording appears to correspond to skipped file number 92 after files 91 and 93.",
-      "vista": "2026-12-12T19:00:45.471Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxM7KpMQ6dTJP1ETEFUa\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:00:43.659Z"
       }
     }
   ]
