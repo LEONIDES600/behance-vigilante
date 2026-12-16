@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T01:08:37.259Z",
+  "actualizado": "2026-12-16T03:11:10.896Z",
   "ofertas": [
+    {
+      "id": "588781",
+      "tipo": "FREELANCE",
+      "titulo": "UIUX Design for an AI Powered Aquascape Design Website",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/588781/UIUX-Design-for-an-AI-Powered-Aquascape-Design-Website",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T03:11:10.896Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588747",
       "tipo": "FREELANCE",
@@ -2123,28 +2143,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxM7KpMQ6dTJP1ETEFUa\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T19:00:43.659Z"
-      }
-    },
-    {
-      "id": "587359",
-      "tipo": "FREELANCE",
-      "titulo": "Фахівець із 3D-друку та Blender (Викладач в IT-школу)",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587359/fahvec-z-3D-druku-ta-Blender-(vikladach-v-IT-shkolu)",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "IT Kingdom",
-      "contacto": "Вікторія Долошко",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Знаєте Blender і хочете ділитися знаннями?\n🚀 Про нас\nIT Kingdom — сучасна онлайн-школа, де діти та підлітки знайомляться зі світом технологій: програмуванням, 3D-моделюванням, 3D-друком і розробкою ігор.\nМи допомагаємо молодому поколінню опановувати сучасні цифрові інструменти та здобувати практичні навички для життя в технологічному світі.\nЗараз ми розширюємо команду і запрошуємо знавців Blender, які хочуть освоїти 3D-друк і викладати його дітям.\n🎓 Навчимо 3D-друку на власному курсі\nДосвід роботи з 3D-принтером не обов'язковий! Ми самі навчимо вас усього, що потрібно:\nВи проходите наш авторський курс із підготовки моделей до 3D-друку.\nНавчання проходить на нашій власній інтерактивній платформі. Ми розробили її самі, і заняття на ній цікаві та легкі.\nПісля курсу ви передаєте знання з курсу 3D-друку нашим учням. \n🎯 Що потрібно буде робити?\nПроводити онлайн-заняття з 3D-моделювання та 3D-друку для дітей і підлітків.\nПоказувати учням, як створювати та редагувати 3D-моделі у Blender.\nНавчати готувати моделі до друку: працювати зі слайсерами й налаштовувати параметри.\nДопомагати учням знаходити та виправляти помилки в моделях.\nДемонструвати процес друку та контролювати якість готових виробів.\n💻 Кого ми шукаємо?\nОбов'язково:\nВпевнено працюєте в Blender.\nМаєте практичний досвід створення та редагування 3D-моделей.\nБуде перевагою:\nДосвід 3D-друку або роботи зі слайсерами.\nДосвід роботи з дітьми.\nПортфоліо з прикладами ваших 3D-моделей.\nОсобисті якості:\nТехнічне мислення та уважні",
-      "vista": "2026-12-12T19:00:45.471Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxM7QYs5UtdW1qQ7166c\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:00:44.760Z"
       }
     }
   ]
