@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-15T04:06:01.899Z",
+  "actualizado": "2026-12-16T03:05:29.193Z",
   "ofertas": [
+    {
+      "id": "weareamplify/jobs/social-media-producer-9969312855",
+      "tipo": "TEMPORARY",
+      "titulo": "Social Media Producer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/weareamplify/jobs/social-media-producer-9969312855?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Côte d'Ivoire",
+      "empresa": "Amplify",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Amplify \n Amplify is a global digital entertainment, talent management, and creator agency operating at the dynamic intersection of talent, content, and culture. Founded and headquartered in Australia and now spanning the Asia Pacific, United States, and beyond, we sit at the heart of creator culture as we set out to redefine entertainment for the modern world. We collaborate with the world’s biggest brands and top digital talent to craft original campaigns, live events, and high-impact digital experiences that truly connect with audiences everywhere.\n At our core, we give brands the ultimate advantage on social feeds by doing something simple yet transformative: we help them create like a creator. Our specialty is helping brands work with creators—whether through creator-led campaig",
+      "vista": "2026-12-16T03:05:29.193Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4fW2jxfm5SSn59d4PCz\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T03:05:28.330Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "superformula/jobs/senior-digital-program-manager-latam",
       "tipo": "CONTRACTOR",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwaQnwjdMZy5zt1nhtVK\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T09:14:33.624Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "growrk/jobs/procurement-automation-ai-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "Procurement Automation & AI Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/growrk/jobs/procurement-automation-ai-specialist?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "empresa": "GroWrk",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Position Overview\n The Procurement Automation & AI Specialist at GroWrk Remote supports the implementation and continuous improvement of automation, artificial intelligence, data management, and operational technology solutions across the Procurement organization.\n This position focuses on identifying opportunities to reduce manual work, improve operational efficiency, streamline workflows, and enhance data accuracy across Purchasing, Pricing, and Supplier Relations.\n Working directly with the Procurement Director, the Specialist plays a hands-on role in implementing AI-assisted workflows, maintaining automation tools, improving system connectivity, and developing reporting solutions that support daily operations and informed decision-making.\n The position requires a combination of technic",
-      "vista": "2026-12-12T09:14:36.070Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwaQsiEttZWHCX67ssjP\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T09:14:34.740Z"
       },
       "fuente": "himalayas"
     }
