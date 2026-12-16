@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T05:29:40.434Z",
+  "actualizado": "2026-12-16T06:33:45.738Z",
   "ofertas": [
+    {
+      "id": "299935",
+      "tipo": "FULLTIME",
+      "titulo": "3D Stall Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/299935/3D-Stall-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T06:33:45.738Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375315",
       "tipo": "FULLTIME",
@@ -2106,41 +2126,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyHzwfpzBxd15CMxNreg\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T07:00:32.238Z"
-      }
-    },
-    {
-      "id": "587451",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity, Logo, And App Icon Design For A Fintech SaaS",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587451/Brand-Identity-Logo-And-App-Icon-Design-For-A-Fintech-SaaS",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Kaizon",
-      "contacto": "Nick Trigiani",
-      "solicitantes": 45,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm looking for a designer to help develop the brand identity and logo for Kaizon, a fintech SaaS company focused on trading journaling and performance analytics.\nThe name Kaizon comes from the Japanese concept of Kaizen, meaning continuous improvement. I replaced the E with an O to give the brand its own identity.\nI want a timeless, recognizable logo that feels connected to the product and what we do. I'm also looking for someone who can help establish what people visually associate with Kaizon.\n- Brand research and initial concept sketches\n- Multiple distinct creative directions with reasoning behind each\n- Primary logo, wordmark and standalone brand icon\n- Black, white and colour variations\n- Brand typography and colour palette\n- iOS and App Store icons, ideally with Apple Icon Composer setup\n- Android adaptive icons and Google Play Store assets\n- Favicons, social profile icons and small-scale variations\n- Brand guidelines covering spacing, sizing and usage\n- Editable source files and production-ready exports\n- Full commercial rights and ownership of the final designs\nI'm looking for someone with a strong portfolio in brand identity, typography, logo design and app icons.\nExperience working with software companies, fintech or digital products would be a plus.\nI'd like to see examples of previous projects, particularly how you went from initial sketches and ideas to the final identity.\nI've explored a few ideas already, including:\n- A Japanese Ensō circle representing conti",
-      "vista": "2026-12-13T07:00:33.191Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «No AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-13T07:00:32.685Z"
       }
     }
   ]
