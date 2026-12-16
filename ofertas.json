@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T04:14:47.426Z",
+  "actualizado": "2026-12-16T05:07:47.257Z",
   "ofertas": [
+    {
+      "id": "375309",
+      "tipo": "FULLTIME",
+      "titulo": "3D Exhibition Stall Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375309/3D-Exhibition-Stall-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T05:07:47.257Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "588799",
       "tipo": "FREELANCE",
@@ -2118,26 +2138,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-13T00:55:27.143Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375045",
-      "tipo": "FULLTIME",
-      "titulo": "3D Artist specialised in hard tech animation",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375045/3D-Artist-specialised-in-hard-tech-animation",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-12T20:42:55.089Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
