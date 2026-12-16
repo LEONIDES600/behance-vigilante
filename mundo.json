@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-16T05:07:49.096Z",
+  "actualizado": "2026-12-16T05:23:55.140Z",
   "ofertas": [
+    {
+      "id": "1138981",
+      "tipo": "REMOTE",
+      "titulo": "GAMURS Group — Hefty (WoW Forever) â Content Creator",
+      "presupuesto": "",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Oceania",
+      "empresa": "GAMURS Group",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "marketing About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite and Prima Games, plus fan products like GTA6Bible and Hefty. Hefty is our rewards platform where players earn rewards, join competitions and sign up in seconds with no password and no plugin. After launching with Old School RuneScape, Hefty is expanding to World of Warcraft: Forever. The role We're looking for a WoW Forever content creator to be a trusted face of Hefty in the WoW community. You'll make standout videos and posts that we can reshare across our channels, help people understand what WoW Forever on Hefty is, and get them excited to sign up and keep playing. You'll wor",
+      "vista": "2026-12-16T05:23:55.140Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4r4J5FAsWABrJzj733N\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T05:23:54.237Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-latam",
       "tipo": "CONTRACTOR",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfNGe9r3oM2t2a8KJ6\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T11:15:52.732Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-4034913381",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4034913381?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Kazakhstan",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T11:15:54.077Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfPKPkzxH5XtkcdSr4\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T11:15:52.978Z"
       },
       "fuente": "himalayas"
     }
