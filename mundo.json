@@ -1,6 +1,98 @@
 {
-  "actualizado": "2026-12-16T05:45:22.804Z",
+  "actualizado": "2026-12-16T11:14:20.662Z",
   "ofertas": [
+    {
+      "id": "dremio/jobs/ai-solutions-manager-customer-experience",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Solutions Manager - Customer Experience",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/dremio/jobs/ai-solutions-manager-customer-experience?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Portugal, United Kingdom",
+      "empresa": "Dremio",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Be Part of Building the Future\n Dremio is the unified lakehouse platform for self-service analytics and AI, serving hundreds of global enterprises, including Maersk, Amazon, Regeneron, NetApp, and S&P Global. Customers rely on Dremio for cloud, hybrid, and on-prem lakehouses to power their data mesh, data warehouse migration, data virtualization, and unified data access use cases. Based on open source technologies, including Apache Iceberg and Apache Arrow, Dremio provides an open lakehouse architecture enabling the fastest time to insight and platform flexibility at a fraction of the cost. Learn more at www.dremio.com.\n About the role\n As the AI Solutions Manager in Dremio 's Customer Experience (CX) organisation, you own one of the most critical outcomes at the company: converting post-s",
+      "vista": "2026-12-16T11:14:20.662Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Jn5fZomY975TpyXBR4\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T11:14:18.479Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "netcompany/jobs/social-media-editorial-specialist-afternoon-shift",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Media & Editorial Specialist (Afternoon Shift)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/netcompany/jobs/social-media-editorial-specialist-afternoon-shift?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Belgium",
+      "empresa": "Netcompany",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Are you ready to discover the role of a Social Media & Editorial Specialist in Netcompany ?\n As a Social Media & Editorial Specialist you will:\n Proactively identify editorial and communication opportunities driven by political developments, institutional priorities, and emerging social media trends.\n Independently research, conceptualize, and produce accessible, audience-oriented social media narratives covering complex foreign policy and international affairs topics.\n Develop original creative concepts, audiovisual scripts, creative briefs, and recurring editorial series tailored to distinct digital platforms.\n Manage the full content lifecycle from initial research and stakeholder coordination through to publication and performance evaluation.\n Liaise proactively with policy departments",
+      "vista": "2026-12-16T11:14:20.662Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Jn8yFZiJ472B9krsPU\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T11:14:19.249Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "jobs-boredpanda/jobs/video-editor",
+      "tipo": "FULL_TIME",
+      "titulo": "Video Editor",
+      "presupuesto": "1500 EUR/mes",
+      "enlace": "https://himalayas.app/companies/jobs-boredpanda/jobs/video-editor?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Albania, Angola, Argentina, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina, Brazil, Bulgaria, Croatia, Czechia, Estonia, Georgia, Greece, Hong Kong, Hungary, India, Indonesia, Ireland, Japan, Kenya, Latvia, Madagascar, Mauritius, Mexico, Moldova, Montenegro, Mozambique, Nigeria, North Macedonia, Pakistan, Philippines, Poland, Portugal, Romania, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Taiwan, Thailand, Turkey, Ukraine, Vietnam",
+      "empresa": "bored panda",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We’re Bored Panda Group – one of the world’s leading tech-driven media and entertainment companies, creating uplifting content in 17 languages for people of all ages. It all started in 2009 with a small online project that grew into an award-winning publisher, followed by Crafty Panda, the DIY channel that reached #1 on Facebook worldwide. Today, we’re three companies strong: boredpanda.com, Bored Panda Studios and Spike. What connects us is the way we work: we combine creativity with data and AI, experiment fast and scale what works. The result? 660M+ page views and 60B+ views every year. Our 300+ Pandas work across 50 countries, with two offices in Vilnius, Lithuania – and here, your work can reach millions of people every day.\n Bored Panda Studios is the video powerhouse behind channels",
+      "vista": "2026-12-16T11:14:20.662Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5JnAAwBdW1c5vY7d5oq\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T11:14:19.530Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "adoreal/jobs/video-editor",
+      "tipo": "CONTRACTOR",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/adoreal/jobs/video-editor?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Adoreal",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who We Are\n Adoreal is a fast-growing vertical SaaS company that partners with plastic surgery clinics nationwide to expand and grow their practices.\n We provide the operational, marketing, and growth infrastructure that empowers surgeons to focus on what they do best: delivering exceptional patient care and outcomes.\n By combining innovative business strategies with world-class clinical talent, Adoreal enables clinics and surgeons to thrive in today's competitive elective medicine landscape.\n Location: Remote. We are currently only able to consider candidates based in Spain\n Who We're Looking For\n We are looking for a Video Editor who is just as comfortable cutting a fast Reel as a long-form YouTube interview. You have a taste for premium clinical content and you care about the finishing ",
+      "vista": "2026-12-16T11:14:20.662Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5JnBKeZwr7kEieBuTb8\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T11:14:19.801Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "1138982",
       "tipo": "REMOTE",
@@ -2245,98 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chwu1NuhPhxhuuNEuaiPc\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T13:18:25.609Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "crazygames/jobs/remote-social-media-content-manager",
-      "tipo": "FULL_TIME",
-      "titulo": "[REMOTE] Social Media & Content Manager",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/crazygames/jobs/remote-social-media-content-manager?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belgium",
-      "empresa": "CrazyGames",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Social Media & Content Manager\n CrazyGames is one of the world's largest casual gaming platforms, entertaining more than 60 million gamers every month across web and mobile.\n We're looking for a Social Media Manager & Content Creator to make CrazyGames a brand our players love. First and foremost, you'll help define our strategy and make the content yourself: filming, editing and publishing short-form video every week. You'll also set the direction for our channels and, over time, build a small network of micro creators who report to you and make videos for us. You'll have a lot of freedom to experiment, from trend-led edits to vox pops filmed on the street.\n This is a hands-on role with real ownership. You'll work closely with Marketing and Design and your work will shape how millions of ",
-      "vista": "2026-12-12T13:18:26.637Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chwu1QAMiCgwQN4TnqJBt\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T13:18:25.910Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "168619",
-      "tipo": "FULL_TIME",
-      "titulo": "Test Automation Engineer",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/168619-test-automation-engineer",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Lingaro",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. \n What you'll be doing\n Develop comprehensive test plans based on project requirements and specifications. Work with stakeholders to define testing scope, objectives, and strategies.  \n Create detailed and effective test cases covering various scenarios, edge cases, and user workflows. Ensure test cases align with business requirements and acceptance criteria.  \n Execute automated te",
-      "vista": "2026-12-12T13:12:54.231Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwtassHiRYb8ee4zadSC\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T13:12:53.237Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-2413773022",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-2413773022?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Croatia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T11:15:54.077Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfGpyJvZFB4u1ZjdYo\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T11:15:51.466Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-5313824536",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-5313824536?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Czechia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T11:15:54.077Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwjfKTUPah4g8GqPa1SF\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T11:15:52.079Z"
       },
       "fuente": "himalayas"
     }
