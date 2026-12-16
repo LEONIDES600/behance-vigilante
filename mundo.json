@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-16T15:20:30.437Z",
+  "actualizado": "2026-12-16T21:29:45.815Z",
   "ofertas": [
+    {
+      "id": "electrify/jobs/short-form-video-editor-the-rundown",
+      "tipo": "FULL_TIME",
+      "titulo": "Short Form Video Editor, The Rundown",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/electrify/jobs/short-form-video-editor-the-rundown?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Canada, China, France, United Kingdom, United States",
+      "empresa": "Electrify",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Short Form Video Editor, The Rundown\n An opportunity to join an exciting, well-funded and fast-growing creator economy business. \n Electrify is a dynamic new digital media company that invests in and scales creators with an established YouTube presence. We have invested in various leading channels and The Rundown is one of the leading channels in our portfolio.\n The Rundown is the world’s largest AI community, informing millions of people around the world about everything going on in AI, why it matters, and how you can apply it. Our daily newsletter and social media channel engage with millions each day, and our AI University gets hands-on and educates thousands of members on using AI tools.\n Come and build the future of media with us!\n About the role\n The Video Editor will work closely wi",
+      "vista": "2026-12-16T21:29:45.815Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci67i6kvdbgUP8CG3DT2b\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-16T21:29:45.079Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "outgoing/jobs/ugc-content-creator",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq7Ujs5eJpSMrYNBJe\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T19:23:17.357Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8180452222",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8180452222?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Fiji",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T19:23:18.429Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq8xYYnBrdpFuQXtmB\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:23:17.704Z"
       },
       "fuente": "himalayas"
     }
