@@ -1,6 +1,86 @@
 {
-  "actualizado": "2026-12-16T12:02:30.004Z",
+  "actualizado": "2026-12-16T14:05:36.089Z",
   "ofertas": [
+    {
+      "id": "375375",
+      "tipo": "FULLTIME",
+      "titulo": "OMONA Superfoods in Switzerland is looking for a Social Media Content Creator",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375375/OMONA-Superfoods-in-Switzerland-is-looking-for-a-Social-Media-Content-Creator",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T14:05:36.089Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375343",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media Manager",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375343/Social-Media-Manager",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T14:05:36.089Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375311",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editors Based in Kerala",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375311/Video-Editors-Based-in-Kerala",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T14:05:36.089Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "372093",
+      "tipo": "FULLTIME",
+      "titulo": "Motion Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/372093/Motion-Graphic-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T14:05:36.089Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375355",
       "tipo": "FULLTIME",
@@ -2008,90 +2088,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-14T00:25:07.439Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587741",
-      "tipo": "FREELANCE",
-      "titulo": "Pitch Deck Design for a TV Series",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/587741/Pitch-Deck-Design-for-a-TV-Series",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-13T21:10:28.994Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "587675",
-      "tipo": "FREELANCE",
-      "titulo": "Graphic Design Portfolio Creation",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587675/Graphic-Design-Portfolio-Creation",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "fatma khalfallah",
-      "solicitantes": 27,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a professional portfolio created to showcase my graphic design work. The portfolio should present my projects clearly and effectively for potential clients or employers.\n– Professionally designed portfolio showcasing graphic design projects\n– Editable portfolio file suitable for sharing with clients or employers\ndifferent",
-      "vista": "2026-12-13T19:01:07.811Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzEww9QQReW8CCrFyL7x\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T19:01:06.603Z"
-      }
-    },
-    {
-      "id": "587653",
-      "tipo": "FREELANCE",
-      "titulo": "Stylized 3D Assets for the Marcians Cartoon Mobile Space Game",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587653/Stylized-3D-Assets-for-the-Marcians-Cartoon-Mobile-Space-Game",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Jordi Ciurana",
-      "solicitantes": 6,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We're building Marcians, a playable mobile space game, and need a 3D artist for a paid test followed by ongoing per-asset work if the visual style is a strong fit. The paid test includes two buildings, one ship, one troop, and a short style sheet; subsequent assets may include building upgrades, ships, troops, planets, and post-launch content. We want bright, polished, stylized low-poly game assets with chunky toy-like proportions, strong mobile-readable silhouettes, saturated colors, soft shading, and friendly sci-fi details. Please send a portfolio featuring stylized low-poly game pieces.\n– Paid test assets: two stylized 3D buildings, one ship, and one troop\n– Short visual style sheet for the test assets\n– Ongoing engine-ready, stylized low-poly game assets such as building upgrades, ships, troops, and planets\nArtist rather than solely a modeler, with mobile-game experience and shipped or engine-ready work. Must communicate in English or Spanish; Catalan is valued. Portfolio should include stylized low-poly game pieces.\nCartoony, playful, stylized low-poly 3D with rounded bouncy forms, chunky toy-like proportions, strong silhouettes, clean saturated colors, soft shading, and optimistic friendly sci-fi details. Avoid medieval, fantasy, dark, gritty, realistic, high-poly, noisy, or overly detailed aesthetics.\nAssets must read clearly from a high, top-down mobile camera angle. Building upgrades should visibly grow, gain components, and appear shinier across levels.",
-      "vista": "2026-12-13T19:01:07.811Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzEwxrqPEvKqapJ34cJh\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T19:01:07.001Z"
-      }
-    },
-    {
-      "id": "587705",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity and Stand Up Pouch Label Design for Tove",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/587705/Brand-Identity-and-Stand-Up-Pouch-Label-Design-for-Tove",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-13T17:54:10.642Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
