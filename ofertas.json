@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T10:58:16.812Z",
+  "actualizado": "2026-12-16T12:02:30.004Z",
   "ofertas": [
+    {
+      "id": "375355",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375355/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-16T12:02:30.004Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "360995",
       "tipo": "FULLTIME",
@@ -2072,26 +2092,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-13T17:54:10.642Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375059",
-      "tipo": "FULLTIME",
-      "titulo": "Marketing Graphic Designer Full Time",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375059/Marketing-Graphic-Designer-Full-Time",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-13T13:34:33.568Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
