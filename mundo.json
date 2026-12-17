@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-17T05:36:45.959Z",
+  "actualizado": "2026-12-17T07:38:31.820Z",
   "ofertas": [
+    {
+      "id": "sourcing-unicorns/jobs/senior-ui-designer",
+      "tipo": "CONTRACTOR",
+      "titulo": "Senior UI Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/sourcing-unicorns/jobs/senior-ui-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain, United States",
+      "empresa": "Sourcing Unicorns",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us!\n At Sourcing Unicorns , we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a difference. Together, we ensure a smooth and human-centered hiring experience that reflects the studio’s vision.\n About Fivestone Studios!\n Fivestone Studios is a Nashville-based creative media agency that an international clientele trust as their creative secret weapon. Our MO is taking on giants and make heroes of our clients through an impressive arsenal of strategy, design, digital media production & interactive technology capabilities.\n Our primary goal at Fivestone Studios is to ",
+      "vista": "2026-12-17T07:38:31.820Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6v8Z6irzeDMPhLFewNz\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T07:38:30.619Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "gpc/jobs/graphic-designer-nordics",
+      "tipo": "TEMPORARY",
+      "titulo": "Graphic Designer – Nordics",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/gpc/jobs/graphic-designer-nordics?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "GPC",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Remote. 12-month fixed-term contract, starting 1 February 2027.\n Languages: English (fluent). Danish, Norwegian or Swedish is a strong advantage.\n About Greenpark\n Greenpark is a global, award-winning digital agency specialising in omnichannel search and social. Our raison d’etre is to create amazing content that people and algorithms love. How? Through data-led and performance-driven search and social content to help brands create meaningful connections that impact people's lives. Our unique expertise in Omnichannel Search & Insights, Creative Content and Performance Tech are delivered to our clients via an ad agency and in-house models. We do this for a global client portfolio including Unilever, Campari Group, AIA, Sanofi, Nestle, Lipton, Kimberley Clark, Straumann, Ricola, Globe Teleco",
+      "vista": "2026-12-17T07:38:31.820Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6v8bjiy2oLH4GTMqr9M\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T07:38:31.223Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "boring-legal-gmbh/jobs/ai-online-growth-marketing-manager-m-w-d-fur-tax-saas-startup",
       "tipo": "FULL_TIME",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7eTJnNAZjW3guEybV\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T21:25:03.053Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "contabo/jobs/social-media-content-manager-all-genders",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Media & Content Manager (all genders)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/contabo/jobs/social-media-content-manager-all-genders?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Contabo",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Your creative field\n We are looking for a full-time, permanent Social Media & Content Manager to start as soon as possible. We live remote-first, but you have the freedom to choose whether you want to work hybrid or completely on-site due to your proximity to one of our locations (Berlin, Cologne, Hamburg, Munich).\n As our new Social Media & Content Manager, you are the voice of Contabo on the channels where developers, DevOps engineers, AI builders, and decision-makers spend their time. As part of our Creative Marketing team, you combine storytelling and platform know-how to build a consistent, credible social presence.\n You are maker and planner in one. You own the channel roles and editorial calendar and create the content yourself, from native posts, carousels, graphics, and short-form",
-      "vista": "2026-12-12T19:23:18.429Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNpzBh3XTHxzif2jvny\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:23:15.656Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-2170454779",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-2170454779?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Paraguay",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-12T19:23:18.429Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq32LvRzz2JZeRZ4wn\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:23:16.317Z"
       },
       "fuente": "himalayas"
     }
