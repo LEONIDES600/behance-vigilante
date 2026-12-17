@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-16T21:29:45.815Z",
+  "actualizado": "2026-12-17T05:36:45.959Z",
   "ofertas": [
+    {
+      "id": "boring-legal-gmbh/jobs/ai-online-growth-marketing-manager-m-w-d-fur-tax-saas-startup",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Online Growth Marketing Manager (m/w/d) für Tax SaaS Startup",
+      "presupuesto": "65.000–90.000 EUR/año",
+      "enlace": "https://himalayas.app/companies/boring-legal-gmbh/jobs/ai-online-growth-marketing-manager-m-w-d-fur-tax-saas-startup?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Boring.legal GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Was dich bei boring.tax erwartet\n boring.tax ist eine KI-native Buchhaltungs- und Steuerplattform für UGs und GmbHs in der DACH-Region. Software und Agenten übernehmen die Buchhaltung, und unsere eigene Steuerberatungskanzlei deckt alles ab, wofür gesetzlich ein Steuerberater nötig ist. Im November 2026 haben wir den nächsten Schritt gestartet: den Jahresabschluss – erstellt von einem Agenten, im Self-Service. Unsere Vision ist das autonome Back-Office zu werden.\n Als Growth Marketing Manager verantwortest du den Funnel vom ersten Kontakt bis zum registrierten, aktivierten Kunden. Du berichtest direkt an die Gründer und bist unsere erste dedizierte Marketing-Person. Du fängst nicht bei null an: Paid, SEO/GEO, LinkedIn-Content und Outbound laufen bereits als agentengesteuerte Systeme („Masc",
+      "vista": "2026-12-17T05:36:45.959Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6kqzer9uhMySrJCJJMw\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T05:36:44.571Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-castilian-spanish-language",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI Performance Evaluator, Film, Theatre & Animation | Castilian Spanish Language",
+      "presupuesto": "18–20 USD/h",
+      "enlace": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-castilian-spanish-language?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Volga Partners",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Volga Partners \n Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the development, evaluation, and improvement of AI technologies.\n About the Opportunity\n Have you ever wondered how artificial intelligence captures human emotions, facial expressions, body movements, and artistic performances?\n Volga Partners is seeking individuals with backgrounds in film, theatre, acting, animation, and human performance to support an exciting AI Performance Transfer Evaluation project.\n In this role, you will review AI-generated videos and assess how accurately and naturally AI technology reproduces ",
+      "vista": "2026-12-17T05:36:45.959Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6kr3U1qTJDNopxjH8RS\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T05:36:45.225Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "coinpoker/jobs/midweight-creative-designer",
+      "tipo": "FULL_TIME",
+      "titulo": "Midweight Creative Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/coinpoker/jobs/midweight-creative-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "CoinPoker",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Title : Midweight Creative Designer\n Department : Design\n Location : Remote, Europe\n About CoinPoker \n CoinPoker started as a bet that poker players deserved instant payouts, real transparency, and rewards that go back to the community. Nine years later, it’s the world’s largest crypto poker room. It has 200,000+ players, nine-figure tournament prize pools, and a platform built for some of the biggest names in online poker. With fresh investment behind us, we’re growing the team that builds what comes next. That’s where you come in.\n The Opportunity\n We’re looking for a versatile Midweight Creative Designer with strong visual judgement, a broad skill set and practical experience using AI. Working alongside a talented design team, you’ll bring Coin’s brands to life through engaging digital ",
+      "vista": "2026-12-17T05:36:45.959Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6kr4M682K7RKnc4r8oU\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T05:36:45.435Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "electrify/jobs/short-form-video-editor-the-rundown",
       "tipo": "FULL_TIME",
@@ -2268,75 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq32LvRzz2JZeRZ4wn\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T19:23:16.317Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8597503490",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8597503490?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Bulgaria",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T19:23:18.429Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq4UuNPaTATvggcCcL\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:23:16.658Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-8451248506",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-8451248506?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "El Salvador",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-12T19:23:18.429Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq5nJ76PKPEefeZpfq\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:23:16.960Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-7140731570",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-7140731570?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Portugal",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-12T19:23:18.429Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxNq7Ujs5eJpSMrYNBJe\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T19:23:17.357Z"
       },
       "fuente": "himalayas"
     }
