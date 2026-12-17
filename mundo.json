@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-17T15:49:17.501Z",
+  "actualizado": "2026-12-17T17:51:47.814Z",
   "ofertas": [
+    {
+      "id": "alphapet-ventures-gmbh/jobs/creative-strategist-m-w-d-1164317681",
+      "tipo": "FULL_TIME",
+      "titulo": "Creative Strategist (m/w/d)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/alphapet-ventures-gmbh/jobs/creative-strategist-m-w-d-1164317681?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "AlphaPet Ventures GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Werde Teil unseres Teams\n Festanstellung, unbefristet, Vollzeit, Remote in Deutschland oder vor Ort in München\n Vom Skript zum Napf: Dein Impact für gesunde Tiernahrung . Gute Ernährung für Hunde beginnt nicht im Regal. Sie beginnt mit einer Geschichte, die Menschen überzeugt. Genau diese Geschichten schreibst du. Als Creative Strategist bei AlphaPet verantwortest du die Ads für Wolfsblut, unsere größte Marke, und für weitere Marken unseres Portfolios. Deine Skripte erreichen Hundehalter:innen dort, wo sie entscheiden: auf Meta (Facebook & Instagram). Jede Hook, die funktioniert, bringt mehr Hunde und Katzen zu hochwertigem Futter. Bei uns landet keine Idee in der Schublade. Über 1,8 Mio. € Mediabudget pro Jahr warten auf deine Creatives.\n Deine Aufgaben\n Du entwickelst VSL-Konzepte und sc",
+      "vista": "2026-12-17T17:51:47.814Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7itxJ4yJsXDyvifMSxH\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T17:51:46.719Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
       "tipo": "PART_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kV99p9CnQepfbHTif\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T03:27:26.950Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "freiheit-media-gmbh/jobs/creative-strategist-fur-paid-social-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Creative Strategist für Paid Social (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/freiheit-media-gmbh/jobs/creative-strategist-fur-paid-social-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Freiheit Media GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Du suchst nach einer neuen kreativen Herausforderung? Wir sind die kreativen Köpfe hinter den Werbeanzeigen erfolgreicher Marken auf Facebook, Instagram, TikTok und YouTube, genau die Kampagnen, die du täglich siehst und die Menschen begeistern. Unser Ziel: Unternehmen dabei zu helfen, mehr Kunden zu gewinnen mit Werbeanzeigen die nicht nur gut aussehen, sondern auch verkaufen.\n Bei uns arbeitest du in einem kleinen, erfahrenen Team mit kurzen Wegen und ehrlichem Feedback. Wenn du Lust hast, dich fachlich weiterzuentwickeln, sauber zu arbeiten und Verantwortung für deine Kunden zu übernehmen, dann passt du gut zu Freiheit Media.\n Requirements\n Deine Aufgabenbereiche:\n Entwicklung von Ideen und Konzepten für Werbeanzeigen (Video & Static) mit klarem Performance-Fokus\n Erstellung klarer Brie",
-      "vista": "2026-12-13T03:27:27.661Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kVrZVKCVVtKTyPPfJ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T03:27:27.116Z"
       },
       "fuente": "himalayas"
     }
