@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-17T07:38:31.820Z",
+  "actualizado": "2026-12-17T09:40:26.512Z",
   "ofertas": [
+    {
+      "id": "boring-legal-gmbh/jobs/growth-manager-ai-online-marketing-m-w-d-fur-tax-saas-startup",
+      "tipo": "FULL_TIME",
+      "titulo": "Growth Manager - AI Online Marketing (m/w/d) für Tax SaaS Startup",
+      "presupuesto": "65.000–90.000 EUR/año",
+      "enlace": "https://himalayas.app/companies/boring-legal-gmbh/jobs/growth-manager-ai-online-marketing-m-w-d-fur-tax-saas-startup?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Boring.legal GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Was dich bei boring.tax erwartet\n boring.tax ist eine KI-native Buchhaltungs- und Steuerplattform für UGs und GmbHs in der DACH-Region. Software und Agenten übernehmen die Buchhaltung, und unsere eigene Steuerberatungskanzlei deckt alles ab, wofür gesetzlich ein Steuerberater nötig ist. Im November 2026 haben wir den nächsten Schritt gestartet: den Jahresabschluss – erstellt von einem Agenten, im Self-Service. Unsere Vision ist das autonome Back-Office zu werden.\n Als Growth Marketing Manager verantwortest du den Funnel vom ersten Kontakt bis zum registrierten, aktivierten Kunden. Du berichtest direkt an die Gründer und bist unsere erste dedizierte Marketing-Person. Du fängst nicht bei null an: Paid, SEO/GEO, LinkedIn-Content und Outbound laufen bereits als agentengesteuerte Systeme („Masc",
+      "vista": "2026-12-17T09:40:26.512Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci75RkLuuKCwAMfjcixdo\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T09:40:25.255Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9169303810",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV videos at home, flexible schedule",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9169303810?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Bolivia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-17T09:40:26.512Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci75RnfKEVt2Ynw4me2fV\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T09:40:25.790Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9124972722",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV videos at home, flexible schedule",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9124972722?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Hungary",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-17T09:40:26.512Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci75RoeM4fxS1DagG2DDD\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T09:40:26.022Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "sourcing-unicorns/jobs/senior-ui-designer",
       "tipo": "CONTRACTOR",
@@ -2268,75 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7ac8TJuXoBGtcLVaH\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T21:25:02.150Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "verkaufen-mit-werten-gmbh/jobs/it-ki-experte-vollzeit-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "IT & KI Experte - Vollzeit (m/w/d)",
-      "presupuesto": "4900 EUR/mes",
-      "enlace": "https://himalayas.app/companies/verkaufen-mit-werten-gmbh/jobs/it-ki-experte-vollzeit-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Verkaufen mit Werten GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT- & KI-Management und Prozessautomatisierung, die uns beim Ausbau unserer internen IT- und Prozess-Landschaft unterstützen.\n Während der Einarbeitung erfährst du alles über moderne IT-gestützte Prozessoptimierung, sowie den effektiven & praxisorientierten Einsatz von KI-Lösungen im unternehmerischen Umfeld.\n Nach der Einarbeitungsphase entwickelst du unsere internen Prozesse aktiv mit und setzt diese anschließend in (teil)automatisierte KI-Lösungen um.\n Aufgabenbereiche:\n Erstellung und Optimierung von Prozessautomationen mit Zapier und n8n\n Verbesserung interner Prozesse mittels KI-Lösungen\n Administration unserer Google Workspace Umgebung\n Optimierung und Administration unserer unternehmenskritischen Applikationen und Services\n(z.B. S",
-      "vista": "2026-12-12T21:25:03.791Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7bqno1eZW8QzSMH3t\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T21:25:02.438Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "aircall/jobs/support-ai-automations-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "Support AI Automations Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/aircall/jobs/support-ai-automations-specialist?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "France, Germany, Spain",
-      "empresa": "Aircall",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Aircall is a unicorn AI-powered communications platform transforming how teams win with customers.\n For over a decade, we’ve believed voice builds the strongest business relationships. We bring voice, SMS, WhatsApp, and 250+ integrations together on one seamless workspace—so every customer conversation drives revenue, resolves issues faster, and builds trust. Our AI Voice Agents handle routine interactions while your team leads the conversations that matter most. Used by 24,000+ businesses worldwide.\n We’re 600+ people from 40+ nationalities across Paris, London, Madrid, Berlin, New York, San Francisco, Seattle, Sydney, and Mexico City. We’re ambitious, product-driven, and execution-focused—built for visible impact, fast decisions, and real growth.\n Come join us!\n Mission\n Accelerate AI ad",
-      "vista": "2026-12-12T21:25:03.791Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7d3y7UhGCf4gSBG2Q\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T21:25:02.726Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "karriere-tutor-gmbh/jobs/grafikdesigner-w-m-d-fur-digitale-lernmedien-und-e-learning-mit-schwerpunkt-ki",
-      "tipo": "TEMPORARY",
-      "titulo": "Grafikdesigner (w/m/d) für digitale Lernmedien und E-Learning mit Schwerpunkt KI",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/karriere-tutor-gmbh/jobs/grafikdesigner-w-m-d-fur-digitale-lernmedien-und-e-learning-mit-schwerpunkt-ki?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-      "empresa": "karriere tutor GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "deine rolle bei karriere tutor\n Du gestaltest die digitalen Lernmedien für unsere Kurse – vom ersten Layout bis zur Freigabe. Aus einem komplexen Fachtext entwickelst du eine verständliche Infografik, aus einem Kursmanuskript eine klar strukturierte Präsentation. Du bist sicher in Typografie, Layout und Informationsdesign und kannst Lernmedien eigenständig in Illustrator, PowerPoint, Word und einem E-Learning-Authoring-Tool umsetzen.\nGerade zu Beginn liegt dein Schwerpunkt auf der laufenden Produktion. Gleichzeitig hilfst du maßgeblich mit, diese Produktion schrittweise umzustellen. Gemeinsam mit dem Team entwickelt ihr Workflows, in denen KI-Werkzeuge und KI-Agenten wiederkehrende Aufgaben übernehmen und die Produktion beschleunigen. Deine gestalterische Erfahrung ist dafür entscheidend. ",
-      "vista": "2026-12-12T21:25:03.791Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7eTJnNAZjW3guEybV\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T21:25:03.053Z"
       },
       "fuente": "himalayas"
     }
