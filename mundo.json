@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-17T09:40:26.512Z",
+  "actualizado": "2026-12-17T11:40:33.016Z",
   "ofertas": [
+    {
+      "id": "mira/jobs/senior-web-designer",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Web Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/mira/jobs/senior-web-designer?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Netherlands",
+      "empresa": "Mira",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Mira \n Mira is a San Francisco-based hormonal health company providing integrative care and hormonal testing for over 300,000 customers. In 2023, we were recognized by Inc. 5000 as America's fastest-growing femtech company.\n Mira ’s breakthrough innovation was creating the market’s only FDA-compliant at-home hormone monitor with quantitative testing technology. From the beginning, our mission has been to make hormone data accessible and meaningful - so women can understand their bodies and make confident health decisions at every stage of life, from cycle health and family planning to hormonal imbalances and the menopause transition.\n We are committed to improving real health outcomes through personalized insights, cutting-edge technology, and science-backed data—turning hormone info",
+      "vista": "2026-12-17T11:40:33.016Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7EaxPkxD7CRryV8qesM\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T11:40:31.563Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-spanish-language-expertise",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI Performance Evaluator, Film, Theatre & Animation | Spanish Language Expertise",
+      "presupuesto": "18–20 USD/h",
+      "enlace": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-spanish-language-expertise?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Volga Partners",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Volga Partners \n Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the development, evaluation, and improvement of AI technologies.\n About the Opportunity\n Have you ever wondered how artificial intelligence captures human emotions, facial expressions, body movements, and artistic performances?\n Volga Partners is seeking individuals with backgrounds in film, theatre, acting, animation, and human performance to support an exciting AI Performance Transfer Evaluation project.\n In this role, you will review AI-generated videos and assess how accurately and naturally AI technology reproduces ",
+      "vista": "2026-12-17T11:40:33.016Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7Eb1KcZc1KXnJTUnMJm\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-17T11:40:32.247Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "boring-legal-gmbh/jobs/growth-manager-ai-online-marketing-m-w-d-fur-tax-saas-startup",
       "tipo": "FULL_TIME",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxhLU5sxNZVrMw5m1uM9\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-12T23:25:58.335Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "ceo-lawyer-personal-injury-law-firm/jobs/video-editor",
-      "tipo": "FULL_TIME",
-      "titulo": "Video Editor",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/ceo-lawyer-personal-injury-law-firm/jobs/video-editor?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Lebanon",
-      "empresa": "CEO Lawyer Personal Injury Law Firm",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Experience: 4+ years\n Employment Type: Full-time \n Location: [Remote Lebanon] \n About the Role\n Are you a creative, results-driven Video Editor who is fluent in Arabic and English? Then this role is for you!\n This role goes beyond editing. You'll shape ideas, write scripts and produce videos that stop the scroll and drive conversions. You understand content strategy, storytelling, social media trends and performance marketing, and you know the difference between a video that looks good and one that gets results.\n Why CEO Lawyer?\n CEO Lawyer is a fast-growing personal injury law firm with a nationwide presence and commitment to delivering exceptional legal services. We're looking for a Video Editor to create compelling, high-impact content that brings our brand to life across digital platfo",
-      "vista": "2026-12-12T21:25:03.791Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7XtuofJDYRFYFWJcZ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T21:25:01.523Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "salve-inno-consulting/jobs/security-lead-ai-scale-up-fully-remote",
-      "tipo": "FULL_TIME",
-      "titulo": "Security Lead | AI Scale-up | Fully Remote",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/salve-inno-consulting/jobs/security-lead-ai-scale-up-fully-remote?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Netherlands",
-      "empresa": "Salve.Inno Consulting",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "DUTIES AND RESPONSIBILITIES:\n Establish and independently lead the company's security function, building its foundations from scratch\n Design and execute a comprehensive security strategy that supports the company's business goals and long-term vision\n Discover, evaluate and directly resolve security vulnerabilities across applications, infrastructure and internal systems\n Perform hands-on application security reviews and implement proactive protection mechanisms\n Oversee third-party penetration testing and security audits, drive remediation efforts and validate the effectiveness of implemented fixes\n Create and maintain custom security tools, scripts and automated solutions to streamline security operations\n Incorporate AI-powered tools into everyday security activities while critically a",
-      "vista": "2026-12-12T21:25:03.791Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChxY7ac8TJuXoBGtcLVaH\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-12T21:25:02.150Z"
       },
       "fuente": "himalayas"
     }
