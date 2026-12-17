@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-16T19:32:33.382Z",
+  "actualizado": "2026-12-17T07:01:52.701Z",
   "ofertas": [
+    {
+      "id": "589351",
+      "tipo": "FREELANCE",
+      "titulo": "HAYBA Visual Identity Packaging Website Design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/589351/HAYBA-Visual-Identity-Packaging-Website-Design",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-17T07:01:52.701Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "589205",
       "tipo": "FREELANCE",
@@ -2051,28 +2071,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fMqVJNoHe6Q7K3Ldur\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-14T13:01:50.226Z"
-      }
-    },
-    {
-      "id": "587991",
-      "tipo": "FREELANCE",
-      "titulo": "Fintech Motion Graphics Design",
-      "presupuesto": "2500–5000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/587991/Fintech-Motion-Graphics-Design",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "TMGM",
-      "contacto": "Danae Fournatzi",
-      "solicitantes": 14,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need fintech motion graphics created, with a budget of up to €2,000. The visuals should clearly communicate fintech-focused content in a polished motion-graphics format.\n– Fintech-themed motion graphics assets\n– Final exported motion-graphics video files",
-      "vista": "2026-12-14T13:00:33.853Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1fG3k5krPPuvJc9L381\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-14T13:00:31.700Z"
       }
     }
   ]
