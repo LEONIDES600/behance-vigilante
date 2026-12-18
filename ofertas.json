@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-18T07:49:37.153Z",
+  "actualizado": "2026-12-18T14:40:15.957Z",
   "ofertas": [
+    {
+      "id": "375595",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375595/Senior-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:40:15.957Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "371929",
+      "tipo": "FULLTIME",
+      "titulo": "3D Product Visualizer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/371929/3D-Product-Visualizer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:40:15.957Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "589815",
       "tipo": "FREELANCE",
@@ -2003,46 +2043,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-15T01:49:21.774Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "588303",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity and Communication Design",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/588303/Brand-Identity-and-Communication-Design",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-14T22:45:35.292Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "588291",
-      "tipo": "FREELANCE",
-      "titulo": "Brand identity and logo design for an arts consultancy",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/588291/Brand-identity-and-logo-design-for-an-arts-consultancy",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-14T21:42:15.547Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
