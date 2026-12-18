@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-18T16:26:19.728Z",
+  "actualizado": "2026-12-18T16:31:46.008Z",
   "ofertas": [
+    {
+      "id": "169791",
+      "tipo": "FULL_TIME",
+      "titulo": "Chief Commercial Officer - Crew Solutions",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/169791-chief-commercial-officer-crew-solutions",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "HRS",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Chief Commercial Officer - Crew Solutions \n ABOUT HRS \nHRS is the global leader in business travel intelligence. Our AI-native Copilot and Connect Platform transforms fragmented travel, payment, and compliance data into real-time decisions - saving enterprises millions and giving CFOs, procurement teams, and travel managers the control they need.\n 1B+ Business travel transactions processed annually\n 3,500+ Enterprise clients across 55 countries\n 35+ Years building the global travel ecosystem\n AI-native Copilot & Connect Platform - built for enterprise scale\n BUSINESS UNIT \nAt HRS Crew Solutions, we help global transportation companies, including airlines, railways and cruise lines, move from manual crew logistics processes to AI-driven crew operations. Our AI Crew Operating System is a sin",
+      "vista": "2026-12-18T16:31:46.008Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9WbvtcjtqZd47KTLJbm\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T16:31:45.221Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist",
       "tipo": "TEMPORARY",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyLBHhrN3njuiFJUsM5p\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T07:29:06.226Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-2025091354",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 HNL/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-2025091354?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Honduras",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T07:29:07.082Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyLBJdvKPaoyBqH19Kgk\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T07:29:06.447Z"
       },
       "fuente": "himalayas"
     }
