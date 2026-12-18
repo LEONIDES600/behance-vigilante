@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-17T17:51:47.814Z",
+  "actualizado": "2026-12-18T02:00:56.237Z",
   "ofertas": [
+    {
+      "id": "deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
+      "tipo": "PART_TIME",
+      "titulo": "Native Canadian English Speakers - Remote Freelance Project",
+      "presupuesto": "45 USD/h",
+      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Deccan AI",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project.\n Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.\n Project Scope\n Country: Canada\n Language: English (Canada)\n Total Evaluation Tasks: 200\n Evaluation Platform: Mobile (Android or iOS)\n Evaluation Mode: Agent Gemini only\n Key Responsibilities\n Execute everyday and multi-step tasks using the AI agent on mobile applications.\n Evaluate task completion, accuracy, and response quality",
+      "vista": "2026-12-18T02:00:56.237Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8NCLanSmKQjdZhU5Wed\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T02:00:54.973Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "alphapet-ventures-gmbh/jobs/creative-strategist-m-w-d-1164317681",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kURyfVGYntiq1vqBJ\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T03:27:26.783Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-8663114160",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-8663114160?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Honduras",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-13T03:27:27.661Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kV99p9CnQepfbHTif\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T03:27:26.950Z"
       },
       "fuente": "himalayas"
     }
