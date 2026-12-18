@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-18T14:22:56.530Z",
+  "actualizado": "2026-12-18T16:26:19.728Z",
   "ofertas": [
+    {
+      "id": "aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist",
+      "tipo": "TEMPORARY",
+      "titulo": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Sweden",
+      "empresa": "Aqilea",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Role: Cybersecurity Analyst – AI & Automation (Embedded Specialist)\n Job Ref Id: JD-1397\n Competence level: Mid-level, Senior\n Start date: 2027-01-11\n End date: 2027-06-30\n Extension option: Possible\n Scope: 50-100%\n Location: Global\n Remote work: Yes\n Language: English\n Application deadline: 2026-12-31\n Number of consultants: 4\n Security clearance: No\n About the assignment\n We are looking for four ambitious and technically capable individuals to join an exciting cybersecurity transformation initiative within an international organization. Are you passionate about technology, cybersecurity and artificial intelligence? Would you like to develop your career in the next generation of cybersecurity operations? We are transitioning from a traditional Managed Detection and Response (MDR) service",
+      "vista": "2026-12-18T16:26:19.728Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9WBsAhfvvfrxgFg9NuG\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T16:26:18.769Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "transperfect/jobs/computational-linguist-spanish-spain",
       "tipo": "CONTRACTOR",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyLBJdvKPaoyBqH19Kgk\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T07:29:06.447Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-7810893883",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-7810893883?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Dominican Republic",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-13T05:28:29.625Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAyj5woT8aQbWB9mEMJ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T05:28:27.984Z"
       },
       "fuente": "himalayas"
     }
