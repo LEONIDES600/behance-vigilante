@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-18T04:06:08.427Z",
+  "actualizado": "2026-12-18T06:03:29.857Z",
   "ofertas": [
+    {
+      "id": "150767",
+      "tipo": "CONTRACT",
+      "titulo": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "APAC,  EMEA,  Canada,  Europe,  USA",
+      "empresa": "Udacity",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us \n Udacity is now an Accenture company, and exciting things are happening! 🚀 We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical training in fields such as Artificial Intelligence, Machine Learning, Data Science, Autonomous Systems, Cloud Computing and more. Our rapidly growing global organization is revolutionizing how the enterprise market bridges the talent shortage and skills gaps during their digital transformation journey.\n Recognized for its innovative impact, Udacity part of Accenture continues to empower people with the skills they need to secure the jobs they want.\n Our School of Artificial Intelligence is committed to providing",
+      "vista": "2026-12-18T06:03:29.857Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8ghAvG9MXKyXcJynTLa\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T06:03:28.889Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "miralot/jobs/working-student-content-community",
       "tipo": "INTERN",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kRxQewoB5XCvremwS\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T03:27:26.208Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-9503157522",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-9503157522?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Panama",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-13T03:27:27.661Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kTfqpJK8hHTKicFZG\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T03:27:26.608Z"
       },
       "fuente": "himalayas"
     }
