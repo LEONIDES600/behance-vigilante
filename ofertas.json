@@ -1,6 +1,266 @@
 {
-  "actualizado": "2026-12-18T14:40:15.957Z",
+  "actualizado": "2026-12-18T14:50:35.497Z",
   "ofertas": [
+    {
+      "id": "375649",
+      "tipo": "FULLTIME",
+      "titulo": "AI ",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375649/AI-",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375641",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375641/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375637",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375637/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375635",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375635/Senior-Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375633",
+      "tipo": "FULLTIME",
+      "titulo": "Amazon E commerce Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375633/Amazon-E-commerce-Graphic-Designer",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375631",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375631/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375619",
+      "tipo": "FULLTIME",
+      "titulo": "3D Designer (Event Activation)",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375619/3D-Designer-(Event-Activation)",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375615",
+      "tipo": "FULLTIME",
+      "titulo": "AI Video Editor Motion Graphics",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375615/AI-Video-Editor-Motion-Graphics",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375599",
+      "tipo": "FULLTIME",
+      "titulo": "ASSOCIATE ART DIRECTOR ART DIRECTOR MOTION GRAPHICS ANIMATION",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375599/ASSOCIATE-ART-DIRECTOR-ART-DIRECTOR-MOTION-GRAPHICS-ANIMATION",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375593",
+      "tipo": "FULLTIME",
+      "titulo": "Video Editor",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375593/Video-Editor",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375589",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375589/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375587",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375587/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375625",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375625/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T14:50:35.497Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375595",
       "tipo": "FULLTIME",
@@ -1753,299 +2013,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31zPzzMQ3cHt33tKScp\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-15T06:12:58.283Z"
-      }
-    },
-    {
-      "id": "539547",
-      "tipo": "FREELANCE",
-      "titulo": "Home Textile Pattern Design Project",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/539547/Home-Textile-Pattern-Design-Project",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Sumati Wadhwa",
-      "solicitantes": 28,
-      "cierraEnDias": 15,
-      "dondeSolicitar": "",
-      "descripcion": "We need someone who has a strong background in designing for home textiles, including items like bedspreads, duvets, and throws. You know how to design for large surfaces and ideally, you have a portfolio that showcases your ability to create appealing, functional patterns. Ultimately, we're trying to find the right person who isn't afraid of bold colors and eager to help us develop a unique style. Looking for someone comfortable building in Illustrator and/or Photoshop as production ready files. Additionally, has a confident color sense and a knowledge of how production method shapes designs like woven, hand block, etc. and how to design within those constraints.\nIf you don't have all the requirements, don't worry! We're learning too and would ultimately love to work with someone open minded, collaborative, and passionate.\nFiles for Every Design \n- Editable layered source filed (.ai or .psd) with original pattern design suitable for home production\n- Production-ready artwork at final scale. Woven and hand block designs get flat-color separated layers\n- Color list with Pantone TCX references\n- Print ready artwork files (e.g. for duvets, bedspreads) and product mockups\nTech pack per SKU\n- One PDF per design and colorway.\n- It includes product dimensions, a repeat and placement diagram, TCX color callouts, and notes for the production method (woven or hand block).\nRights\n- full ownership transfers to us on final payment\nExperience designing for home textiles required; portfolio",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31uQ7Hp7jRrh2zPsuZK\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:50.478Z"
-      }
-    },
-    {
-      "id": "588401",
-      "tipo": "FREELANCE",
-      "titulo": "Illustrations for Hefty.gg Rewards Platform Launches for OSRS and WoW",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588401/Illustrations-for-Heftygg-Rewards-Platform-Launches-for-OSRS-and-WoW",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Gaming rewards platform",
-      "contacto": "Phillip Luu",
-      "solicitantes": 7,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We're looking for a freelance illustrator and graphic designer for Hefty, a new rewards platform where players earn rewards for playing the games they already love. We're launching with Old School RuneScape (OSRS), with more MMOs to follow. Hefty is built by GAMURS Group, the Sydney gaming media company behind Pro Game Guides, Destructoid, Twinfinite and GTA6Bible.\nFirst, you'll propose an art style for Hefty itself: a core look that can be themed for each game we launch, starting with OSRS. Then you'll bring it to life in the banners, social posts, ads and Discord assets a launch needs. It starts with a paid first project, with steady ongoing work for the right person.\nOur one hard rule: no AI. Everything must be 100% made by hand, with no generative AI at any stage, including concepts, backgrounds, upscaling and touch-ups. We'll ask to see working files.\n– Custom illustrations for hefty.gg’s OSRS and WoW platform launches\n– Digital artwork files prepared for use across the rewards platform and launch materials\n- A Hefty art style proposal: a core look plus guidance on theming it for each game\n- An OSRS-themed version of that style, with key art for the Hefty website and landing pages\n- Social assets for X, TikTok, YouTube, Reddit, Instagram and Discord: posts, banners, thumbnails and overlays\n- Paid social ad creative in the sizes and variations our campaigns need\n- Competition, giveaway and winner graphics, plus Discord emotes, role icons and banners\n- Organised source fil",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "no quieren IA: «no AI»",
-        "filtro": "sin-ia",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-15T06:11:51.401Z"
-      }
-    },
-    {
-      "id": "588375",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity Designer Needed — Never Giveup",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588375/Brand-Identity-Designer-Needed-Never-Giveup",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Abel Michael",
-      "solicitantes": 36,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a complete brand identity for my brand, Never Giveup — a brand built around resilience, determination, and pushing forward no matter the obstacle. Deliverables: primary logo, secondary/icon version, colour palette, typography selection, and basic brand guidelines, plus social media profile and banner templates. The identity should be bold, modern, and memorable, and work across digital, print, and merchandise. Please share examples of brand identity work you have designed.",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31uWrrP1s9KipzVwpqA\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:52.054Z"
-      }
-    },
-    {
-      "id": "588369",
-      "tipo": "FREELANCE",
-      "titulo": "Website Designer Needed — Technical Documentation Business",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588369/Website-Designer-Needed-Technical-Documentation-Business",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Michael Victor",
-      "solicitantes": 25,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Empire Solution provides technical documentation for manufacturers — installation manuals, assembly guides, exploded-view diagrams, and technical illustrations. We need a clean, professional website that presents our services credibly to manufacturers and makes it easy for them to contact us. Please share examples of similar B2B / industrial / corporate websites you have designed.",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31uXptCmPxw8qqgDYnt\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:52.281Z"
-      }
-    },
-    {
-      "id": "588349",
-      "tipo": "FREELANCE",
-      "titulo": "Creative Design for a Digital Wellness and Lifestyle Experience",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588349/Creative-Design-for-a-Digital-Wellness-and-Lifestyle-Experience",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Kep Talk",
-      "solicitantes": 23,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m looking for a talented creative designer to collaborate with me on an upcoming digital wellness and lifestyle experience. My budget for this project is $300, and I need design support that creates an engaging, cohesive visual experience for the wellness and lifestyle audience.\nAll written content, personal photographs, audio and video recordings will be provided.\nI’m looking for something modern, distinctive, personal and visually compelling. Think premium lifestyle magazine meets interactive journal.\nI want the design to have personality, intentional typography, creative layouts and authentic photography. I am not looking for generic workbook templates or AI-generated designs.\n– Visual design direction for the digital wellness and lifestyle experience\n– High-fidelity interface designs for key digital screens\n Creative direction and visual identity for the publication\n* Cover design\n* Approximately 25–35 thoughtfully designed pages, subject to final content\n* Interactive exercises and journaling pages\n* Clickable audio and video links and QR code integration\n* Mobile-friendly digital PDF\n* Product promotional mockups\n* Editable source files for future editions\nTalented creative designer with experience creating engaging digital wellness or lifestyle experiences.",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31uZtfEGfdNVkPJdq3A\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:52.762Z"
-      }
-    },
-    {
-      "id": "588341",
-      "tipo": "FREELANCE",
-      "titulo": "패션 브랜드 패브릭 원단 3D 영상 제작",
-      "presupuesto": "500–1000 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588341/-3D-",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "yun sunmi",
-      "solicitantes": 3,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "한국에서 패션 브랜드의 패브릭 원단을 보여주는 3D 영상 제작이 필요합니다. 예산은 500만원이며, 원단의 질감과 특성을 효과적으로 표현할 수 있는 영상 결과물을 원합니다.\n– 패브릭 원단의 질감과 움직임을 표현한 3D 영상\n– 최종 렌더링 영상 파일",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31uaoEXjv1A1x31UWJx\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:52.976Z"
-      }
-    },
-    {
-      "id": "588337",
-      "tipo": "FREELANCE",
-      "titulo": "Client Communication & Sales Partnership for a Software and AI Agency",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588337/Client-Communication-Sales-Partnership-for-a-Software-and-AI-Agency",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Small agency",
-      "contacto": "Ren Kario",
-      "solicitantes": 1,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I’m seeking a client communication and sales partner for my software and AI agency on a revenue-share basis. The role will focus on communicating with prospective and existing clients and supporting sales growth for the agency.\n– Client communication support for prospective and existing agency clients\n– Sales outreach and lead-conversion support under a revenue-share arrangement\nA partner with client communication and sales capabilities for software and AI agency services.\nCompensation is based on revenue share rather than a stated fixed budget.",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31ubgKAg6MaeZfXjD8r\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:53.182Z"
-      }
-    },
-    {
-      "id": "588329",
-      "tipo": "FREELANCE",
-      "titulo": "Conception De Packaging Pour Produits Capillaires Texturés",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588329/Conception-De-Packaging-Pour-Produits-Capillaires-Texturs",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "O Naturel Saya",
-      "solicitantes": 7,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "Je recherche un graphiste pour concevoir le packaging de produits destinés aux cheveux texturés. La charte graphique et le logo sont déjà disponibles et devront être respectés dans la création.\n– Design de packaging cohérent avec la charte graphique existante\n– Fichiers de production du packaging prêts à être utilisés\nLe logo et la charte graphique sont déjà disponibles.",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31ucataxyNvhuGKFeTM\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:53.392Z"
-      }
-    },
-    {
-      "id": "588319",
-      "tipo": "FREELANCE",
-      "titulo": "Luxury Commercial Diffuser Company Logo and Brand Design",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588319/Luxury-Commercial-Diffuser-Company-Logo-and-Brand-Design",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Peter Karim",
-      "solicitantes": 44,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a logo and brand design for my luxury commercial diffuser company. The identity should communicate a premium, sophisticated positioning suitable for the commercial fragrance market.\n– Primary logo design for the luxury commercial diffuser brand\n– Core brand identity direction, including a refined color palette and typography\nLuxury, premium, and sophisticated.\nThe business specializes in commercial diffusers.",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31ueZTHYj9AnHqnUrSq\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:53.855Z"
-      }
-    },
-    {
-      "id": "588313",
-      "tipo": "FREELANCE",
-      "titulo": "Logo and Packaging Design for a Coffee Brand",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588313/Logo-and-Packaging-Design-for-a-Coffee-Brand",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Jamie Watson",
-      "solicitantes": 36,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I need a designer to create a logo and coffee packaging for my coffee brand. We are looking for someone who can provide creative input and direction on the branding and logo based on what we have already established, as well as excute the final deliveribles: \nOur brand as a coffee roaster is to connect coffee from the regions we are sourcing proucts from and local artists, to delivery high quality coffee with unique art focused packaging. Our first product launch is focused on Peru and we have three local artists that we are already working with. Their art work will be featured on the back of the bag.\nFor the front of the design, we have initial mockups, but are looking for someone to refine and provide design feedback, as well as execute the final vision. For the front of the packaging we want something that is grounded, clean, colourful and eye-catching.\nOur main demographic is older Gen Z to Older Millenial coffee enthusiast in Canada (and potentially USA). \nWe can share our existing design mock-ups, artwork, and other ioformation to assist with oricing the project.\n1. Coffee Brand Logo Design and Vector Image \n2. Refine Package Design \n3. Typograhy and Font Heirarchy",
-      "vista": "2026-12-15T06:11:54.656Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31ufYjR1fCWT6pvv1hd\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:11:54.085Z"
-      }
-    },
-    {
-      "id": "375197",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375197/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-15T06:08:43.727Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375201",
-      "tipo": "FULLTIME",
-      "titulo": "3D Designer Events Exhibitions Experiential Design",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375201/3D-Designer-Events-Exhibitions-Experiential-Design",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-15T04:59:08.572Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "588323",
-      "tipo": "FREELANCE",
-      "titulo": "Brand Identity Designer for Dark and Handsome Chocolatier",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/588323/Brand-Identity-Designer-for-Dark-and-Handsome-Chocolatier",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-15T01:49:21.774Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
       }
     }
   ]
