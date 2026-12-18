@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-18T16:47:52.970Z",
+  "actualizado": "2026-12-18T17:57:35.516Z",
   "ofertas": [
+    {
+      "id": "590035",
+      "tipo": "FREELANCE",
+      "titulo": "Creative Director and Social Media Manager Needed",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/590035/Creative-Director-and-Social-Media-Manager-Needed",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T17:57:35.516Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375667",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media Producer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375667/Social-Media-Producer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T17:57:35.516Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375663",
       "tipo": "FULLTIME",
@@ -1967,50 +2007,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci35cLbT6ngMfVQKbDMcm\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-15T07:00:26.320Z"
-      }
-    },
-    {
-      "id": "375181",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer / Графический дизайнер",
-      "presupuesto": "120.000–150.000 RUB/mes",
-      "enlace": "https://www.behance.net/joblist/fulltime/375181/Graphic-Designer-graficheskij-dizajner",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Appbooster",
-      "contacto": "Anastasia Borovikova",
-      "solicitantes": 13,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "Appbooster — одна из ведущих AdTech-компаний в сфере мобильного маркетинга и эксперты продвижения в App Store и Google Play. На рынке с 2013 года, являемся одними из лидеров индустрии. За 12+ лет работы мы привлекли пользователей в 10 000+ приложений. В твоём смартфоне наверняка найдутся приложения наших клиентов: Skyeng, Купибилет, Додо Пицца, Lamoda и многих других.\n В поиске Графического дизайнера , который возьмёт на себя визуальное сопровождение маркетинга: контент для соцсетей и блога, сейлз-киты и презентации для продаж, лендинги и оформление других материалов. Нам важны вкус, насмотренность, сильные навыки по основам: композиция, тени, типографика. У нас есть брендовый стиль и TOV в коммуникации, но будет возможность и пробовать новые сочетания и подходы. Мы в равной степени ценим креативность и, вместе с тем, — здоровое отношение к AI-based подходам в работе. Поэтому если вам некомфортно работать с AI-инструментами для генерации материалов и автоматизации процессов, то нам будет сложно сработаться.\n При этом мы не измеряем результат часами — у нас нет тайм-трекеров, микроменеджмента и необходимости имитировать занятость. Важен результат и качество работы, а не номинально закрытые таски. \n Что предстоит делать: \n оформлять контент для LinkedIn, Telegram и Instagram: карусели, карточки, сторис;\n делать обложки и иллюстрации для статей блога;\n собирать сейлз-киты и презентации для продаж в Google Slides;\n делать макеты страниц сайта и лендингов;\n рисовать графики для ке",
-      "vista": "2026-12-15T06:12:58.860Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31zLsi7yJ9PJ3NbNo3R\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:12:57.552Z"
-      }
-    },
-    {
-      "id": "375093",
-      "tipo": "FULLTIME",
-      "titulo": "Short Form Video Editor",
-      "presupuesto": "1000–2000 USD/mes",
-      "enlace": "https://www.behance.net/joblist/fulltime/375093/Short-Form-Video-Editor",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Piranha Talent Management Agency",
-      "contacto": "Karime Sanchez",
-      "solicitantes": 16,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "web externa",
-      "descripcion": "🚨 WE’RE HIRING! 🚨\n 🎬 SHORT-FORM VIDEO EDITOR\n We’re looking for a creative and talented video editor who knows how to make engaging, attention-grabbing content!\n Requirements:\n Experience editing TikToks, Instagram Reels & YouTube Shorts.\n Ability to create engaging captions and subtitles.\n Knowledge of trending sounds, transitions, and effects.\n Strong understanding of social media content.\n Ability to meet deadlines and follow instructions.\n What We’re Looking For:\n Someone creative, reliable, detail-oriented, and passionate about creating viral content!\n 📩 Interested? Apply now!\n After filling out your information, you will receive a confirmation email. Make sure to confirm the email!!! \n Once email is confirmed check for another email that will include instructions needed to move forward with the job.",
-      "vista": "2026-12-15T06:12:58.860Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31zNvVhAfe5Sfbsi8bU\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:12:58.029Z"
       }
     }
   ]
