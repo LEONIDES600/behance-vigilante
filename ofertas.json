@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-18T14:50:35.497Z",
+  "actualizado": "2026-12-18T16:47:52.970Z",
   "ofertas": [
+    {
+      "id": "375663",
+      "tipo": "FULLTIME",
+      "titulo": "Cinematographer Product Food Brand Storytelling",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375663/Cinematographer-Product-Food-Brand-Storytelling",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-18T16:47:52.970Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375649",
       "tipo": "FULLTIME",
@@ -1991,28 +2011,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31zNvVhAfe5Sfbsi8bU\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-15T06:12:58.029Z"
-      }
-    },
-    {
-      "id": "375013",
-      "tipo": "FULLTIME",
-      "titulo": "Manager",
-      "presupuesto": "0 USD/año",
-      "enlace": "https://www.behance.net/joblist/fulltime/375013/Manager",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "En cualquier lugar",
-      "empresa": "Tax",
-      "contacto": "Haseeb Ahmed",
-      "solicitantes": 5,
-      "cierraEnDias": 30,
-      "dondeSolicitar": "Behance",
-      "descripcion": "What We Are Looking For: \n We are seeking a talented creative professional to help elevate the visual design, user interface (UI/UX), and digital assets of our growing FinTech platform. Because all of our calculations run privately in the user's browser without saving personal data, we want our design to feel clean, trustworthy, modern, and effortless to navigate on both desktop and mobile devices.\n Key Responsibilities: \n Enhance the UI/UX of our web calculators, comparison tables, and interactive tax breakdowns.\n Design clean, engaging visual assets, infographics, and promotional banners for our 2026 New York tax guides and social channels.\n Ensure consistent branding, typography, and mobile responsiveness across all calculator pages.\n Requirements: \n Strong portfolio showcasing web design, UI/UX, or FinTech/SaaS projects.\n Proficiency in Figma, Adobe Creative Suite, or similar design tools.\n Understanding of clean data visualization and user-friendly layouts.",
-      "vista": "2026-12-15T06:12:58.860Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci31zPzzMQ3cHt33tKScp\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T06:12:58.283Z"
       }
     }
   ]
