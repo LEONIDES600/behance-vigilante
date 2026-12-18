@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-18T06:03:29.857Z",
+  "actualizado": "2026-12-18T06:08:49.525Z",
   "ofertas": [
+    {
+      "id": "perle/jobs/freelance-transcriptionist-spanish-spain",
+      "tipo": "CONTRACTOR",
+      "titulo": "Freelance Transcriptionist - Spanish (Spain)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-spanish-spain?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Perle",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Perle \n Perle is an AI infrastructure company building expert-driven training data, evaluation systems, and applied AI products for the world's leading labs and enterprises. With experts across more than forty markets, we specialize in the work that requires real human judgment: domain expertise, linguistic nuance, and cultural fidelity that generic data vendors cannot deliver.\n Perle is hiring a freelance transcriptionist fluent in Spanish for a remote transcription role. This is a paid contract position open to qualified contributors worldwide.\n 1. Role Overview\n You will transcribe 2-speaker, channel-separated audio recordings in Spanish. Each file has two clearly separated speakers. Your job is to produce a clean, accurate, sequentially ordered transcript with speaker labels and ",
+      "vista": "2026-12-18T06:08:49.525Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6hfMcdrBn2xHHQKiC\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T06:08:48.094Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "valatam/jobs/social-media-manager-content-lead-english-spanish-latam",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Media Manager & Content Lead (English/Spanish) - LATAM",
+      "presupuesto": "1200–1400 USD/mes",
+      "enlace": "https://himalayas.app/companies/valatam/jobs/social-media-manager-content-lead-english-spanish-latam?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Colombia, Ecuador, Nicaragua, Peru, Venezuela",
+      "empresa": "Valatam",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Valatam \n We're Valatam , a team that connects bilingual professionals from Latin America with global clients. Our people are our pride, and we're thrilled to be certified as a Great Place to Work for the 2025-2026 period, proof that great work starts with great people.\n About the Role\n We're looking for experienced Social Media Managers to work full-time with established US founders and business owners, owning their content engine from planning to publishing to results.\n We're seeking professionals with 4+ years of hands-on social media experience, excellent written English, a strong eye for design, and a track record of growing accounts that bring in leads and booked calls, not just followers. If you enjoy running a content calendar, repurposing long-form content across platforms, ",
+      "vista": "2026-12-18T06:08:49.525Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6jrZEfLgv3LRFAwkt\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T06:08:48.608Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+      "presupuesto": "28–30 USD/h",
+      "enlace": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
+      "empresa": "Volga Partners",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Volga Partners \n Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the development, evaluation, and improvement of AI technologies.\n About the Opportunity\n Are you an experienced music producer, composer, sound engineer, or audio production professional? Can you recognize subtle technical and artistic differences that influence the quality of a professionally produced recording?\n Volga Partners is actively recruiting experienced music production and audio professionals for an upcoming AI Music Evaluation project.\n As AI-generated music continues to advance, professional human judgment p",
+      "vista": "2026-12-18T06:08:49.525Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6kyY5SV7gwAUjWLXy\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T06:08:48.865Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "150767",
       "tipo": "CONTRACT",
@@ -2268,75 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAymw6vMNAVCDoijBpm\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T05:28:28.645Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-8072832877",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-8072832877?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-13T05:28:29.625Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAynmxMBNU1LAnTeKXh\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T05:28:28.842Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "alphapet-ventures-gmbh/jobs/ai-project-manager-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "AI & Project Manager (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/alphapet-ventures-gmbh/jobs/ai-project-manager-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "AlphaPet Ventures GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Werde Teil unseres Teams\n Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder München)\n Von der Chance zur Automation: Dein Impact für gesunde Tiernahrung. Hinter jeder unserer Premium-Marken stehen Teams, die täglich Kampagnen planen, Inhalte erstellen und Ergebnisse auswerten. Als AI & Project Manager sorgst du dafür, dass sie dabei mit AI mehr erreichen, zentral über alle Marken und Sales-Kanäle hinweg. Jede Lösung zahlt auf das Ergebnis unserer Marken ein.\n Deine Aufgaben\n Du identifizierst, wo AI und Automatisierung die größten Hebel haben, leitest daraus konkrete Ideen ab, priorisierst nach Wirkung auf die P&L und machst den Erfolg messbar\n Du treibst AI- und Automatisierungsprojekte zentral über alle Marken und Sales-Kanäle voran und steuerst sie mit mehrer",
-      "vista": "2026-12-13T05:28:29.625Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAyosvebFwAtbxWs7HM\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T05:28:29.100Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "livom/jobs/senior-influencer-marketing-manager",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Influencer Marketing Manager",
-      "presupuesto": "4500–6200 EUR/mes",
-      "enlace": "https://himalayas.app/companies/livom/jobs/senior-influencer-marketing-manager?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Livom",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Über livom\n Wir sind livom, ein internationales Startup aus der Schweiz mit einem weiteren Office in Madrid. Wir bauen modulare Premium-Sofas, die mit dem Leben mithalten. Wir verkaufen über unseren Webshop und Showrooms in fünf Ländern und wachsen schnell. Für die nächsten Jahre haben wir uns viel vorgenommen.\n Warum diese Rolle\n Zusammen mit einer Agentur haben wir gezeigt, dass Influencer Marketing bei uns funktioniert. Die ersten Ergebnisse zeigen uns, wie viel Potenzial in diesem Kanal steckt. Jetzt wollen wir ihn richtig skalieren.\n Dafür suchen wir jemanden, der den Kanal aufbaut und ihn nicht nur verwaltet. Du übernimmst Influencer Marketing mit voller Verantwortung, gibst die Strategie vor und machst den Kanal zu einem der wichtigsten Wachstumstreiber von livom.\n Wir stellen bewus",
-      "vista": "2026-12-13T03:27:27.661Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kRxQewoB5XCvremwS\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T03:27:26.208Z"
       },
       "fuente": "himalayas"
     }
