@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-18T20:30:21.849Z",
+  "actualizado": "2026-12-18T22:34:15.845Z",
   "ofertas": [
+    {
+      "id": "dww-akademie/jobs/influencer-ugc-creator-manager",
+      "tipo": "FULL_TIME",
+      "titulo": "Influencer & UGC Creator Manager",
+      "presupuesto": "2500–3000 EUR/mes",
+      "enlace": "https://himalayas.app/companies/dww-akademie/jobs/influencer-ugc-creator-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "DWW Akademie",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Negentrix Holding is an educational company with a mission to help people integrate into Germany through practical education and employment.\n We operate three schools — MBI Akademie, DWW Akademie , IT Career Hub — where we train students for in-demand professions and support them all the way from choosing their career path to securing their first job.\n Our audience consists of people for whom German is not their native language, but Germany is their new home. We know how to help them become part of society and succeed professionally.\n Our team is made up of highly qualified EdTech professionals who bring their knowledge and experience to create superior educational programs and inspire our students.\n We are looking for an Influencer & UGC Creator Manager to join our Marketing team and take",
+      "vista": "2026-12-18T22:34:15.845Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9zFBuBcRw3DX698QB24\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T22:34:14.851Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d",
       "tipo": "FULL_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyejKq6BNM3zm6HJ2dUF\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T11:32:23.634Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "momentum-games-gmbh/jobs/e-commerce-talent-m-w-d",
-      "tipo": "PART_TIME",
-      "titulo": "E-Commerce-Talent (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/momentum-games-gmbh/jobs/e-commerce-talent-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Momentum Games GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "E-COMMERCE-TALENT GESUCHT\n Amazon, Shopify und Markenaufbau direkt an der Seite der Gründer\n Wir sind Momentum Games und entwickeln innovative, app-unterstützte Gesellschaftsspiele. Unsere Marken Crime Cases und Toleva verkaufen wir auf Amazon, in unserem Shopify-Shop und im Handel. Über 100.000 Spieler in Deutschland spielen bereits unsere Spiele und wir expandieren gerade europaweit. Nächstes Jahr bringen wir unseren E-Commerce auf das nächste Level.\n Dafür suchen wir eine engagierte und eigenverantwortliche Person, die uns bei Amazon Advertising, im Marktplatzmanagement und beim Ausbau unseres Shopify-Shops unterstützt. Du arbeitest dabei eng mit uns Gründern zusammen und bist ganz nah am Aufbau und an der Skalierung unserer Marken dran.\n Der Umfang liegt bei ca. 15 bis 20 Stunden pro W",
-      "vista": "2026-12-13T11:32:24.840Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyejM6FEoXLdHrX6aAK7\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T11:32:23.934Z"
       },
       "fuente": "himalayas"
     }
