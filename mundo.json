@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-18T06:08:49.525Z",
+  "actualizado": "2026-12-18T14:22:56.530Z",
   "ofertas": [
+    {
+      "id": "transperfect/jobs/computational-linguist-spanish-spain",
+      "tipo": "CONTRACTOR",
+      "titulo": "Computational Linguist – Spanish - Spain",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/transperfect/jobs/computational-linguist-spanish-spain?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "TransPerfect",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location: Remote in Spain\n Engagement mode: Independent Contractor/Freelancer\n Estimated start: January 2027\n Estimated project duration: min. 3 months, with possible extension\n Estimated workload: 15 to 25 hours per week on average (the workload may fluctuate)\n Required Languages: Spanish and English\n DataForce by TransPerfect is searching for Spanish speaking Computational Linguists in Spain to join our remote AI project.\n As a Computational Linguist, you will help to build, evaluate, and improve language models. The role will create and review high-quality data, assess model performance, and test new products and features. This role calls for deep linguistic knowledge combined with the ability to read code and analyze agentic traces and judge whether a model has done the work correctly.",
+      "vista": "2026-12-18T14:22:56.529Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9Ln8wGXB9cPvSgxx2VK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T14:22:55.472Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "verve-group/jobs/director-global-people-processes-strategic-projects",
+      "tipo": "FULL_TIME",
+      "titulo": "Director, Global People Processes & Strategic Projects",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/verve-group/jobs/director-global-people-processes-strategic-projects?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany, Ireland, Netherlands, Spain, United Kingdom",
+      "empresa": "Verve Group",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who We Are\n Verve has created a more efficient and privacy-focused way to buy and monetize advertising. Verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or location, no matter who, what, or where a customer is. With offices across the globe and with an eye on servicing forward-thinking advertising customers, Verve’s solutions are trusted by more than 90 of the United States’ top 100 advertisers, 4,000 publishers globally, and the world’s top demand-side platforms. Learn more at .\n About the Role\n The Director, Global People Processes & Strategic Projects drives global HR process excellence and delivers complex, cross-functional People initiatives across V",
+      "vista": "2026-12-18T14:22:56.529Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9LnB23UatsWjdReEYhT\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T14:22:55.961Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "perle/jobs/freelance-transcriptionist-spanish-spain",
       "tipo": "CONTRACTOR",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAyj5woT8aQbWB9mEMJ\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T05:28:27.984Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "web-international-services-ltd/jobs/social-media-specialist-dach-market-10-hrs-week",
-      "tipo": "CONTRACTOR",
-      "titulo": "Social Media Specialist (DACH Market) - 10 hrs / week",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/web-international-services-ltd/jobs/social-media-specialist-dach-market-10-hrs-week?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Malta",
-      "empresa": "Web International Services Ltd.",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "WIS – who?\n Web International Services   (WIS) is a lead generation company operating within the iGaming sector since 2012. Our mission is to provide players with top-notch data and reliable information through our one-stop-shop portals to enrich their betting experience. Our people are the experts that make this happen, and we are committed to making their employee experience positive and fun, while focused on growth and high performance.\n About the job\n We are looking for a freelance Social Media & Digital Marketing Specialist to support our German sports betting portal and Wettforum community. You will manage and develop our social media activities across Meta (Facebook and Instagram) and X, combining organic content, paid campaigns and direct audience communications to increase reach, ",
-      "vista": "2026-12-13T05:28:29.625Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAym22iJGFYAxFvWfrb\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T05:28:28.430Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5417654346",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5417654346?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T05:28:29.625Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyAymw6vMNAVCDoijBpm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T05:28:28.645Z"
       },
       "fuente": "himalayas"
     }
