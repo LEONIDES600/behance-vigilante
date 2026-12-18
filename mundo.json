@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-18T02:00:56.237Z",
+  "actualizado": "2026-12-18T04:06:08.427Z",
   "ofertas": [
+    {
+      "id": "miralot/jobs/working-student-content-community",
+      "tipo": "INTERN",
+      "titulo": "Working Student Content & Community",
+      "presupuesto": "18 EUR/h",
+      "enlace": "https://himalayas.app/companies/miralot/jobs/working-student-content-community?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Miralot",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Working Student Content & Community (Remote)\n You'll build the community around Miralot and work directly with one of the founders. You'll often put your own ideas into action without lengthy sign-offs, and you'll see up close how a fast-growing startup gets built. In return, we expect you to take ownership and deliver what you commit to.\n What it's about\n Miralot is building the infrastructure that helps films around the world find their way to festivals and buyers. AI-powered, European, and the industry standard in a few years. That's the plan.\n For that to work, the right people need to know and trust us: filmmakers, producers and the teams behind festivals. You make sure they find us, stay with us and tell others about us.\n What you'll do\n Plan and publish content for our channels (cur",
+      "vista": "2026-12-18T04:06:08.427Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Xk7MF14Ynf39zSij3y\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T04:06:07.364Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
       "tipo": "PART_TIME",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kTfqpJK8hHTKicFZG\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T03:27:26.608Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "sunco-com/jobs/graphic-designer-1701474941",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graphic Designer",
-      "presupuesto": "10–15 USD/h",
-      "enlace": "https://himalayas.app/companies/sunco-com/jobs/graphic-designer-1701474941?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Hungary",
-      "empresa": "Sunco.com",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Who We Are\n Sunco.com is a leading online lighting retailer headquartered in Valencia, CA. Thanks to our amazing and talented employees, we are proud to be one of the largest online lighting retailers in the US. We deeply value our collaborative, open, and people-first culture and are invested in making Sunco a positive place where our team members thrive every day. With our new state-of-the-art distribution center in Georgia, we continue to expand our reach and enhance our ability to serve our customers with excellence and efficiency. Join us and be part of a dynamic team that is lighting the way to a brighter future.\n What We Do\n We light up the world, literally. Customers have chosen Sunco to provide millions of LED lights and trust us for our exceptional customer service, eco-conscious",
-      "vista": "2026-12-13T03:27:27.661Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chy1kURyfVGYntiq1vqBJ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T03:27:26.783Z"
       },
       "fuente": "himalayas"
     }
