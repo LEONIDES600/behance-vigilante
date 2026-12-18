@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-18T18:28:52.772Z",
+  "actualizado": "2026-12-18T20:30:21.849Z",
   "ofertas": [
+    {
+      "id": "rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d",
+      "tipo": "FULL_TIME",
+      "titulo": "Graphic Designer (m/w/d)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Rodday Unternehmensgruppe",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Wir sind mehr als ein Unternehmen – wir sind eine Familie mit Vision!\n Der Servicegedanke ist bei dir ganz groß? Du siehst immer das große Ganze? Gemeinschaft ist für dich mehr als nur ein Wort?\n Das klingt nach Rodday Family. Die Rodday Family fungiert als Schnittstelle der Unternehmensgruppe für zentrale Services & Beratung.\n Unsere Unternehmensgruppe wächst stetig und beschäftigt bereits fast 500 engagierte Mitarbeiter:innen deutschlandweit!\n Deine Benefits bei uns – weil du den Unterschied machst\n Attraktive, leistungsgerechte Vergütung\n Langfristige und stabile berufliche Perspektive durch einen unbefristeten Arbeitsvertrag\n Offene, wertschätzende Unternehmenskultur mit echtem Teamgeist\n Plane deinen Tag eigenverantwortlich mit flexiblen Arbeitszeiten\n Hansefit-Mitgliedschaft für körp",
+      "vista": "2026-12-18T20:30:21.849Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9po9CwP6SSxvrFqZtSL\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T20:30:20.121Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "evolve-digital-gmbh/jobs/ai-transformation-manager-e-commerce-m-w-d-remote",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Transformation Manager E-Commerce (m/w/d) · Remote",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/evolve-digital-gmbh/jobs/ai-transformation-manager-e-commerce-m-w-d-remote?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Evolve Digital GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Du willst eine Agentur nicht nur mit KI unterstützen, sondern sie direkt an der Seite der Geschäftsführung AI-first aufstellen? Bei uns übernimmst du die Ownership für Operations und entscheidest gemeinsam mit der Geschäftsführung, wie KI unsere Ziele, Prozesse und Entscheidungen verändert. Du entwickelst die Strategie und setzt sie selbst um, vom Zielsystem bis zum laufenden Agent.\n Über EVOLVE\n Wir sind ein ganzheitlicher Wachstumspartner für E-Commerce-Brands im DACH-Raum. AI ist der Kern unserer Dienstleistung, und intern wollen wir genauso arbeiten: Jeder Ablauf, der sich sinnvoll automatisieren lässt, soll automatisiert sein. Dafür suchen wir jemanden, der KI als Hebel fürs ganze Unternehmen versteht und nicht als einzelnes Tool.\n Das wirst du tun\n AI-Strategie umsetzen: Du entwickel",
+      "vista": "2026-12-18T20:30:21.849Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9poC9YgJMHdvae3fKTD\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T20:30:20.809Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-africa",
+      "tipo": "CONTRACTOR",
+      "titulo": "TikTok Creator: Lifestyle and Food Content (Africa)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-africa?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Côte d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Réunion, Saint Helena, Ascension and Tristan da Cunha, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Sudan, Tanzania, Togo, Tunisia, Uganda, Western Sahara, Zambia, Zimbabwe",
+      "empresa": "Rainforest Alliance",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Summary Information\n RA Department: Marketing & Communications\n Location(s): Global (remote). Priority for creators based in tropical countries of Africa (for example, Côte d’Ivoire, Ghana, Nigeria, Cameroon, Kenya, Uganda, Ethiopia and Tanzania).\n Commitment: Initial 3-month term, with possible extension. 1–2 videos per week (approximately 13–26 videos over the term).\n Desired start date and duration: February 1, 2027 – April 30, 2027 (3 months)\n Under direction of: Director, Creative & Communications\n About the Rainforest Alliance \n The Rainforest Alliance (RA) is an international nonprofit organization working at the intersection of business, agriculture, and forests to make responsible business the new normal. We are building an alliance to protect forests, improve the livelihoods of f",
+      "vista": "2026-12-18T20:30:21.849Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9poDTBQZS5xdzHzuSsk\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-18T20:30:21.114Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "lockwood-publishing/jobs/senior-cinematic-artist",
       "tipo": "TEMPORARY",
@@ -2268,75 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyejM6FEoXLdHrX6aAK7\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T11:32:23.934Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-3328945150",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-3328945150?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Portugal",
-      "empresa": "Fusion Consulting",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization.\n This role will drive the delivery of key initiatives across digital commerce, ERP Order-to-Cash (O2C) processes, customer and partner experience, commercial operations, data enablement, and AI-driven automation.\n Key Responsibilities\n Lead end-to-end delivery of a complex commercial transformation project across multiple business and technology workstreams.\n Coordinate activities across eCommerce platforms, ERP Order-to-Cash processes, commercial systems, data platforms, and integrations.\n Drive implementation of capabilities that improve order automation, reduce manual effort, and enhance customer experience.\n Manage project scope, ",
-      "vista": "2026-12-13T07:29:07.082Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyLBDBFKhEVSmACLePUM\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T07:29:05.171Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "neogroup-eu/jobs/graphic-designer-promo",
-      "tipo": "FULL_TIME",
-      "titulo": "Graphic Designer (Promo)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/neogroup-eu/jobs/graphic-designer-promo?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belarus",
-      "empresa": "NEO GROUP",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "As part of our continued growth, Neo Group is recruiting on behalf of one of our local partners , leveraging our network of 1,400 talented professionals across 10+ countries. Together, we are committed to delivering innovative, data-driven solutions that empower our clients and foster professional growth within a dynamic and collaborative workplace.\n We are on the lookout for a Graphic Designer to join our Design Team. \n Responsibilities:\n Create promotional visuals and promo banners for different formats.\n Prepare adaptations and resizes based on existing visual concepts.\n Perform retouching, compositing, and color correction in Photoshop.\n Combine 3D renders, stock assets, and graphic elements into cohesive promotional designs.\n Maintain visual consistency across all promotional material",
-      "vista": "2026-12-13T07:29:07.082Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyLBF7aho3eawwMx2UMr\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T07:29:05.620Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8212846974",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8212846974?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Antigua and Barbuda",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T07:29:07.082Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyLBFvwmj97rsSERJoUc\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T07:29:05.810Z"
       },
       "fuente": "himalayas"
     }
