@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-19T02:46:26.729Z",
+  "actualizado": "2026-12-19T07:00:07.283Z",
   "ofertas": [
+    {
+      "id": "368159",
+      "tipo": "FULLTIME",
+      "titulo": "Sr Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/368159/Sr-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-19T07:00:07.283Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375685",
       "tipo": "FULLTIME",
@@ -1967,26 +1987,6 @@
       "titulo": "Social Media Manager",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375207/Social-Media-Manager",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T01:08:37.259Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375205",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375205/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
