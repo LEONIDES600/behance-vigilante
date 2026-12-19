@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-19T02:39:20.002Z",
+  "actualizado": "2026-12-19T06:06:48.908Z",
   "ofertas": [
+    {
+      "id": "163171",
+      "tipo": "CONTRACT",
+      "titulo": "Lead Creative (Motion Design)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "LATAM",
+      "empresa": "Superside",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Superside is looking for a Lead Creative (Motion Design) to push the boundaries of what’s possible in motion and animation. \n In this role, you’ll lead a global team of top-tier creatives, delivering world-class motion graphics, digital ads, explainer videos, promos, animated presentations, and more. You’ll shape creative strategy, inspire your team, and partner with leading global brands to deliver impactful work that blends craft, innovation, and cutting-edge technology.\n What You'll Do\n Lead and inspire a team of motion designers, driving creative excellence and innovation across projects.\n Own the creative strategy, workflow, and delivery of multiple projects, ensuring quality, timeliness, and budget alignment.\n Collaborate with your dedicated account teams to successfully grow and dev",
+      "vista": "2026-12-19T06:06:48.908Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAakjtJdu5PEhNVhRv9w\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-19T06:06:47.675Z"
+      },
+      "fuente": "jobicy"
+    },
+    {
+      "id": "163108",
+      "tipo": "FULL_TIME",
+      "titulo": "Product Lead - AI Investing",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/163108-product-lead-ai-investing",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Portugal",
+      "empresa": "BJAK",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About BJAK \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their pas",
+      "vista": "2026-12-19T06:06:48.908Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAakniD6v8AUt8eYqyeK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-19T06:06:48.331Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "evolve-digital-gmbh/jobs/ai-automation-operations-manager-m-w-d-remote",
       "tipo": "FULL_TIME",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3aMWfS9hQihRR3VXt\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:32.607Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-457307140",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-457307140?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Dominican Republic",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3amZwGULR3HmiCVcx\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:32.702Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "dschungel-marketing-gmbh/jobs/video-editor-perfomance-marketing-all-genders",
-      "tipo": "FULL_TIME",
-      "titulo": "Video Editor Perfomance Marketing (all genders)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/dschungel-marketing-gmbh/jobs/video-editor-perfomance-marketing-all-genders?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Dschungel Marketing GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Liebst du es auch wenn deine Bilder und Videos nicht nur schön aussehen, sondern direkten Business-Impact haben? Herzlich Willkommen im Marketing-Dschungel!\n Wir sind eine Performance-Marketing Agentur aus Berlin mit Spezialisierung auf Paid Social Leistungen für Lifestyle & Consumer Brands mit Wachstumsdrang. 🌴 \n Unser Anspruch sind data-driven Creatives, die begeistern und konvertieren.\n Was uns noch fehlt? Du. \n Aufgaben\n Video Editing mit Performance-DNA: Du denkst in Scroll-Stoppern, Retention und CTR. Du schneidest so, dass Menschen nicht weiter swipen – sondern klicken. Auch aus mittelmäßigem Rohmaterial holst du starke Creatives raus, die wirklich verkaufen.\n Bildbearbeitung: Du behandelst Stills nicht wie ein Nebenprodukt von Video, sondern als eigene Disziplin. Mit Gefühl für Ko",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3bC79FyLMbQ9qomua\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:32.794Z"
       },
       "fuente": "himalayas"
     }
