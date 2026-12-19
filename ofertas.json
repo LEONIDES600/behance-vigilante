@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-19T14:25:02.407Z",
+  "actualizado": "2026-12-19T15:28:36.880Z",
   "ofertas": [
+    {
+      "id": "590299",
+      "tipo": "FREELANCE",
+      "titulo": "Immersive Luxury Goddess Inspired Online Academy Website Design",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/590299/Immersive-Luxury-Goddess-Inspired-Online-Academy-Website-Design",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-19T15:28:36.880Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "590255",
       "tipo": "FREELANCE",
@@ -1967,26 +1987,6 @@
       "titulo": "Senior AI event Animator",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375253/Senior-AI-event-Animator",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T01:08:37.259Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375239",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Presentation Designer (Powerpoints Master Layout)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375239/Graphic-Presentation-Designer-(Powerpoints-Master-Layout)",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
