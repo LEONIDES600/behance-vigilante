@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-18T22:34:15.845Z",
+  "actualizado": "2026-12-19T02:39:20.002Z",
   "ofertas": [
+    {
+      "id": "evolve-digital-gmbh/jobs/ai-automation-operations-manager-m-w-d-remote",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Automation & Operations Manager (m/w/d) · Remote",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/evolve-digital-gmbh/jobs/ai-automation-operations-manager-m-w-d-remote?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Evolve Digital GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Du denkst unternehmerisch und nutzt AI, um Prozesse wirklich besser zu machen? Bei uns übernimmst du die Ownership für Operations und machst eine ganze Agentur schneller: Du verstehst zuerst, wie unser Geschäft funktioniert, und baust dann die passende Lösung selbst, vom Zielsystem bis zum fertigen Workflow in Make, n8n oder mit Claude. Dabei arbeitest du eng mit der Geschäftsführung und den Teamleads zusammen.\n Über EVOLVE\n Wir sind ein ganzheitlicher Wachstumspartner für E-Commerce-Brands im DACH-Raum. AI ist bei uns kein Nebenprojekt, sondern steckt in allem, was wir für unsere Kunden umsetzen. Genau deshalb sollen auch unsere eigenen Abläufe so automatisiert, planbar und skalierbar sein wie die Ergebnisse, die wir für unsere Kunden liefern.\n Das wirst du tun\n AI-Automationen bauen: Du ",
+      "vista": "2026-12-19T02:39:20.002Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAJw4e5qb2xRxg53w7kS\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-19T02:39:18.575Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-asia",
+      "tipo": "CONTRACTOR",
+      "titulo": "TikTok Creator: Lifestyle and Food Content (Asia)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-asia?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "India, Indonesia, Sri Lanka, Vietnam",
+      "empresa": "Rainforest Alliance",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Summary Information\n RA Department: Marketing & Communications\n Location(s): Global (remote). Priority for creators based in tropical countries of Asia (for example, India, Sri Lanka, Indonesia, Malaysia, Vietnam, and the Philippines).\n Commitment: Initial 3-month term, with possible extension. 1–2 videos per week (approximately 13–26 videos over the term).\n Desired start date and duration: February 1, 2027 – April 30, 2027 (3 months)\n Under direction of: Director, Creative & Communications\n About the Rainforest Alliance \n The Rainforest Alliance (RA) is an international nonprofit organization working at the intersection of business, agriculture, and forests to make responsible business the new normal. We are building an alliance to protect forests, improve the livelihoods of farmers and f",
+      "vista": "2026-12-19T02:39:20.002Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAJw7L46xMC8HCgUzN9V\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-19T02:39:19.202Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "dww-akademie/jobs/influencer-ugc-creator-manager",
       "tipo": "FULL_TIME",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3bC79FyLMbQ9qomua\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:32.794Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "smartcat/jobs/product-builder",
-      "tipo": "FULL_TIME",
-      "titulo": "Product Builder",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/smartcat/jobs/product-builder?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Armenia, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands",
-      "empresa": "Smartcat",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Smartcat \n Smartcat is building the future of work, where human expertise meets digital teammates to drive 10x to 1000x productivity gains for the world’s leading enterprises.\n We’re on the frontier of an entirely new category: Agentic AI. We enable enterprises to build high-performing hybrid workforces made up of both humans and AI agents. These AI agents aren’t generic copilots. They’re fully trained digital teammates that learn from your best people, your content, and your business strategy—ready to get to work from day one.\n Our platform combines generative AI, human-in-the-loop workflows, and a living Enterprise Skill Graph that continuously learns and improves. Whether you're launching a product globally, onboarding new hires, translating learning content, or aligning legal tea",
-      "vista": "2026-12-13T11:32:24.840Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyejHJY6FqLsJ3uJFvPn\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T11:32:23.045Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "teqwerk-gmbh/jobs/senior-consultant-digital-workplace-m-w-d-microsoft-365-copilot-ki",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Consultant Digital Workplace (m/w/d) – Microsoft 365 Copilot & KI",
-      "presupuesto": "70.000–85.000 EUR/año",
-      "enlace": "https://himalayas.app/companies/teqwerk-gmbh/jobs/senior-consultant-digital-workplace-m-w-d-microsoft-365-copilot-ki?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "TEQWERK GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Du bringst KI an den digitalen Arbeitsplatz – mit Microsoft 365 Copilot, Copilot Studio und einem Fundament, das trägt.\n Von der ersten Idee bis zum Agent, der produktiv läuft.\n Als Senior Consultant berätst du Kunden unterschiedlicher Branchen, entwickelst tragfähige Konzepte – und setzt sie selbst um. Du bist Ansprechpartner auf Augenhöhe: für die IT-Leitung genauso wie für die Fachbereiche.\n Aufgaben\n Du berätst zu KI-Strategien für den digitalen Arbeitsplatz: Use Cases identifizieren, bewerten und in eine Roadmap überführen\n Du konzipierst, entwickelst und führst Agents mit Copilot Studio ein – inklusive Anbindung von Datenquellen, Konnektoren und Power Automate\n Du führst Microsoft 365 Copilot ein: Readiness-Analyse, Pilotierung, Rollout und Adoption\n Du schaffst die Voraussetzungen f",
-      "vista": "2026-12-13T11:32:24.840Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyejKq6BNM3zm6HJ2dUF\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T11:32:23.634Z"
       },
       "fuente": "himalayas"
     }
