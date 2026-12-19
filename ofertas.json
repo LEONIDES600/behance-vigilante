@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-19T13:21:24.957Z",
+  "actualizado": "2026-12-19T14:25:02.407Z",
   "ofertas": [
+    {
+      "id": "590255",
+      "tipo": "FREELANCE",
+      "titulo": "Premium Gaming Peripherals Brand Identity Packaging and Product Visuals",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/590255/Premium-Gaming-Peripherals-Brand-Identity-Packaging-and-Product-Visuals",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-19T14:25:02.407Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "590233",
       "tipo": "FREELANCE",
@@ -1967,26 +1987,6 @@
       "titulo": "Graphic Presentation Designer (Powerpoints Master Layout)",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375239/Graphic-Presentation-Designer-(Powerpoints-Master-Layout)",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T01:08:37.259Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375211",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Design",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375211/Graphic-Design",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
