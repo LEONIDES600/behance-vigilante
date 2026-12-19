@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-19T06:06:48.908Z",
+  "actualizado": "2026-12-19T20:57:01.692Z",
   "ofertas": [
+    {
+      "id": "turing/jobs/context-elicitation-conversation-evaluation-specialists-usa-canada-western",
+      "tipo": "CONTRACTOR",
+      "titulo": "Context Elicitation & Conversation Evaluation Specialists - USA, Canada, Western",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/turing/jobs/context-elicitation-conversation-evaluation-specialists-usa-canada-western?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States",
+      "empresa": "Turing",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Turing :\n Turing is one of the world’s fastest-growing AI companies, accelerating the advancement and deployment of powerful AI systems.\n Turing helps customers in two ways: Working with the world’s leading AI labs to advance frontier model capabilities in thinking, reasoning, coding, agentic behavior, multimodality, multilinguality, STEM, and frontier knowledge; and leveraging that work to build real-world AI systems that solve mission-critical priorities for companies.\n Role overview :\n We are seeking Subject Matter Experts (SMEs) with expertise in psychology, social work, counseling, qualitative research, HCI, communication, conflict resolution, coaching, or related advisory fields to support AI conversation evaluation research.\n SMEs will review conversations between participants",
+      "vista": "2026-12-19T20:57:01.692Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («Must be based in the united states»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-19T20:57:00.863Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "163171",
       "tipo": "CONTRACT",
@@ -2314,29 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3ZwTTasjwabjA9VPo\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:32.511Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-4920630746",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-4920630746?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3aMWfS9hQihRR3VXt\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:32.607Z"
       },
       "fuente": "himalayas"
     }
