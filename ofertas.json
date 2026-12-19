@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-18T17:57:35.516Z",
+  "actualizado": "2026-12-19T01:41:09.826Z",
   "ofertas": [
+    {
+      "id": "375689",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375689/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-19T01:41:09.826Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375677",
+      "tipo": "FULLTIME",
+      "titulo": "3D Designer Promotional Stands Exhibition Booths",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375677/3D-Designer-Promotional-Stands-Exhibition-Booths",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-19T01:41:09.826Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "590035",
       "tipo": "FREELANCE",
@@ -1963,50 +2003,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci35cH3tCVZzR5eMwcekP\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-15T07:00:25.493Z"
-      }
-    },
-    {
-      "id": "588441",
-      "tipo": "FREELANCE",
-      "titulo": "Freelance UI/UX & Web Designer",
-      "presupuesto": "100–250 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588441/Freelance-UIUX-Web-Designer",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Valmed Pharma",
-      "contacto": "Valmed Ecza Deposu San. Tic. Aş.",
-      "solicitantes": 0,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "We are looking for a freelance UI/UX and Web Designer to collaborate with us on a website design project. We aim to create a modern, visually engaging, and user-friendly website that aligns with our brand identity.\nThis is a project-based opportunity with a fixed budget of $200 USD. Please share your portfolio and relevant web design projects when applying.\n- Modern and user-friendly website UI/UX design\n- Responsive desktop and mobile designs\n- Consistent visual design aligned with our brand identity\n- User-friendly navigation and page layouts\n- Organized and fully editable Figma source files\n- Developer-ready design assets and components\n- Final design revisions based on feedback",
-      "vista": "2026-12-15T07:00:27.006Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci35cKSFyTxCJtKsyd3Ei\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T07:00:26.057Z"
-      }
-    },
-    {
-      "id": "588437",
-      "tipo": "FREELANCE",
-      "titulo": "Athena's Owl Coin Emblem & Pin Mark",
-      "presupuesto": "250–500 USD",
-      "enlace": "https://www.behance.net/joblist/freelance/588437/Athenas-Owl-Coin-Emblem-Pin-Mark",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "Martin Strauss",
-      "solicitantes": 2,
-      "cierraEnDias": 14,
-      "dondeSolicitar": "",
-      "descripcion": "I'm seeking a vector illustrator specializing in vintage engraved coin linework or fine woodcut emblems to design a whimsical Athena's owl mark (inspired by ancient Greek tetradrachm coins).\nThe mark will be produced as a 0.75-inch (19 mm) die-struck antique brass/nickel lapel pin, a rubber stamp, a website logo/favicon, and small-batch merch.\nKey requirements:\n- Dual composition: Must work both as a standalone die-cut owl silhouette and framed inside a separate, removable organic ancient-coin circle layer.\n- Engraved coin style: Crisp, fine engraved linework and directional feather hatching (avoiding muddy cross-hatching).\n- Deliverables: Layered vector files (AI, EPS, SVG) with all strokes expanded to clean compound paths, a simplified 32x32 px favicon variant, and black/white transparent PNGs.\nIs this project something you'd be able to help with?",
-      "vista": "2026-12-15T07:00:27.006Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci35cLbT6ngMfVQKbDMcm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T07:00:26.320Z"
       }
     }
   ]
