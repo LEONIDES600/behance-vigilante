@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-20T13:17:57.130Z",
+  "actualizado": "2026-12-20T15:19:42.812Z",
   "ofertas": [
+    {
+      "id": "tsmg/jobs/teilnehmer-in-an-der-deutschsprachigen-gesprachsdatenerhebung-5068180826",
+      "tipo": "FULL_TIME",
+      "titulo": "Teilnehmer: in an der deutschsprachigen Gesprächsdatenerhebung",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/tsmg/jobs/teilnehmer-in-an-der-deutschsprachigen-gesprachsdatenerhebung-5068180826?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "France",
+      "empresa": "TSMG",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Projektübersicht\n Wir suchen deutschsprachige Muttersprachler für die Teilnahme an einem ortsunabhängigen Projekt zur Erhebung von Audiodaten (Remote).\n Die Teilnehmenden arbeiten zu zweit und führen natürliche, spontane Gespräche, um hochwertige Sprachdaten für das Training von KI- und Machine-Learning-Modellen zu sammeln.\n Dies ist eine großartige Gelegenheit, durch die Aufnahme alltäglicher Gespräche auf Hochdeutsch (Standarddeutsch) aktiv zur Weiterentwicklung von KI-Technologien beizutragen.\n Deine Aufgaben\n Teilnahme an natürlichen, freien Gesprächen ohne vorgegebenes Skript mit einem zugewiesenen Gesprächspartner.\n Durchführung von insgesamt 10 Stunden aufgezeichneter Gespräche gemeinsam mit deinem Gesprächspartner.\n Auswahl von Gesprächsthemen aus einer vom Projektteam bereitgestel",
+      "vista": "2026-12-20T15:19:42.812Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDCj2Yo9wfR6GrQoZKLY\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T15:19:41.311Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "vhive/jobs/operations-ai-specialist",
+      "tipo": "FULL_TIME",
+      "titulo": "Operations AI Specialist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/vhive/jobs/operations-ai-specialist?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "empresa": "vHive",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Description\n At vHive , a global leader in Digital Twin software solutions, we’re transforming how enterprises digitize and manage field assets across telecom, renewable energy, and beyond. Our patented technology combines autonomous drone hives, computer vision, and AI to deliver actionable insights that uncover new revenue opportunities, reduce operational costs, and enhance safety. Operating in more than 40 countries across 5 continents, we’re setting the standard for large scale, data-driven digital transformation.\n Our operations engine functions as an end-to-end digital production factory—turning autonomous drone captures into high-precision enterprise data products, including digital twins and analytics. This production workflow spans core data processing, quality assurance, and fin",
+      "vista": "2026-12-20T15:19:42.812Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDCj5cMY9pz6vNRENG58\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T15:19:42.022Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "holidaypirates-group/jobs/content-social-marketing-manager-m-f-d-us-market",
       "tipo": "FULL_TIME",
@@ -2304,52 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyyK5KFrKEwaBdB64tAF\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T15:36:04.269Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "verlagshaus-stopfer/jobs/werkstudent-grafikdesign-m-w-d",
-      "tipo": "INTERN",
-      "titulo": "Werkstudent Grafikdesign (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/verlagshaus-stopfer/jobs/werkstudent-grafikdesign-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Verlagshaus Stopfer",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Du beherrschst Adobe InDesign, hast bereits Erfahrung im professionellen Buchsatz gesammelt und weißt, worauf es bei der Gestaltung eines Buches ankommt?\n Dann bist du bei uns genau richtig! Wir sind ein moderner Verlag und suchen kreative Verstärkung, die nicht erst die Grundlagen lernen muss, sondern bereits fundierte Kenntnisse mitbringt und eigenständig an echten Buchprojekten arbeiten möchte.\n Deine Aufgaben\n Buchsatz & Layout: Du erstellst professionelle Buchlayouts – vom ersten Probesatz bis zur druckfertigen Datei.\n Coverdesign: Du entwickelst und gestaltest ansprechende Buchcover, die sowohl gestalterisch als auch technisch überzeugen.\n Grafikdesign: Du erstellst Grafiken und visuelle Materialien für unsere Bücher, Marketingkampagnen und Social Media.\n Druckvorstufe: Du bereitest ",
-      "vista": "2026-12-13T15:36:05.526Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyyK6ZRQCKYHdnQHLTqc\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T15:36:04.558Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "web-international-services-ltd/jobs/community-manager-dach-market",
-      "tipo": "CONTRACTOR",
-      "titulo": "Community Manager (DACH Market)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/web-international-services-ltd/jobs/community-manager-dach-market?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Malta",
-      "empresa": "Web International Services Ltd.",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "WIS – who?\n Web International Services   (WIS) is a lead generation company operating within the iGaming sector since 2012. Our mission is to provide players with top-notch data and reliable information through our one-stop-shop portals to enrich their betting experience. Our people are the experts that make this happen, and we are committed to making their employee experience positive and fun, while focused on growth and high performance.\n About the job\n We are looking for a hands-on Community Manager, reporting to the COO, to take ownership of Wettforum, our German-language sports betting community. Wettforum represents an opportunity to grow an active and engaged community around German sports betting. You will be responsible for its day-to-day management and development, creating an en",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3P5rJC46CCM7bfaJL\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:29.973Z"
       },
       "fuente": "himalayas"
     }
