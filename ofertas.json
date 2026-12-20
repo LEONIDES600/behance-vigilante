@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-19T15:28:36.880Z",
+  "actualizado": "2026-12-20T05:16:47.000Z",
   "ofertas": [
+    {
+      "id": "590431",
+      "tipo": "FREELANCE",
+      "titulo": "AI Powered Advertising Design Animation for the Travel and Tourism Industry",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/590431/AI-Powered-Advertising-Design-Animation-for-the-Travel-and-Tourism-Industry",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-20T05:16:47.000Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "590299",
       "tipo": "FREELANCE",
@@ -1968,26 +1988,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375267/Editora-de-video-con-IA-para-redes-full-time-(Remoto-Latam)",
       "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T01:08:37.259Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375253",
-      "tipo": "FULLTIME",
-      "titulo": "Senior AI event Animator",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375253/Senior-AI-event-Animator",
-      "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
