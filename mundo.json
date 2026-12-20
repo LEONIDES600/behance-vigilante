@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-20T06:20:16.343Z",
+  "actualizado": "2026-12-20T11:17:03.360Z",
   "ofertas": [
+    {
+      "id": "tidio/jobs/agents-performance-consultant",
+      "tipo": "CONTRACTOR",
+      "titulo": "Agents Performance Consultant",
+      "presupuesto": "15.000–25.000 PLN/año",
+      "enlace": "https://himalayas.app/companies/tidio/jobs/agents-performance-consultant?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "Tidio",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location : Poland, remote.\n Salary : 18k-25k PLN on a B2B contract or 15k - 20.8k PLN gross under UoP\n Tidio is the customer service platform that aligns AI and people, so businesses can scale without losing trust or the human touch. Our goal is to help companies grow by making customer service more efficient.\n Working at Tidio means impacting thousands of companies and millions of their users. But our clients are not the only ones who can grow with us. By joining Tidio , you can grow, too!\n Lyro, one of our flagship AI products, is to customer service what Claude is to AI — a customer service platform that lets teams build, test, and deploy customer service agents anywhere.\n A few facts about us:\n Our product is one of the world's leading AI customer service solutions, and our goal is to ",
+      "vista": "2026-12-20T11:17:03.360Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCtDqSekrWEUYRmUCQox\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T11:17:02.512Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "155758",
       "tipo": "CONTRACT",
@@ -2327,29 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3TAfmymDYPFKboUVL\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:30.926Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "jetplan/jobs/elektroplaner-smart-home-als-content-creator-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Elektroplaner Smart Home als Content Creator (m/w/d)",
-      "presupuesto": "50.000–80.000 EUR/año",
-      "enlace": "https://himalayas.app/companies/jetplan/jobs/elektroplaner-smart-home-als-content-creator-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "JETPLAN",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Remote · 4-Tage-Woche möglich · 50.000–80.000 € p. a. (Vollzeit)\n „Smart Home oder konventionell?“ Die Frage landet immer bei dir, weil du dich sehr gut auskennst und auch gut erklären kannst? Dann komm zu uns und mach genau das zu deinem Job!\n JETPLAN entwickelt die Zukunft der Elektroplanung – für Elektrohandwerk, Planer und Bauwirtschaft.\n Wir suchen eine Person, die echte Planungspraxis aus dem Wohnbau mitbringt und daraus Videos, Musterplanungen und How-tos für YouTube und Social Media macht. Du bist das Gesicht, das zeigt, wie moderne und zunehmend KI-gestützte Elektroplanung mit JETPLAN funktioniert.\n Dein Fachwissen ist dabei der Kern: Nur wer selbst plant, kann komplexe Themen so erklären, dass Elektriker und Bauherren wirklich etwas davon haben.\n Deine Aufgaben\n Du produzierst Ho",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3UZ1RFHj8irj6EfYv\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:31.250Z"
       },
       "fuente": "himalayas"
     }
