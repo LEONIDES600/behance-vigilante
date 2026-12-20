@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-20T17:21:04.463Z",
+  "actualizado": "2026-12-20T19:23:02.193Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-2948453596",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record First-Person Videos of Everyday Tasks",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-2948453596?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Kazakhstan",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-20T19:23:02.193Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDXHFkXvuMhMB5boC58s\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T19:23:01.294Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "sofatutor-gmbh/jobs/pflichtpraktikum-als-grafikdesigner-gn",
       "tipo": "INTERN",
@@ -2329,29 +2352,6 @@
         "generada": "2026-12-14T06:24:02.326Z"
       },
       "fuente": "jobicy"
-    },
-    {
-      "id": "alegra/jobs/creative-specialist-ai-first",
-      "tipo": "FULL_TIME",
-      "titulo": "Creative Specialist (AI-First)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/alegra/jobs/creative-specialist-ai-first?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Colombia, Costa Rica, Dominican Republic, Mexico",
-      "empresa": "Alegra",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "¿Sabes cómo crecer un mercado desde cero, conoces el ecosistema Pyme y contable mexicano , y usas IA para mover más rápido que cualquier playbook global? Este reto es para ti. 👇\n Sobre nosotros 🚀\n Somos el ecosistema de soluciones contables y financieras en la nube que le da superpoderes a las Pymes de Latinoamérica. +500 personas trabajando 100% remoto, presentes en 8 países y creciendo.\n Hoy la inteligencia artificial atraviesa todo lo que hacemos: desde cómo construimos producto hasta cómo tomamos decisiones internas. No es un proyecto paralelo, es la forma en que operamos.\n Tu misión en Alegra \n Vas a ser parte del equipo de diseño y creatividad de Alegra con una mentalidad AI-first. Tu día a día es pensar ideas, campañas y piezas creativas que nos diferencien en un mundo donde todos",
-      "vista": "2026-12-14T05:47:13.128Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci16DTCny6DxNamnYXRKe\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-14T05:47:11.403Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
