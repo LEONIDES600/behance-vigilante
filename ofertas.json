@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-20T05:16:47.000Z",
+  "actualizado": "2026-12-20T15:03:40.480Z",
   "ofertas": [
+    {
+      "id": "590589",
+      "tipo": "FREELANCE",
+      "titulo": "Digital Illustratior Motion and Graphic Designer Support",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/590589/Digital-Illustratior-Motion-and-Graphic-Designer-Support",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-20T15:03:40.480Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "590431",
       "tipo": "FREELANCE",
@@ -1968,26 +1988,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375273/In-House-Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T01:08:37.259Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375267",
-      "tipo": "FULLTIME",
-      "titulo": "Editora de video con IA para redes full time (Remoto Latam)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375267/Editora-de-video-con-IA-para-redes-full-time-(Remoto-Latam)",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
