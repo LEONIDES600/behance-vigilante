@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-20T11:17:03.360Z",
+  "actualizado": "2026-12-20T12:41:06.117Z",
   "ofertas": [
+    {
+      "id": "170128",
+      "tipo": "FULL_TIME",
+      "titulo": "Head of AI Startups, EMEA",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/170128-head-of-ai-startups-emea",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "France,  Germany,  Ireland,  Sweden,  UK",
+      "empresa": "Stripe",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who we are\n About Stripe \n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n About the team\n Stripe is building the economic engine for AI – and it’s working. Today, 88% of the Forbes AI 50 are building on Stripe (and most of the remaining 12% are pre-monetization).\n The AI GTM team is focused on helping AI-native businesses monetize and scale. We",
+      "vista": "2026-12-20T12:41:06.117Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCzdZeWWpfG9axXiHhY4\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T12:41:05.329Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "tidio/jobs/agents-performance-consultant",
       "tipo": "CONTRACTOR",
@@ -2327,29 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3RzxX9aa23VT982sQ\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:30.651Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "rare-emotion-ug/jobs/content-creator-m-w-d-fashion",
-      "tipo": "CONTRACTOR",
-      "titulo": "Content Creator (m/w/d) – Fashion",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/rare-emotion-ug/jobs/content-creator-m-w-d-fashion?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Rare Emotion UG",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Projektbasis · Foto, Video & Social Media\n Wir suchen jemanden, der unsere Kollektionen visuell in Szene setzt. Du entwickelst Content-Ideen für neue Drops und setzt sie so um, dass man den Look, die Passform und die Details der Pieces direkt erkennt.\n Deine Aufgaben\n Content-Konzepte für Kollektionslaunches, Kampagnen und Social Media entwickeln\n Reels, TikToks und Fotos produzieren – von der ersten Idee über den Dreh bis zum Schnitt\n Pieces in unterschiedlichen Formaten zeigen, etwa in Styling-Videos, Fit Checks oder Behind-the-Scenes-Clip\n Shootings mit unserem Team abstimmen und fertige Inhalte in den passenden Formaten liefern\n Das bringst du mit\n Ein Portfolio mit eigenen Foto- und Videoarbeiten, idealerweise aus Fashion oder Lifestyle\n Ein gutes Auge für Styling, Licht, Bildsprache ",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3TAfmymDYPFKboUVL\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:30.926Z"
       },
       "fuente": "himalayas"
     }
