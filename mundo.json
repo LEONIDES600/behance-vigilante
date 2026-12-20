@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-19T22:59:21.345Z",
+  "actualizado": "2026-12-20T06:20:16.343Z",
   "ofertas": [
+    {
+      "id": "155758",
+      "tipo": "CONTRACT",
+      "titulo": "International Audio/Video Remote Spanish Interpreter",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anywhere",
+      "empresa": "Language Services Associates",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Overview: \n As an audio/video interpreter for Spanish in LSA’s network of Independently Contracted Interpreters, you are responsible for handling audio and video calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety of settings.  Language Services Associates is continuously accepting qualified interpreters! \n Responsibilities: \n ·         Provide effective audio and video interpreting through a web based platform \n ·         Answer inbound calls in a timely manner \n ·         Provide superior customer service \n ·         Adhere to Code of Professional Conduct, including maintaining strict standards of confidentiality \n ·         Adhere to all policies and procedures, including professional interpretation protocols and indust",
+      "vista": "2026-12-20T06:20:16.343Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVb9egYRyWD5LSLvccY\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T06:20:14.755Z"
+      },
+      "fuente": "jobicy"
+    },
+    {
+      "id": "163235",
+      "tipo": "FULL_TIME",
+      "titulo": "Savvy Commercial and Operations Senior Manager - UK/Poland",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/163235-savvy-commercial-and-operations-senior-manager-uk-poland",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland,  UK",
+      "empresa": "Laminar Projects",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "This is not a back-office role. As a senior member of our globally distributed team, you’ll own the commercial and operational decisions that shape how Laminar wins work, delivers it and grows. \n We're looking for a Commercial and Operations Senior Manager to strengthen the foundations of the business. That means tightening our commercial contracts, bringing structure to our operating procedures, and building processes that scale as we grow. If you enjoy untangling complex commercial and operational problems and turning them into clear, repeatable ways of working, we'd like to hear from you. This role requires someone with both commercial and operational experience. \n If this sounds like you, Read on! \n (this will be a long write up but we like to give you all the details before you spend ",
+      "vista": "2026-12-20T06:20:16.343Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVbCPeAC5c93vnCwpRK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T06:20:15.396Z"
+      },
+      "fuente": "jobicy"
+    },
+    {
+      "id": "163237",
+      "tipo": "FULL_TIME",
+      "titulo": "UI Designer - AI Neobank App",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "BJAK",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About BJAK \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their pas",
+      "vista": "2026-12-20T06:20:16.343Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVbDXqr4WS28PKySjEm\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T06:20:15.664Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "generation/jobs/global-marketing-operations-specialist-1-year-fixed-term-remote",
       "tipo": "TEMPORARY",
@@ -2281,75 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3UZ1RFHj8irj6EfYv\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:31.250Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-922081251",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-922081251?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Jamaica",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3VkSo1nNvbfLbcHVc\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:31.531Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5715870080",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5715870080?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Romania",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3Ww8VMBeACyPSdPp9\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:31.803Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5398755504",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5398755504?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Czechia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3Y8K7G7tc9rWf3vFH\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:32.087Z"
       },
       "fuente": "himalayas"
     }
