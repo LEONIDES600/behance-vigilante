@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-20T12:41:06.117Z",
+  "actualizado": "2026-12-20T13:17:57.130Z",
   "ofertas": [
+    {
+      "id": "holidaypirates-group/jobs/content-social-marketing-manager-m-f-d-us-market",
+      "tipo": "FULL_TIME",
+      "titulo": "Content & Social Marketing Manager (m/f/d) – US Market",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/holidaypirates-group/jobs/content-social-marketing-manager-m-f-d-us-market?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "France, Germany, Italy, Netherlands, Poland, Spain, United Kingdom, United States",
+      "empresa": "HolidayPirates Group",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "AHOY MATE!\n Founded in 2011, the HolidayPirates Group has been making waves in the travel world ever since!\n To achieve our mission of delivering the best travel deals, we want to attract talented people from all over the world.\n That’s why our pirates can work all across Europe - Germany, France, the Netherlands, Italy, Spain, the UK, Poland and the US. Whether it’s fully remote or enjoying regular workations and flexible hours, we make your job fit your life (not the other way around!)\n MISSION AT HAND\n Are you the kind of person who’s always scrolling, always spotting trends first, and always ready to hit record ? Do you know exactly what makes Americans stop scrolling and hit share on Facebook?\n If you’re passionate about travel and excited by the idea of helping millions of Americans ",
+      "vista": "2026-12-20T13:17:57.130Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD3SXHubUFv3Lz3YCh7n\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T13:17:56.018Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "insense/jobs/influencer-marketing-specialist",
+      "tipo": "FULL_TIME",
+      "titulo": "Influencer Marketing Specialist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/insense/jobs/influencer-marketing-specialist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Insense",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Insense , a partner of Meta and TikTok, is a platform that helps brands work with creators. We connect companies with more than 68,500 trusted creators in 35+ countries, mainly in the U.S. Through Insense , brands can easily make content, run influencer campaigns, and grow their business. Today, over 2,000 mid-sized brands already use Insense to power their creator marketing.\n Creators are shaping the future of marketing and driving real business impact. Join the economy that’s transforming how brands grow, we’d love for you to be part of this journey!\n 👋🏻 Hey there! \n We’re hiring! Looking for a self-motivated, detail-oriented Influencer Marketing Specialist to join our Creators Growth Team. Your focus will be on helping brands find the right creators and supporting creators growth on t",
+      "vista": "2026-12-20T13:17:57.130Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD3SZjWZdrTaKuxYy6pQ\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-20T13:17:56.585Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "170128",
       "tipo": "FULL_TIME",
@@ -2304,52 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3P5rJC46CCM7bfaJL\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-13T13:34:29.973Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "okx/jobs/community-manager-4778359985",
-      "tipo": "FULL_TIME",
-      "titulo": "Community Manager",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/okx/jobs/community-manager-4778359985?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France, Netherlands",
-      "empresa": "OKX",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Who We Are\n At OKX , we believe that the future will be reshaped by crypto, ultimately contributing to every individual’s freedom.\n OKX is a leading crypto exchange and the developer of OKX Wallet, giving millions of users access to crypto trading and decentralised applications (dApps). We are also trusted by hundreds of large institutions seeking access to crypto markets. Safe and reliable, we are backed by our Proof of Reserves.\n Across our global offices, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These values drive our culture, shape our processes and foster a friendly, rewarding and diverse environment for every OK-er.\n OKX is part of OKG, a group bringing the value of blockchain to users around the world through products including OKX",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3QKX1TVtkrw7MvVf7\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:30.258Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "jarvia-studio/jobs/tiktok-creator-m-w-d-fur-social-media-app-freelance-100-remote",
-      "tipo": "CONTRACTOR",
-      "titulo": "TikTok Creator (m/w/d) für Social-Media-App – Freelance, 100 % remote",
-      "presupuesto": "400 EUR/mes",
-      "enlace": "https://himalayas.app/companies/jarvia-studio/jobs/tiktok-creator-m-w-d-fur-social-media-app-freelance-100-remote?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Jarvia Studio",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Over de rol\n Jarvia Studio zoekt een TikTok Creator voor een sociale-media-app op freelance basis. Je werkt volledig op afstand en besteedt hier zo'n 5 uur per week aan voor een contract van 6 maanden.\n Wat je gaat doen\n Content creëren en beheren op TikTok voor een sociale-media-app\n Bijdragen aan de online zichtbaarheid en community van het platform\n Jouw eerste maanden bij Jarvia Studio \n Je pakt direct de contentcreatie voor TikTok op en zorgt voor regelmatige publicaties binnen de afgesproken 5 uur per week. Je leert de doelgroep van de sociale-media-app door en door kennen en stemt je video's daar in de eerste maanden volledig op af. Zo bouw je vanaf dag één mee aan de herkenbaarheid van het merk.\n Originally posted on Himalayas",
-      "vista": "2026-12-13T13:34:35.657Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chyp3RzxX9aa23VT982sQ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-13T13:34:30.651Z"
       },
       "fuente": "himalayas"
     }
