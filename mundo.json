@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-21T03:29:11.520Z",
+  "actualizado": "2026-12-21T04:33:24.732Z",
   "ofertas": [
+    {
+      "id": "163442",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Counsel, Privacy & AI (EU/UK)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "hims &#038; hers",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. \n Hims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its tal",
+      "vista": "2026-12-21T04:33:24.732Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («candidates based in the united kingdom»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-21T04:33:23.652Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "mindrift/jobs/record-pov-videos-with-your-phone-3849043570",
       "tipo": "CONTRACTOR",
@@ -2301,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2h7pKwvCH5P6MhhTpDu\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-15T02:05:29.321Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "kittyspout/jobs/generative-ai-video-ad-editor",
-      "tipo": "FULL_TIME",
-      "titulo": "Generative AI Video Ad Editor",
-      "presupuesto": "1500–3000 USD/mes",
-      "enlace": "https://himalayas.app/companies/kittyspout/jobs/generative-ai-video-ad-editor?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "India, Pakistan, Philippines, Poland, Romania, Ukraine",
-      "empresa": "KittySpout",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "KittySpout / DoggySpout is looking for an AI Video Editor to join our team! You will turn our strategists' briefs and storyboards into finished, high-performing video ads for Meta, with 4 openers on every ad . You build AI-first with your own dialed-in AI workflow: you direct an AI agent like Claude Code or Codex from the first image to the final cut, and it runs the image, video, voice and music tools (Higgsfield, Sume, VidLab, ElevenLabs, Suno or similar) for you.\n We spend $2,000,000+ per month on Meta , so your edits reach millions of people and you see fast what works. We are looking for a junior to mid-level editor with a portfolio of DTC direct-response ads made with AI. We are looking for people who already have their own dialed-in AI workflow, not someone who copy-pastes a brief i",
-      "vista": "2026-12-15T02:05:30.467Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2h7q9K7e2SxMvK7VJ7h\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-15T02:05:29.512Z"
       },
       "fuente": "himalayas"
     }
