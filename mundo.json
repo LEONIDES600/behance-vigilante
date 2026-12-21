@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-21T09:36:31.286Z",
+  "actualizado": "2026-12-21T11:38:10.768Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-3919334856",
+      "tipo": "CONTRACTOR",
+      "titulo": "Graba videos POV desde casa - Freelance remoto",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-3919334856?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Panama",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
+      "vista": "2026-12-21T11:38:10.768Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEoeAjNMnnB8bEzhvL4r\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T11:38:09.778Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-816704768",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record First-Person Videos of Everyday Tasks",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-816704768?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Bolivia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-21T11:38:10.768Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEoeCP5EXo795VEtzyNm\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T11:38:10.158Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-6543168935",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record First-Person Videos of Everyday Tasks",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-6543168935?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Slovakia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-21T11:38:10.768Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEoeD22Lryckd19zgDWF\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T11:38:10.306Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-86435629",
       "tipo": "CONTRACTOR",
@@ -2255,75 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6kr4M682K7RKnc4r8oU\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-17T05:36:45.435Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "electrify/jobs/short-form-video-editor-the-rundown",
-      "tipo": "FULL_TIME",
-      "titulo": "Short Form Video Editor, The Rundown",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/electrify/jobs/short-form-video-editor-the-rundown?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Canada, China, France, United Kingdom, United States",
-      "empresa": "Electrify",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Short Form Video Editor, The Rundown\n An opportunity to join an exciting, well-funded and fast-growing creator economy business. \n Electrify is a dynamic new digital media company that invests in and scales creators with an established YouTube presence. We have invested in various leading channels and The Rundown is one of the leading channels in our portfolio.\n The Rundown is the world’s largest AI community, informing millions of people around the world about everything going on in AI, why it matters, and how you can apply it. Our daily newsletter and social media channel engage with millions each day, and our AI University gets hands-on and educates thousands of members on using AI tools.\n Come and build the future of media with us!\n About the role\n The Video Editor will work closely wi",
-      "vista": "2026-12-16T21:29:45.815Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci67i6kvdbgUP8CG3DT2b\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-16T21:29:45.079Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "outgoing/jobs/ugc-content-creator",
-      "tipo": "FULL_TIME",
-      "titulo": "UGC Content Creator",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/outgoing/jobs/ugc-content-creator?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, Åland Islands",
-      "empresa": "Outgoing",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the Role\n Outgoing is the friend who always knows what’s happening. We're looking for a content creator to help define how we show up on social, via authentic short-form video that helps people get off their phones and out into the real world.\n What You'll Do\n Create daily short-form video content (talking to camera, carousels, testimonials, or whatever works).\n Stay on top of trends and activities and adapt them to local discovery, IRL experiences, and getting people together.\n Join creative sessions with our team to brainstorm and review what's hitting.\n Share feedback and ideas that shape Outgoing 's product and creative direction.\n What We're Looking For\n Experience creating on TikTok, Reels, and/or Shorts. Show us what you've made.\n Comfortable and natural on camera.\n You're som",
-      "vista": "2026-12-16T15:20:30.437Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5dYuYiVX9HcAAzKGgD4\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-16T15:20:29.375Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "experts-inside-ag/jobs/projektleiter-microsoft-copilot-und-ai-agents-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Projektleiter Microsoft Copilot und AI Agents (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/experts-inside-ag/jobs/projektleiter-microsoft-copilot-und-ai-agents-m-w-d?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "Experts Inside AG",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Worum geht es:\n Bei Experts Inside leitest du Projekte rund um Microsoft 365 Copilot, Copilot Studio und AI Agents. Du begleitest unsere Kunden dabei, KI sinnvoll in ihre Arbeitsabläufe und Geschäftsprozesse zu integrieren, von der ersten Idee über die Konzeption und Umsetzung bis zur erfolgreichen Einführung. Dabei geht es nicht nur um Technologie. Du verstehst die Anforderungen unserer Kunden, koordinierst unsere technischen Experten, behältst Zeitpläne, Budgets und Ressourcen im Blick und sorgst dafür, dass aus Ideen funktionierende Lösungen werden. Du bist die zentrale Ansprechperson für unsere Kunden und hältst alle Beteiligten auf Kurs. Auch dann, wenn Anforderungen sich ändern, technische Fragen auftauchen oder mehrere Themen gleichzeitig laufen.\n Deine Aufgaben:\n Copilot- und Agent",
-      "vista": "2026-12-16T13:17:05.496Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5U95MrPzLYPCGemWJVF\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-16T13:17:04.703Z"
       },
       "fuente": "himalayas"
     }
