@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-21T19:46:39.977Z",
+  "actualizado": "2026-12-21T23:50:47.182Z",
   "ofertas": [
+    {
+      "id": "welo-global/jobs/msr-project-spanish-latam-quality-control",
+      "tipo": "CONTRACTOR",
+      "titulo": "MSR Project - Spanish (LATAM) Quality Control",
+      "presupuesto": "47,85–54,45 USD/h",
+      "enlace": "https://himalayas.app/companies/welo-global/jobs/msr-project-spanish-latam-quality-control?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Bolivia, Chile, Colombia, Ecuador, Mexico, Paraguay, Peru, Uruguay",
+      "empresa": "Welo Global",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Note : If you have already completed and still active in following Project/Role Project Lyra Spanish (LATAM) Culture Expert, Spanish (LATAM) Quality Control Specialist - Project Lyra please do not apply for this role, concurrent participation in this and the above projects is not allowed.\n Overview\n Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Spanish LATAM-speaking experts to join our team.\n What you will do:\n Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers.\n Common issues: local relevance, source quality, outdated inform",
+      "vista": "2026-12-21T23:50:47.182Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFmWPBX3g7gZNwNZpUCW\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T23:50:46.183Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-8709398808",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-8709398808?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Portugal",
+      "empresa": "Fusion Consulting",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization.\n This role will drive the delivery of key initiatives across digital commerce, ERP Order-to-Cash (O2C) processes, customer and partner experience, commercial operations, data enablement, and AI-driven automation.\n Key Responsibilities\n Lead end-to-end delivery of a complex commercial transformation project across multiple business and technology workstreams.\n Coordinate activities across eCommerce platforms, ERP Order-to-Cash processes, commercial systems, data platforms, and integrations.\n Drive implementation of capabilities that improve order automation, reduce manual effort, and enhance customer experience.\n Manage project scope, ",
+      "vista": "2026-12-21T23:50:47.182Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFmWRQhoFTkJmxptcFz7\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T23:50:46.705Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212",
       "tipo": "FULL_TIME",
@@ -2278,52 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6kyY5SV7gwAUjWLXy\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T06:08:48.865Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "150767",
-      "tipo": "CONTRACT",
-      "titulo": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "APAC,  EMEA,  Canada,  Europe,  USA",
-      "empresa": "Udacity",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Us \n Udacity is now an Accenture company, and exciting things are happening! 🚀 We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical training in fields such as Artificial Intelligence, Machine Learning, Data Science, Autonomous Systems, Cloud Computing and more. Our rapidly growing global organization is revolutionizing how the enterprise market bridges the talent shortage and skills gaps during their digital transformation journey.\n Recognized for its innovative impact, Udacity part of Accenture continues to empower people with the skills they need to secure the jobs they want.\n Our School of Artificial Intelligence is committed to providing",
-      "vista": "2026-12-18T06:03:29.857Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8ghAvG9MXKyXcJynTLa\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T06:03:28.889Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "miralot/jobs/working-student-content-community",
-      "tipo": "INTERN",
-      "titulo": "Working Student Content & Community",
-      "presupuesto": "18 EUR/h",
-      "enlace": "https://himalayas.app/companies/miralot/jobs/working-student-content-community?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Miralot",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Working Student Content & Community (Remote)\n You'll build the community around Miralot and work directly with one of the founders. You'll often put your own ideas into action without lengthy sign-offs, and you'll see up close how a fast-growing startup gets built. In return, we expect you to take ownership and deliver what you commit to.\n What it's about\n Miralot is building the infrastructure that helps films around the world find their way to festivals and buyers. AI-powered, European, and the industry standard in a few years. That's the plan.\n For that to work, the right people need to know and trust us: filmmakers, producers and the teams behind festivals. You make sure they find us, stay with us and tell others about us.\n What you'll do\n Plan and publish content for our channels (cur",
-      "vista": "2026-12-18T04:06:08.427Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Xk7MF14Ynf39zSij3y\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T04:06:07.364Z"
       },
       "fuente": "himalayas"
     }
