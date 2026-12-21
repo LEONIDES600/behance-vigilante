@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-21T04:28:11.927Z",
+  "actualizado": "2026-12-21T08:12:01.884Z",
   "ofertas": [
+    {
+      "id": "375819",
+      "tipo": "FULLTIME",
+      "titulo": "Junior Art Director Social Media",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375819/Junior-Art-Director-Social-Media",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-21T08:12:01.884Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "285845",
       "tipo": "FULLTIME",
@@ -1967,26 +1987,6 @@
       "titulo": "3D Technical Illustrations of Industrial Doors Modeling and Rendering",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/freelance/588747/3D-Technical-Illustrations-of-Industrial-Doors-Modeling-and-Rendering",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T01:08:37.259Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "588673",
-      "tipo": "FREELANCE",
-      "titulo": "Put Your Creative Skills to Work Freelance AI Projects",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/freelance/588673/Put-Your-Creative-Skills-to-Work-Freelance-AI-Projects",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
