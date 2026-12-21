@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-21T15:37:14.983Z",
+  "actualizado": "2026-12-21T21:01:29.372Z",
   "ofertas": [
+    {
+      "id": "591083",
+      "tipo": "FREELANCE",
+      "titulo": "Branding And Website Design for a Costa Brava Holiday Rental Agency",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/591083/Branding-And-Website-Design-for-a-Costa-Brava-Holiday-Rental-Agency",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-21T21:01:29.372Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375855",
       "tipo": "FULLTIME",
@@ -1976,26 +1996,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-16T06:33:45.738Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375315",
-      "tipo": "FULLTIME",
-      "titulo": "Creative Designer Graphics Video AI",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375315/Creative-Designer-Graphics-Video-AI",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T05:29:40.434Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
