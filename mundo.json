@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-21T17:45:05.335Z",
+  "actualizado": "2026-12-21T19:46:39.977Z",
   "ofertas": [
+    {
+      "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Fusion Consulting",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization.\n This role will drive the delivery of key initiatives across digital commerce, ERP Order-to-Cash (O2C) processes, customer and partner experience, commercial operations, data enablement, and AI-driven automation.\n Key Responsibilities\n Lead end-to-end delivery of a complex commercial transformation project across multiple business and technology workstreams.\n Coordinate activities across eCommerce platforms, ERP Order-to-Cash processes, commercial systems, data platforms, and integrations.\n Drive implementation of capabilities that improve order automation, reduce manual effort, and enhance customer experience.\n Manage project scope, ",
+      "vista": "2026-12-21T19:46:39.977Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFStf9bVG2L3sLa4E3ZR\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T19:46:38.758Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-6889473732",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-6889473732?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "Fusion Consulting",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization.\n This role will drive the delivery of key initiatives across digital commerce, ERP Order-to-Cash (O2C) processes, customer and partner experience, commercial operations, data enablement, and AI-driven automation.\n Key Responsibilities\n Lead end-to-end delivery of a complex commercial transformation project across multiple business and technology workstreams.\n Coordinate activities across eCommerce platforms, ERP Order-to-Cash processes, commercial systems, data platforms, and integrations.\n Drive implementation of capabilities that improve order automation, reduce manual effort, and enhance customer experience.\n Manage project scope, ",
+      "vista": "2026-12-21T19:46:39.977Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFSthXiUd7ArUdTuwfJW\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T19:46:39.312Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-3109630638",
       "tipo": "CONTRACTOR",
@@ -2278,52 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Xk7MF14Ynf39zSij3y\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T04:06:07.364Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
-      "tipo": "PART_TIME",
-      "titulo": "Native Canadian English Speakers - Remote Freelance Project",
-      "presupuesto": "45 USD/h",
-      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Deccan AI",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Deccan AI is seeking qualified native Canadian English speakers currently residing in Canada to participate in an AI Agent Evaluation project.\n Participants will evaluate an AI agent through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to Canadian English language conventions and cultural contexts.\n Project Scope\n Country: Canada\n Language: English (Canada)\n Total Evaluation Tasks: 200\n Evaluation Platform: Mobile (Android or iOS)\n Evaluation Mode: Agent Gemini only\n Key Responsibilities\n Execute everyday and multi-step tasks using the AI agent on mobile applications.\n Evaluate task completion, accuracy, and response quality",
-      "vista": "2026-12-18T02:00:56.237Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8NCLanSmKQjdZhU5Wed\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T02:00:54.973Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "alphapet-ventures-gmbh/jobs/creative-strategist-m-w-d-1164317681",
-      "tipo": "FULL_TIME",
-      "titulo": "Creative Strategist (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/alphapet-ventures-gmbh/jobs/creative-strategist-m-w-d-1164317681?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "AlphaPet Ventures GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Werde Teil unseres Teams\n Festanstellung, unbefristet, Vollzeit, Remote in Deutschland oder vor Ort in München\n Vom Skript zum Napf: Dein Impact für gesunde Tiernahrung . Gute Ernährung für Hunde beginnt nicht im Regal. Sie beginnt mit einer Geschichte, die Menschen überzeugt. Genau diese Geschichten schreibst du. Als Creative Strategist bei AlphaPet verantwortest du die Ads für Wolfsblut, unsere größte Marke, und für weitere Marken unseres Portfolios. Deine Skripte erreichen Hundehalter:innen dort, wo sie entscheiden: auf Meta (Facebook & Instagram). Jede Hook, die funktioniert, bringt mehr Hunde und Katzen zu hochwertigem Futter. Bei uns landet keine Idee in der Schublade. Über 1,8 Mio. € Mediabudget pro Jahr warten auf deine Creatives.\n Deine Aufgaben\n Du entwickelst VSL-Konzepte und sc",
-      "vista": "2026-12-17T17:51:47.814Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7itxJ4yJsXDyvifMSxH\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-17T17:51:46.719Z"
       },
       "fuente": "himalayas"
     }
