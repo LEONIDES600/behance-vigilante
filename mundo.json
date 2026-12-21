@@ -1,6 +1,98 @@
 {
-  "actualizado": "2026-12-21T15:42:49.516Z",
+  "actualizado": "2026-12-21T17:45:05.335Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-3109630638",
+      "tipo": "CONTRACTOR",
+      "titulo": "Graba videos POV desde casa - Freelance remoto",
+      "presupuesto": "5 BOB/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-3109630638?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Bolivia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
+      "vista": "2026-12-21T17:45:05.335Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFHcu1YhKLNXHgNzGPF4\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T17:45:03.553Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9550390490",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV videos at home, flexible schedule",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9550390490?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Italy",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-21T17:45:05.335Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFHcwFUnomyseSQRpGXw\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T17:45:04.077Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-1176933389",
+      "tipo": "CONTRACTOR",
+      "titulo": "Graba videos POV desde casa - Freelance remoto",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-1176933389?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Nicaragua",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
+      "vista": "2026-12-21T17:45:05.335Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFHcxMx69p8nDhHB6asn\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T17:45:04.342Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9893812079",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record POV videos at home, flexible schedule",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9893812079?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Estonia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-21T17:45:05.335Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFHcyKFTEbWi7ZSX3uvi\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-21T17:45:04.560Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "jwc-distribution-inc/jobs/amazon-account-health-and-case-management-specialist-remote-jamaica",
       "tipo": "CONTRACTOR",
@@ -2232,98 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7itxJ4yJsXDyvifMSxH\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-17T17:51:46.719Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
-      "tipo": "PART_TIME",
-      "titulo": "Native US English Speakers - Remote Freelance Project",
-      "presupuesto": "45 USD/h",
-      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Deccan AI",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Deccan AI is seeking qualified native US English speakers currently residing in the United States to participate in an AI Assistant Evaluation project.\n Participants will evaluate an AI Assistant through structured, multi-turn interactions on mobile applications. The evaluation will focus on the agent's ability to understand instructions, complete tasks accurately, communicate naturally, and respond appropriately to US English language conventions and cultural contexts.\n Project Scope\n Country: United States\n Language: English (US)\n Total Evaluation Tasks: 200\n Evaluation Platform: Mobile (Android or iOS)\n Evaluation Mode: Agent Gemini only\n Key Responsibilities\n Execute everyday and multi-step tasks using the AI Assistant on mobile applications.\n Evaluate task completion, accuracy, and re",
-      "vista": "2026-12-17T15:49:17.501Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7ZZ7veP86n49A7D9J4L\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-17T15:49:16.267Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "foundationinc/jobs/design-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "Design Specialist",
-      "presupuesto": "40.000–60.000 CAD/año",
-      "enlace": "https://himalayas.app/companies/foundationinc/jobs/design-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Canada, Colombia, Poland, Spain",
-      "empresa": "Foundation",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Foundation \n Foundation helps B2B tech and SaaS brands get found, cited and recommended when their buyers ask AI for solutions. We do it through Generative Engine Optimization (GEO): the research, content, distribution and optimization that build a brand's presence across LLMs, search, Reddit, YouTube and the sources they draw on.\n Design Specialist\n Do you get a kick out of turning a brief into something people stop to look at? Do you check your own work before anyone else has to? Are you already using AI tools to work faster, and keen to get better at it?\n If this sounds like you, keep reading. If not, that's okay. This role is not a fit, and that clarity is intentional.\n Why this role exists\n Foundation 's client portfolio has grown, and so has the volume of design work that comes",
-      "vista": "2026-12-17T15:49:17.501Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7ZZAHn6wGs8krssAhAN\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-17T15:49:16.819Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mira/jobs/senior-web-designer",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Web Designer",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/mira/jobs/senior-web-designer?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Netherlands",
-      "empresa": "Mira",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Mira \n Mira is a San Francisco-based hormonal health company providing integrative care and hormonal testing for over 300,000 customers. In 2023, we were recognized by Inc. 5000 as America's fastest-growing femtech company.\n Mira ’s breakthrough innovation was creating the market’s only FDA-compliant at-home hormone monitor with quantitative testing technology. From the beginning, our mission has been to make hormone data accessible and meaningful - so women can understand their bodies and make confident health decisions at every stage of life, from cycle health and family planning to hormonal imbalances and the menopause transition.\n We are committed to improving real health outcomes through personalized insights, cutting-edge technology, and science-backed data—turning hormone info",
-      "vista": "2026-12-17T11:40:33.016Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7EaxPkxD7CRryV8qesM\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-17T11:40:31.563Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-spanish-language-expertise",
-      "tipo": "CONTRACTOR",
-      "titulo": "AI Performance Evaluator, Film, Theatre & Animation | Spanish Language Expertise",
-      "presupuesto": "18–20 USD/h",
-      "enlace": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-spanish-language-expertise?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Volga Partners",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Volga Partners \n Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the development, evaluation, and improvement of AI technologies.\n About the Opportunity\n Have you ever wondered how artificial intelligence captures human emotions, facial expressions, body movements, and artistic performances?\n Volga Partners is seeking individuals with backgrounds in film, theatre, acting, animation, and human performance to support an exciting AI Performance Transfer Evaluation project.\n In this role, you will review AI-generated videos and assess how accurately and naturally AI technology reproduces ",
-      "vista": "2026-12-17T11:40:33.016Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7Eb1KcZc1KXnJTUnMJm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-17T11:40:32.247Z"
       },
       "fuente": "himalayas"
     }
