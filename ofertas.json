@@ -1,6 +1,86 @@
 {
-  "actualizado": "2026-12-21T22:05:28.120Z",
+  "actualizado": "2026-12-22T01:13:26.488Z",
   "ofertas": [
+    {
+      "id": "375705",
+      "tipo": "FULLTIME",
+      "titulo": "Social Media and Brand Manager",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375705/Social-Media-and-Brand-Manager",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T01:13:26.488Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375701",
+      "tipo": "FULLTIME",
+      "titulo": "graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375701/graphic-designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T01:13:26.488Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375699",
+      "tipo": "FULLTIME",
+      "titulo": "graphic designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375699/graphic-designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T01:13:26.488Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "375695",
+      "tipo": "FULLTIME",
+      "titulo": "Social media and Brand Manager",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375695/Social-media-and-Brand-Manager",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T01:13:26.488Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "591095",
       "tipo": "FREELANCE",
@@ -1908,86 +1988,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375269/Graphic-Designer",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.376Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375261",
-      "tipo": "FULLTIME",
-      "titulo": "Senior Designer Creative Strategist (Amazon DTC)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375261/Senior-Designer-Creative-Strategist-(Amazon-DTC)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.376Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375247",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375247/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.376Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375235",
-      "tipo": "FULLTIME",
-      "titulo": "Social Media Manager",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375235/Social-Media-Manager",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.376Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375231",
-      "tipo": "FULLTIME",
-      "titulo": "AI Video Editor (Human Character Generation)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375231/AI-Video-Editor-(Human-Character-Generation)",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
