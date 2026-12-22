@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-22T12:06:33.465Z",
+  "actualizado": "2026-12-22T13:10:05.765Z",
   "ofertas": [
+    {
+      "id": "375995",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375995/Senior-Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T13:10:05.765Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "591297",
       "tipo": "FREELANCE",
@@ -1967,26 +1987,6 @@
       "titulo": "Junior Graphic Designer Client Coordinator",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375513/Junior-Graphic-Designer-Client-Coordinator",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-18T02:17:29.750Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375501",
-      "tipo": "FULLTIME",
-      "titulo": "Videomaker Content Creator per social Campania",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375501/Videomaker-Content-Creator-per-social-Campania",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
