@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-22T10:02:51.002Z",
+  "actualizado": "2026-12-22T11:01:58.671Z",
   "ofertas": [
+    {
+      "id": "591277",
+      "tipo": "FREELANCE",
+      "titulo": "Brand Identity for an Ice Cream and Coffee Shop",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/591277/Brand-Identity-for-an-Ice-Cream-and-Coffee-Shop",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T11:01:58.671Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "591251",
       "tipo": "FREELANCE",
@@ -1976,26 +1996,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-18T02:17:29.750Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375541",
-      "tipo": "FULLTIME",
-      "titulo": "Editora de video con IA para redes full time (Remoto Centroamrica y Caribe)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375541/Editora-de-video-con-IA-para-redes-full-time-(Remoto-Centroamrica-y-Caribe)",
-      "encaje": "alto",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-17T16:37:15.397Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
