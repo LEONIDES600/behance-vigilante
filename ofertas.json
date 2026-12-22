@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-22T11:01:58.671Z",
+  "actualizado": "2026-12-22T12:06:33.465Z",
   "ofertas": [
+    {
+      "id": "591297",
+      "tipo": "FREELANCE",
+      "titulo": "Ai Image",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/591297/Ai-Image",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T12:06:33.465Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "591277",
       "tipo": "FREELANCE",
@@ -1968,26 +1988,6 @@
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375501/Videomaker-Content-Creator-per-social-Campania",
       "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-18T02:17:29.750Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375493",
-      "tipo": "FULLTIME",
-      "titulo": "3D artistCinematic Designer (RevShare)",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375493/3D-artistCinematic-Designer-(RevShare)",
-      "encaje": "alto",
       "ubicacion": "",
       "empresa": "",
       "contacto": "",
