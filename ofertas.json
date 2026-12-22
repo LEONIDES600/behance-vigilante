@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-22T01:13:26.488Z",
+  "actualizado": "2026-12-22T01:18:57.115Z",
   "ofertas": [
+    {
+      "id": "591139",
+      "tipo": "FREELANCE",
+      "titulo": "Motion graphicsUIUX Animation Intern for Creative Software Development",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/freelance/591139/Motion-graphicsUIUX-Animation-Intern-for-Creative-Software-Development",
+      "encaje": "alto",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T01:18:57.115Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375705",
       "tipo": "FULLTIME",
@@ -1976,26 +1996,6 @@
       "dondeSolicitar": "",
       "descripcion": "",
       "vista": "2026-12-16T07:40:35.375Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375269",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375269/Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.376Z",
       "carta": {
         "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
         "sinDescripcion": true
