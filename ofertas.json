@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-22T01:18:57.115Z",
+  "actualizado": "2026-12-22T04:19:31.225Z",
   "ofertas": [
+    {
+      "id": "375895",
+      "tipo": "FULLTIME",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/375895/Graphic-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T04:19:31.225Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
+    {
+      "id": "372081",
+      "tipo": "FULLTIME",
+      "titulo": "3D Designer Exhibition and Event",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/372081/3D-Designer-Exhibition-and-Event",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T04:19:31.225Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "591139",
       "tipo": "FREELANCE",
@@ -1947,46 +1987,6 @@
       "titulo": "GRAPHIC DESIGNER",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375301/GRAPHIC-DESIGNER",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.375Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375293",
-      "tipo": "FULLTIME",
-      "titulo": "Creative Packaging Designer (AI Powered) for a Supplement Brand and Other Ecommerce Brands",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375293/Creative-Packaging-Designer-(AI-Powered)-for-a-Supplement-Brand-and-Other-Ecommerce-Brands",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-16T07:40:35.375Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375287",
-      "tipo": "FULLTIME",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375287/Graphic-Designer",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
