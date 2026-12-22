@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-22T08:03:48.199Z",
+  "actualizado": "2026-12-22T10:08:17.223Z",
   "ofertas": [
+    {
+      "id": "akvelon/jobs/marketing-specialist-emea-part-time",
+      "tipo": "PART_TIME",
+      "titulo": "Marketing Specialist (EMEA) – Part-time",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/akvelon/jobs/marketing-specialist-emea-part-time?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "empresa": "Akvelon",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a part-time Marketing Specialist to rebuild our marketing strategy and manage daily publishing across our channels. You will help prospective clients see how AI and software engineering can solve their business problems.\n Requirements:\n Regular hands-on use of AI tools to research topics, draft content or improve marketing materials.\n Ability to learn unfamiliar tools quickly, apply feedback and check the accuracy of AI-generated content.\n You take initiative, pitch new ideas and move quickly from the first draft to publication. You track results and adjust your approach.\n Responsibilities:\n Work with leadership to clarify the business goals marketing should support. Rebuild the strategy around those goals, choosing target audiences, key messages, channels and ways to me",
+      "vista": "2026-12-22T10:08:17.223Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGabVMwqSxPSj6Vx7JMN\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T10:08:16.086Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "welo-global/jobs/msr-project-spanish-spain-quality-control",
       "tipo": "CONTRACTOR",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9LnB23UatsWjdReEYhT\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T14:22:55.961Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "perle/jobs/freelance-transcriptionist-spanish-spain",
-      "tipo": "CONTRACTOR",
-      "titulo": "Freelance Transcriptionist - Spanish (Spain)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-spanish-spain?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Perle",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Perle \n Perle is an AI infrastructure company building expert-driven training data, evaluation systems, and applied AI products for the world's leading labs and enterprises. With experts across more than forty markets, we specialize in the work that requires real human judgment: domain expertise, linguistic nuance, and cultural fidelity that generic data vendors cannot deliver.\n Perle is hiring a freelance transcriptionist fluent in Spanish for a remote transcription role. This is a paid contract position open to qualified contributors worldwide.\n 1. Role Overview\n You will transcribe 2-speaker, channel-separated audio recordings in Spanish. Each file has two clearly separated speakers. Your job is to produce a clean, accurate, sequentially ordered transcript with speaker labels and ",
-      "vista": "2026-12-18T06:08:49.525Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6hfMcdrBn2xHHQKiC\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T06:08:48.094Z"
       },
       "fuente": "himalayas"
     }
