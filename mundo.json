@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-22T03:57:53.063Z",
+  "actualizado": "2026-12-22T08:03:48.199Z",
   "ofertas": [
+    {
+      "id": "welo-global/jobs/msr-project-spanish-spain-quality-control",
+      "tipo": "CONTRACTOR",
+      "titulo": "MSR Project - Spanish (Spain) Quality Control",
+      "presupuesto": "47,85–54,45 USD/h",
+      "enlace": "https://himalayas.app/companies/welo-global/jobs/msr-project-spanish-spain-quality-control?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Welo Global",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Note: If you have already completed and still active in following Project/Role Project Lyra Spanish (Spain) Culture Expert, Spanish (Spain) Quality Control Specialist - Project Lyra please do not apply for this role, concurrent participation in this and the above projects is not allowed.\n Overview\n Are you passionate about languages, writing, and quality evaluation? We are launching an exciting language evaluation project and are looking for Spanish-speaking experts to join our team.\n What you will do:\n Identify realistic search-related failures where an AI model provides inadequate responses. Create search queries, test them, document what went wrong, and write instructions and evaluation criteria for correct answers.\n Common issues: local relevance, source quality, outdated information, ",
+      "vista": "2026-12-22T08:03:48.199Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGR6vQjG7s8EXHcBAmaW\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T08:03:47.143Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-3250238228",
       "tipo": "FULL_TIME",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6hfMcdrBn2xHHQKiC\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T06:08:48.094Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "valatam/jobs/social-media-manager-content-lead-english-spanish-latam",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Media Manager & Content Lead (English/Spanish) - LATAM",
-      "presupuesto": "1200–1400 USD/mes",
-      "enlace": "https://himalayas.app/companies/valatam/jobs/social-media-manager-content-lead-english-spanish-latam?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Argentina, Colombia, Ecuador, Nicaragua, Peru, Venezuela",
-      "empresa": "Valatam",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Valatam \n We're Valatam , a team that connects bilingual professionals from Latin America with global clients. Our people are our pride, and we're thrilled to be certified as a Great Place to Work for the 2025-2026 period, proof that great work starts with great people.\n About the Role\n We're looking for experienced Social Media Managers to work full-time with established US founders and business owners, owning their content engine from planning to publishing to results.\n We're seeking professionals with 4+ years of hands-on social media experience, excellent written English, a strong eye for design, and a track record of growing accounts that bring in leads and booked calls, not just followers. If you enjoy running a content calendar, repurposing long-form content across platforms, ",
-      "vista": "2026-12-18T06:08:49.525Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8h6jrZEfLgv3LRFAwkt\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T06:08:48.608Z"
       },
       "fuente": "himalayas"
     }
