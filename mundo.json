@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-22T14:13:36.044Z",
+  "actualizado": "2026-12-22T15:32:55.950Z",
   "ofertas": [
+    {
+      "id": "170509",
+      "tipo": "FULL_TIME",
+      "titulo": "Test Automation Engineer (f/m/d)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "empresa": "ecosio",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).\n Our brand slogan is Connections That Work as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first.\n Job Description \n You'll connect with the role if you enjoy...\n being responsible for continuously evolving and improving our test infrastructure\n ",
+      "vista": "2026-12-22T15:32:55.950Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiH1MKa7bT5cacZSzSnXy\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T15:32:54.408Z"
+      },
+      "fuente": "jobicy"
+    },
+    {
+      "id": "170504",
+      "tipo": "FULL_TIME",
+      "titulo": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK",
+      "empresa": "ecosio",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).\n Our brand slogan is Connections That Work as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first.\n Job Description \n You'll connect with the role if you enjoy...\n being responsible for continuously evolving and improving our test infrastructure\n ",
+      "vista": "2026-12-22T15:32:55.950Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiH1MPGbnRFeubTLMPPPK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T15:32:55.267Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "movesell/jobs/ai-first-marketing-lead-m-w-d-remote-moglich-vollzeit",
       "tipo": "FULL_TIME",
@@ -2278,52 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9poDTBQZS5xdzHzuSsk\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T20:30:21.114Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "lockwood-publishing/jobs/senior-cinematic-artist",
-      "tipo": "TEMPORARY",
-      "titulo": "Senior Cinematic Artist",
-      "presupuesto": "38.000–70.000 GBP/año",
-      "enlace": "https://himalayas.app/companies/lockwood-publishing/jobs/senior-cinematic-artist?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "Lockwood Publishing",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Job Title: Senior Cinematic Artist \n Location: Remote, UK or EU OR Hybrid Lisbon\n Reporting to: Creative Director\n Salary: £38k - £70k per annum / €30k - €60k per annum\n Contract: Full time, 6 Month FTC (with possibility to move to permanent) \n Job Description\n This position sits inside the Creative Services Team, reporting to the Creative Director and working alongside Marketing and UA. The Senior Cinematic Artist owns the hands-on production of high-quality video content for Avakin Life’s marketing and user acquisition activity.\n This is a dedicated video production role covering cinematic trailers, campaign films, gameplay videos, promotional edits and performance advertising. The artist takes projects from an agreed brief through pre-production, capture, editing, finishing and final de",
-      "vista": "2026-12-18T18:28:52.772Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9fXtYRJMkAcRo7VbL7X\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T18:28:51.794Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "turing/jobs/context-elicitation-conversation-evaluation-specialists-latam-southeastern-9456764917",
-      "tipo": "CONTRACTOR",
-      "titulo": "Context Elicitation & Conversation Evaluation Specialists - Latam, Southeastern ",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/turing/jobs/context-elicitation-conversation-evaluation-specialists-latam-southeastern-9456764917?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Georgia and the South Sandwich Islands, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "empresa": "Turing",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Role Overview\n We are seeking Subject Matter Experts (SMEs) with expertise in social work to support AI conversation evaluation research.\n SMEs will review conversations between participants and AI models, assess whether sufficient context was gathered before recommendations were made, identify missed opportunities for clarification, and provide structured feedback to improve conversational quality.\n What does day-to-day look like?\n Review AI conversations involving real-world interpersonal and everyday decision-making scenarios.\n Identify missing context and recommend relevant follow-up questions.\n Evaluate whether additional information would have changed the AI's recommendations.\n Distinguish between critical (\"load-bearing\") and non-essential information.\n Conduct qualitative reviews a",
-      "vista": "2026-12-18T18:28:52.772Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9fXvRXVng39nhw9k67C\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T18:28:52.233Z"
       },
       "fuente": "himalayas"
     }
