@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-22T13:10:05.765Z",
+  "actualizado": "2026-12-22T16:31:37.974Z",
   "ofertas": [
+    {
+      "id": "372411",
+      "tipo": "FULLTIME",
+      "titulo": "Senior Lead 3D Designer",
+      "presupuesto": "",
+      "enlace": "https://www.behance.net/joblist/fulltime/372411/Senior-Lead-3D-Designer",
+      "encaje": "medio",
+      "ubicacion": "",
+      "empresa": "",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "",
+      "vista": "2026-12-22T16:31:37.974Z",
+      "carta": {
+        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
+        "sinDescripcion": true
+      }
+    },
     {
       "id": "375995",
       "tipo": "FULLTIME",
@@ -1967,26 +1987,6 @@
       "titulo": "Senior Graphic Designer",
       "presupuesto": "",
       "enlace": "https://www.behance.net/joblist/fulltime/375515/Senior-Graphic-Designer",
-      "encaje": "medio",
-      "ubicacion": "",
-      "empresa": "",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "",
-      "vista": "2026-12-18T02:17:29.750Z",
-      "carta": {
-        "error": "sin descripción (no se pudo leer la ficha): la carta se escribe con la ficha real",
-        "sinDescripcion": true
-      }
-    },
-    {
-      "id": "375513",
-      "tipo": "FULLTIME",
-      "titulo": "Junior Graphic Designer Client Coordinator",
-      "presupuesto": "",
-      "enlace": "https://www.behance.net/joblist/fulltime/375513/Junior-Graphic-Designer-Client-Coordinator",
       "encaje": "medio",
       "ubicacion": "",
       "empresa": "",
