@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-22T11:17:47.738Z",
+  "actualizado": "2026-12-22T14:13:36.044Z",
   "ofertas": [
+    {
+      "id": "movesell/jobs/ai-first-marketing-lead-m-w-d-remote-moglich-vollzeit",
+      "tipo": "FULL_TIME",
+      "titulo": "AI-First Marketing Lead (m/w/d) | Remote möglich | Vollzeit",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/movesell/jobs/ai-first-marketing-lead-m-w-d-remote-moglich-vollzeit?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "MOVESELL",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Das kannst Du erwarten\n Du baust auf einer starken Basis auf: Reichweite, Kontakte, Inhalte und Bühnen sind da. Was fehlt, ist jemand, der daraus mit AI ein Marketing-System baut.\n Die Position ist neu. Du übernimmst also keine fertige Struktur. Du entwickelst ein System, das Leads erzeugt, Sales mit Signalen versorgt und unsere Community wachsen lässt.\n MOVESELL ist eine bekannte Amazon-Agentur und wächst seit Jahren stark. Wir sind bootstrapped und inhabergeführt. Unser eigenes AI-Tool ROPT wächst besonders stark und gewinnt unabhängig von der Agentur jeden Monat neue Kunden. Wir arbeiten für etablierte Mittelständler und Konzerne wie Villeroy & Boch, Würth, Pernod Ricard, Zwilling, Husqvarna, yfood und Corny .\n Das findest du vor:\n Ein starkes CRM: HubSpot mit tausenden Kontakten aus Ma",
+      "vista": "2026-12-22T14:13:36.044Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGuJRjtz3WqDEMdQYRRr\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T14:13:34.229Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2039258763",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2039258763?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Hungary",
+      "empresa": "Fusion Consulting",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization.\n This role will drive the delivery of key initiatives across digital commerce, ERP Order-to-Cash (O2C) processes, customer and partner experience, commercial operations, data enablement, and AI-driven automation.\n Key Responsibilities\n Lead end-to-end delivery of a complex commercial transformation project across multiple business and technology workstreams.\n Coordinate activities across eCommerce platforms, ERP Order-to-Cash processes, commercial systems, data platforms, and integrations.\n Drive implementation of capabilities that improve order automation, reduce manual effort, and enhance customer experience.\n Manage project scope, ",
+      "vista": "2026-12-22T14:13:36.044Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGuJUZpSqS2DTjhmREoL\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T14:13:34.882Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "neobim-gmbh/jobs/content-marketing-manager-content-creator-m-w-d-linkedin-video-100-r",
+      "tipo": "FULL_TIME",
+      "titulo": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % R",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/neobim-gmbh/jobs/content-marketing-manager-content-creator-m-w-d-linkedin-video-100-r?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "neoBIM GmbH",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Über neoBIM\n neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke.\n LinkedIn ist unser wichtigster Kanal. Dort sollen Systembauer, Generalunternehmer und Bauträger uns kennenlernen, bevor unser Vertrieb anruft. Dafür suchen wir jemanden, der jede Woche Content macht: Posts, Karussells und kurze Videos, gerne mit dir vor der Kamera. Du arbeitest täglich eng mit Marko zusammen, unserem Principal Architect. Brand Book, Website und klare Regeln für öffentliche Aussagen gib",
+      "vista": "2026-12-22T14:13:36.044Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGuJVwRPHDpWqrJ78m6c\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-22T14:13:35.201Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "170414",
       "tipo": "FULL_TIME",
@@ -2255,75 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9fXvRXVng39nhw9k67C\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T18:28:52.233Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "169791",
-      "tipo": "FULL_TIME",
-      "titulo": "Chief Commercial Officer - Crew Solutions",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/169791-chief-commercial-officer-crew-solutions",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Europe",
-      "empresa": "HRS",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Chief Commercial Officer - Crew Solutions \n ABOUT HRS \nHRS is the global leader in business travel intelligence. Our AI-native Copilot and Connect Platform transforms fragmented travel, payment, and compliance data into real-time decisions - saving enterprises millions and giving CFOs, procurement teams, and travel managers the control they need.\n 1B+ Business travel transactions processed annually\n 3,500+ Enterprise clients across 55 countries\n 35+ Years building the global travel ecosystem\n AI-native Copilot & Connect Platform - built for enterprise scale\n BUSINESS UNIT \nAt HRS Crew Solutions, we help global transportation companies, including airlines, railways and cruise lines, move from manual crew logistics processes to AI-driven crew operations. Our AI Crew Operating System is a sin",
-      "vista": "2026-12-18T16:31:46.008Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9WbvtcjtqZd47KTLJbm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T16:31:45.221Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist",
-      "tipo": "TEMPORARY",
-      "titulo": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/aqilea/jobs/cybersecurity-analyst-ai-automation-embedded-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Sweden",
-      "empresa": "Aqilea",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Role: Cybersecurity Analyst – AI & Automation (Embedded Specialist)\n Job Ref Id: JD-1397\n Competence level: Mid-level, Senior\n Start date: 2027-01-11\n End date: 2027-06-30\n Extension option: Possible\n Scope: 50-100%\n Location: Global\n Remote work: Yes\n Language: English\n Application deadline: 2026-12-31\n Number of consultants: 4\n Security clearance: No\n About the assignment\n We are looking for four ambitious and technically capable individuals to join an exciting cybersecurity transformation initiative within an international organization. Are you passionate about technology, cybersecurity and artificial intelligence? Would you like to develop your career in the next generation of cybersecurity operations? We are transitioning from a traditional Managed Detection and Response (MDR) service",
-      "vista": "2026-12-18T16:26:19.728Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9WBsAhfvvfrxgFg9NuG\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T16:26:18.769Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "transperfect/jobs/computational-linguist-spanish-spain",
-      "tipo": "CONTRACTOR",
-      "titulo": "Computational Linguist – Spanish - Spain",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/transperfect/jobs/computational-linguist-spanish-spain?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "TransPerfect",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Location: Remote in Spain\n Engagement mode: Independent Contractor/Freelancer\n Estimated start: January 2027\n Estimated project duration: min. 3 months, with possible extension\n Estimated workload: 15 to 25 hours per week on average (the workload may fluctuate)\n Required Languages: Spanish and English\n DataForce by TransPerfect is searching for Spanish speaking Computational Linguists in Spain to join our remote AI project.\n As a Computational Linguist, you will help to build, evaluate, and improve language models. The role will create and review high-quality data, assess model performance, and test new products and features. This role calls for deep linguistic knowledge combined with the ability to read code and analyze agentic traces and judge whether a model has done the work correctly.",
-      "vista": "2026-12-18T14:22:56.529Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9Ln8wGXB9cPvSgxx2VK\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T14:22:55.472Z"
       },
       "fuente": "himalayas"
     }
