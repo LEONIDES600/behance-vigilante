@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-23T04:33:41.846Z",
+  "actualizado": "2026-12-23T06:37:37.941Z",
   "ofertas": [
+    {
+      "id": "gitlab-com/jobs/staff-product-designer-ai-automations-and-events",
+      "tipo": "FULL_TIME",
+      "titulo": "Staff Product Designer, AI Automations and Events",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/gitlab-com/jobs/staff-product-designer-ai-automations-and-events?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Israel, Poland, United Kingdom",
+      "empresa": "GitLab",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, ena",
+      "vista": "2026-12-23T06:37:37.941Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJCLjHshQQrXCuFqL4VR\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T06:37:37.068Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "paintgun/jobs/brazilian-copywriter-ugc-social-first",
       "tipo": "FULL_TIME",
@@ -2303,29 +2326,6 @@
         "generada": "2026-12-19T20:57:00.863Z"
       },
       "fuente": "himalayas"
-    },
-    {
-      "id": "163171",
-      "tipo": "CONTRACT",
-      "titulo": "Lead Creative (Motion Design)",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "LATAM",
-      "empresa": "Superside",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Superside is looking for a Lead Creative (Motion Design) to push the boundaries of what’s possible in motion and animation. \n In this role, you’ll lead a global team of top-tier creatives, delivering world-class motion graphics, digital ads, explainer videos, promos, animated presentations, and more. You’ll shape creative strategy, inspire your team, and partner with leading global brands to deliver impactful work that blends craft, innovation, and cutting-edge technology.\n What You'll Do\n Lead and inspire a team of motion designers, driving creative excellence and innovation across projects.\n Own the creative strategy, workflow, and delivery of multiple projects, ensuring quality, timeliness, and budget alignment.\n Collaborate with your dedicated account teams to successfully grow and dev",
-      "vista": "2026-12-19T06:06:48.908Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAakjtJdu5PEhNVhRv9w\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-19T06:06:47.675Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
