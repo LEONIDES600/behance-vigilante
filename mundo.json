@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-23T22:52:32.963Z",
+  "actualizado": "2026-12-23T23:02:52.855Z",
   "ofertas": [
+    {
+      "id": "boosta/jobs/media-buyer-fb-freelance-partner-company",
+      "tipo": "CONTRACTOR",
+      "titulo": "Media Buyer (FB) (Freelance) | Partner Company",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/boosta/jobs/media-buyer-fb-freelance-partner-company?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Boosta",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Hi!\n We are Boosta , a holding tech company that creates, develops, and invests in digital businesses with global potential. Today, we collaborate with over 800 specialists from different parts of the world, and millions of users use our products and services.\n We’re looking for a strong Media Buyer to join our partner company — a team that builds and scales an ecosystem of iGaming products.\n The company is driven by professionals with 10+ years of industry experience. We work with products in the iGaming vertical and internal buying, so the focus is on scaling traffic instead of constantly searching for new offers.\n We’re already operating across 10+ GEOs and are expanding the team to support further growth.\n In this role, you will be responsible for:\n Manage large-scale advertising budge",
+      "vista": "2026-12-23T23:02:52.855Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKVULSAeS9wGcjYTiMoj\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T23:02:51.843Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "power-digital-marketing/jobs/design-content-producer-healthcare",
+      "tipo": "FULL_TIME",
+      "titulo": "Design Content Producer, Healthcare",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/power-digital-marketing/jobs/design-content-producer-healthcare?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru",
+      "empresa": "Power Digital Marketing",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Who We Are:\n Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology. We help leading and emerging brands grow by combining deep vertical expertise, strategic thinking, and enterprise intelligence to drive measurable business outcomes.\n For more than a decade, we have built our business around one belief: the best technology makes great people better. Our teams of strategists, creatives, analysts, and technologists use Omega, our AI operating system, to surface opportunities faster, investigate what is driving performance, and execute approved work with greater speed and precision. Behind Omega is Iris, our proprietary intelligence layer, built on years of real performance data, strategic frameworks, testing, and learnings from a",
+      "vista": "2026-12-23T23:02:52.855Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKVUNMG6w9hh5m226t34\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T23:02:52.290Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "1139436",
       "tipo": "REMOTE",
@@ -2265,52 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCzdZeWWpfG9axXiHhY4\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T12:41:05.329Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "tidio/jobs/agents-performance-consultant",
-      "tipo": "CONTRACTOR",
-      "titulo": "Agents Performance Consultant",
-      "presupuesto": "15.000–25.000 PLN/año",
-      "enlace": "https://himalayas.app/companies/tidio/jobs/agents-performance-consultant?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Tidio",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Location : Poland, remote.\n Salary : 18k-25k PLN on a B2B contract or 15k - 20.8k PLN gross under UoP\n Tidio is the customer service platform that aligns AI and people, so businesses can scale without losing trust or the human touch. Our goal is to help companies grow by making customer service more efficient.\n Working at Tidio means impacting thousands of companies and millions of their users. But our clients are not the only ones who can grow with us. By joining Tidio , you can grow, too!\n Lyro, one of our flagship AI products, is to customer service what Claude is to AI — a customer service platform that lets teams build, test, and deploy customer service agents anywhere.\n A few facts about us:\n Our product is one of the world's leading AI customer service solutions, and our goal is to ",
-      "vista": "2026-12-20T11:17:03.360Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCtDqSekrWEUYRmUCQox\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T11:17:02.512Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "155758",
-      "tipo": "CONTRACT",
-      "titulo": "International Audio/Video Remote Spanish Interpreter",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anywhere",
-      "empresa": "Language Services Associates",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Overview: \n As an audio/video interpreter for Spanish in LSA’s network of Independently Contracted Interpreters, you are responsible for handling audio and video calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety of settings.  Language Services Associates is continuously accepting qualified interpreters! \n Responsibilities: \n ·         Provide effective audio and video interpreting through a web based platform \n ·         Answer inbound calls in a timely manner \n ·         Provide superior customer service \n ·         Adhere to Code of Professional Conduct, including maintaining strict standards of confidentiality \n ·         Adhere to all policies and procedures, including professional interpretation protocols and indust",
-      "vista": "2026-12-20T06:20:16.343Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVb9egYRyWD5LSLvccY\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T06:20:14.755Z"
       },
       "fuente": "jobicy"
     }
