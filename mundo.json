@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-23T02:29:22.465Z",
+  "actualizado": "2026-12-23T04:33:41.846Z",
   "ofertas": [
+    {
+      "id": "paintgun/jobs/brazilian-copywriter-ugc-social-first",
+      "tipo": "FULL_TIME",
+      "titulo": "Brazilian Copywriter - (UGC & Social-First)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/paintgun/jobs/brazilian-copywriter-ugc-social-first?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Paintgun",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Paintgun is a dynamic creative agency focused on building high-performing paid social ads that drive measurable growth. We work at the intersection of creative strategy, performance marketing, and production — helping brands create ads that actually convert.\n We’re looking for a Copywriter with strong hands-on experience in social-first creative, especially UGC-style content and organic social storytelling. This role is ideal for someone who understands how content performs on platforms like TikTok, Instagram Reels, Meta, and YouTube Shorts — and knows how to write hooks, scripts, and concepts that feel native to the feed.\n This is not a traditional brand copywriting role. We are specifically looking for candidates with real experience creating or scripting UGC and organic social content.\n",
+      "vista": "2026-12-23T04:33:41.846Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJ2tXvV3QsEPRKWMuy1d\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T04:33:40.301Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "paintgun/jobs/mexican-copywriter-ugc-social-first",
+      "tipo": "FULL_TIME",
+      "titulo": "Mexican Copywriter - (UGC & Social-First)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/paintgun/jobs/mexican-copywriter-ugc-social-first?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Paintgun",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Paintgun is a dynamic creative agency focused on building high-performing paid social ads that drive measurable growth. We work at the intersection of creative strategy, performance marketing, and production — helping brands create ads that actually convert.\n We’re looking for a Copywriter with strong hands-on experience in social-first creative, especially UGC-style content and organic social storytelling. This role is ideal for someone who understands how content performs on platforms like TikTok, Instagram Reels, Meta, and YouTube Shorts — and knows how to write hooks, scripts, and concepts that feel native to the feed.\n This is not a traditional brand copywriting role. We are specifically looking for candidates with real experience creating or scripting UGC and organic social content.\n",
+      "vista": "2026-12-23T04:33:41.846Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJ2taASGphTpg28csuuT\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T04:33:40.818Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "speedlinehub/jobs/smm-manager",
+      "tipo": "FULL_TIME",
+      "titulo": "SMM Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/speedlinehub/jobs/smm-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Armenia, Cyprus, Poland, Portugal",
+      "empresa": "SpeedlineHub",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Our client is an international product-based IT company specializing in the iGaming industry. Born in 2014, they rocked the CIS region and are now taking their success worldwide.\n We are currently looking for an SMM Manager to launch and grow social media for a poker project from scratch. This role is focused on developing and implementing the SMM strategy, and creating and publishing content across social platforms, working within a large marketing team.\n 📋 Key responsibilities and your contribution:\n Launch the SMM direction for the poker project from scratch: develop and implement the SMM strategy, and create and publish content.\n Manage Telegram, X, Facebook, Instagram, YouTube/TikTok, and Discord with a focus on product metrics.\n Speak the same language as players: poker rules, forma",
+      "vista": "2026-12-23T04:33:41.846Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJ2tb7yRpDTdu8rz5TjB\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T04:33:41.050Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "heydata/jobs/junior-business-automation-and-ai-manager-all-genders",
       "tipo": "FULL_TIME",
@@ -2257,75 +2326,6 @@
         "generada": "2026-12-19T06:06:47.675Z"
       },
       "fuente": "jobicy"
-    },
-    {
-      "id": "163108",
-      "tipo": "FULL_TIME",
-      "titulo": "Product Lead - AI Investing",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/163108-product-lead-ai-investing",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Portugal",
-      "empresa": "BJAK",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About BJAK \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their pas",
-      "vista": "2026-12-19T06:06:48.908Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAakniD6v8AUt8eYqyeK\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-19T06:06:48.331Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "evolve-digital-gmbh/jobs/ai-automation-operations-manager-m-w-d-remote",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Automation & Operations Manager (m/w/d) · Remote",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/evolve-digital-gmbh/jobs/ai-automation-operations-manager-m-w-d-remote?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Evolve Digital GmbH",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Du denkst unternehmerisch und nutzt AI, um Prozesse wirklich besser zu machen? Bei uns übernimmst du die Ownership für Operations und machst eine ganze Agentur schneller: Du verstehst zuerst, wie unser Geschäft funktioniert, und baust dann die passende Lösung selbst, vom Zielsystem bis zum fertigen Workflow in Make, n8n oder mit Claude. Dabei arbeitest du eng mit der Geschäftsführung und den Teamleads zusammen.\n Über EVOLVE\n Wir sind ein ganzheitlicher Wachstumspartner für E-Commerce-Brands im DACH-Raum. AI ist bei uns kein Nebenprojekt, sondern steckt in allem, was wir für unsere Kunden umsetzen. Genau deshalb sollen auch unsere eigenen Abläufe so automatisiert, planbar und skalierbar sein wie die Ergebnisse, die wir für unsere Kunden liefern.\n Das wirst du tun\n AI-Automationen bauen: Du ",
-      "vista": "2026-12-19T02:39:20.002Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAJw4e5qb2xRxg53w7kS\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-19T02:39:18.575Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-asia",
-      "tipo": "CONTRACTOR",
-      "titulo": "TikTok Creator: Lifestyle and Food Content (Asia)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-asia?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "India, Indonesia, Sri Lanka, Vietnam",
-      "empresa": "Rainforest Alliance",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Summary Information\n RA Department: Marketing & Communications\n Location(s): Global (remote). Priority for creators based in tropical countries of Asia (for example, India, Sri Lanka, Indonesia, Malaysia, Vietnam, and the Philippines).\n Commitment: Initial 3-month term, with possible extension. 1–2 videos per week (approximately 13–26 videos over the term).\n Desired start date and duration: February 1, 2027 – April 30, 2027 (3 months)\n Under direction of: Director, Creative & Communications\n About the Rainforest Alliance \n The Rainforest Alliance (RA) is an international nonprofit organization working at the intersection of business, agriculture, and forests to make responsible business the new normal. We are building an alliance to protect forests, improve the livelihoods of farmers and f",
-      "vista": "2026-12-19T02:39:20.002Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAJw7L46xMC8HCgUzN9V\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-19T02:39:19.202Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
