@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-23T00:25:33.063Z",
+  "actualizado": "2026-12-23T02:29:22.465Z",
   "ofertas": [
+    {
+      "id": "heydata/jobs/junior-business-automation-and-ai-manager-all-genders",
+      "tipo": "FULL_TIME",
+      "titulo": "(Junior) Business Automation and AI Manager (all genders)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/heydata/jobs/junior-business-automation-and-ai-manager-all-genders?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "heyData",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Become the frontier of heyData 's evolution into an AI-driven company AI is changing how every company works.\n At heyData , we just launched a dedicated function to drive AI Adoption. As our second Business Automation & AI Manager, you won't just implement automations. Do you want to define what it looks like for an entire company to run on AI, with the freedom to shape how far that goes?\n Then, heyData is your next stop!\n Do you want to be the hands-on delivery engine behind how an entire company works with AI, from first discovery conversation to a shipped, adopted process? You'll work directly with various departments across heyData : Sales, Marketing, Business Development, Legal Ops, and more. You take manual, assumption-heavy workflows from departments and build their AI-powered repla",
+      "vista": "2026-12-23T02:29:22.465Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHsQhxR3GercBJpguZVA\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T02:29:21.419Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam",
       "tipo": "CONTRACTOR",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAJw7L46xMC8HCgUzN9V\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-19T02:39:19.202Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "dww-akademie/jobs/influencer-ugc-creator-manager",
-      "tipo": "FULL_TIME",
-      "titulo": "Influencer & UGC Creator Manager",
-      "presupuesto": "2500–3000 EUR/mes",
-      "enlace": "https://himalayas.app/companies/dww-akademie/jobs/influencer-ugc-creator-manager?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "DWW Akademie",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Negentrix Holding is an educational company with a mission to help people integrate into Germany through practical education and employment.\n We operate three schools — MBI Akademie, DWW Akademie , IT Career Hub — where we train students for in-demand professions and support them all the way from choosing their career path to securing their first job.\n Our audience consists of people for whom German is not their native language, but Germany is their new home. We know how to help them become part of society and succeed professionally.\n Our team is made up of highly qualified EdTech professionals who bring their knowledge and experience to create superior educational programs and inspire our students.\n We are looking for an Influencer & UGC Creator Manager to join our Marketing team and take",
-      "vista": "2026-12-18T22:34:15.845Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9zFBuBcRw3DX698QB24\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T22:34:14.851Z"
       },
       "fuente": "himalayas"
     }
