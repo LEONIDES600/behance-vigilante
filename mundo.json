@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-23T10:26:10.636Z",
+  "actualizado": "2026-12-23T13:24:28.762Z",
   "ofertas": [
+    {
+      "id": "170812",
+      "tipo": "FULL_TIME",
+      "titulo": "Process Automation Specialist",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/170812-process-automation-specialist",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Nebius",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n The role \n The Process Automation Special",
+      "vista": "2026-12-23T13:24:28.762Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJjN9p9ykuRjGXp83uQk\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T13:24:27.826Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "tipo": "DESIGN",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVbCPeAC5c93vnCwpRK\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T06:20:15.396Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "163237",
-      "tipo": "FULL_TIME",
-      "titulo": "UI Designer - AI Neobank App",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "BJAK",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About BJAK \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their pas",
-      "vista": "2026-12-20T06:20:16.343Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVbDXqr4WS28PKySjEm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T06:20:15.664Z"
       },
       "fuente": "jobicy"
     }
