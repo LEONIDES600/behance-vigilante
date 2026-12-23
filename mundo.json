@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-22T23:03:01.710Z",
+  "actualizado": "2026-12-23T00:25:33.063Z",
   "ofertas": [
+    {
+      "id": "darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam",
+      "tipo": "CONTRACTOR",
+      "titulo": "1052 - Lead Product Designer (AI/UX/UI/Agentic) · Senior · Remote · LATAM",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/darwoft/jobs/1052-lead-product-designer-ai-ux-ui-agentic-senior-remote-latam?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Darwoft",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "1052 - Lead Product Designer (AI/UX/UI/Agentic Experiences) · Senior · Remote · LATAM\n Location: Anywhere in LATAM\n Work Model: 100% Remote\n Engagement: Full-time Contractor\n Payment: USD\n Project: Healthcare / Data Analytics / Artificial Intelligence\n Seniority: Senior / Lead\n English Level: Advanced (C1)\n Get to Know Darwoft \n At Darwoft , we build digital products with heart. We're a Latin American technology company focused on creating impactful, human-centered software in partnership with companies around the globe.\n Our remote-first culture is built on trust, continuous learning, technical excellence, and collaboration. We believe in building meaningful products where your ideas matter and your impact is real.\n About the Project\n We are partnering with a leading healthcare data and a",
+      "vista": "2026-12-23T00:25:33.063Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHhy4F2FEw5x9jbbrzDP\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T00:25:32.056Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "tipo": "DESIGN",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9zFBuBcRw3DX698QB24\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-18T22:34:14.851Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d",
-      "tipo": "FULL_TIME",
-      "titulo": "Graphic Designer (m/w/d)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Rodday Unternehmensgruppe",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Wir sind mehr als ein Unternehmen – wir sind eine Familie mit Vision!\n Der Servicegedanke ist bei dir ganz groß? Du siehst immer das große Ganze? Gemeinschaft ist für dich mehr als nur ein Wort?\n Das klingt nach Rodday Family. Die Rodday Family fungiert als Schnittstelle der Unternehmensgruppe für zentrale Services & Beratung.\n Unsere Unternehmensgruppe wächst stetig und beschäftigt bereits fast 500 engagierte Mitarbeiter:innen deutschlandweit!\n Deine Benefits bei uns – weil du den Unterschied machst\n Attraktive, leistungsgerechte Vergütung\n Langfristige und stabile berufliche Perspektive durch einen unbefristeten Arbeitsvertrag\n Offene, wertschätzende Unternehmenskultur mit echtem Teamgeist\n Plane deinen Tag eigenverantwortlich mit flexiblen Arbeitszeiten\n Hansefit-Mitgliedschaft für körp",
-      "vista": "2026-12-18T20:30:21.849Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9po9CwP6SSxvrFqZtSL\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-18T20:30:20.121Z"
       },
       "fuente": "himalayas"
     }
