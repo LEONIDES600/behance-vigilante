@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-23T13:24:28.762Z",
+  "actualizado": "2026-12-23T22:52:32.963Z",
   "ofertas": [
+    {
+      "id": "1139436",
+      "tipo": "REMOTE",
+      "titulo": "Awe Inspired — Video Editor",
+      "presupuesto": "30.000–50.000 USD/año",
+      "enlace": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Awe Inspired",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "design video social media ecommerce About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit everything from organic and paid social to long- and short-form video, PDP content, and Videowise carousels for our site, working closely with our LA-based social and content team. What You'll Work On PDP / site video edits and Videowise carousels, turning existing product and campaign footage into short-form clips optimized for product pages, collection pages, and homepage Founder footage edited for social and paid ads, adapting a single shoot into multiple cuts and aspect ratios Campaign content tied to seasonal and brand campaigns, matching narrative and visua",
+      "vista": "2026-12-23T22:52:32.963Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKUgeZ3y3akykLkbTczB\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T22:52:32.051Z"
+      },
+      "fuente": "remoteok"
+    },
     {
       "id": "170812",
       "tipo": "FULL_TIME",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVb9egYRyWD5LSLvccY\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T06:20:14.755Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "163235",
-      "tipo": "FULL_TIME",
-      "titulo": "Savvy Commercial and Operations Senior Manager - UK/Poland",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/163235-savvy-commercial-and-operations-senior-manager-uk-poland",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland,  UK",
-      "empresa": "Laminar Projects",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "This is not a back-office role. As a senior member of our globally distributed team, you’ll own the commercial and operational decisions that shape how Laminar wins work, delivers it and grows. \n We're looking for a Commercial and Operations Senior Manager to strengthen the foundations of the business. That means tightening our commercial contracts, bringing structure to our operating procedures, and building processes that scale as we grow. If you enjoy untangling complex commercial and operational problems and turning them into clear, repeatable ways of working, we'd like to hear from you. This role requires someone with both commercial and operational experience. \n If this sounds like you, Read on! \n (this will be a long write up but we like to give you all the details before you spend ",
-      "vista": "2026-12-20T06:20:16.343Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVbCPeAC5c93vnCwpRK\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T06:20:15.396Z"
       },
       "fuente": "jobicy"
     }
