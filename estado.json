@@ -1,17 +1,17 @@
 {
   "version": "v3.5 · 20/11/2026",
-  "actualizado": "2026-12-23T21:58:57.668Z",
-  "ultimaPasadaConDatos": "2026-12-23T21:58:57.352Z",
+  "actualizado": "2026-12-23T22:29:56.796Z",
+  "ultimaPasadaConDatos": "2026-12-23T22:29:56.443Z",
   "ciegoDesde": null,
   "proxyBehance": "jina",
-  "pasadas": 59074,
+  "pasadas": 59104,
   "hoy": {
     "fecha": "2026-12-23",
-    "nuevas": 469,
+    "nuevas": 471,
     "alto": 4,
     "medio": 6,
     "bajo": 6,
-    "no": 145,
+    "no": 146,
     "enCola": 0,
     "enMundo": 10,
     "cartas": 0,
@@ -19,7 +19,7 @@
     "cartasSinDescripcion": 0,
     "costeCartasUSD": 0,
     "filtroTrampa": 0,
-    "filtroUbicacion": 8,
+    "filtroUbicacion": 9,
     "filtroSinIA": 4
   },
   "behance": {
