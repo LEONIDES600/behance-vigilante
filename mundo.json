@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-23T06:37:37.941Z",
+  "actualizado": "2026-12-23T08:41:38.386Z",
   "ofertas": [
+    {
+      "id": "valtech-us/jobs/marketing-automation-specialist-2014497707",
+      "tipo": "FULL_TIME",
+      "titulo": "Marketing Automation Specialist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/valtech-us/jobs/marketing-automation-specialist-2014497707?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "North Macedonia",
+      "empresa": "Valtech",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Why Valtech ? We’re the experience innovation company - a trusted partner to the world’s most recognized brands. To our people we offer growth opportunities, a values-driven culture, international careers and the chance to shape the future of experience.\n The opportunity\n We are looking for a Marketing Automation Consultant to join our global team of 6,000 professionals in more than 60 offices worldwide.\n As our newest member of the MarTech team, you’ll be spearheading our efforts within marketing automation and AI, and empowering marketing teams worldwide. Within the Martech team, we take care of streamlining processes across marketing and sales, automate manual workflows, and set up measurement tools that generate actionable insights. We manage a multi-product ecosystem that contributes ",
+      "vista": "2026-12-23T08:41:38.386Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJMoCaiiphYWc7TaraeH\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-23T08:41:37.557Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "gitlab-com/jobs/staff-product-designer-ai-automations-and-events",
       "tipo": "FULL_TIME",
@@ -2288,42 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBuy6v919BugZLNrJZZi\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-19T22:59:20.641Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "turing/jobs/context-elicitation-conversation-evaluation-specialists-usa-canada-western",
-      "tipo": "CONTRACTOR",
-      "titulo": "Context Elicitation & Conversation Evaluation Specialists - USA, Canada, Western",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/turing/jobs/context-elicitation-conversation-evaluation-specialists-usa-canada-western?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States",
-      "empresa": "Turing",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Turing :\n Turing is one of the world’s fastest-growing AI companies, accelerating the advancement and deployment of powerful AI systems.\n Turing helps customers in two ways: Working with the world’s leading AI labs to advance frontier model capabilities in thinking, reasoning, coding, agentic behavior, multimodality, multilinguality, STEM, and frontier knowledge; and leveraging that work to build real-world AI systems that solve mission-critical priorities for companies.\n Role overview :\n We are seeking Subject Matter Experts (SMEs) with expertise in psychology, social work, counseling, qualitative research, HCI, communication, conflict resolution, coaching, or related advisory fields to support AI conversation evaluation research.\n SMEs will review conversations between participants",
-      "vista": "2026-12-19T20:57:01.692Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "ubicación: exige vivir fuera de la UE («Must be based in the united states»)",
-        "filtro": "ubicacion",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-19T20:57:00.863Z"
       },
       "fuente": "himalayas"
     }
