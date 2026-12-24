@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-23T23:02:52.855Z",
+  "actualizado": "2026-12-24T03:10:28.811Z",
   "ofertas": [
+    {
+      "id": "mercor/jobs/corporate-designer-aesthetics-specialist",
+      "tipo": "CONTRACTOR",
+      "titulo": "Corporate Designer - Aesthetics Specialist",
+      "presupuesto": "85–100 USD/h",
+      "enlace": "https://himalayas.app/companies/mercor/jobs/corporate-designer-aesthetics-specialist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "empresa": "Mercor",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Corporate Designer — Aesthetics Projects\n Type: Contract \n Compensation: $85–$100/hour \n Location: Remote \n Commitment: 10 hours/week \n Role Responsibilities\n Compare AI-generated deliverables and score them on layout, typography, color, domain realism, and polish.\n Rework the strongest candidate to achieve reference quality.\n Provide clear justifications tied to specific evidence, such as cells, slides, or sections.\n Apply design judgment to real corporate client materials.\n Shape how AI models produce polished, publish-ready knowledge",
+      "vista": "2026-12-24T03:10:28.811Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpMRxKGErLafhYeYrr8\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T03:10:27.812Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "hire-hangar/jobs/social-media-video-specialist",
+      "tipo": "CONTRACTOR",
+      "titulo": "Social Media & Video Specialist",
+      "presupuesto": "500–700 USD/mes",
+      "enlace": "https://himalayas.app/companies/hire-hangar/jobs/social-media-video-specialist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Bolivia, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Philippines, South Africa, Uruguay",
+      "empresa": "Hire Hangar",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.\n Job Title: Social Media & Video Specialist\n Location: Remote\n Time Zone: US Time Zones (EST–PST)\n Role Overview\n We are looking for a Social Media & Digital Marketing Video Specialist to focus on optimizing video content for social and digital marketing performance. This role blends creative execution with data-driven iteration, ensuring video assets support engagement, growth, and conversion goals.\n Key Responsibilities\n Create and edit video content optimized for social media and digital campaigns\n Tailor video messaging, hooks, captions, and pacing to platform-specific best practices\n Support marketing campaigns with video assets across paid and organic channels\n Analyze video performance an",
+      "vista": "2026-12-24T03:10:28.811Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpMUHTu2vbSCNcgHSQA\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T03:10:28.342Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "boosta/jobs/media-buyer-fb-freelance-partner-company",
       "tipo": "CONTRACTOR",
@@ -2267,52 +2313,6 @@
         "generada": "2026-12-20T13:17:56.018Z"
       },
       "fuente": "himalayas"
-    },
-    {
-      "id": "insense/jobs/influencer-marketing-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "Influencer Marketing Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/insense/jobs/influencer-marketing-specialist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "empresa": "Insense",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Insense , a partner of Meta and TikTok, is a platform that helps brands work with creators. We connect companies with more than 68,500 trusted creators in 35+ countries, mainly in the U.S. Through Insense , brands can easily make content, run influencer campaigns, and grow their business. Today, over 2,000 mid-sized brands already use Insense to power their creator marketing.\n Creators are shaping the future of marketing and driving real business impact. Join the economy that’s transforming how brands grow, we’d love for you to be part of this journey!\n 👋🏻 Hey there! \n We’re hiring! Looking for a self-motivated, detail-oriented Influencer Marketing Specialist to join our Creators Growth Team. Your focus will be on helping brands find the right creators and supporting creators growth on t",
-      "vista": "2026-12-20T13:17:57.130Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD3SZjWZdrTaKuxYy6pQ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T13:17:56.585Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "170128",
-      "tipo": "FULL_TIME",
-      "titulo": "Head of AI Startups, EMEA",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/170128-head-of-ai-startups-emea",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France,  Germany,  Ireland,  Sweden,  UK",
-      "empresa": "Stripe",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Who we are\n About Stripe \n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n About the team\n Stripe is building the economic engine for AI – and it’s working. Today, 88% of the Forbes AI 50 are building on Stripe (and most of the remaining 12% are pre-monetization).\n The AI GTM team is focused on helping AI-native businesses monetize and scale. We",
-      "vista": "2026-12-20T12:41:06.117Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCzdZeWWpfG9axXiHhY4\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T12:41:05.329Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
