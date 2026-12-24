@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-24T22:30:19.564Z",
+  "actualizado": "2026-12-24T23:47:42.029Z",
   "ofertas": [
+    {
+      "id": "deccan-ai/jobs/ai-safety-evaluator-spanish",
+      "tipo": "PART_TIME",
+      "titulo": "AI Safety Evaluator – Spanish (Remote)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Deccan AI",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Required Location: Dallas, Texas, USA / Guadalajara, Mexico\n Work Mode: Fully Remote\n Engagement: Contract – 3 to 6 Months\n Candidate Requirement\n We are specifically looking for native or near-native Spanish speakers currently residing in Dallas, Texas, USA or Guadalajara, Mexico.\n Role Overview\n We are seeking Spanish speakers to participate in an AI Safety Evaluation project focused on Memory & Sensitive Data.\n You will evaluate AI systems' ability to remember and recall information, understand conversational context, and responsibly handle personal and sensitive data in Spanish.\n Key Responsibilities\n Create realistic Spanish-language conversations for AI evaluation.\n Test AI memory and information-recall capabilities.\n Identify incorrect responses, contextual misunderstandings, and in",
+      "vista": "2026-12-24T23:47:42.029Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMShSreQZYWSB18unFo6\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T23:47:40.559Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "trimble/jobs/product-manager",
+      "tipo": "FULL_TIME",
+      "titulo": "Product Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/trimble/jobs/product-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "Trimble",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "AI native Product Manager, Procurement Europe\n Trimble Forestry is looking for a Product Manager with a broad generalist mindset and AI experience to work with our Wood Procurement solutions in Europe. You will have the unique opportunity to bridge customer needs with emerging technologies, driving measurable global impact while operating within a high-ownership, innovative environment that empowers you to build the future of timber supply chains.\n About Us: Trimble is a global technology company that connects the physical and digital worlds, transforming the ways work gets done. With relentless innovation in precise positioning, modeling and data analytics, Trimble enables essential industries including construction, geospatial and transportation. Whether it's helping customers build and ",
+      "vista": "2026-12-24T23:47:42.029Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMShVtwmhCSnnwysQhML\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T23:47:41.267Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "171268",
       "tipo": "CONTRACT",
@@ -2265,52 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDMyhajypW13rQKsuojk\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T17:21:01.748Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-5460886179",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-5460886179?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Antigua and Barbuda",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T17:21:04.463Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDMyiqeq2sKmq7Fq4ZCt\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T17:21:02.041Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "hireboost/jobs/social-media-content-creator-graphic-design-video-editing",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Media & Content Creator (Graphic Design + Video Editing)",
-      "presupuesto": "2200–3000 USD/mes",
-      "enlace": "https://himalayas.app/companies/hireboost/jobs/social-media-content-creator-graphic-design-video-editing?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "empresa": "HireBoost",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "This is a remote position.\n About the Company\n The client is a US-based digital marketing agency headquartered in the Kansas City area. For years, they have helped organizations grow their brands and reach new audiences through strategic, creative marketing. Their clients span a wide range of industries, including non-profits, energy, manufacturing, home services, and B2B companies. The team works collaboratively and values creativity, reliability, and results.\n About the Role\n We are looking for a creative and experienced Social Media & Content Creator to join the client's team. In this role, you will design eye-catching graphics and produce engaging videos for a diverse portfolio of brands, from non-profits to manufacturers and home service companies. You will plan and publish content ac",
-      "vista": "2026-12-20T17:21:04.463Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDMykAXeWx57puHWpHS9\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T17:21:02.350Z"
       },
       "fuente": "himalayas"
     }
