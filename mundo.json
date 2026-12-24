@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-24T08:02:13.154Z",
+  "actualizado": "2026-12-24T10:06:29.907Z",
   "ofertas": [
+    {
+      "id": "171061",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Scientist",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/171061-ai-scientist",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Switzerland,  USA",
+      "empresa": "Proxima",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Proxima \n Proxima (formerly VantAI) is advancing an AI-native approach to drug discovery by making protein interactions programmable. Our platform brings together foundation-model machine learning, a scalable data generation engine, and a partnership track record exceeding $5B in collaborations across the world’s leading biopharma and tech organizations. We’ve recently closed an oversubscribed seed round partnering us with an elite group of sophisticated and dedicated VCs including DCVC, Nvidia’s Nventures, AIX, Yosemite among others.\n Neo-1 is our all-atom foundation model that combines state-of-the-art structure prediction and molecular generation in a single system. Neo-1 enables rapid exploration of chemical and structural space for high value, previously intractable targets, and",
+      "vista": "2026-12-24T10:06:29.907Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLN5Qo8yJpQ6pUPKjBxH\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T10:06:28.778Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "171036",
       "tipo": "FULL_TIME",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDCj2Yo9wfR6GrQoZKLY\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T15:19:41.311Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "vhive/jobs/operations-ai-specialist",
-      "tipo": "FULL_TIME",
-      "titulo": "Operations AI Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/vhive/jobs/operations-ai-specialist?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "empresa": "vHive",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Description\n At vHive , a global leader in Digital Twin software solutions, we’re transforming how enterprises digitize and manage field assets across telecom, renewable energy, and beyond. Our patented technology combines autonomous drone hives, computer vision, and AI to deliver actionable insights that uncover new revenue opportunities, reduce operational costs, and enhance safety. Operating in more than 40 countries across 5 continents, we’re setting the standard for large scale, data-driven digital transformation.\n Our operations engine functions as an end-to-end digital production factory—turning autonomous drone captures into high-precision enterprise data products, including digital twins and analytics. This production workflow spans core data processing, quality assurance, and fin",
-      "vista": "2026-12-20T15:19:42.812Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDCj5cMY9pz6vNRENG58\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T15:19:42.022Z"
       },
       "fuente": "himalayas"
     }
