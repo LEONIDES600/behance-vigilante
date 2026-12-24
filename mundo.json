@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-24T17:35:46.267Z",
+  "actualizado": "2026-12-24T21:43:48.356Z",
   "ofertas": [
+    {
+      "id": "proton/jobs/product-manager-eu",
+      "tipo": "FULL_TIME",
+      "titulo": "Product Manager (EU)",
+      "presupuesto": "80.000–100.000 USD/año",
+      "enlace": "https://himalayas.app/companies/proton/jobs/product-manager-eu?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
+      "empresa": "Proton",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us\n Proton is building the AI operating system for wholesale distribution, embedded in the workflows that move nearly every physical product on the planet. Distribution is a $9 trillion industry running on software that has been stuck for decades. We unify CRM, PIM, eCommerce AI, and Order & Quote Entry AI into one platform with one data layer and one AI brain.\n We have been building AI into distribution since 2018, long before it became a buzzword. Hundreds of distributors run on Proton , from family-owned shops to publicly-traded enterprises. We're backed by Felicis Ventures and Battery Ventures.\n The Role\n Reporting to the VP of Product, you'll own a domain end to end, and end to end means further here than it usually does. You inherit a problem space rather than a backlog: work o",
+      "vista": "2026-12-24T21:43:48.356Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMHFWuwNfquKUd32mrbg\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T21:43:47.402Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "anna-maria-witzgall/jobs/werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote",
       "tipo": "INTERN",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDMymuhpX2tmArx9seND\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T17:21:02.761Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-261229980",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-261229980?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Czechia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T17:21:04.463Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDMynvivAExxXZuEfskS\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T17:21:03.001Z"
       },
       "fuente": "himalayas"
     }
