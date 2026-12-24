@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-24T03:10:28.811Z",
+  "actualizado": "2026-12-24T08:02:13.154Z",
   "ofertas": [
+    {
+      "id": "171036",
+      "tipo": "FULL_TIME",
+      "titulo": "Visual and Motion Designer",
+      "presupuesto": "114.000–149.000 USD/año",
+      "enlace": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "EMEA,  LATAM,  Canada,  USA",
+      "empresa": "Consensys",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. \n Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day.\n Design at MetaMask \n Designers at MetaMask make work that moves money forward. We're building the global",
+      "vista": "2026-12-24T08:02:13.154Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLCbk1DL1wUWAUpM8VdD\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-24T08:02:12.038Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "mercor/jobs/corporate-designer-aesthetics-specialist",
       "tipo": "CONTRACTOR",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDCj5cMY9pz6vNRENG58\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T15:19:42.022Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "holidaypirates-group/jobs/content-social-marketing-manager-m-f-d-us-market",
-      "tipo": "FULL_TIME",
-      "titulo": "Content & Social Marketing Manager (m/f/d) – US Market",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/holidaypirates-group/jobs/content-social-marketing-manager-m-f-d-us-market?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France, Germany, Italy, Netherlands, Poland, Spain, United Kingdom, United States",
-      "empresa": "HolidayPirates Group",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "AHOY MATE!\n Founded in 2011, the HolidayPirates Group has been making waves in the travel world ever since!\n To achieve our mission of delivering the best travel deals, we want to attract talented people from all over the world.\n That’s why our pirates can work all across Europe - Germany, France, the Netherlands, Italy, Spain, the UK, Poland and the US. Whether it’s fully remote or enjoying regular workations and flexible hours, we make your job fit your life (not the other way around!)\n MISSION AT HAND\n Are you the kind of person who’s always scrolling, always spotting trends first, and always ready to hit record ? Do you know exactly what makes Americans stop scrolling and hit share on Facebook?\n If you’re passionate about travel and excited by the idea of helping millions of Americans ",
-      "vista": "2026-12-20T13:17:57.130Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD3SXHubUFv3Lz3YCh7n\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T13:17:56.018Z"
       },
       "fuente": "himalayas"
     }
