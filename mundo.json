@@ -1,6 +1,98 @@
 {
-  "actualizado": "2026-12-25T01:52:14.538Z",
+  "actualizado": "2026-12-25T06:01:12.903Z",
   "ofertas": [
+    {
+      "id": "keystone-solutions/jobs/graphic-designer",
+      "tipo": "CONTRACTOR",
+      "titulo": "Graphic Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/keystone-solutions/jobs/graphic-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Belgium",
+      "empresa": "Keystone Solutions",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Regular\n Task title: Graphic designer\n PO number: 4500028706\n Location:\n Brussels\n Remote location possible (this over-rules the stipulation in the Framework contract that “The Freelancer undertakes to provide the Services at the premises of the Customer …”)\n Task objectives:\n As a Graphic Designer for AREA42, you are responsible for delivering consistent and appealing graphics and design elements for AREA42, along with its distinct products.\n Task steps:\n The graphic designer is assigned to specific internal deliverables by AREA42 Communication Lead or Product Owner. Once the deliverable is clear, the graphic designer works directly with the internal customer as long as scope, timing and budget remain unchanged.\n Deliverables can take many shapes and sizes, but recurring responsibilities ",
+      "vista": "2026-12-25T06:01:12.903Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBSKgzvLkCgbkoEyHp\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T06:01:11.280Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/pov-video-recording-at-home-flexible-hours-8470069617",
+      "tipo": "CONTRACTOR",
+      "titulo": "POV Video Recording at Home - Flexible Hours",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/pov-video-recording-at-home-flexible-hours-8470069617?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Ethiopia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project, you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mindr",
+      "vista": "2026-12-25T06:01:12.903Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBTugWYGVB4AsNX4Js\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T06:01:11.647Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "darkroom/jobs/social-media-manager-talent-pool-8883542723",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Media Manager - Talent Pool",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/darkroom/jobs/social-media-manager-talent-pool-8883542723?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Brazil, Portugal, Spain",
+      "empresa": "Darkroom",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Darkroom \n Darkroom is the leading next-generation growth marketing firm engineering the brands of tomorrow. Founded in 2017, we set out to redefine what a modern agency could be, by replacing the inertia of legacy advertising behemoths with a model built for speed, intelligence, and measurable impact.\n At our core, Darkroom is a human services company powered by Shadow, a universal AI commerce layer that integrates executive-level strategy with proprietary agentic technology. This fusion enables our teams to deliver outsized returns by enhancing creative output, operational efficiency, and revenue generation across every stage of the customer journey.\n Our track record speaks for itself: billions in attributable revenue driven across e-commerce marketplaces, media networks, DTC ecos",
+      "vista": "2026-12-25T06:01:12.903Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBVhbFTDSgyu9P5nRs\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T06:01:12.066Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "deccan-ai/jobs/instrumental-musicians-music-creators-remote-recording-opportunity",
+      "tipo": "PART_TIME",
+      "titulo": "Instrumental Musicians & Music Creators – Remote Recording Opportunity",
+      "presupuesto": "25 USD/h",
+      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/instrumental-musicians-music-creators-remote-recording-opportunity?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Deccan AI",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location: Remote – Global\n Engagement: Freelance / Project-Based\n Compensation: USD $25 per hour of audio recorded (for future selected assignments)\n About the Opportunity\n Deccan AI Experts is looking for talented musicians, instrumentalists, and music creators to participate in an upcoming instrumental music recording project.\n If you play a musical instrument or create original instrumental music, this is an opportunity to showcase your talent and contribute to the development of next-generation AI systems.\n Who Can Apply?\n We welcome:\n Professional and amateur musicians.\n Instrumentalists and independent music creators.\n Solo performers and multi-instrument musicians.\n Musicians experienced with acoustic or electronic instruments.\n Instruments include: Guitar, piano, keyboard, violin, ",
+      "vista": "2026-12-25T06:01:12.903Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBWj6kWyFpYA8t9Jpz\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T06:01:12.314Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "hire-hangar/jobs/brand-content-social-media-manager",
       "tipo": "CONTRACTOR",
@@ -2219,98 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpTdNQDk7FtWxh4HxU\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T23:26:07.387Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5060646360",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5060646360?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpUZv68BDGVAwDEzTj\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:07.608Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-5310244072",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-5310244072?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Romania",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpVQ2JYcohgrkK8qK1\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:07.800Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-8352266821",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-8352266821?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Estonia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpWD9kduvPB9uR2WQ7\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:07.990Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-2224695987",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-2224695987?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Greece",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpX1ku6pKpaJBmVLAV\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:08.180Z"
       },
       "fuente": "himalayas"
     }
