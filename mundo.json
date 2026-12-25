@@ -1,6 +1,98 @@
 {
-  "actualizado": "2026-12-25T18:21:07.843Z",
+  "actualizado": "2026-12-25T20:24:38.463Z",
   "ofertas": [
+    {
+      "id": "centro-team/jobs/creator-community-manager-1383062453",
+      "tipo": "FULL_TIME",
+      "titulo": "Creator Community Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager-1383062453?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Cyprus",
+      "empresa": "Centro.team",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for an experienced Creator Community Manager on behalf of one of our partners — an international wishlist platform working with independent creators and creator agencies across multiple markets.\n This is a hands-on individual contributor role combining creator relationship management, community growth, and social media marketing. You will work closely with the Founder and Account Lead to attract new creators, strengthen existing relationships, and grow an active and loyal creator community.\n Key Responsibilities\n Attract and onboard new solo creators, leveraging your existing industry network.\n Manage relationships with existing creators, driving engagement, retention, reactivation, and earnings growth.\n Build and grow a loyal creator community, develop creator programs, and",
+      "vista": "2026-12-25T20:24:38.463Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP52C9L8HUuPLTjgJDfX\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T20:24:36.095Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "centro-team/jobs/creator-community-manager-9800518979",
+      "tipo": "FULL_TIME",
+      "titulo": "Creator Community Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager-9800518979?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Centro.team",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for an experienced Creator Community Manager on behalf of one of our partners — an international wishlist platform working with independent creators and creator agencies across multiple markets.\n This is a hands-on individual contributor role combining creator relationship management, community growth, and social media marketing. You will work closely with the Founder and Account Lead to attract new creators, strengthen existing relationships, and grow an active and loyal creator community.\n Key Responsibilities\n Attract and onboard new solo creators, leveraging your existing industry network.\n Manage relationships with existing creators, driving engagement, retention, reactivation, and earnings growth.\n Build and grow a loyal creator community, develop creator programs, and",
+      "vista": "2026-12-25T20:24:38.463Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP52FM4bQkGRmeyeYP8a\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T20:24:36.839Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "boosta/jobs/ad-accounts-team-lead-partner-company-9587180284",
+      "tipo": "FULL_TIME",
+      "titulo": "Ad Accounts Team Lead | Partner Company",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/boosta/jobs/ad-accounts-team-lead-partner-company-9587180284?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Boosta",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Hi!\n We are Boosta , a holding tech company that creates, develops, and invests in digital businesses with global potential. Today, we collaborate with over 800 specialists from different parts of the world, and millions of users use our products and services.\n We are currently looking for a strong Ad Accounts Team Lead to join our partner company , which is building products in the iGaming vertical. The company is driven by a team of professionals with 10+ years of industry experience, united by one clear goal: to create the best solutions on the market.\n In the Ad Accounts Team Lead position, you will be responsible for:\n Creating and preparing Facebook accounts for launching ad campaigns.\n Providing media buyers with accounts in line with the team's needs and established KPIs.\n Monitori",
+      "vista": "2026-12-25T20:24:38.463Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP52HMMye8D5u6LFfYft\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T20:24:37.309Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "sweetcarolinatravels/jobs/social-travel-promoter-4671092947",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Travel Promoter",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/sweetcarolinatravels/jobs/social-travel-promoter-4671092947?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Saint Lucia",
+      "empresa": "Sweetcarolinatravels",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us:\n At Sweet Carolina Travels , we believe travel is more than a trip—it’s an experience that creates lasting memories. We’re passionate about inspiring others to explore the world, and we’re looking for enthusiastic individuals to share that passion with their community.\n Position Overview:\n The Social Travel Promoter will use social media and personal networks to promote travel opportunities, inspire future travelers, and connect clients with unforgettable vacations. This role is perfect for someone who loves travel, enjoys social media engagement, and thrives on building relationships both online and offline.\n Key Responsibilities:\n Share travel content, promotions, and personal experiences across social platforms (Facebook, Instagram, TikTok, etc.).\n Engage with followers by ans",
+      "vista": "2026-12-25T20:24:38.463Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP52Jf1GAkUw6ZmMNeG1\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T20:24:37.612Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mercor/jobs/financial-analyst-ai-trainer-3661982910",
       "tipo": "CONTRACTOR",
@@ -2232,98 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMJ47kcs7zzn4bXYdD\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T03:29:08.501Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-9506277374",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-9506277374?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Kiribati",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMKKWXar7vRjCWyp6V\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:08.798Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-5309497964",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-5309497964?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Belize",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMLYvY75QAs4EbUqmH\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:09.085Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-335244175",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-335244175?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Slovakia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMMkN5bQkHamJfmvwm\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:09.368Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-9877451793",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-9877451793?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Honduras",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMP2FYZ6F83wWEtjsF\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:09.665Z"
       },
       "fuente": "himalayas"
     }
