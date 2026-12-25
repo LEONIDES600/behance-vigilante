@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-25T08:04:51.508Z",
+  "actualizado": "2026-12-25T10:08:18.760Z",
   "ofertas": [
+    {
+      "id": "description-ciklum/jobs/senior-agentic-consultant",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Agentic Consultant",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/description-ciklum/jobs/senior-agentic-consultant?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "Description Ciklum",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Ciklum is looking for a Senior Agentic Consultant to join our team full-time in Poland.\n We are a custom product engineering company that supports both multinational organizations and scaling startups to solve their most complex business challenges. With a global team of over 3,000 highly skilled developers, consultants, analysts and product owners, we engineer technology that redefines industries and shapes the way people live.\n About the role:\n As a Senior Agentic Consultant, become a part of a cross-functional development team engineering experiences of tomorrow.\n Client is building a centre of excellence for AI and automation, and as our Internal Automation Specialist, you’ll be at the forefront of transforming how we work. You’ll design, implement, and scale AI-driven solutions that i",
+      "vista": "2026-12-25T10:08:18.760Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNG2MXQwLMMKVgrwCfDE\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T10:08:17.681Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "control-plane-limited/jobs/principal-ai-security-consultant",
+      "tipo": "FULL_TIME",
+      "titulo": "Principal AI Security Consultant",
+      "presupuesto": "130.000 GBP/año",
+      "enlace": "https://himalayas.app/companies/control-plane-limited/jobs/principal-ai-security-consultant?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Control Plane Limited",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Report To: Consulting Delivery Manager\n Employment Status: Full Time\n Salary: Up to £130,000 + Benefits\n Who is ControlPlane?\n ControlPlane is a London headquartered consultancy specialising in cloud-native, Kubernetes, and open source solutions. Our expertise lies in helping organisations adopt and secure complex cloud infrastructures by implementing security measures that are \"secure-by-design\" and \"secure-by-default.\" This engineering excellence has driven ControlPlane deeper into cybersecurity providing services like threat modelling, penetration testing, and supply chain security to ensure robust protection against cyberattacks in containerised and cloud-native environments.\n We are acclaimed for our contributions to securing highly regulated industries, such as finance, healthcare, a",
+      "vista": "2026-12-25T10:08:18.760Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNG2P4w4oULRb7EYopNq\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T10:08:18.031Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "hadley-designs/jobs/creative-strategist",
       "tipo": "FULL_TIME",
@@ -2265,52 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpPAV6FFDJfZguz6T6\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T23:26:06.348Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "immo-marketer/jobs/mitarbeiter-in-im-performance-marketing-m-w-d-in-vollzeit-3237303372",
-      "tipo": "FULL_TIME",
-      "titulo": "Mitarbeiter/-in im Performance-Marketing (m/w/d) in Vollzeit",
-      "presupuesto": "3000–3500 EUR/mes",
-      "enlace": "https://himalayas.app/companies/immo-marketer/jobs/mitarbeiter-in-im-performance-marketing-m-w-d-in-vollzeit-3237303372?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Germany",
-      "empresa": "Immo-Marketer",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Wir suchen neue Mitarbeiter (m/w/d) für unser Performance-Marketing-Team, die uns dabei unterstützen, die Meta-Kampagnen unserer zahlreichen Kunden (Engel & Völkers, RE/MAX, Quarterback Immobilien AG) zu betreuen. Du übernimmst bereits früh Verantwortung und steuerst selbstständig die Werbekampagnen deiner zugeteilten Makler, Bauträger und Vertriebsgesellschaften. Du verwaltest Werbebudgets in fünfstelliger Höhe, generierst werthaltige Kundenanfragen und sorgst für messbare Kundenergebnisse. Vorher wirst du umfassend von uns auf deine Rolle vorbereitet.\n Unternehmensbeschreibung\n Mit über 800+ Partnern zählt Immo-Marketer zu den etabliertesten Marketing- und Vertriebsagenturen der Immobilienbranche. Unser Expertenteam hilft Immobilienmaklern, Bauträgern & Immobilienvertrieben bei der Gewin",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpRFzQ8Gy3KuKWe8S8\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:06.834Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-315732915",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-315732915?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Greece",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpSGmGkwgpUvk29jgQ\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:07.071Z"
       },
       "fuente": "himalayas"
     }
