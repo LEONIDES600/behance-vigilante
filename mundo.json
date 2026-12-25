@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-25T20:24:38.463Z",
+  "actualizado": "2026-12-25T22:23:36.234Z",
   "ofertas": [
+    {
+      "id": "171610",
+      "tipo": "FULL_TIME",
+      "titulo": "Product Lead - AI Neobank App",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/171610-product-lead-ai-neobank-app-2",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "BJAK",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About BJAK \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their pas",
+      "vista": "2026-12-25T22:23:36.234Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPE6TaRiqu9nGkYfEX1i\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T22:23:35.344Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "centro-team/jobs/creator-community-manager-1383062453",
       "tipo": "FULL_TIME",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMFUaudSQKB5VAf8rF\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T03:29:07.904Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-828194296",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-828194296?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Jamaica",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMJ47kcs7zzn4bXYdD\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:08.501Z"
       },
       "fuente": "himalayas"
     }
