@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-25T22:23:36.234Z",
+  "actualizado": "2026-12-25T22:28:46.907Z",
   "ofertas": [
+    {
+      "id": "centric-software-inc/jobs/ai-adoption-lead",
+      "tipo": "FULL_TIME",
+      "titulo": "AI Adoption Lead",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/centric-software-inc/jobs/ai-adoption-lead?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "CENTRIC SOFTWARE INC",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Centric Software:\n Centric Software® is a global leader, providing an innovative and AI-enabled product-concept-to-commercialization platform for retailers, brands and manufacturers of all sizes. We equip retail, fashion, luxury, footwear, outdoor, home and consumer goods brands with pioneering best-of-breed solutions to plan, design, develop, source, comply, buy, make, price, allocate, sell and replenish products. Our technology powers brands to streamline processes, drive efficiency and operate with confidence in an ever-changing market.\n Our story is one of rapid growth, bold ideas and extraordinary opportunities. We’re here to challenge the status quo—and we’re looking for brilliant people who want to do the same. No matter where you are in the world, this is your chance to be pa",
+      "vista": "2026-12-25T22:28:46.907Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPEVMibZZw1iLbjMr8yp\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T22:28:45.988Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mailerlite/jobs/product-manager",
+      "tipo": "FULL_TIME",
+      "titulo": "Product Manager",
+      "presupuesto": "60.000 EUR/año",
+      "enlace": "https://himalayas.app/companies/mailerlite/jobs/product-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Brazil, Bulgaria, Croatia, Cyprus, Czechia, Estonia, Georgia, Hungary, Italy, Kyrgyzstan, Latvia, Lithuania, North Macedonia, Poland, Portugal, Romania, Serbia, Slovakia, South Africa",
+      "empresa": "MailerLite",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "MailerLite is one of the fastest-growing email marketing services. We help more than 1 million businesses around the world stay in touch with their customers. Today, we are a team of more than 170 dreamers, adventurers, and world travellers passionate about what we do and believe in. And we are ready for another talented person to join the party.\n We’re looking for a Product Manager who will shape not only the future of our product but also the success stories of a wide range of entrepreneurs, creators, and organizations around the world. Whether it’s an author launching their new book, a small business owner selling handmade goods, or a non-profit organization reaching out for a cause — we believe everyone should have the tools to succeed sooner. In this role, you’ll lead the way in build",
+      "vista": "2026-12-25T22:28:46.907Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPEVPhQZR5NyVZHjV3BQ\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T22:28:46.450Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "171610",
       "tipo": "FULL_TIME",
@@ -2265,65 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEV4Wm5KvA6ksY4xzkAx\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T07:34:30.463Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "163442",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Counsel, Privacy & AI (EU/UK)",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Europe",
-      "empresa": "hims &#038; hers",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. \n Hims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and hims.com/how-it-works . For information on the company’s outstanding benefits, culture, and its tal",
-      "vista": "2026-12-21T04:33:24.732Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "ubicación: exige vivir fuera de la UE («candidates based in the united kingdom»)",
-        "filtro": "ubicacion",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-21T04:33:23.652Z"
-      },
-      "fuente": "jobicy"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-3849043570",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3849043570?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Jamaica",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMFUaudSQKB5VAf8rF\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:07.904Z"
       },
       "fuente": "himalayas"
     }
