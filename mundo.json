@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-25T14:15:12.912Z",
+  "actualizado": "2026-12-25T15:09:10.496Z",
   "ofertas": [
+    {
+      "id": "171484",
+      "tipo": "FULL_TIME",
+      "titulo": "Principal AI Security Specialist, BeNeLux & Nordics",
+      "presupuesto": "112.875–161.250 EUR/año",
+      "enlace": "https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Netherlands",
+      "empresa": "Zscaler",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commit",
+      "vista": "2026-12-25T15:09:10.496Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNey2meEEfoEEiMeF6Ve\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T15:09:09.498Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "fyul/jobs/senior-digital-designer-fyul-brand",
       "tipo": "FULL_TIME",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMQERoyZ8N8mHe9oPn\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T03:29:09.950Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-7610209633",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graba videos POV desde casa - Freelance remoto",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-7610209633?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "El Salvador",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista. Solo necesitas un smartphone, un soporte manos libres para el teléfono y actividades para grabar.\n Pago: $5 por hora de video aceptada\n Ubicación: 100% remoto, sujeto a disponibilidad regional\n Horario: flexible, sin límite diario de grabación\n Idiomas: Inglés o español\n Experiencia: no se requiere experiencia previa en grabación\n Sobre el proyecto\n Mindrift conecta a personas de todo el mundo con oportunidades para ayudar a entrenar la inteligencia artificial.\n A través de nuestro proyecto Feather , puedes contribuir al desarrollo de la IA y la robótica grabando actividades manuales cotidianas y describiendo en voz alta lo que vas haciendo.\n Elige entre las categorías de actividades dis",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMRWqKPqowBpNLPj5Z\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:10.248Z"
       },
       "fuente": "himalayas"
     }
