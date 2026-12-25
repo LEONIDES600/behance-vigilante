@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-25T06:01:12.903Z",
+  "actualizado": "2026-12-25T08:04:51.508Z",
   "ofertas": [
+    {
+      "id": "hadley-designs/jobs/creative-strategist",
+      "tipo": "FULL_TIME",
+      "titulo": "Creative Strategist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/hadley-designs/jobs/creative-strategist?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Australia, Canada, Ireland, South Africa, United Kingdom, United States",
+      "empresa": "Hadley Designs",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Urgent Hiring. Applications are reviewed on a rolling basis. The selection process may take up to 4 weeks, but early applicants are strongly encouraged.\n Turn What Parents Say Into Ads That Win.\n At Hadley Designs , we believe early learning should be joyful, screen-free, and filled with connection. Our Shopify growth runs on creative. More winning ads mean more funnels, and more funnels mean more sales. We are seeking a Creative Strategist who turns what parents say and what the data shows into ads that win, and who keeps that engine documented so it can grow.\n You will own performance creative for our Shopify paid acquisition, ads first, feeding Meta. You turn customer insight, product benefits, parent objections, competitor research, and ad data into winning angles, hooks, static ads, U",
+      "vista": "2026-12-25T08:04:51.507Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiN6cM1hNXR9A34tJTFnp\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T08:04:50.577Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "keystone-solutions/jobs/graphic-designer",
       "tipo": "CONTRACTOR",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpSGmGkwgpUvk29jgQ\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-20T23:26:07.071Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-2276639628",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-2276639628?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Slovakia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpTdNQDk7FtWxh4HxU\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:07.387Z"
       },
       "fuente": "himalayas"
     }
