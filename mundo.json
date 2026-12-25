@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-25T15:09:10.496Z",
+  "actualizado": "2026-12-25T18:21:07.843Z",
   "ofertas": [
+    {
+      "id": "mercor/jobs/financial-analyst-ai-trainer-3661982910",
+      "tipo": "CONTRACTOR",
+      "titulo": "Financial Analyst - AI Trainer",
+      "presupuesto": "100–200 USD/h",
+      "enlace": "https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "empresa": "Mercor",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Financial Professional\n Type: Contract \n Compensation: $100–$200/hour \n Location: Remote \n Role Responsibilities\n Review AI-generated outputs across a range of finance topics.\n Verify figures and rules against authoritative sources, including quantitative checks.\n Assess financial reasoning and provide structured feedback on model performance .\n Collaborate with researchers to assess and improve model performance .\n Work independently and asynchronously with flexible scheduling.\n Qualifications\n Must-Have\n U.S.-based finance professiona",
+      "vista": "2026-12-25T18:21:07.843Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («united states-based finance professional»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-25T18:21:06.792Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "171484",
       "tipo": "FULL_TIME",
@@ -2288,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMP2FYZ6F83wWEtjsF\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T03:29:09.665Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-8525838836",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 BZD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-8525838836?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belize",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMQERoyZ8N8mHe9oPn\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:09.950Z"
       },
       "fuente": "himalayas"
     }
