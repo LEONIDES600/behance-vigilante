@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-25T12:13:26.558Z",
+  "actualizado": "2026-12-25T14:15:12.912Z",
   "ofertas": [
+    {
+      "id": "fyul/jobs/senior-digital-designer-fyul-brand",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Digital Designer, FYUL Brand",
+      "presupuesto": "2900–3300 EUR/mes",
+      "enlace": "https://himalayas.app/companies/fyul/jobs/senior-digital-designer-fyul-brand?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Latvia",
+      "empresa": "FYUL",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the role:\n FYUL is the company behind Printful, Printify and Snow Commerce, and our Brand Design team shapes how all of it looks and feels. We're looking for a Senior Digital Designer to help grow FYUL 's own brand: how we show up for the people who work here, and for the people we'd love to hire.\n You'll design our internal events, employer brand campaigns, culture and onboarding materials, and the templates the whole company uses every day. You'll be part of the FYUL squad in Brand Design, work closely with our People and Talent teams, and take ideas from the first sketch to the final file.\n If you want to shape how the FYUL brand is recognized inside and outside the company, and be a strategic partner in its growth, we'd love to meet you.\n Your daily tasks will include:\n Designing",
+      "vista": "2026-12-25T14:15:12.912Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNarNZcBSkU4sqYgPb7e\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T14:15:11.882Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "workearly-ltd/jobs/content-writer",
       "tipo": "FULL_TIME",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMRWqKPqowBpNLPj5Z\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T03:29:10.248Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-3393362086",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3393362086?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMSiFmSfz7FZFd6v8b\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:10.528Z"
       },
       "fuente": "himalayas"
     }
