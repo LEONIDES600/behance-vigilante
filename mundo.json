@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-25T10:08:18.760Z",
+  "actualizado": "2026-12-25T12:13:26.558Z",
   "ofertas": [
+    {
+      "id": "workearly-ltd/jobs/content-writer",
+      "tipo": "FULL_TIME",
+      "titulo": "Content Writer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/workearly-ltd/jobs/content-writer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Greece",
+      "empresa": "Workearly Ltd",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About the job\n About Workearly\n Workearly, powered by Reatcode, is the Top Remote Learning Hub for students and young professionals, offering remote schools with asynchronous self-paced training, globally recognized remote talent digital badges, and connections with the top companies who hire talent right now! Our mission is to provide candidates with the opportunity to upgrade their skills, broaden their career opportunities and work for employers and projects that match their previous experience and expertise. Vice-versa, our goal is to provide companies with Talent, to help them hire top-quality candidates. Our team consists of Top Instructors & Recruitment experts from all over the world who are highly experienced in various industries. With a global presence and offices in more than 5",
+      "vista": "2026-12-25T12:13:26.558Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZk4fEPsm1L8b8rmca\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T12:13:24.896Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "commit/jobs/freelance-paid-media-specialist-8209777979",
+      "tipo": "CONTRACTOR",
+      "titulo": "Freelance Paid Media Specialist",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/commit/jobs/freelance-paid-media-specialist-8209777979?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "CommIT",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Description\n We are looking for an experienced freelance Paid Media Specialist for part-time with a strong performance mindset and a passion for sports to plan and run paid campaigns for a sports OTT streaming platform on an ongoing basis.\n Scope of Work\n Strategy and hands-on execution of paid campaigns on Meta and Google\n Management of an annual paid media budget across multiple international markets\n What You'll Do:\n Adapt an existing paid media strategy and budget split by channel, market and campaign phase\n Set up and manage campaigns in Meta Ads Manager and Google Ads (Performance Max, Search and YouTube)\n Run localized campaigns for priority markets across Europe, the Americas and Asia\n Adapt targeting, creative and copy to territorial broadcasting rights and geo-restrictions per ma",
+      "vista": "2026-12-25T12:13:26.558Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZnqqLLWLB4KkF1JcW\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T12:13:25.543Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "sweetcarolinatravels/jobs/social-travel-promoter-5510414915",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Travel Promoter",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/sweetcarolinatravels/jobs/social-travel-promoter-5510414915?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Spain",
+      "empresa": "Sweetcarolinatravels",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us:\n At Sweet Carolina Travels , we believe travel is more than a trip—it’s an experience that creates lasting memories. We’re passionate about inspiring others to explore the world, and we’re looking for enthusiastic individuals to share that passion with their community.\n Position Overview:\n The Social Travel Promoter will use social media and personal networks to promote travel opportunities, inspire future travelers, and connect clients with unforgettable vacations. This role is perfect for someone who loves travel, enjoys social media engagement, and thrives on building relationships both online and offline.\n Key Responsibilities:\n Share travel content, promotions, and personal experiences across social platforms (Facebook, Instagram, TikTok, etc.).\n Engage with followers by ans",
+      "vista": "2026-12-25T12:13:26.558Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZpNcTeyDYqxYyH8uK\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-25T12:13:25.899Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "description-ciklum/jobs/senior-agentic-consultant",
       "tipo": "FULL_TIME",
@@ -2242,75 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMSiFmSfz7FZFd6v8b\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T03:29:10.528Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-8998536998",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-8998536998?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Bolivia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMTJjhPzjAxcCrdbeE\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:10.666Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-3302525468",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-3302525468?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T03:29:11.520Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEAMTjGrzjCSXoRQTwer\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T03:29:10.766Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "beaumarly/jobs/graphiste-h-f",
-      "tipo": "FULL_TIME",
-      "titulo": "Graphiste H/F",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/beaumarly/jobs/graphiste-h-f?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France",
-      "empresa": "Beaumarly",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Rejoins-nous et deviens créateur d’art de vivre ! \n Beaumarly est une histoire de famille, d’amitié et d’entrepreneur. Notre Gouvernance est restreinte, nous prenons des décisions et nous évoluons rapidement. Nous construisons notre entreprise au gré des opportunités. Nous sommes agiles et réactifs, nous sommes présents à Paris, en province et, très prochainement, à l’international. Aujourd’hui, nous comptons deux marques : Beaumarly et Hôtel Amour, auxquelles sont rattachées nos 27 Maisons : hôtels & restaurants.\n Vos missions\n Intégré(e) au sein de l’équipe communication et en lien direct avec la responsable\ncréation, les directeurs de restaurants et le service commercial, vous serez en\ncharge de :\n • Développer les identités visuelles du groupe et de ses établissements en\nveillant à mai",
-      "vista": "2026-12-20T23:26:08.813Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDqpPAV6FFDJfZguz6T6\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-20T23:26:06.348Z"
       },
       "fuente": "himalayas"
     }
