@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-26T00:32:09.250Z",
+  "actualizado": "2026-12-26T04:34:24.350Z",
   "ofertas": [
+    {
+      "id": "ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-video-editor",
+      "tipo": "CONTRACTOR",
+      "titulo": "Graphic Designer & Video Editor",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-video-editor?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "CEO Lawyer Personal Injury Law Firm",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Join Our Creative Team at CEO Lawyer Personal Injury Law Firm ! \n Are you a creative, detail-oriented Graphic Designer & Video Editor who loves bringing ideas to life through compelling visuals and engaging videos?\n Do you enjoy creating scroll-stopping social media content, staying ahead of digital trends, and working with a brand that reaches audiences across the United States?\n If so, we'd love to meet you!\n At CEO Lawyer Personal Injury Law Firm , we're looking for a talented creative professional to join our growing marketing team. This is an exciting opportunity to showcase your creativity, develop your skills, and contribute to high-impact digital campaigns while working 100% remotely from anywhere in LATAM!\n What We Offer:\n We believe great talent deserves great opportunities!\n $25",
+      "vista": "2026-12-26T04:34:24.350Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPiNUWhFYxVWWGdRN4fk\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-26T04:34:23.633Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "171648",
       "tipo": "FULL_TIME",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEeN8iKjYMaA6fStRvzB\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T09:36:30.852Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "marvik/jobs/ai-consultant",
-      "tipo": "FULL_TIME",
-      "titulo": "AI Consultant",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/marvik/jobs/ai-consultant?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Argentina, Brazil, Chile, Colombia, Ecuador, El Salvador, Mexico, Paraguay, Peru, United States, Uruguay",
-      "empresa": "Marvik",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "🚀 We're looking for a hands-on AI Consultant to drive AI adoption across business teams! 🚀 \n At Marvik , we help leading organizations design and implement artificial intelligence solutions that transform their businesses. Our team of top-tier experts works with cutting-edge technology and global clients across industries such as manufacturing, retail, financial services, and telecommunications.\n We're now adding a role focused on turning broad access to AI tools into real, day-to-day adoption. This person will be embedded with business teams at a large organization, working closely with non-technical users to understand how they work, identify where AI can remove friction, and build the solutions with them.\n 🎯 Key Responsibilities: \n Embed with business teams to observe their workflows",
-      "vista": "2026-12-21T07:34:31.439Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEV4SzcujcoWefxXev3b\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T07:34:29.583Z"
       },
       "fuente": "himalayas"
     }
