@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-26T04:34:24.350Z",
+  "actualizado": "2026-12-26T09:54:31.706Z",
   "ofertas": [
+    {
+      "id": "171760",
+      "tipo": "FULL_TIME",
+      "titulo": "Staff Product Designer, AI Models",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/171760-staff-product-designer-ai-models",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Israel,  Poland,  UK",
+      "empresa": "GitLab",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, ena",
+      "vista": "2026-12-26T09:54:31.706Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQ8nJbcaReRPpF4qiuYH\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-26T09:54:30.618Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-video-editor",
       "tipo": "CONTRACTOR",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEeN8YQgMcdp6aiZYawN\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-21T09:36:30.814Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-6823190476",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-6823190476?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Fiji",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-21T09:36:31.286Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEeN8iKjYMaA6fStRvzB\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-21T09:36:30.852Z"
       },
       "fuente": "himalayas"
     }
