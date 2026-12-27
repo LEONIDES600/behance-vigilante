@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-27T05:16:15.101Z",
+  "actualizado": "2026-12-27T09:24:30.088Z",
   "ofertas": [
+    {
+      "id": "doola/jobs/social-media-manager",
+      "tipo": "FULL_TIME",
+      "titulo": "Social Media Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/doola/jobs/social-media-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "doola",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About doola \n doola is a Business-in-a-Box platform helping global founders launch, run, and scale their US businesses with formation, compliance, bookkeeping, taxes, and banking in one place. We serve two audiences: entrepreneurs around the world building companies directly with doola , and B2B software platforms embedding company formation into their own products through the doola Formation API.\n About the Role\n We are looking for a senior, AI-fluent Social Media Manager to own doola 's social presence and our CEO Arjun Mahadevan's personal brand end to end.\n Your mission is simple: make doola and Arjun the voices that founders and B2B platforms follow on global entrepreneurship, and turn that attention into measurable leads for both D2C and B2B.\n This is a hands-on owner seat. You will ",
+      "vista": "2026-12-27T09:24:30.088Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRzJQvfK3w9CVppDcmub\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-27T09:24:28.992Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/record-pov-videos-with-your-phone-6106536172",
       "tipo": "CONTRACTOR",
@@ -2290,29 +2313,6 @@
         "generada": "2026-12-23T22:52:32.051Z"
       },
       "fuente": "remoteok"
-    },
-    {
-      "id": "170812",
-      "tipo": "FULL_TIME",
-      "titulo": "Process Automation Specialist",
-      "presupuesto": "",
-      "enlace": "https://jobicy.com/jobs/170812-process-automation-specialist",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Europe",
-      "empresa": "Nebius",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n The role \n The Process Automation Special",
-      "vista": "2026-12-23T13:24:28.762Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJjN9p9ykuRjGXp83uQk\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-23T13:24:27.826Z"
-      },
-      "fuente": "jobicy"
     }
   ]
 }
