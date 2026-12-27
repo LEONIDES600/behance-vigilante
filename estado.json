@@ -1,17 +1,17 @@
 {
   "version": "v3.5 · 20/11/2026",
-  "actualizado": "2026-12-27T23:05:38.627Z",
-  "ultimaPasadaConDatos": "2026-12-27T23:05:38.258Z",
+  "actualizado": "2026-12-27T23:35:41.511Z",
+  "ultimaPasadaConDatos": "2026-12-27T23:35:41.113Z",
   "ciegoDesde": null,
   "proxyBehance": "jina",
-  "pasadas": 64687,
+  "pasadas": 64716,
   "hoy": {
     "fecha": "2026-12-27",
-    "nuevas": 376,
+    "nuevas": 387,
     "alto": 13,
     "medio": 40,
     "bajo": 3,
-    "no": 138,
+    "no": 144,
     "enCola": 0,
     "enMundo": 53,
     "cartas": 0,
@@ -53,7 +53,7 @@
     "jobicy": {
       "fallosSeguidos": 0,
       "pausadaHasta": null,
-      "ultimaConsulta": "2026-12-27T22:12:56.325Z"
+      "ultimaConsulta": "2026-12-27T23:14:52.764Z"
     },
     "himalayas": {
       "fallosSeguidos": 0,
