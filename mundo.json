@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-27T17:37:27.809Z",
+  "actualizado": "2026-12-28T22:18:48.970Z",
   "ofertas": [
+    {
+      "id": "micro1/jobs/video-data-collector-france-based",
+      "tipo": "CONTRACTOR",
+      "titulo": "Video Data Collector (France-based)",
+      "presupuesto": "19–20 USD/h",
+      "enlace": "https://himalayas.app/companies/micro1/jobs/video-data-collector-france-based?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "France",
+      "empresa": "micro1",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Role Title: Video Data Collector (Insta360 X5 or X6 series)\n Role Type: Contractor\n Location: Remote, France\n micro1 is engaging Video Data Collectors (Insta360 X5 or X6 series) to support an innovative customer project across different countries. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n Scope of Work\n Record egocentric (first-person) video using a head-mounted Insta360 X5 or X6 camera while performing a range of everyday activities, based on a provided activity list.\n Capture each activity as a single, continuous, uninterrupted clip (approximately 10 minutes each), ensur",
+      "vista": "2026-12-28T22:18:48.970Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUuA3pMaaXs4MV421Xt7\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-28T22:18:48.337Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-7933149158",
       "tipo": "CONTRACTOR",
@@ -2288,29 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBVhbFTDSgyu9P5nRs\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-25T06:01:12.066Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "deccan-ai/jobs/instrumental-musicians-music-creators-remote-recording-opportunity",
-      "tipo": "PART_TIME",
-      "titulo": "Instrumental Musicians & Music Creators – Remote Recording Opportunity",
-      "presupuesto": "25 USD/h",
-      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/instrumental-musicians-music-creators-remote-recording-opportunity?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Deccan AI",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Location: Remote – Global\n Engagement: Freelance / Project-Based\n Compensation: USD $25 per hour of audio recorded (for future selected assignments)\n About the Opportunity\n Deccan AI Experts is looking for talented musicians, instrumentalists, and music creators to participate in an upcoming instrumental music recording project.\n If you play a musical instrument or create original instrumental music, this is an opportunity to showcase your talent and contribute to the development of next-generation AI systems.\n Who Can Apply?\n We welcome:\n Professional and amateur musicians.\n Instrumentalists and independent music creators.\n Solo performers and multi-instrument musicians.\n Musicians experienced with acoustic or electronic instruments.\n Instruments include: Guitar, piano, keyboard, violin, ",
-      "vista": "2026-12-25T06:01:12.903Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBWj6kWyFpYA8t9Jpz\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T06:01:12.314Z"
       },
       "fuente": "himalayas"
     }
