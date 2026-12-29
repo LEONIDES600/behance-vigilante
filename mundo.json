@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-29T10:40:46.525Z",
+  "actualizado": "2026-12-29T14:48:44.521Z",
   "ofertas": [
+    {
+      "id": "remote-talent-latam/jobs/performance-designer-remote-latam-only-81188",
+      "tipo": "CONTRACTOR",
+      "titulo": "Performance Designer | Remote | LATAM Only | 81188",
+      "presupuesto": "2800 USD/mes",
+      "enlace": "https://himalayas.app/companies/remote-talent-latam/jobs/performance-designer-remote-latam-only-81188?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Argentina, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Uruguay, Venezuela",
+      "empresa": "Remote Talent LATAM",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About us: \n At Remote Talent LATAM , we connect top Latin American talent with leading U.S. marketing agencies. We guide businesses and candidates through every step of the hiring process, ensuring the perfect match in skills, culture, and goals. While we’re not direct employers, we act as a trusted partner, bridging the gap between exceptional talent and growing opportunities\n Our Client:\n Our client is a full-service digital marketing agency that helps both established brands and fast-growing startups expand their online presence.They combine expertise across three core areas: Connections (paid search, social, streaming, and audio), Commerce (Amazon DSP, retail media, SEO, and product optimization), and Creative (brand strategy, content creation, scalable production, and web development)",
+      "vista": "2026-12-29T14:48:44.521Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWCeGqxQ81a7Af28QMbh\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T14:48:42.862Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "remote-talent-latam/jobs/creative-strategist-remote-latam-only-81189",
+      "tipo": "CONTRACTOR",
+      "titulo": "Creative Strategist | Remote | LATAM Only | 81189",
+      "presupuesto": "2800 USD/mes",
+      "enlace": "https://himalayas.app/companies/remote-talent-latam/jobs/creative-strategist-remote-latam-only-81189?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Argentina, Brazil, Colombia, Ecuador, Mexico, Nicaragua",
+      "empresa": "Remote Talent LATAM",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Us – Remote Talent LATAM \n At Remote Talent LATAM , we connect exceptional Latin American talent with leading companies across the globe. Our mission is to match top professionals with long-term remote opportunities where they can make a meaningful impact while continuing to grow their careers.\n About the Client\n Our client is an award-winning integrated marketing agency that partners with digital disruptors and Fortune 500 brands to create high-performing marketing campaigns. By combining creative strategy, paid media, commerce, and audience insights, they develop scroll-stopping content that drives measurable business results. Their collaborative culture values innovation, experimentation, and continuous learning.\n About the Role\n We're looking for a Creative Strategist, Copy who w",
+      "vista": "2026-12-29T14:48:44.521Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWCeKooBUB6kmEsks5a6\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T14:48:43.551Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "gofasti/jobs/1219-e-commerce-graphic-designer",
+      "tipo": "PART_TIME",
+      "titulo": "1219 - E-commerce Graphic Designer",
+      "presupuesto": "1000–1200 USD/mes",
+      "enlace": "https://himalayas.app/companies/gofasti/jobs/1219-e-commerce-graphic-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "GoFasti",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We Make Remote Work Remarkable • TopTalent from LatAm\n Hello! We are GoFasti , a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe.\n We need an English-fluent Mid Level E-commerce Graphic Designer , based in Latin America, available to work remotely.\n We are looking for someone with exceptional communication and relationship-building skills, who embraces changes while maintaining strong attention to detail. An interested and proactive person, who's constantly learning and improving their skills.\n Are you the one we are looking for?\n Responsibilities:\n Design main images that stand out in Amazon search results\n Produce full listing image sets, usually nine images, covering lifestyle, size, features",
+      "vista": "2026-12-29T14:48:44.521Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWCeM5ChXwssQYmoUo84\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T14:48:43.847Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "pikzels/jobs/head-of-content",
       "tipo": "FULL_TIME",
@@ -2257,75 +2326,6 @@
         "generada": "2026-12-25T15:09:09.498Z"
       },
       "fuente": "jobicy"
-    },
-    {
-      "id": "fyul/jobs/senior-digital-designer-fyul-brand",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Digital Designer, FYUL Brand",
-      "presupuesto": "2900–3300 EUR/mes",
-      "enlace": "https://himalayas.app/companies/fyul/jobs/senior-digital-designer-fyul-brand?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Latvia",
-      "empresa": "FYUL",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the role:\n FYUL is the company behind Printful, Printify and Snow Commerce, and our Brand Design team shapes how all of it looks and feels. We're looking for a Senior Digital Designer to help grow FYUL 's own brand: how we show up for the people who work here, and for the people we'd love to hire.\n You'll design our internal events, employer brand campaigns, culture and onboarding materials, and the templates the whole company uses every day. You'll be part of the FYUL squad in Brand Design, work closely with our People and Talent teams, and take ideas from the first sketch to the final file.\n If you want to shape how the FYUL brand is recognized inside and outside the company, and be a strategic partner in its growth, we'd love to meet you.\n Your daily tasks will include:\n Designing",
-      "vista": "2026-12-25T14:15:12.912Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNarNZcBSkU4sqYgPb7e\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T14:15:11.882Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "workearly-ltd/jobs/content-writer",
-      "tipo": "FULL_TIME",
-      "titulo": "Content Writer",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/workearly-ltd/jobs/content-writer?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Greece",
-      "empresa": "Workearly Ltd",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About the job\n About Workearly\n Workearly, powered by Reatcode, is the Top Remote Learning Hub for students and young professionals, offering remote schools with asynchronous self-paced training, globally recognized remote talent digital badges, and connections with the top companies who hire talent right now! Our mission is to provide candidates with the opportunity to upgrade their skills, broaden their career opportunities and work for employers and projects that match their previous experience and expertise. Vice-versa, our goal is to provide companies with Talent, to help them hire top-quality candidates. Our team consists of Top Instructors & Recruitment experts from all over the world who are highly experienced in various industries. With a global presence and offices in more than 5",
-      "vista": "2026-12-25T12:13:26.558Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZk4fEPsm1L8b8rmca\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T12:13:24.896Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "commit/jobs/freelance-paid-media-specialist-8209777979",
-      "tipo": "CONTRACTOR",
-      "titulo": "Freelance Paid Media Specialist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/commit/jobs/freelance-paid-media-specialist-8209777979?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "CommIT",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Description\n We are looking for an experienced freelance Paid Media Specialist for part-time with a strong performance mindset and a passion for sports to plan and run paid campaigns for a sports OTT streaming platform on an ongoing basis.\n Scope of Work\n Strategy and hands-on execution of paid campaigns on Meta and Google\n Management of an annual paid media budget across multiple international markets\n What You'll Do:\n Adapt an existing paid media strategy and budget split by channel, market and campaign phase\n Set up and manage campaigns in Meta Ads Manager and Google Ads (Performance Max, Search and YouTube)\n Run localized campaigns for priority markets across Europe, the Americas and Asia\n Adapt targeting, creative and copy to territorial broadcasting rights and geo-restrictions per ma",
-      "vista": "2026-12-25T12:13:26.558Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZnqqLLWLB4KkF1JcW\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T12:13:25.543Z"
-      },
-      "fuente": "himalayas"
     }
   ]
 }
