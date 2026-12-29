@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-29T06:32:20.600Z",
+  "actualizado": "2026-12-29T08:36:24.134Z",
   "ofertas": [
+    {
+      "id": "darkroom/jobs/performance-video-editor-639373178",
+      "tipo": "FULL_TIME",
+      "titulo": "Performance Video Editor",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/darkroom/jobs/performance-video-editor-639373178?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Brazil, Portugal, Spain",
+      "empresa": "Darkroom",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Darkroom \n Darkroom is the leading next-generation growth marketing firm engineering the brands of tomorrow. Founded in 2017, we set out to redefine what a modern agency could be by replacing the inertia of legacy advertising behemoths with a model built for speed, intelligence, and measurable impact.\n At our core, Darkroom is a human services company powered by Shadow , a universal AI commerce layer that integrates executive-level strategy with proprietary agentic technology. This fusion enables our teams to deliver outsized returns by enhancing creative output, operational efficiency, and revenue generation across every stage of the customer journey.\n Our track record speaks for itself: billions in attributable revenue driven across e-commerce marketplaces, media networks, DTC ecos",
+      "vista": "2026-12-29T08:36:24.134Z",
+      "carta": {
+        "decision": "descartar",
+        "motivo": "ubicación: exige vivir fuera de la UE («candidates based in Brazil»)",
+        "filtro": "ubicacion",
+        "categoria": "",
+        "idioma": "",
+        "carga": "",
+        "texto": "",
+        "precioUSD": null,
+        "anticipoPct": null,
+        "plazo": "",
+        "pregunta": "",
+        "avisos": [],
+        "modelo": "filtro previo (sin API)",
+        "tokens": null,
+        "costeUSD": 0,
+        "generada": "2026-12-29T08:36:23.321Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "right-hook-digital/jobs/visual-designer-paid-social-ads",
       "tipo": "FULL_TIME",
@@ -2288,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZpNcTeyDYqxYyH8uK\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-25T12:13:25.899Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "description-ciklum/jobs/senior-agentic-consultant",
-      "tipo": "FULL_TIME",
-      "titulo": "Senior Agentic Consultant",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/description-ciklum/jobs/senior-agentic-consultant?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Description Ciklum",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Ciklum is looking for a Senior Agentic Consultant to join our team full-time in Poland.\n We are a custom product engineering company that supports both multinational organizations and scaling startups to solve their most complex business challenges. With a global team of over 3,000 highly skilled developers, consultants, analysts and product owners, we engineer technology that redefines industries and shapes the way people live.\n About the role:\n As a Senior Agentic Consultant, become a part of a cross-functional development team engineering experiences of tomorrow.\n Client is building a centre of excellence for AI and automation, and as our Internal Automation Specialist, you’ll be at the forefront of transforming how we work. You’ll design, implement, and scale AI-driven solutions that i",
-      "vista": "2026-12-25T10:08:18.760Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNG2MXQwLMMKVgrwCfDE\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T10:08:17.681Z"
       },
       "fuente": "himalayas"
     }
