@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-28T22:18:48.970Z",
+  "actualizado": "2026-12-29T02:25:57.829Z",
   "ofertas": [
+    {
+      "id": "yestonite-ltd/jobs/ugc-content-creator",
+      "tipo": "CONTRACTOR",
+      "titulo": "UGC Content Creator",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Yestonite LTD",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "You film short vertical videos on your phone and talk to the camera as you would to a friend. We send you ideas and short scripts about dating and going out, and you say them in your own words.\n About YesTonite\n YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\n We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\n Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local com",
+      "vista": "2026-12-29T02:25:57.828Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVE18HxUJYYevEfo6CLp\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T02:25:56.903Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+      "tipo": "PART_TIME",
+      "titulo": "AI Safety Evaluator – Spanish (Mexico)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Deccan AI",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Location: Mexico (Candidates must currently reside in Mexico)\n Work Mode: Fully Remote\n Engagement: Contract – 3 to 6 Months\n About the Project\n We are looking for native or near-native Mexican Spanish speakers to participate in an AI Safety Evaluation project focused on Memory & Sensitive Data.\n The project involves testing AI systems to understand how effectively they remember information, maintain conversational context, and handle personal and sensitive data responsibly.\n Key Responsibilities\n Evaluate AI-generated conversations in Spanish.\n Test the AI system's ability to remember and recall information across conversations.\n Identify incorrect recall, hallucinations, and contextual inconsistencies.\n Assess how AI systems handle personal, private, and sensitive information.\n Identify ",
+      "vista": "2026-12-29T02:25:57.828Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVE1AEHBCaRk1cMh61xz\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T02:25:57.352Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "micro1/jobs/video-data-collector-france-based",
       "tipo": "CONTRACTOR",
@@ -2265,52 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBSKgzvLkCgbkoEyHp\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-25T06:01:11.280Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/pov-video-recording-at-home-flexible-hours-8470069617",
-      "tipo": "CONTRACTOR",
-      "titulo": "POV Video Recording at Home - Flexible Hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/pov-video-recording-at-home-flexible-hours-8470069617?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Ethiopia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project, you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mindr",
-      "vista": "2026-12-25T06:01:12.903Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBTugWYGVB4AsNX4Js\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T06:01:11.647Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "darkroom/jobs/social-media-manager-talent-pool-8883542723",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Media Manager - Talent Pool",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/darkroom/jobs/social-media-manager-talent-pool-8883542723?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Brazil, Portugal, Spain",
-      "empresa": "Darkroom",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Darkroom \n Darkroom is the leading next-generation growth marketing firm engineering the brands of tomorrow. Founded in 2017, we set out to redefine what a modern agency could be, by replacing the inertia of legacy advertising behemoths with a model built for speed, intelligence, and measurable impact.\n At our core, Darkroom is a human services company powered by Shadow, a universal AI commerce layer that integrates executive-level strategy with proprietary agentic technology. This fusion enables our teams to deliver outsized returns by enhancing creative output, operational efficiency, and revenue generation across every stage of the customer journey.\n Our track record speaks for itself: billions in attributable revenue driven across e-commerce marketplaces, media networks, DTC ecos",
-      "vista": "2026-12-25T06:01:12.903Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBVhbFTDSgyu9P5nRs\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T06:01:12.066Z"
       },
       "fuente": "himalayas"
     }
