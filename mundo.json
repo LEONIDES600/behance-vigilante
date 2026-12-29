@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-29T08:36:24.134Z",
+  "actualizado": "2026-12-29T10:40:46.525Z",
   "ofertas": [
+    {
+      "id": "pikzels/jobs/head-of-content",
+      "tipo": "FULL_TIME",
+      "titulo": "Head of Content",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/pikzels/jobs/head-of-content?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Pikzels",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We're hiring a Head of Content to take ownership of organic content across Pikzels & inkome.\n Pikzels helps YouTube creators get more views from every video. inkome helps creators monetize their audience through digital products.\n The role\n You'll work directly with our founder, initially creating content yourself across Instagram, TikTok, YouTube, X & LinkedIn.\n From there, we'll move quickly to build a dedicated content team around you, including writers, editors & designers.\n You'll own everything from ideation to distribution, with a strong focus on generating views & converting those views into customers.\n Who we're looking for\n • A proven track record of growing social accounts\n• An exceptional understanding of internet culture & the creator economy\n• Excellent written & spoken Engli",
+      "vista": "2026-12-29T10:40:46.525Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVsjbeDctDyt9QtrWPDF\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T10:40:45.486Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "darkroom/jobs/performance-video-editor-639373178",
       "tipo": "FULL_TIME",
@@ -2301,29 +2324,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZnqqLLWLB4KkF1JcW\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-25T12:13:25.543Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "sweetcarolinatravels/jobs/social-travel-promoter-5510414915",
-      "tipo": "FULL_TIME",
-      "titulo": "Social Travel Promoter",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/sweetcarolinatravels/jobs/social-travel-promoter-5510414915?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Spain",
-      "empresa": "Sweetcarolinatravels",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Us:\n At Sweet Carolina Travels , we believe travel is more than a trip—it’s an experience that creates lasting memories. We’re passionate about inspiring others to explore the world, and we’re looking for enthusiastic individuals to share that passion with their community.\n Position Overview:\n The Social Travel Promoter will use social media and personal networks to promote travel opportunities, inspire future travelers, and connect clients with unforgettable vacations. This role is perfect for someone who loves travel, enjoys social media engagement, and thrives on building relationships both online and offline.\n Key Responsibilities:\n Share travel content, promotions, and personal experiences across social platforms (Facebook, Instagram, TikTok, etc.).\n Engage with followers by ans",
-      "vista": "2026-12-25T12:13:26.558Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNRZpNcTeyDYqxYyH8uK\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T12:13:25.899Z"
       },
       "fuente": "himalayas"
     }
