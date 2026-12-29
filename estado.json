@@ -1,10 +1,10 @@
 {
   "version": "v3.5 · 20/11/2026",
-  "actualizado": "2026-12-29T03:39:18.877Z",
-  "ultimaPasadaConDatos": "2026-12-29T03:39:18.424Z",
+  "actualizado": "2026-12-29T04:09:25.684Z",
+  "ultimaPasadaConDatos": "2026-12-29T04:09:25.266Z",
   "ciegoDesde": null,
   "proxyBehance": "jina",
-  "pasadas": 66337,
+  "pasadas": 66366,
   "hoy": {
     "fecha": "2026-12-29",
     "nuevas": 66,
@@ -26,7 +26,7 @@
     "buzon": "configurado",
     "ultimoLatidoVigia": "2026-12-15T07:11:32.234Z",
     "ultimoDato": "2026-12-28T20:29:27.386Z",
-    "sondaPausadaHasta": "2026-12-29T04:00:48.054Z",
+    "sondaPausadaHasta": "2026-12-29T05:00:57.067Z",
     "avisoEnviado": true
   },
   "fuentes": {
