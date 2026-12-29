@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-29T02:25:57.829Z",
+  "actualizado": "2026-12-29T06:32:20.600Z",
   "ofertas": [
+    {
+      "id": "right-hook-digital/jobs/visual-designer-paid-social-ads",
+      "tipo": "FULL_TIME",
+      "titulo": "Visual Designer (Paid Social Ads)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/right-hook-digital/jobs/visual-designer-paid-social-ads?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam",
+      "empresa": "Right Hook Digital",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "👋 Important note! All applications must be submitted through this application link\n Location: Remote - SEA (time zone overlap required for AEST - Australia)\n Start Date: January 2027\n Type: Full-time\n About Right Hook\n Right Hook Digital is a performance growth team helping eCommerce founders and DTC brands scale. Our creative team produces paid social ads across a wide range of brands, products and categories. That means the work needs to move fast, but volume isn't an excuse for average creative.\n About the Role\n We’re looking for a Visual Designer to join our award-winning team, where your creative vision directly impacts the success of exciting brands across Meta, Instagram, and TikTok.\n You’ll work closely with your dedicated Creative Strategist, who provides the strategy and thinkin",
+      "vista": "2026-12-29T06:32:20.599Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnndtwg99VGwgWACQL\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T06:32:19.132Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "yestonite-ltd/jobs/social-media-manager",
+      "tipo": "CONTRACTOR",
+      "titulo": "Social Media Manager",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Yestonite LTD",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "You run our social channels day by day. You plan what goes out, write the captions, publish at the right hour and answer the people who write back, so that a video leads to a conversation and a conversation leads to a night out.\n About YesTonite\n YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\n We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\n Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with b",
+      "vista": "2026-12-29T06:32:20.600Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnptpCp73M9Rqr6WaE\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T06:32:19.652Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses",
+      "tipo": "FULL_TIME",
+      "titulo": "Content Creator (Entry-Level, $3,000/month + Bonuses)",
+      "presupuesto": "36.000–72.000 USD/año",
+      "enlace": "https://himalayas.app/companies/hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "HardLaunch",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About HardLaunch\n HardLaunch is a fast-growing short-form content agency working with some of the world's leading apps, including Replit and CapCut. We've generated over 2.5 billion views across our campaigns in the past six months.\n We're now building an in-house team of full-time content creators and are looking for people who are naturally great on camera.\n The role\n You'll create short-form videos across a range of our client campaigns.\n Our team will provide you with content formats, briefs and creative direction. Your primary responsibility will be filming videos at a consistently high standard.\n This is a high-volume content production role. You'll spend most of your working day filming, often producing multiple variations of the same video.\n You do not need existing experience or a",
+      "vista": "2026-12-29T06:32:20.600Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnqnQ7LCw1BZ1jMrBU\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-29T06:32:19.861Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "yestonite-ltd/jobs/ugc-content-creator",
       "tipo": "CONTRACTOR",
@@ -2242,75 +2311,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNG2MXQwLMMKVgrwCfDE\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-25T10:08:17.681Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "control-plane-limited/jobs/principal-ai-security-consultant",
-      "tipo": "FULL_TIME",
-      "titulo": "Principal AI Security Consultant",
-      "presupuesto": "130.000 GBP/año",
-      "enlace": "https://himalayas.app/companies/control-plane-limited/jobs/principal-ai-security-consultant?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "empresa": "Control Plane Limited",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Report To: Consulting Delivery Manager\n Employment Status: Full Time\n Salary: Up to £130,000 + Benefits\n Who is ControlPlane?\n ControlPlane is a London headquartered consultancy specialising in cloud-native, Kubernetes, and open source solutions. Our expertise lies in helping organisations adopt and secure complex cloud infrastructures by implementing security measures that are \"secure-by-design\" and \"secure-by-default.\" This engineering excellence has driven ControlPlane deeper into cybersecurity providing services like threat modelling, penetration testing, and supply chain security to ensure robust protection against cyberattacks in containerised and cloud-native environments.\n We are acclaimed for our contributions to securing highly regulated industries, such as finance, healthcare, a",
-      "vista": "2026-12-25T10:08:18.760Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNG2P4w4oULRb7EYopNq\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T10:08:18.031Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "hadley-designs/jobs/creative-strategist",
-      "tipo": "FULL_TIME",
-      "titulo": "Creative Strategist",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/hadley-designs/jobs/creative-strategist?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Australia, Canada, Ireland, South Africa, United Kingdom, United States",
-      "empresa": "Hadley Designs",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Urgent Hiring. Applications are reviewed on a rolling basis. The selection process may take up to 4 weeks, but early applicants are strongly encouraged.\n Turn What Parents Say Into Ads That Win.\n At Hadley Designs , we believe early learning should be joyful, screen-free, and filled with connection. Our Shopify growth runs on creative. More winning ads mean more funnels, and more funnels mean more sales. We are seeking a Creative Strategist who turns what parents say and what the data shows into ads that win, and who keeps that engine documented so it can grow.\n You will own performance creative for our Shopify paid acquisition, ads first, feeding Meta. You turn customer insight, product benefits, parent objections, competitor research, and ad data into winning angles, hooks, static ads, U",
-      "vista": "2026-12-25T08:04:51.507Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiN6cM1hNXR9A34tJTFnp\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T08:04:50.577Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "keystone-solutions/jobs/graphic-designer",
-      "tipo": "CONTRACTOR",
-      "titulo": "Graphic Designer",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/keystone-solutions/jobs/graphic-designer?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Belgium",
-      "empresa": "Keystone Solutions",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Regular\n Task title: Graphic designer\n PO number: 4500028706\n Location:\n Brussels\n Remote location possible (this over-rules the stipulation in the Framework contract that “The Freelancer undertakes to provide the Services at the premises of the Customer …”)\n Task objectives:\n As a Graphic Designer for AREA42, you are responsible for delivering consistent and appealing graphics and design elements for AREA42, along with its distinct products.\n Task steps:\n The graphic designer is assigned to specific internal deliverables by AREA42 Communication Lead or Product Owner. Once the deliverable is clear, the graphic designer works directly with the internal customer as long as scope, timing and budget remain unchanged.\n Deliverables can take many shapes and sizes, but recurring responsibilities ",
-      "vista": "2026-12-25T06:01:12.903Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwBSKgzvLkCgbkoEyHp\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-25T06:01:11.280Z"
       },
       "fuente": "himalayas"
     }
