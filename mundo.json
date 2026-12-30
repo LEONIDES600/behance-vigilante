@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-30T21:45:15.972Z",
+  "actualizado": "2026-12-30T23:50:21.997Z",
   "ofertas": [
+    {
+      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-5327369974",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record First-Person Videos of Everyday Tasks",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-5327369974?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Czechia",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-30T23:50:21.997Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYokjvPGBbTnRA2XURn1\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-30T23:50:20.644Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-4276696418",
+      "tipo": "CONTRACTOR",
+      "titulo": "Record First-Person Videos of Everyday Tasks",
+      "presupuesto": "5 USD/h",
+      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4276696418?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Albania",
+      "empresa": "Mindrift",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
+      "vista": "2026-12-30T23:50:21.997Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYoknUfU1aWkGWR6Ymjz\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-30T23:50:21.237Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "oodmoo/jobs/illustrator-in-grafikdesigner-in-m-w-d-bei-online-concept-store",
       "tipo": "PART_TIME",
@@ -2291,52 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRLm4gKvMnHUADQXXNJ2\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-27T01:12:11.299Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-with-your-phone-4370421833",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV Videos with Your Phone",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4370421833?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Bolivia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-27T01:12:46.815Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRLnYe7H3irNLjH7dS6Z\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-27T01:12:31.405Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8442783224",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record POV videos at home, flexible schedule",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-8442783224?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Poland",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-27T01:12:46.815Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRLna6AkgLLWunJCGQPy\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-27T01:12:31.754Z"
       },
       "fuente": "himalayas"
     }
