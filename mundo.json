@@ -1,6 +1,29 @@
 {
-  "actualizado": "2026-12-30T19:41:37.486Z",
+  "actualizado": "2026-12-30T20:38:17.651Z",
   "ofertas": [
+    {
+      "id": "173528",
+      "tipo": "FULL_TIME",
+      "titulo": "Senior Technical Product Manager - AI Compute Platform",
+      "presupuesto": "",
+      "enlace": "https://jobicy.com/jobs/173528-senior-technical-product-manager-ai-compute-platform",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Europe",
+      "empresa": "Nebius",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n The role: \n Our customers build the front",
+      "vista": "2026-12-30T20:38:17.651Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYZ7GWSiG2ngG2X69LfF\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-30T20:38:16.784Z"
+      },
+      "fuente": "jobicy"
+    },
     {
       "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-569688914",
       "tipo": "CONTRACTOR",
@@ -2314,29 +2337,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQrSGhLH2sAyWSBwJnFa\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-26T19:00:45.349Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-4229054456",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4229054456?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Kiribati",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-26T19:00:46.905Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQrSHjr9L3idsWvSQtNb\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-26T19:00:45.594Z"
       },
       "fuente": "himalayas"
     }
