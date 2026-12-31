@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-12-31T16:15:04.730Z",
+  "actualizado": "2026-12-31T20:21:07.794Z",
   "ofertas": [
+    {
+      "id": "indrive/jobs/graphic-designer-invision",
+      "tipo": "FULL_TIME",
+      "titulo": "Graphic Designer - inVision",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/indrive/jobs/graphic-designer-invision?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Kazakhstan",
+      "empresa": "inDrive",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are seeking a Graphic Designer to join the inVision Impact Marketing team. The role creates visual concepts and key visuals for projects and campaigns and turns them into communication materials that work across channels and markets. The Graphic Designer works closely with brand, marketing and content colleagues in an international creative team. Every task starts with exploration: several creative directions, the strongest one defended and then refined based on feedback. This is an AI-first role, where generative tools are the core of the workflow, not an add-on. AI is used to explore many directions quickly, and strong design craft turns the best ideas into polished, on-brand work. Full-time, remote.\n Key Responsibilities\n Use generative AI at every stage of the process: moodboards, c",
+      "vista": "2026-12-31T20:21:07.794Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaRcFDCGKkKYjipuhhrW\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-31T20:21:06.603Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "trytalenthackers/jobs/ecommerce-operations-specialist-eastern-europe",
+      "tipo": "FULL_TIME",
+      "titulo": "Ecommerce Operations Specialist (Eastern Europe)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/trytalenthackers/jobs/ecommerce-operations-specialist-eastern-europe?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "Belarus, Moldova, Ukraine",
+      "empresa": "Talent Hackers",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Job Overview:\n Our client is a fast-growing DTC and Amazon high-protein ice cream mix brand (made for the Ninja Creami), currently running with a very lean team and doing consistent $15k to $20k Shopify days alongside strong Amazon volume. We need a Claude and Ecom Ops expert who can own day-to-day execution and keep inventory, production, and Amazon moving without being chased.\n Core Tasks:\n Leverage Claude to accomplish daily tasks and increase personal / company efficiency\n Manage day-to-day ecommerce operations across Shopify and Amazon\n Create and manage purchase orders and shipment records\n Monitor inventory levels across sales channels and manufacturing partners\n Forecast inventory needs and proactively flag potential stockouts\n Coordinate production schedules with manufacturing par",
+      "vista": "2026-12-31T20:21:07.794Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaRcH8Xwftorw2Pr7Der\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-31T20:21:07.048Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "we-are-social/jobs/bilingual-creative-copywriter",
+      "tipo": "CONTRACTOR",
+      "titulo": "Bilingual Creative Copywriter",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/we-are-social/jobs/bilingual-creative-copywriter?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Jordan, Kuwait, Lebanon, Oman, Saudi Arabia",
+      "empresa": "We Are Social",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We are looking for a remote Bilingual Creative Copywriter to work at We Are Social . \nWho We Are \n We are a global socially-led creative agency, with unrivalled social media and influencer marketing expertise. With over 1,200 people in four continents, we deliver a global perspective to our clients in a time when social media is shaping culture.\n We're proud to be a multi award-winning agency, with Cannes Lions, One Show, Webby and Shorty Awards, to name but a few.\n We Are Social , Middle East was born in 2010. We have built an integrated solution across media, creative & technology, catered to the real-time marketing needs of brands looking to win in today's mobile-first, always-on world. Awarded as one of the most effective independent agencies in MENA by the Effies Index, we have also b",
+      "vista": "2026-12-31T20:21:07.794Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaRcHw9tinM7jJ4XXM23\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2026-12-31T20:21:07.236Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "rma-group-company-limited/jobs/graphic-designer-kgm",
       "tipo": "FULL_TIME",
@@ -2294,75 +2363,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVE1AEHBCaRk1cMh61xz\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-29T02:25:57.352Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "micro1/jobs/video-data-collector-france-based",
-      "tipo": "CONTRACTOR",
-      "titulo": "Video Data Collector (France-based)",
-      "presupuesto": "19–20 USD/h",
-      "enlace": "https://himalayas.app/companies/micro1/jobs/video-data-collector-france-based?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "France",
-      "empresa": "micro1",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Role Title: Video Data Collector (Insta360 X5 or X6 series)\n Role Type: Contractor\n Location: Remote, France\n micro1 is engaging Video Data Collectors (Insta360 X5 or X6 series) to support an innovative customer project across different countries. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\n Scope of Work\n Record egocentric (first-person) video using a head-mounted Insta360 X5 or X6 camera while performing a range of everyday activities, based on a provided activity list.\n Capture each activity as a single, continuous, uninterrupted clip (approximately 10 minutes each), ensur",
-      "vista": "2026-12-28T22:18:48.970Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUuA3pMaaXs4MV421Xt7\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-28T22:18:48.337Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/record-first-person-videos-of-everyday-tasks-7933149158",
-      "tipo": "CONTRACTOR",
-      "titulo": "Record First-Person Videos of Everyday Tasks",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-7933149158?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Estonia",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-27T17:37:27.809Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSdtdCMcYKW9r8mWmjKd\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-27T17:37:25.476Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-8226510937",
-      "tipo": "CONTRACTOR",
-      "titulo": "Remote POV video recording, choose your own hours",
-      "presupuesto": "5 USD/h",
-      "enlace": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-8226510937?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Jamaica",
-      "empresa": "Mindrift",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view. All you need is a smartphone, a hands-free phone mount and activities to record.\n Pay: $5 per accepted hour of video\n Location: Fully remote, subject to regional availability\n Schedule: Flexible, with no daily recording limit\n Languages: English or Spanish\n Experience: No previous filming experience required\n About the project\n Mindrift connects people around the world with opportunities to help train AI.\n Through our Feather project , you can contribute to the development of AI and robotics by recording everyday hands-on activities and describing your actions out loud as you go.\n Choose from available activity categories, record at your own pace and submit your videos directly through the Mind",
-      "vista": "2026-12-27T17:37:27.809Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSdtfZjXK5ozDRRvyB7G\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-27T17:37:26.026Z"
       },
       "fuente": "himalayas"
     }
