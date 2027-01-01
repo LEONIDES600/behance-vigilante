@@ -1,6 +1,29 @@
 {
-  "actualizado": "2027-01-01T10:43:31.364Z",
+  "actualizado": "2027-01-01T12:47:11.850Z",
   "ofertas": [
+    {
+      "id": "somnio-software/jobs/ai-ux-ui-designer",
+      "tipo": "CONTRACTOR",
+      "titulo": "AI UX/UI Designer",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Somnio Software",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Somnio\n Somnio is a software company born in Uruguay, recognized by Google as one of the top 10 Flutter companies in the world, and now on its way to becoming AI-first. We work remotely from different countries across Latin America, driven by one belief: dream big and build as a team.\n About the role\n As a UX/UI Designer at Somnio, you’ll own the experience of a digital product end to end: understanding the problem, designing the solution and seeing it through to the final screen. You’ll join a US product team of one of our clients working directly with their leaders. AI is part of how you work at every stage.\n What you’ll do\n UX strategy \n Connect user needs with business goals, and turn them into clear design priorities.\n Bring UX best practices to the team’s product decisions.\n Re",
+      "vista": "2027-01-01T12:47:11.850Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibioVF64k7ytVTjfpEpf\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2027-01-01T12:47:10.759Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "pigment-is/jobs/in-house-creator",
       "tipo": "CONTRACTOR",
@@ -2340,29 +2363,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnptpCp73M9Rqr6WaE\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-29T06:32:19.652Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses",
-      "tipo": "FULL_TIME",
-      "titulo": "Content Creator (Entry-Level, $3,000/month + Bonuses)",
-      "presupuesto": "36.000–72.000 USD/año",
-      "enlace": "https://himalayas.app/companies/hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "HardLaunch",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About HardLaunch\n HardLaunch is a fast-growing short-form content agency working with some of the world's leading apps, including Replit and CapCut. We've generated over 2.5 billion views across our campaigns in the past six months.\n We're now building an in-house team of full-time content creators and are looking for people who are naturally great on camera.\n The role\n You'll create short-form videos across a range of our client campaigns.\n Our team will provide you with content formats, briefs and creative direction. Your primary responsibility will be filming videos at a consistently high standard.\n This is a high-volume content production role. You'll spend most of your working day filming, often producing multiple variations of the same video.\n You do not need existing experience or a",
-      "vista": "2026-12-29T06:32:20.600Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnqnQ7LCw1BZ1jMrBU\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-29T06:32:19.861Z"
       },
       "fuente": "himalayas"
     }
