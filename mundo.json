@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-31T20:21:07.794Z",
+  "actualizado": "2027-01-01T10:43:31.364Z",
   "ofertas": [
+    {
+      "id": "pigment-is/jobs/in-house-creator",
+      "tipo": "CONTRACTOR",
+      "titulo": "In-House Creator",
+      "presupuesto": "1000–2500 USD/mes",
+      "enlace": "https://himalayas.app/companies/pigment-is/jobs/in-house-creator?utm_source=api",
+      "encaje": "alto",
+      "remoto": true,
+      "ubicacion": "",
+      "empresa": "Pigment",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "We're hiring multiple people to make videos and written content with us. It's fully remote, fully flexible, and pays $1,000 to $2,500 a month.\n About Us and Your Team\n Pigment helps people find work that fits them. We make two things: the Career Self-Discovery Assessment, which shows you what kind of work fits you and why, and the Superpower Assessment, which shows you the rare things you do best. We have over 5,000 customers, from leading companies like Google, McKinsey, BCG, Bain, and more.\n Our founder and CEO, Kenneth, has led teams for more than a decade, and he kept seeing the same thing. Every mind has a way it naturally works. Everyone has conditions that bring or drain their energy. But people are largely blind to these things about themselves, and they spend enormous energy forci",
+      "vista": "2027-01-01T10:43:31.364Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibZNTskDVS1znK8ZrmBi\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2027-01-01T10:43:29.884Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "docunest/jobs/werkstudent-in-marketing-content-m-w-d",
+      "tipo": "INTERN",
+      "titulo": "Werkstudent:in Marketing & Content (m/w/d)",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/docunest/jobs/werkstudent-in-marketing-content-m-w-d?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Germany",
+      "empresa": "docunest",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Über docunest \n docunest ist die Software für Steuerkanzleien: Mandantenportal, digitale Freizeichnungen, Aufträge für wiederkehrende Mandantenarbeit, KI-Buchhaltung mit DATEV-Anbindung und Zeiterfassung. Wir sind ein kleines, schnell wachsendes Team und haben viel zu erzählen: neue Funktionen, Geschichten aus Kanzleien, Wissen rund um KI und Digitalisierung. Dafür suchen wir dich.\n Deine Aufgaben\n Du betreust unsere Social-Media-Kanäle, vor allem LinkedIn: Themen planen, Beiträge schreiben, veröffentlichen und auf Kommentare antworten.\n Du schreibst Artikel für unsere Website, die Steuerkanzleien wirklich weiterhelfen und bei Google und in KI-Suchen gefunden werden.\n Du erstellst Content in allen Formaten: Grafiken, kurze Videos, Bildschirmaufnahmen, Newsletter.\n Du arbeitest dabei täglic",
+      "vista": "2027-01-01T10:43:31.364Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibZNXNqhefb7BniykdPG\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2027-01-01T10:43:30.699Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "indrive/jobs/graphic-designer-invision",
       "tipo": "FULL_TIME",
@@ -2317,52 +2363,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnqnQ7LCw1BZ1jMrBU\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-29T06:32:19.861Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "yestonite-ltd/jobs/ugc-content-creator",
-      "tipo": "CONTRACTOR",
-      "titulo": "UGC Content Creator",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Yestonite LTD",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "You film short vertical videos on your phone and talk to the camera as you would to a friend. We send you ideas and short scripts about dating and going out, and you say them in your own words.\n About YesTonite\n YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\n We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\n Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local com",
-      "vista": "2026-12-29T02:25:57.828Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVE18HxUJYYevEfo6CLp\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-29T02:25:56.903Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
-      "tipo": "PART_TIME",
-      "titulo": "AI Safety Evaluator – Spanish (Mexico)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Deccan AI",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "Location: Mexico (Candidates must currently reside in Mexico)\n Work Mode: Fully Remote\n Engagement: Contract – 3 to 6 Months\n About the Project\n We are looking for native or near-native Mexican Spanish speakers to participate in an AI Safety Evaluation project focused on Memory & Sensitive Data.\n The project involves testing AI systems to understand how effectively they remember information, maintain conversational context, and handle personal and sensitive data responsibly.\n Key Responsibilities\n Evaluate AI-generated conversations in Spanish.\n Test the AI system's ability to remember and recall information across conversations.\n Identify incorrect recall, hallucinations, and contextual inconsistencies.\n Assess how AI systems handle personal, private, and sensitive information.\n Identify ",
-      "vista": "2026-12-29T02:25:57.828Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVE1AEHBCaRk1cMh61xz\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-29T02:25:57.352Z"
       },
       "fuente": "himalayas"
     }
