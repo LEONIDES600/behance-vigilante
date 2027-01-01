@@ -1,6 +1,52 @@
 {
-  "actualizado": "2027-01-01T12:47:11.850Z",
+  "actualizado": "2027-01-01T14:51:08.537Z",
   "ofertas": [
+    {
+      "id": "nebius/jobs/growth-marketing-manager-ai-inference",
+      "tipo": "FULL_TIME",
+      "titulo": "Growth Marketing Manager, AI Inference",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/nebius/jobs/growth-marketing-manager-ai-inference?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "empresa": "Nebius",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "About Nebius :\n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n The role\n We’re looking for a Growth Marke",
+      "vista": "2027-01-01T14:51:08.537Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibtFgrrZSbg6p8xHcjf9\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2027-01-01T14:51:07.560Z"
+      },
+      "fuente": "himalayas"
+    },
+    {
+      "id": "luudo-llc/jobs/marketing-social-media-manager",
+      "tipo": "PART_TIME",
+      "titulo": "Marketing & Social Media Manager",
+      "presupuesto": "4–7 USD/h",
+      "enlace": "https://himalayas.app/companies/luudo-llc/jobs/marketing-social-media-manager?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+      "empresa": "Luudo LLC",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Luudo LLC helps businesses grow and run more efficiently through custom software, automation and digital marketing. We're looking for a hands-on marketer to grow Luudo's Instagram and LinkedIn company pages. You'll work directly with the founder. No personal accounts are included.\n Remote | Latin America or the Philippines | USD $4–$7 per hour depending on experience and location, subject to local requirements. Start at 20 hours per week, with potential to grow to 40 by mutual agreement. We plan a one-month paid trial.\n What you'll own\n Plan a monthly content calendar, write clear English copy and publish posts tailored to each platform. Turn existing videos, product demos and project stories into reels, graphics and carousels. For example, show a business owner how an unanswered quote req",
+      "vista": "2027-01-01T14:51:08.537Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibtFiv9Ff9xcNqefm6DX\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2027-01-01T14:51:08.036Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "somnio-software/jobs/ai-ux-ui-designer",
       "tipo": "CONTRACTOR",
@@ -2317,52 +2363,6 @@
         "tokens": null,
         "costeUSD": 0,
         "generada": "2026-12-29T08:36:23.321Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "right-hook-digital/jobs/visual-designer-paid-social-ads",
-      "tipo": "FULL_TIME",
-      "titulo": "Visual Designer (Paid Social Ads)",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/right-hook-digital/jobs/visual-designer-paid-social-ads?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam",
-      "empresa": "Right Hook Digital",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "👋 Important note! All applications must be submitted through this application link\n Location: Remote - SEA (time zone overlap required for AEST - Australia)\n Start Date: January 2027\n Type: Full-time\n About Right Hook\n Right Hook Digital is a performance growth team helping eCommerce founders and DTC brands scale. Our creative team produces paid social ads across a wide range of brands, products and categories. That means the work needs to move fast, but volume isn't an excuse for average creative.\n About the Role\n We’re looking for a Visual Designer to join our award-winning team, where your creative vision directly impacts the success of exciting brands across Meta, Instagram, and TikTok.\n You’ll work closely with your dedicated Creative Strategist, who provides the strategy and thinkin",
-      "vista": "2026-12-29T06:32:20.599Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnndtwg99VGwgWACQL\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-29T06:32:19.132Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "yestonite-ltd/jobs/social-media-manager",
-      "tipo": "CONTRACTOR",
-      "titulo": "Social Media Manager",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager?utm_source=api",
-      "encaje": "medio",
-      "remoto": true,
-      "ubicacion": "",
-      "empresa": "Yestonite LTD",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "You run our social channels day by day. You plan what goes out, write the captions, publish at the right hour and answer the people who write back, so that a video leads to a conversation and a conversation leads to a night out.\n About YesTonite\n YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event.\n We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities.\n Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with b",
-      "vista": "2026-12-29T06:32:20.600Z",
-      "carta": {
-        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVYnptpCp73M9Rqr6WaE\"}",
-        "modelo": "claude-opus-5-5",
-        "generada": "2026-12-29T06:32:19.652Z"
       },
       "fuente": "himalayas"
     }
