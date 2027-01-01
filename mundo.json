@@ -1,6 +1,29 @@
 {
-  "actualizado": "2027-01-01T14:51:08.537Z",
+  "actualizado": "2027-01-01T18:57:57.171Z",
   "ofertas": [
+    {
+      "id": "medvidi/jobs/vp-of-product-7817926097",
+      "tipo": "CONTRACTOR",
+      "titulo": "VP of Product",
+      "presupuesto": "",
+      "enlace": "https://himalayas.app/companies/medvidi/jobs/vp-of-product-7817926097?utm_source=api",
+      "encaje": "medio",
+      "remoto": true,
+      "ubicacion": "Poland",
+      "empresa": "MEDvidi",
+      "contacto": "",
+      "solicitantes": null,
+      "cierraEnDias": null,
+      "dondeSolicitar": "",
+      "descripcion": "Description\n MEDvidi is an AI-powered mental healthcare platform setting a new standard for safe, effective, and scalable psychiatric care in the United States. We combine licensed providers with proprietary AI tools to deliver consistent, outcomes-driven treatment for conditions like ADHD, anxiety, depression, and more. MEDvidi 's technology automates charting, follow-ups, and treatment planning, freeing providers to focus on patient care while improving efficiency and clinical quality.\n We are seeking a VP of Product to lead our entire product & engineering organisation. This is one of the most expansive and demanding product leadership roles you will find in the market: the person in this role will own PM, Engineering, Design, Data, and PMM under a single umbrella — a scope typically re",
+      "vista": "2027-01-01T18:57:57.171Z",
+      "carta": {
+        "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicD5KEo7J1qeDHdAv5mN\"}",
+        "modelo": "claude-opus-5-5",
+        "generada": "2027-01-01T18:57:56.451Z"
+      },
+      "fuente": "himalayas"
+    },
     {
       "id": "nebius/jobs/growth-marketing-manager-ai-inference",
       "tipo": "FULL_TIME",
@@ -2327,42 +2350,6 @@
         "error": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVsjbeDctDyt9QtrWPDF\"}",
         "modelo": "claude-opus-5-5",
         "generada": "2026-12-29T10:40:45.486Z"
-      },
-      "fuente": "himalayas"
-    },
-    {
-      "id": "darkroom/jobs/performance-video-editor-639373178",
-      "tipo": "FULL_TIME",
-      "titulo": "Performance Video Editor",
-      "presupuesto": "",
-      "enlace": "https://himalayas.app/companies/darkroom/jobs/performance-video-editor-639373178?utm_source=api",
-      "encaje": "alto",
-      "remoto": true,
-      "ubicacion": "Brazil, Portugal, Spain",
-      "empresa": "Darkroom",
-      "contacto": "",
-      "solicitantes": null,
-      "cierraEnDias": null,
-      "dondeSolicitar": "",
-      "descripcion": "About Darkroom \n Darkroom is the leading next-generation growth marketing firm engineering the brands of tomorrow. Founded in 2017, we set out to redefine what a modern agency could be by replacing the inertia of legacy advertising behemoths with a model built for speed, intelligence, and measurable impact.\n At our core, Darkroom is a human services company powered by Shadow , a universal AI commerce layer that integrates executive-level strategy with proprietary agentic technology. This fusion enables our teams to deliver outsized returns by enhancing creative output, operational efficiency, and revenue generation across every stage of the customer journey.\n Our track record speaks for itself: billions in attributable revenue driven across e-commerce marketplaces, media networks, DTC ecos",
-      "vista": "2026-12-29T08:36:24.134Z",
-      "carta": {
-        "decision": "descartar",
-        "motivo": "ubicación: exige vivir fuera de la UE («candidates based in Brazil»)",
-        "filtro": "ubicacion",
-        "categoria": "",
-        "idioma": "",
-        "carga": "",
-        "texto": "",
-        "precioUSD": null,
-        "anticipoPct": null,
-        "plazo": "",
-        "pregunta": "",
-        "avisos": [],
-        "modelo": "filtro previo (sin API)",
-        "tokens": null,
-        "costeUSD": 0,
-        "generada": "2026-12-29T08:36:23.321Z"
       },
       "fuente": "himalayas"
     }
